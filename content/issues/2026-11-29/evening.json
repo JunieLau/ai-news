@@ -1,0 +1,333 @@
+{
+  "issueDate": "2026-11-29",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-11-29T12:10:23+00:00",
+  "retrievedThrough": "2026-11-29T20:00:00+08:00",
+  "slot": "20:00",
+  "slotNote": "北京时间 11 月 29 日 20:00 截稿。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "本期 7 条主版，建议发送前 6 条。未核实的奖单、超窗的报道和普通工具动态不补数。无合格配图的条目仍已纳入。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "region": "国内",
+      "kickerEn": "FILM AWARDS L1",
+      "headline": "深圳瓦卡奖颁出 72 个奖项，《无岸》团队先拍下岭南旧服饰再做 AI 影像",
+      "standfirst": "《无岸》拿下 AI 叙事短片金奖，主创把博物馆实拍当成人物和场景的起点。",
+      "paragraphs": [
+        "11 月 28 日晚，第三届瓦卡奖在深圳龙岗国际艺术中心颁奖。黄晓丹、文靖参与创作的《无岸》获 AI 叙事短片金奖，题材是岭南自梳女。大赛主办方披露，本届收到 5635 件参赛作品，其中 3604 件投向 AI 叙事短片赛道，主赛道与专项赛道共有 72 件作品获奖。",
+        "两位主创在《香港商报》采访中说，团队先去广州荔湾博物馆实拍旗袍和道具，再以这些资料做角色设计和画面生成。片中涉及的祠堂、旧式婚俗和服饰并非全靠提示词想象；模型更新后，他们又回头调整画面。"
+      ],
+      "whyItMatters": "拍地域题材时，先把实物细节带回制作桌，比让模型凭一个地名猜年代和风俗更可控。",
+      "caveats": [
+        "5635 和 72 均是赛事整体数字；未核实《无岸》的公开全片入口。"
+      ],
+      "figures": [
+        "5635 件参赛作品",
+        "3604 件投向 AI 叙事短片",
+        "72 件获奖作品"
+      ],
+      "publishedAt": "2026-11-29T09:05:00+08:00",
+      "publishedAtNote": "11 月 28 日现场颁奖；人民网次日 09:05 报道，香港商报同日发布主创采访。",
+      "sources": [
+        {
+          "name": "瓦卡奖｜赛事数据和颁奖日程",
+          "url": "https://vacavaca.cn/vacat.html",
+          "role": "primary"
+        },
+        {
+          "name": "香港商报｜现场采访黄晓丹、文靖",
+          "url": "https://www.hkcd.com.hk/hkcdweb/content/2026/11/29/content_8787903.html",
+          "role": "secondary"
+        },
+        {
+          "name": "人民网｜现场及获奖核实",
+          "url": "https://sz.people.com.cn/n2/2026/1129/c202846-41764157.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "核到两位主创同框的现场照片及图注，但未确认可转载授权，保留原报道观看链接。"
+      },
+      "id": "2026-11-29-evening-01",
+      "rank": 1,
+      "tier": "send"
+    },
+    {
+      "region": "海外",
+      "kickerEn": "FILM PRODUCTION L1",
+      "headline": "芬奇披露《Cliff Booth》海滩镜头：布拉德·皮特没到现场，团队拍空景后合成替身",
+      "standfirst": "新专访讲的是身体扫描和步态采集，不是上期报道过的 AI 对口型。",
+      "paragraphs": [
+        "大卫·芬奇在 11 月 28 日刊出的专访中说，《Cliff Booth》里皮特与斯科特·凯恩沿海滩步行的跟拍镜头，拍现场时两位演员都不在。团队先拍背景，再用两位演员的扫描数据和采集到的步态，把数字替身合成进画面，并处理镜头光斑等细节。",
+        "芬奇还举了用 AI 修假发的动态、微调视线，以及让凯恩在角色回顾片段中显得年轻等例子。这些细节把两件事分开了：一种是调整已经拍到的表演，另一种是把演员的扫描和动作用于他没在现场的镜头。Netflix 官方页面列出的流媒体上线日是 12 月 23 日。"
+      ],
+      "whyItMatters": "观众以为是演员在现场完成的一场戏，实际可能由实拍背景、人工表演数据和后期合成共同构成。",
+      "caveats": [
+        "数字替身流程来自导演本人描述，不能据此判断整片有多少生成镜头，或推断具体授权条款。"
+      ],
+      "figures": [
+        "两位演员的数字替身",
+        "12 月 23 日 Netflix 上线"
+      ],
+      "publishedAt": "2026-11-28T06:01:00Z",
+      "publishedAtNote": "Robbie Collin 11 月 28 日《每日电讯报》原采访，由 AOL 全文同步；11 月 26 日晚报仅报 AI 对口型。",
+      "sources": [
+        {
+          "name": "The Telegraph 专访｜AOL 全文同步",
+          "url": "https://www.aol.com/articles/david-fincher-interview-ai-isn-060100000.html",
+          "role": "primary"
+        },
+        {
+          "name": "The Playlist｜行业报道",
+          "url": "https://theplaylist.net/david-fincher-cliff-booth-ai-hurting-cinema-controversy-20261128/",
+          "role": "secondary"
+        },
+        {
+          "name": "Netflix Tudum｜官方剧照及档期",
+          "url": "https://www.netflix.com/tudum/articles/the-further-mis-adventures-of-cliff-booth-photos-plot",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-29/evening-02.jpg",
+        "alt": "布拉德·皮特饰演的 Cliff Booth 坐在室内桌前。",
+        "credit": "Netflix Tudum 官方宣传剧照，非文中海滩镜头。",
+        "sourcePage": "https://www.netflix.com/tudum/articles/the-further-mis-adventures-of-cliff-booth-photos-plot",
+        "retrievedFrom": "https://dnm.nflximg.net/api/v6/a01MIaQTUgSJoLaS_OCn68Eg3hU/AAAAQZU-PFZ07NOGlzbLbJlGGkGa6JznTRlGOsOkjvVtu8g5s8SdBTMpG2ra17rJHVMLnenE1XxzfVejQhhM-naQwMPQU5srFk1SLBfgd0-axEUrxhLQRR7W3QK22B49HYTvFn9twdmfGJG-KR3NmJnWJ3DO.jpg?r=d5a",
+        "retrievedAt": "2026-11-29T12:10:23+00:00"
+      },
+      "id": "2026-11-29-evening-02",
+      "rank": 2,
+      "tier": "send"
+    },
+    {
+      "region": "国内",
+      "kickerEn": "BOX OFFICE L1",
+      "headline": "《三星堆：未来往事》上映五周累计票房约 188 万元，首周贡献逾四分之三",
+      "standfirst": "这部约 100 分钟的 AI 院线长片，首周之后的票房明显减速。",
+      "paragraphs": [
+        "FilmBunch 在 11 月 28 日查看中国电影发行放映数据平台时，《三星堆：未来往事》累计票房为 187.85 万元。该媒体按日表汇总，10 月 23 日至 29 日的首周收约 143.35 万元，占当时累计票房的 76% 左右；到第五周，全国一周合计只剩约 1051 场。",
+        "影片由博纳影业出品，10 月 23 日上映。开画首日排片过万场，但第四天《科创板日报》已经注意到上座表现回落。五周的新增信息是观众入场和排片并没有维持首周规模，而不是影片刚上映，或行业首次使用 AI 制作。"
+      ],
+      "whyItMatters": "能把 AI 电影做到院线时长并拿到排片，和观众愿不愿持续买票，是两件可以分别观察的事。",
+      "caveats": [
+        "187.85 万元是媒体标明时间的累计票房快照，不是出品方分账、最终票房或盈亏测算。"
+      ],
+      "figures": [
+        "累计票房 187.85 万元",
+        "首周约 143.35 万元",
+        "第五周约 1051 场"
+      ],
+      "publishedAt": "2026-11-28T17:50:00+01:00",
+      "publishedAtNote": "FilmBunch 于 11 月 28 日 17:50 CET 刊发，记录同日 16:04 CET 平台快照；另一媒体次晨引用同一底层数据。",
+      "sources": [
+        {
+          "name": "中国电影票房｜影片数据入口",
+          "url": "https://zgdypf.zgdypw.cn/movie/detail/00100141026",
+          "role": "primary"
+        },
+        {
+          "name": "FilmBunch｜按平台日表汇总五周票房",
+          "url": "https://www.filmbunch.com/2026/11/sanxingdui-future-past-ai-film-china-box-office-rmb-1-88m/",
+          "role": "secondary"
+        },
+        {
+          "name": "XenoSpectrum｜次晨票房复核",
+          "url": "https://xenospectrum.com/en/sanxingdui-ai-film-production-box-office/",
+          "role": "secondary"
+        },
+        {
+          "name": "科创板日报｜开画历史背景",
+          "url": "https://api3.cls.cn/share/article/2515994?app=&os=CailianpressWeb&sv=841",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "找到报道引述的出品方剧照，未确认本站可二次使用，不用票房页面截图代替。"
+      },
+      "id": "2026-11-29-evening-03",
+      "rank": 3,
+      "tier": "send"
+    },
+    {
+      "region": "海外",
+      "kickerEn": "VFX WORKFLOW L1",
+      "headline": "独立作者开源 18 秒《银翼杀手》同人镜头，公开模型、烟雾模拟和七层混音",
+      "standfirst": "Claude 写建模代码，车辆和街道仍是可修改的三维场景，没有直接生成整段视频。",
+      "paragraphs": [
+        "独立视效创作者 apek 公开了《银翼杀手 2099》同人镜头的制作文件。两辆警用飞车在湿漉漉的街道升空，从镜头上方飞出。作者让 Claude 在 Claude Code 里写 Blender 的 Python 脚本建车和街道，再用 Houdini 做喷流和烟雾模拟，最后交给 Cycles 渲染。",
+        "公开仓库有约 43 MB 的成品车模、仿真脚本和声音来源。七层混音来自实际录音，而不是模型一次生成。创作者报告约 8 小时是自己实际动手的时间；选参考、调机位、看渲染和改声音平衡仍是制作过程的一部分。"
+      ],
+      "whyItMatters": "如果镜头后面还要重设灯光或机位，留下可以重跑的三维资产，比只留最终视频更实用。",
+      "caveats": [
+        "这是同人练习，不是剧集官方镜头。8 小时为作者自报工时；仓库不含原剧参考帧或完整渲染农场环境。"
+      ],
+      "figures": [
+        "18 秒单镜头",
+        "约 8 小时人工参与",
+        "约 43 MB 成品车模",
+        "7 层混音"
+      ],
+      "publishedAt": "2026-11-28T23:31:20Z",
+      "publishedAtNote": "首发成片 11 月 28 日 23:11 UTC，仓库创建于当日 23:31 UTC，29 日继续更新。",
+      "sources": [
+        {
+          "name": "apek｜公开代码、模型和制作说明",
+          "url": "https://github.com/apekshik/blade-runner-2099-spinner",
+          "role": "primary"
+        },
+        {
+          "name": "apek｜镜头渲染和仿真记录",
+          "url": "https://github.com/apekshik/blade-runner-2099-spinner/blob/main/environments/ANIMATION.md",
+          "role": "secondary"
+        },
+        {
+          "name": "apek｜成片原帖",
+          "url": "https://x.com/apekshik/status/2126816239079366739",
+          "role": "secondary"
+        },
+        {
+          "name": "Reddit｜制作数据复核线索",
+          "url": "https://www.reddit.com/r/TopologyAI/comments/1y81s0m/8_hours_125_of_gpu_time_fable_52_blender_a_blade/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "原帖有作品视频，公开代码许可不等于相关同人画面可转用，不将转载视频截图存为新闻图。"
+      },
+      "id": "2026-11-29-evening-04",
+      "rank": 4,
+      "tier": "send"
+    },
+    {
+      "region": "国内",
+      "kickerEn": "SHORT DRAMA FUNDING L1",
+      "headline": "上海扶青计划从 174 部作品选出 15 部 AI 短剧，新作每队获万元现金",
+      "standfirst": "新作扶持是 1 万元现金加价值 2 万元算力，不把两笔都当成现金。",
+      "paragraphs": [
+        "联合主办方澎湃新闻 11 月 29 日公布上海国际艺术节“扶青计划”AI 短剧征集展演的终评结果及扶持办法。活动收到 174 部有效作品，其中已上线作品 46 部，未上线新作 128 部。经过两轮评审，5 部已上线作品和 10 部新作进入最终扶持名单。",
+        "报道点名《大烟囱》《删除》《星际蛊王》《垓下绝响》《火种》等作品。10 个入选新作团队各获 1 万元现金和价值 2 万元的算力积分。另有 32 部初评入选作品进入线上展映；这份作品数量更多的展映名单，不等于最后的扶持名单。"
+      ],
+      "whyItMatters": "对小团队来说，这类项目给的不只是算力，还有展映和对接入口；也提醒申请者先分清现金和工具额度。",
+      "caveats": [
+        "评审活动在 11 月 25 日举行，11 月 29 日为联合主办方此篇公开报道的日期。扶持不等于平台承诺采购。"
+      ],
+      "figures": [
+        "174 部有效投稿",
+        "15 部终评扶持作品",
+        "10 支新作团队每队 1 万元现金＋2 万元价值算力"
+      ],
+      "publishedAt": "2026-11-29T15:06:00+08:00",
+      "publishedAtNote": "联合主办方当日发布终评结果和现场扶持细则，区分现场活动时间和报道时间。",
+      "sources": [
+        {
+          "name": "澎湃新闻｜联合主办方终评披露",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34587865",
+          "role": "primary"
+        },
+        {
+          "name": "Seko｜征集规则及展演背景",
+          "url": "https://seko.sensetime.com/activity/2088110320810541057",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "联合主办方有颁证现场图，但原文标注未经授权不得转载，未作图档复制。"
+      },
+      "id": "2026-11-29-evening-05",
+      "rank": 5,
+      "tier": "send"
+    },
+    {
+      "region": "海外",
+      "kickerEn": "BROWSER CINEMA L2",
+      "headline": "45 秒恐怖短片《Last Train》晒出幕后：能在浏览器里暂停镜头、飞出车厢",
+      "standfirst": "原短片是线性的；新发的演示把真正的三维场景和可换机位过程展示出来。",
+      "paragraphs": [
+        "创作者 Teddy 在 11 月 28 日公开《Last Train · 01:17 AM》的幕后演示。他停在镜头中段，从列车门飞出去、绕场景移动、拖着时间条检查画面。此前的 45 秒成片以旧式 MiniDV 为视觉参考，由浏览器三维库 Three.js 渲染，而不是生成一段只可播放的影像。",
+        "按 Teddy 的制作笔记，场景、玻璃雨迹、雾和摄像机效果分开调，画面磨了 23 轮。他提到使用多个模型协作编写或评估视觉，并用 ElevenLabs 做音乐及音效。新演示的看点在于成片背后的空间仍然存在，可以从另一角度观察同一时刻。"
+      ],
+      "whyItMatters": "如果下一步想做空间叙事，这种方法能先测试同一个场景是否经得起换视角，然后再决定是否开放给观众。",
+      "caveats": [
+        "原片早于本期 48 小时窗口，报道的是窗口内新公布的幕后演示；未确认有可公开操作的场景文件。"
+      ],
+      "figures": [
+        "45 秒成片",
+        "创作者记录 23 轮画面迭代"
+      ],
+      "publishedAt": "2026-11-28T12:47:54Z",
+      "publishedAtNote": "X 原帖时间经公开帖文镜像和转发接口交叉核对。",
+      "sources": [
+        {
+          "name": "Teddy｜幕后演示原帖",
+          "url": "https://x.com/teddyaisi/status/2126659347468210395",
+          "role": "primary"
+        },
+        {
+          "name": "Teddy｜原片和讨论",
+          "url": "https://x.com/teddyaisi/status/2126184852148138338",
+          "role": "secondary"
+        },
+        {
+          "name": "AGI Hunt｜外部讨论索引",
+          "url": "https://agihunt.info/en/e/1a21e352ef6014c3a46ea9ce7fc",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "核到作者发出的幕后演示缩略图，但未确认可另行存档展示，不使用界面截图当配图。"
+      },
+      "id": "2026-11-29-evening-06",
+      "rank": 6,
+      "tier": "send"
+    },
+    {
+      "region": "国内",
+      "kickerEn": "INTERACTIVE FILM L1",
+      "headline": "未来序列展示 AI 互动影游制作，样片设 34 个互动节点与 102 种剧情结果",
+      "standfirst": "创始人公开的是分支写作与实机演示，不是宣布所有人已能使用工具。",
+      "paragraphs": [
+        "11 月 28 日刊出的创始人采访里，未来序列展示互动影游制作工具 NEX 的分支写作和实机片段。它先把线性故事拆成可选分支，再围绕剧情设计战斗、解谜等节点，并生成分镜、角色和视频。创作者可以改写不符合人物逻辑的节点，不必照单接受模型给的路线。",
+        "创始人秦凯给出的例子是一部暗黑奇幻改编作品，团队设计了 33 个主线场次、34 个互动节点和 102 种剧情结果。访谈也把两个阶段分开：现在已有合作团队试做作品，让角色长期记住玩家过往的关系与选择，则是继续探索的方向。"
+      ],
+      "whyItMatters": "做互动电影时，可先测试一个选择会不会改变人物关系，而不是先往一条线性的成片里堆按钮。",
+      "caveats": [
+        "数字来自受访团队。工具面向更多普通创作者的开放仍是计划，融资消息早于此次访谈。"
+      ],
+      "figures": [
+        "33 个主线场次",
+        "34 个互动节点",
+        "102 种剧情结果"
+      ],
+      "publishedAt": "2026-11-28T17:05:32+08:00",
+      "publishedAtNote": "以 36 氪正文署名处与文章数据的首发时间为准；本篇新增实机演示及制作取舍。",
+      "sources": [
+        {
+          "name": "智能涌现／36氪｜秦凯访谈与实机",
+          "url": "https://www.36kr.com/p/4089194455513731",
+          "role": "primary"
+        },
+        {
+          "name": "短剧热点榜｜当日独立选题索引",
+          "url": "https://duan.cn/daily/2026-11-29",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "采访提供项目演示，未确认有可供本站转载的原始剧照；不把界面图当现场照。"
+      },
+      "id": "2026-11-29-evening-07",
+      "rank": 7,
+      "tier": "alternate"
+    }
+  ]
+}
