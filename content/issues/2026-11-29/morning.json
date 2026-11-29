@@ -1,0 +1,316 @@
+{
+  "issueDate": "2026-11-29",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-11-29T08:20:00+08:00",
+  "retrievedThrough": "2026-11-29T08:20:00+08:00",
+  "slot": "10:00",
+  "slotNote": "自 2026-11-27 起，早报按约 8:00 Asia/Shanghai 档期编发；仓库 slot 字段仍按约定写 10:00。取材截至北京时间 11 月 29 日 08:20。周日窗口偏静，聊天稿为 10 条；网站只收入其中 6 条具备合格配图的条目。",
+  "title": "AI新闻速报",
+  "editorsNote": "聊天稿 10 条，按热度排序。网站本期收入其中 6 条（对应聊天稿 01、02、03、04、07、08），因为其余 4 条未见与事件密切相关的合格照片，未上网站：05 Anthropic 否认 Claude 被训练破坏工作、06 洛杉矶联合学区屏蔽 Google AI Overviews、09 英国议会委员会要求 Anthropic 提交未删减 METR 报告、10 知乎与 DeepSeek 内容合作。AI 电影与视频生成新闻留给晚报。11 月 28 日早报已写的 OpenAI 反诉苹果、智谱/月之暗面延期传闻、新加坡回应英伟达停运、国家数据局用数规则、JERA 电厂旁数据中心等，未见足够新事实，不重复。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-11-29-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Nvidia",
+      "headline": "彭博：上海数据中心出现受限英伟达 Blackwell，机柜曾作贷款抵押",
+      "standfirst": "两家公司在与 Alice Huang、Megaspeed 有关联的上海机房安装了 GB300 和 GB200，其中一台机柜被用来抵押近亿元贷款。",
+      "paragraphs": [
+        "彭博社 11 月 27 日报道，上海朔曜将一台英伟达 GB300 NVL72 机柜作为抵押，向上海创新银行贷款 9600 万元（约 1400 万美元）；材料提交给中国监管机构。同一处长江三角洲项目里，由东京母公司控制的上海科展在 2025 年底向一家上海地方国资融资租赁公司贷款 9000 万元时，也描述了该设施中的一台 GB200 服务器。",
+        "GB300 NVL72 含 72 颗 Blackwell Ultra 和 36 颗 Grace 处理器，在未获美国许可的情况下对华出口一直被禁止。彭博根据序列号查到该机柜由台湾技嘉组装；技嘉拒绝说明原买家，称交易符合当时法规。上海朔曜称自己是新加坡公司 Megaspeed 的服务商，合作限于普通商务往来。Megaspeed 曾在 2024 年向投资人展示过该项目效果图。彭博写明，没有证据表明 Megaspeed 把这批硬件转运到了该机房。Megaspeed 否认在美国调查中有不当行为；英伟达未回应。"
+      ],
+      "whyItMatters": "这是公开文件第一次显示，美国最先进的 Blackwell 系统已经出现在与被调查经销商有关联的中国数据中心里，而且被拿去抵押借贷。",
+      "caveats": [
+        "彭博没有证明这台机柜是如何入境的，也明确写了没有证据显示 Megaspeed 本身转运了这批硬件。双方指控和调查均尚未有公开结论。"
+      ],
+      "figures": [
+        "上海朔曜以 GB300 NVL72 抵押贷款 9600 万元",
+        "上海科展 2025 年底贷款 9000 万元，文件中描述该设施有 GB200 服务器",
+        "GB300 NVL72 含 72 颗 Blackwell Ultra 和 36 颗 Grace，重量可超过 1500 公斤"
+      ],
+      "publishedAt": "2026-11-28T03:45:00+08:00",
+      "publishedAtNote": "彭博社报道日期为 2026-11-27，精确钟点受付费墙限制未能从原文页核到。Engadget 转发时间为美东时间 11 月 27 日 14:45，合北京时间 28 日 03:45。",
+      "sources": [
+        {
+          "name": "Bloomberg｜Nvidia Blackwell Tech Used at China Site Tied to Alice Huang",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang",
+          "role": "primary"
+        },
+        {
+          "name": "The Straits Times｜Nvidia Blackwell chips tied to China data centre probe",
+          "url": "https://www.straitstimes.com/world/united-states/nvidia-blackwell-tech-used-at-china-site-tied-to-alice-huang",
+          "role": "secondary"
+        },
+        {
+          "name": "The Business Times｜Nvidia Blackwell chips turn up at China site tied to Alice Huang",
+          "url": "https://www.businesstimes.com.sg/companies-markets/nvidia-blackwell-chips-turn-china-site-tied-alice-huang",
+          "role": "secondary"
+        },
+        {
+          "name": "Engadget｜Restricted NVIDIA chips were installed at a Chinese data center linked to Alice Huang",
+          "url": "https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-29/morning-01.jpg",
+        "alt": "2024 年台北 Computex，英伟达首席执行官黄仁勋在主题演讲后与 Alice Huang 交谈。",
+        "credit": "新闻照片，经《海峡时报》刊载于本次报道。照片摄于 2024 年台北 Computex，不是上海机房现场。",
+        "sourcePage": "https://www.straitstimes.com/world/united-states/nvidia-blackwell-tech-used-at-china-site-tied-to-alice-huang",
+        "retrievedFrom": "https://cassette.sphdigital.com.sg/image/straitstimes/50fa733d8cf0655692334ea15b99a88f6efe737900bd9f161f1691bb5132ed47?w=1200",
+        "retrievedAt": "2026-11-29T00:13:00Z"
+      }
+    },
+    {
+      "id": "2026-11-29-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "State Council",
+      "headline": "国常会首次点名“国家队”稳市，中证半导体指数创纪录涨 17.6%",
+      "standfirst": "国务院常务会议要求加力发挥国家队作用、优化中央汇金类平准基金功能，芯片股午后领涨。",
+      "paragraphs": [
+        "11 月 27 日 12:25，新华社播发当天国务院常务会议新闻稿。会议由李强主持，在研究资本市场投融资综合改革时提出，资本市场事关经济发展大局，要持续完善稳市机制，加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能，提供充足流动性保障，并完善保险、企业年金、社保基金等中长期资金入市政策。",
+        "CNBC 援引 Wind 数据称，由 40 只芯片股组成的中证半导体指数当日上涨 17.6%，创有记录以来最大单日涨幅，超过 2024 年末近 17% 的前高。北京商报报道，科创 50 指数收涨 15.07%，创业板指收涨 11.61%，寒武纪、海光信息、中芯国际分别收涨 18.68%、18.05%、15.38%；沪深两市合计成交约 2 万亿元。CNBC 援引交易员称，会议新闻稿在午间交易时段发布，时间并不寻常。"
+      ],
+      "whyItMatters": "最高行政会议把“国家队”写进公开部署，叠加芯片股创纪录大涨，会直接影响投资者对国内人工智能算力链的短期预期。",
+      "caveats": [
+        "会议部署的是资本市场稳市，不是单独的芯片产业补贴或算力专项。单日涨幅不能外推为趋势已经扭转。"
+      ],
+      "figures": [
+        "中证半导体指数上涨 17.6%，为有记录以来最大单日涨幅",
+        "科创 50 收涨 15.07%，创业板指收涨 11.61%",
+        "寒武纪收涨 18.68%，海光信息收涨 18.05%，中芯国际收涨 15.38%",
+        "沪深两市合计成交约 2 万亿元"
+      ],
+      "publishedAt": "2026-11-27T12:25:00+08:00",
+      "publishedAtNote": "中国政府网转载新华社稿标注时间为 2026-11-27 12:25。北京商报经东方财富转载的收盘报道时间为 17:09。CNBC 稿件时间为 11 月 27 日 5:07 AM EST，合北京时间 18:07。",
+      "sources": [
+        {
+          "name": "中国政府网／新华社｜李强主持召开国务院常务会议",
+          "url": "https://www.gov.cn/yaowen/liebiao/202611/content_7087445.htm",
+          "role": "primary"
+        },
+        {
+          "name": "CNBC｜Chinese chip stocks notch biggest ever one-day gains",
+          "url": "https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html",
+          "role": "secondary"
+        },
+        {
+          "name": "北京商报／东方财富｜A股港股全线飙升，科创50大涨超15%，半导体板块掀涨停潮",
+          "url": "https://finance.eastmoney.com/a/202611273941751617.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-29/morning-02.png",
+        "alt": "东方财富终端 11 月 27 日创业板指分时图，收盘报 2443.96 点，上涨 11.61%。",
+        "credit": "东方财富行情截图，经北京商报报道、东方财富转载刊出。图为当日创业板指，不是中证半导体指数本身。",
+        "sourcePage": "https://finance.eastmoney.com/a/202611273941751617.html",
+        "retrievedFrom": "https://np-newspic.dfcfw.com/download/D24758615040879708631_w1551h648.jpg",
+        "retrievedAt": "2026-11-29T00:11:00Z"
+      }
+    },
+    {
+      "id": "2026-11-29-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Google",
+      "headline": "比利时叫停 Google 数据中心施工，公司确认已停工",
+      "standfirst": "瓦隆大区认为变更后的许可已被撤销，工地结构已接近完工；Google 11 月 28 日表示已按当局要求停下当前施工。",
+      "paragraphs": [
+        "《卫报》11 月 27 日报道，比利时瓦隆大区已下令 Google 停止在沙勒罗瓦以西 Aiseau-Presles 一处旧煤矿园区建设大型数据中心。大区官员 Raphaël Stokis 对公共广播 RTBF 说，检查人员看到建筑结构已基本完工，尽管变更许可已被拒绝；约 300 名工人先接到口头停工令，再书面通知公司。原 2024 年许可是建三座较小的风冷机房，公司后来申请把其中两座合并，并改为每小时抽取桑布尔河约 600 立方米水来冷却。该变更今年 4 月一度获批，8 月被瓦隆基础设施部长 François Desquesnes 以干旱风险为由撤销。",
+        "Greenpeace 本周公布无人机和卫星图像，称 8 月撤证后工地仍在施工。大区发言人告诉法新社，已向检察官提交报告，指这是占地约 3 公顷的违法建设。VRT 11 月 28 日引述 Google 声明：公司认为当前施工依据 4 月获批的设计变更许可；撤证后的作业主要是在上诉期间维护和看管场地；不被争议的原许可仍然有效；现已按地方当局要求停止当前施工，并就原许可允许的工程与当局商讨下一步。公司已向比利时最高行政法院上诉，听证会定于 2027 年 1 月 7 日。"
+      ],
+      "whyItMatters": "欧洲一起人工智能相关数据中心项目，在用水和许可争议中被当地政府叫停，当事公司当天公开确认停工。",
+      "caveats": [
+        "原规划许可是否仍覆盖部分工程，以及是否构成违法建设，要等行政和司法程序认定。听证会要到 2027 年 1 月。"
+      ],
+      "figures": [
+        "机房占地约 3 公顷，位于约 50 公顷的旧矿区园区",
+        "变更方案拟每小时从桑布尔河取水约 600 立方米",
+        "现场约 300 名工人接到停工令",
+        "比利时最高行政法院听证会定于 2027 年 1 月 7 日"
+      ],
+      "publishedAt": "2026-11-28T01:03:00+08:00",
+      "publishedAtNote": "《卫报》首发时间为 2026 年 11 月 27 日 12:03 EST，合北京时间 28 日 01:03；更新时间为 11 月 28 日 12:09 EST，合北京时间 29 日 01:09。VRT 引述的 Google 声明见 11 月 28 日报道。",
+      "sources": [
+        {
+          "name": "The Guardian｜Google told to cease building Belgian datacentre over lack of planning permit",
+          "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
+          "role": "primary"
+        },
+        {
+          "name": "VRT NWS｜Google reageert op stilgelegde werken aan datacenter",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/11/28/google-legt-hudige-werken-aan-datacenter-in-farciennes-stil-maa/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-29/morning-03.jpg",
+        "alt": "夕光下的比利时南部 Google 数据中心工地航拍：大型厂房结构已基本成型，前方是河岸和施工围挡。",
+        "credit": "Nicolas Tucat／AFP／Getty，经《卫报》刊载",
+        "sourcePage": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
+        "retrievedFrom": "https://media.guim.co.uk/53fa79a19abbefe201798e60613aa1864cc000e7/0_0_3360_2688/3360.jpg",
+        "retrievedAt": "2026-11-29T00:11:00Z"
+      }
+    },
+    {
+      "id": "2026-11-29-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "SpaceX",
+      "headline": "Musk 称 Google 有意从 SpaceX 租用更多算力，尚未宣布新合同",
+      "standfirst": "Elon Musk 在 X 上说 Google 表达了加租意向，但没有说明规模和时间；双方既有合同已经按月支付约 9.2 亿美元。",
+      "paragraphs": [
+        "11 月 28 日 14:52，SpaceX 的 Elon Musk 在 X 上回复称：“还不确定谁会租得更多，但 Google 已表示有兴趣向我们租用更多算力。”他没有给出增量规模或签约时间。路透社和 CNBC 随后报道，向 Musk、SpaceX 和 Google 求证时，三方均未立即置评。",
+        "SpaceX 在首次公开募股前已与 Google 签署多年云服务协议。按 6 月披露的条款，Google 从 2026 年 10 月至 2029 年 6 月每月向 SpaceX 支付 9.2 亿美元，算力包括约 11 万颗英伟达 GPU 以及 CPU、内存等。SpaceX 在 6 月的监管文件中还披露，与 Anthropic 和 Google 的算力协议合计超过 700 亿美元。Anthropic 已于 5 月宣布租用 SpaceX 算力。这不是一份已经签署的扩容合同。"
+      ],
+      "whyItMatters": "在现有每月近 10 亿美元的合同之上，Google 若继续加租，会进一步改写人工智能公司向火箭和卫星公司买算力的格局；但现在还只是当事人口头表达的兴趣。",
+      "caveats": [
+        "Musk 只说 Google 表达了兴趣，没有金额、交付时间和是否已谈判完成。Google 未公开确认。"
+      ],
+      "figures": [
+        "现有合同：2026 年 10 月至 2029 年 6 月每月 9.2 亿美元",
+        "现有容量约含 11 万颗英伟达 GPU",
+        "与 Anthropic、Google 的算力协议合计超过 700 亿美元（6 月披露）"
+      ],
+      "publishedAt": "2026-11-28T14:52:23+08:00",
+      "publishedAtNote": "Musk 原帖时间为 2026-11-28 06:52:23 UTC，合北京时间 14:52。CNBC 报道时间为 11 月 28 日 5:50 AM EST，合北京时间 18:50。",
+      "sources": [
+        {
+          "name": "Elon Musk 在 X 上的原帖",
+          "url": "https://x.com/elonmusk/status/2126569877221621795",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters／Investing.com｜Musk says Google is interested in renting more computing capacity from SpaceX",
+          "url": "https://www.investing.com/news/stock-market-news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex-5054241",
+          "role": "secondary"
+        },
+        {
+          "name": "CNBC｜Musk says Google wants to rent more computing capacity from SpaceX",
+          "url": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-29/morning-04.jpg",
+        "alt": "Elon Musk 的新闻照片，人物穿着深色西装仰视镜头。",
+        "credit": "路透社新闻照片，经 Investing.com 转载路透社报道时刊出。这是人物资料照片，不是签约或机房现场。",
+        "sourcePage": "https://www.investing.com/news/stock-market-news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex-5054241",
+        "retrievedFrom": "https://content-media.investing.com/trkd-images/LYNXMPEMAR04U_L.jpg",
+        "retrievedAt": "2026-11-29T00:11:00Z"
+      }
+    },
+    {
+      "id": "2026-11-29-morning-05",
+      "rank": 5,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Beijing",
+      "headline": "北京太空数据中心在轨试验平台上线，发布地球大模型引擎 SUICE V0.1",
+      "standfirst": "依托“辰光一号”01 星的试验平台开始对外提供服务，同期发布可接入通用大模型的遥感引擎。",
+      "paragraphs": [
+        "11 月 27 日，2026 太空数据中心建设工作推进大会在北京海淀中关村壹号举行。新华社 17:55 报道，会上发布地球大模型引擎 SUICE V0.1，太空数据中心在轨技术试验平台同步上线。平台依托今年 7 月 24 日入轨的“辰光一号”01 星。央广网称，该星最大功率 6 千瓦，搭载算力 2.5 万 TOPS（INT4），总质量约 400 公斤，已完成能源、算力和散热等在轨测试，并为移动研究院、西安中科天塔、长沙天仪研究院等用户搭载验证 4 个专业模型和 2 个通用模型。",
+        "北京星辰未来空间技术研究院院长张善从介绍，SUICE V0.1 用旁路式接入，把遥感认知能力以模块化专家形式注入通用大模型，用于地物分割、目标识别和变化分析等。创新联合体成员由首批 24 家增至 54 家；“天基算力系统与关键技术北京市重点实验室”在会上揭牌。院方表示，2027 年将推进第二代试验星，并攻关能源、散热和在轨组装。"
+      ],
+      "whyItMatters": "这是把国产抗辐照算力送上轨道并开始对外开放试验服务的一步，也给出了一个让通用大模型直接读卫星影像的早期引擎。",
+      "caveats": [
+        "这是技术试验平台，不是已经建成的大规模太空数据中心。2.5 万 TOPS 和“领先水平”等表述来自官方介绍，SUICE 仍是 V0.1。"
+      ],
+      "figures": [
+        "辰光一号 01 星约 400 公斤，最大功率 6 千瓦，算力 2.5 万 TOPS（INT4）",
+        "已验证 4 个专业模型和 2 个通用模型",
+        "创新联合体成员由 24 家增至 54 家"
+      ],
+      "publishedAt": "2026-11-27T17:55:47+08:00",
+      "publishedAtNote": "新华网稿件时间为 2026-11-27 17:55:47。中新网 21:57，央广网较完整现场报道时间为 11 月 28 日 22:50。",
+      "sources": [
+        {
+          "name": "新华网｜我国发布地球大模型引擎 SUICE V0.1 版",
+          "url": "https://www.news.cn/tech/20261127/3bf5b749829a488b941255e83b38132d/c.html",
+          "role": "primary"
+        },
+        {
+          "name": "央广网｜北京太空数据中心两项核心成果发布",
+          "url": "https://www.cnr.cn/bj/oiue/20261128/t20261128_527886369.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "中国新闻网｜从在轨测试到开放服务 北京太空算力“朋友圈”扩容",
+          "url": "https://www.chinanews.com.cn/gn/2026/11-27/10739083.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-29/morning-05.jpg",
+        "alt": "11 月 27 日大会现场，两位嘉宾为“天基算力系统及关键技术北京市重点实验室”揭牌，前方是覆盖红绸的牌匾。",
+        "credit": "央广网记者庞婷拍摄的大会揭牌现场照片，经央广网报道刊载",
+        "sourcePage": "https://www.cnr.cn/bj/oiue/20261128/t20261128_527886369.shtml",
+        "retrievedFrom": "https://mediabluk.cnr.cn/img/cnr/CNRCDP/2026/1128/34f5669bf64740a38c598bc500f4110011.jpg?auth=323394eb729ccd01d85f1a8193891380&scale=1.42",
+        "retrievedAt": "2026-11-29T00:11:00Z"
+      }
+    },
+    {
+      "id": "2026-11-29-morning-06",
+      "rank": 6,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Xiaomi",
+      "headline": "小米汽车发布世界模型 2.0，称已用于合成数据和闭环仿真",
+      "standfirst": "新模型用同一套架构处理驾驶和机器人场景，官方称训练语料达 1260 万段视频，并已在业务中交付超过 20 万段合成数据。",
+      "paragraphs": [
+        "11 月 27 日，小米汽车发布 Xiaomi Auto World Model 2.0。IT之家 17:13 报道，官方称该模型把多视角视频生成、物理交互建模、三维场景重建和动作建模连在一起，面向辅助驾驶和具身智能，支持 1 到 7 路摄像头，训练语料为 1260 万段视频。凤凰网称，与主要面向驾驶的上一代相比，2.0 进一步覆盖机器人任务。",
+        "官方公布：模型已在合成数据生成和闭环仿真中落地，已交付超过 20 万段高质量合成数据，用于感知模型训练。在 1000 个闭环仿真场景中，接入该世界模型的方案碰撞率为 0.4%，对比方案为 1.2%；场景完成率为 96.3%，对比方案为 95.2%。在 PAI-Bench-G 评测中，官方列出的驾驶视频生成质量为 78.0、机器人视频生成质量为 77.1，均为其公布的对比方法中最高分。"
+      ],
+      "whyItMatters": "车厂把世界模型直接用于合成数据和仿真，意味着辅助驾驶训练可以少一些只靠实车去补的危险场景；但公开数字目前都来自官方测试。",
+      "caveats": [
+        "碰撞率、完成率和基准测试最高分都是小米公布的结果，未经本报独立验证。这是辅助驾驶和仿真工具，不能当成已经实现自动驾驶。"
+      ],
+      "figures": [
+        "训练语料 1260 万段视频，支持 1 至 7 路摄像头",
+        "已交付超过 20 万段合成数据",
+        "1000 个闭环仿真场景：碰撞率 0.4% 对 1.2%，完成率 96.3% 对 95.2%"
+      ],
+      "publishedAt": "2026-11-27T17:13:11+08:00",
+      "publishedAtNote": "IT之家首报时间为 2026-11-27 17:13:11，称小米汽车当日正式发布。公开检索显示“小米技术”官方微博约在 17:00 发布。凤凰网 17:46。",
+      "sources": [
+        {
+          "name": "IT之家｜小米汽车世界模型 2.0 发布，已在实际业务场景中落地",
+          "url": "https://www.ithome.com/1/033/614.htm",
+          "role": "primary"
+        },
+        {
+          "name": "IT之家｜小米汽车世界模型 2.0 实时渲染能力公开",
+          "url": "https://www.ithome.com/1/033/919.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "凤凰网科技｜小米发布 Xiaomi Auto World Model 2.0",
+          "url": "https://original.ifeng.com/c/8yOiGWzwa68",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-29/morning-06.jpg",
+        "alt": "三张对照图：上方是 SR 路面感知系统的俯视渲染，中间是小米汽车世界模型 2.0 生成的路口俯视图，下方是车载前视摄像头实拍。",
+        "credit": "小米汽车官方演示画面，经 IT之家报道刊载",
+        "sourcePage": "https://www.ithome.com/1/033/919.htm",
+        "retrievedFrom": "https://img.ithome.com/newsuploadfiles/2026/11/7c256bbc-5627-47bd-99c3-e7420c2708e3.jpg",
+        "retrievedAt": "2026-11-29T00:13:00Z"
+      }
+    }
+  ]
+}
