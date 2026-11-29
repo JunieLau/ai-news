@@ -1,0 +1,173 @@
+{
+  "issueDate": "2026-11-29",
+  "edition": "evening",
+  "sequence": 2,
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-11-29T20:50:00+08:00",
+  "retrievedThrough": "2026-11-29T20:50:00+08:00",
+  "slot": "20:00",
+  "slotNote": "常规晚报档期是上海时间 20:00。本期按窗口检索至截稿时点 20:50。主分支在约 20:10 已有另一期 7 条的 2026-11-29/evening.json，本期作为 evening-2.json（sequence 2）发布，不覆盖第一期。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "2026 年 11 月 29 日电影晚报第二期。取材为北京时间 11 月 27 日 20:24 至 29 日 20:50，优先过去约 24 小时、最远不超过约 48 小时。已与 11 月 27 日、28 日晚报及 11 月 29 日早报去重，并对照同日约 20:10 上线的第一期。窗口内经核实、且能配上与新闻相关真实照片的新事一共 3 条，没有硬凑满 10 条。第一期已报的 Telegraph 海滩数字替身专访、上海扶青计划（评审在 11 月 25 日）、三星堆五周票房及若干创作者工具演示，本期不重复。Fincher 条只写 11 月 28 日 Big Picture 播客里「可能是最后一部电影」的新表述。",
+  "stories": [
+    {
+      "id": "2026-11-29-2-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "VACAT",
+      "headline": "第三届瓦卡奖在深圳龙岗揭晓：72 件作品获奖，唐季礼称表演已「真假难辨」",
+      "standfirst": "龙岗区政府、上海电影股份和抖音联合主办的评奖把结果公开摆上舞台，评委对表演质量的判断会直接影响接下来怎么做长片和微短剧。",
+      "paragraphs": [
+        "11 月 28 日 19:00 至 20:30，第三届 AI 视觉创意大赛（瓦卡奖 VACAT）「瓦卡之夜」在深圳龙岗国际艺术中心演艺中心戏剧厅举行。大赛由深圳市龙岗区人民政府、上海电影股份有限公司、抖音联合主办，6 月 14 日在第二十八届上海国际电影节启动全球征稿，收到海内外投稿 5635 件，较上届增长超过 20%，作品全网累计播放量超过 20.2 亿次；242 件进入终评，7 个赛道评出金奖 7 个、银奖 14 个、铜奖 21 个、优秀奖 30 个。",
+        "评委、香港导演唐季礼说，这一届水准让他惊讶，很多作品的表演已经「真假难辨」。他在采访中认为，纯 AI 微短剧或将成为内容赛道的主流，院线长片更适合真人与 AI 结合。AI 叙事短片金奖《无岸》主创黄晓丹到广州荔湾博物馆采风、实拍服饰和道具后再做生成。现场同时成立「趣龙岗」AI 创意顾问团，首批 15 人获聘。"
+      ],
+      "whyItMatters": "这是目前国内规模较大的 AI 影像评奖把完整获奖结果公开到现场，评委对「真假难辨」和人机分工的判断，会给创作者一个可被引用的方向。",
+      "caveats": [
+        "5635 件、20.2 亿次播放和 72 件获奖均为主办方或权威报道转述的赛事整体数字；「真假难辨」是评委观感，不是对全部作品的技术鉴定。"
+      ],
+      "figures": [
+        "颁奖时间为 11 月 28 日 19:00–20:30；投稿 5635 件，较上届增长超过 20%；累计播放量超过 20.2 亿次；242 件进入终评；金奖 7 个、银奖 14 个、铜奖 21 个、优秀奖 30 个；顾问团首批 15 人。"
+      ],
+      "publishedAt": "2026-11-28T19:00:00+08:00",
+      "publishedAtNote": "采用官方日程中的「瓦卡之夜」开始时间 11 月 28 日 19:00。较早的完整报道包括香港商报 11 月 29 日 01:29、凤凰网深圳 02:39、人民网深圳 09:05。",
+      "sources": [
+        {
+          "name": "凤凰网深圳",
+          "url": "https://sz.ifeng.com/c/8yOpuasAJM4",
+          "role": "primary"
+        },
+        {
+          "name": "人民网深圳",
+          "url": "http://sz.people.com.cn/n2/2026/1129/c202846-41764157.html",
+          "role": "secondary"
+        },
+        {
+          "name": "南方+",
+          "url": "https://static.nfnews.com/content/202611/28/c13032494.html",
+          "role": "secondary"
+        },
+        {
+          "name": "香港商报",
+          "url": "https://www.hkcd.com.hk/hkcdweb/content/2026/11/29/content_8787903.html",
+          "role": "secondary"
+        },
+        {
+          "name": "瓦卡奖官网｜活动指南",
+          "url": "https://www.vacavaca.cn/news-2026-programme.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-29/evening-2-01.jpg",
+        "alt": "第三届瓦卡奖「瓦卡之夜」舞台上，一位身着白色套装的主持人站在弧形主视觉幕前，幕上写有 VACAT 2026、瓦卡奖和「第三届 AI 视觉创意大赛」。",
+        "credit": "凤凰网深圳报道所用主办方供图：第三届瓦卡奖「瓦卡之夜」舞台现场。",
+        "sourcePage": "https://sz.ifeng.com/c/8yOpuasAJM4",
+        "retrievedFrom": "https://x0.ifengimg.com/ucms/2026_49/38B39B7F64F72E2BFEF8E8818A3448C4A24B3F4D_size75_w1088_h725.jpg",
+        "retrievedAt": "2026-11-29T12:33:00Z"
+      }
+    },
+    {
+      "id": "2026-11-29-2-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "David Fincher",
+      "headline": "David Fincher 称《Cliff Booth》可能是他最后一部电影，并再次谈到用 AI 做后期",
+      "standfirst": "一位顶级导演把「可能封镜」和「用更精简的方式做电影」放在同一次谈话里，这是今天国际娱乐媒体讨论最多的新话。",
+      "paragraphs": [
+        "Deadline 11 月 28 日 15:18（美国太平洋时间）和 Variety 16:06 报道，David Fincher 在 The Ringer 的 Big Picture 播客上说，他认真觉得《The Further Mis-Adventures of Cliff Booth》可能是自己最后一部电影：他今年 64 岁，耐心不如从前，不想一天工作超过 10 小时，并认为「把电影制作工业化」是对电影最大的伤害。",
+        "同一访谈里，他谈到电影制作天生浪费，21 世纪不能再靠堆人力解决问题。Variety 写到，他再次承认后期用了 AI，用来增强「真实的人」已经完成的工作。影片已于 11 月 25 日在 IMAX 上映，12 月 23 日登陆 Netflix。同日较早刊出的 Telegraph 专访还谈到海滩镜头的数字替身，已写入本日第一期晚报，本条不重复展开。"
+      ],
+      "whyItMatters": "Brad Pitt 主演、Netflix 发行的新片还在上院线，导演却公开说这可能是最后一部，并把精简流程和 AI 后期放在一起讲，普通人、片厂和工会都会接话。",
+      "caveats": [
+        "他在《Cliff Booth》后期使用 AI 对口型、修假发和视线等，前几期已报；本条只写这次播客里的新表述。Variety 有一句「5% 是 ADR、其余全是 AI」的表述含混，本报不采用。"
+      ],
+      "figures": [
+        "Deadline 发稿为 11 月 28 日 15:18（太平洋时间），Variety 为 16:06；Fincher 现年 64 岁；影片 11 月 25 日 IMAX 上映，12 月 23 日登陆 Netflix。"
+      ],
+      "publishedAt": "2026-11-28T15:18:00-08:00",
+      "publishedAtNote": "采用 Deadline 标注的 November 28, 2026 3:18pm，并按好莱坞行业媒体惯例视为太平洋时间。Variety 标注为 Nov 28, 2026 4:06pm PT。",
+      "sources": [
+        {
+          "name": "Deadline",
+          "url": "https://deadline.com/2026/11/david-fincher-cliff-booth-could-be-last-movie-1237234748/",
+          "role": "primary"
+        },
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/film/news/david-fincher-further-mis-adventures-cliff-booth-last-movie-1236960146/",
+          "role": "secondary"
+        },
+        {
+          "name": "The Hollywood Reporter",
+          "url": "https://x.com/THR/status/2126843554161140079",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-29/evening-2-02.jpg",
+        "alt": "David Fincher 在 Netflix 影片《The Further Mis-Adventures of Cliff Booth》首映活动上面向镜头，身着黑色上衣，背景是巨大的金色字母。",
+        "credit": "Deadline 刊载的 Michael Buckner/PMC 照片：Fincher 出席 2026 年 11 月 16 日洛杉矶 Netflix 首映。",
+        "sourcePage": "https://deadline.com/2026/11/david-fincher-cliff-booth-could-be-last-movie-1237234748/",
+        "retrievedFrom": "https://deadline.com/wp-content/uploads/2026/11/P108WSTQ-e1795904006138.jpg",
+        "retrievedAt": "2026-11-29T12:34:00Z"
+      }
+    },
+    {
+      "id": "2026-11-29-2-evening-03",
+      "rank": 3,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Hongguo",
+      "headline": "红果官方：《万妖图录传》第十五季上线首日热度值破 10790 万",
+      "standfirst": "一部已经连更到第十五季的 AI 漫剧，上线次日仍被官方写成破亿热度、登上日榜前列。",
+      "paragraphs": [
+        "《万妖图录传第十五季》11 月 28 日在红果短剧上线。红果短剧官方微博 11 月 29 日 11:40 称，该季首日红果热度值破 10790 万。第三方「短剧工程」把该剧列为 29 日红果热播指数第一；DataEye 日榜亦记其登顶红果漫剧热播榜。",
+        "百度百科写制作方为贵州梦绘星界动漫，部分行业稿写作光宇出品；系列改编自番茄小说，今年 3 月起更新。官方在 28 日晚的预热帖里提到，该系列曾「连续 7 季破亿」。"
+      ],
+      "whyItMatters": "在微短剧几乎全面 AI 化之后，注意力仍在向少数已经连更多季的头部系列集中，破亿不再等于一部新剧刚被看见。",
+      "caveats": [
+        "10790 万是官方「红果热度值」，不是播放次数，也不能直接换算成收入。百科与部分报道对出品方写法不一致。海报标注的原著书名与「万妖图录传」为同一作品的不同写法。"
+      ],
+      "figures": [
+        "11 月 28 日上线；官方微博 29 日 11:40 称首日热度值破 10790 万。"
+      ],
+      "publishedAt": "2026-11-29T11:40:00+08:00",
+      "publishedAtNote": "采用红果短剧官方微博发布该条热度声明的时间 2026-11-29 11:40（微博网页版，视为北京时间）。",
+      "sources": [
+        {
+          "name": "红果短剧官方微博（新浪转载时间线）",
+          "url": "https://www.sina.cn/media/7923525723",
+          "role": "primary"
+        },
+        {
+          "name": "短剧工程｜11 月 29 日红果热播指数",
+          "url": "https://www.duanjugongcheng.com/cn/bangdan/2026-11-29",
+          "role": "secondary"
+        },
+        {
+          "name": "DataEye（duan.cn 转写）",
+          "url": "https://duan.cn/items/grqmh5kfyuwda82e2tejso1y0",
+          "role": "secondary"
+        },
+        {
+          "name": "百度百科｜万妖图录传第十五季",
+          "url": "https://baike.baidu.com/item/万妖图录传第十五季/69794863",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-29/evening-2-03.png",
+        "alt": "《万妖图录传第十五季》宣传海报：女主角姜月初手持武器立于火焰中的猛虎之前，底部写有剧名和「第十五季」。",
+        "credit": "百度百科词条《万妖图录传第十五季》配图，为该季宣传海报。",
+        "sourcePage": "https://baike.baidu.com/item/万妖图录传第十五季/69794863",
+        "retrievedFrom": "https://bkimg.cdn.bcebos.com/pic/38dbb6fd5266d0160924b4e33276c30735fae7cd9ff1",
+        "retrievedAt": "2026-11-29T12:34:00Z"
+      }
+    }
+  ]
+}
