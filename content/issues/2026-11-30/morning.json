@@ -1,0 +1,451 @@
+{
+  "issueDate": "2026-11-30",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-11-30T08:30:00+08:00",
+  "retrievedThrough": "2026-11-30T08:15:00+08:00",
+  "slot": "10:00",
+  "slotNote": "自 2026-11-27 起，早报按约 8:00 Asia/Shanghai 档期编发；仓库 slot 字段仍按约定写 10:00。取材截至北京时间 11 月 30 日 08:15。美国感恩节长周末，海外官方新闻室偏静；聊天稿为 10 条，网站收入其中 9 条具备合格配图的条目。",
+  "title": "AI新闻速报",
+  "editorsNote": "聊天稿 10 条，按热度排序。网站本期收入其中 9 条（对应聊天稿 01、03、04、05、06、07、08、09、10）。02 College Board 称攻击者使用“复杂 AI 工具”进入账户与助学金系统，因未见与事件密切相关的合格照片（官方页为机构 logo），未上网站。美国感恩节长周末，海外实验室和公司新闻室偏静。AWS re:Invent 今天在拉斯维加斯开幕，截稿时主会场尚未开始。腾讯 Chatterfly 预告今日 10:00 直播，截稿时尚未开播，按预告写。AI 电影与视频生成新闻留给晚报。11 月 29 日早报已写的上海 Blackwell 抵押、国常会“国家队”与芯片股大涨、比利时叫停 Google 数据中心、Musk 称 Google 欲向 SpaceX 加租算力、北京太空数据中心/SUICE、小米汽车世界模型 2.0 等，未见足够新事实，不重复。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-11-30-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "UBTECH",
+      "headline": "优必选发布工业人形机器人 Walker S3，端侧算力 2070 TOPS，国产化率超 93%",
+      "standfirst": "港股优必选 11 月 29 日发布新一代工业人形机器人，强调可连续作业、可换电，并称关键零部件全链条国产化率超过 93%。",
+      "paragraphs": [
+        "港股优必选科技（9880.HK）11 月 29 日发布工业人形机器人 Walker S3，面向分拣、搬运、上下料、质检等工厂场景，并展示矿山、能源等高危场景试训。公司称，机身高 1.74 米、重 59.3 公斤，较上一代减重 14.29%；全身 51 个自由度，最高行走速度 2 米/秒；单次作业最长 8 小时，双电池可 30 秒热插拔补能。",
+        "端侧算力为 2070 TOPS，由 VLA 大模型驱动，并用 Thinker-RSI 自进化机制和 Co-Agent 群脑网络 3.0 拆解、分配任务。公司还称识别精度提升 46%，故障修复时间缩短 76%，关键零部件全链条国产化率超过 93%。"
+      ],
+      "whyItMatters": "港股“人形机器人第一股”推出可连续作业、可换电、强调国产供应链的工业新机，是国内具身智能落地的硬产品新闻。",
+      "caveats": [
+        "参数和提升幅度均为公司自称，未见独立第三方实测。"
+      ],
+      "figures": [
+        "机身 1.74 米、重 59.3 公斤，较上一代减重 14.29%",
+        "全身 51 个自由度，最高行走速度 2 米/秒",
+        "单次作业最长 8 小时，双电池可 30 秒热插拔",
+        "端侧算力 2070 TOPS，国产化率超过 93%"
+      ],
+      "publishedAt": "2026-11-29T14:53:53+08:00",
+      "publishedAtNote": "IT之家报道时间为 2026-11-29 14:53:53；澎湃新闻为 18:09。",
+      "sources": [
+        {
+          "name": "IT之家｜优必选发布新一代工业人形机器人 Walker S3",
+          "url": "https://www.ithome.com/1/034/100.htm",
+          "role": "primary"
+        },
+        {
+          "name": "澎湃新闻｜优必选发布新一代工业人形机器人 Walker S3",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34587961",
+          "role": "secondary"
+        },
+        {
+          "name": "第一财经｜优必选发布 Walker S3",
+          "url": "https://www.yicai.com/news/103458842.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-30/morning-01.jpg",
+        "alt": "优必选新一代工业人形机器人 Walker S3 官方产品图，机器人正面站立。",
+        "credit": "优必选官方产品图，经 IT之家报道刊载",
+        "sourcePage": "https://www.ithome.com/1/034/100.htm",
+        "retrievedFrom": "https://img.ithome.com/newsuploadfiles/2026/11/315413d9-503b-41d5-b30e-674564438e19.jpg",
+        "retrievedAt": "2026-11-30T00:13:00Z"
+      }
+    },
+    {
+      "id": "2026-11-30-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "MiniMax",
+      "headline": "MiniMax 披露内部模型用约 200 万行 Rust 复刻闭源软件，称正考虑限制该能力",
+      "standfirst": "MiniMax 在官方博客中说，内部未发布模型在隔离环境里调度 2000 个子智能体，复刻了一款未点名闭源二进制分析软件的大部分功能。",
+      "paragraphs": [
+        "11 月 28 日，MiniMax 在官方技术博客《重新思考软件保护的新范式》中介绍了对“内部最智能的模型”的逆向工程评估。模型在隔离环境中使用 Ghidra、GDB、测试框架和编译器，自主调度 2000 个子智能体会话，累计生成约 200 万行 Rust 实验代码和 1 万个自动化测试用例，复刻了一款未点名的知名闭源二进制分析软件的大部分功能；重编译后的核心共享库与原版程序实现了二进制级接口兼容。",
+        "另一项测试包含 100 个高难度虚拟化、混淆样本：单次自主还原成功率 70%，结合验证器反馈采样 8 次后综合还原率 94%；对 VMProtect 3.x 与 Themida 保护样本，综合逻辑还原率超过 90%。公司称测试代码和产物在记录指标后已销毁，并正在考虑于正式发布版中限制或移除端到端软件克隆能力。"
+      ],
+      "whyItMatters": "国内一线模型实验室主动公开“可规模化复刻闭源软件、打穿混淆”的评估，并讨论是否在公开产品里限制该能力，直接碰到软件知识产权和客户端安全的旧假设。",
+      "caveats": [
+        "测试用的是内部未发布版本。公司自己也写明，面对多层嵌套虚拟化或强反调试时首次成功率会明显下降，实验仍依赖定制脚手架，不能等同于独立做出成熟商业软件。"
+      ],
+      "figures": [
+        "约 200 万行 Rust 实验代码、1 万个自动化测试用例、2000 个子智能体会话",
+        "100 个样本单次还原成功率 70%，采样 8 次后综合还原率 94%",
+        "对 VMProtect 3.x 与 Themida 样本，综合逻辑还原率超过 90%"
+      ],
+      "publishedAt": "2026-11-29T15:56:39+08:00",
+      "publishedAtNote": "MiniMax 官方博客标注日期为 2026-11-28，未写具体钟点。每日经济新闻报道时间为 11 月 29 日 15:56:39，IT之家为 16:47:22。",
+      "sources": [
+        {
+          "name": "MiniMax 官方博客｜重新思考软件保护的新范式",
+          "url": "https://www.minimax.cn/blog/minimax-internal-model-reverse-engineering-evaluation",
+          "role": "primary"
+        },
+        {
+          "name": "每日经济新闻｜MiniMax 披露内部模型逆向工程评估",
+          "url": "https://www.nbd.com.cn/articles/2026-11-29/4662140.html",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家｜MiniMax：内部模型用约 200 万行代码复刻闭源软件",
+          "url": "https://www.ithome.com/1/034/158.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-30/morning-02.jpg",
+        "alt": "MiniMax 官方博客封面拼贴，画面与这篇逆向工程评估文章相对应。",
+        "credit": "MiniMax 官方博客封面",
+        "sourcePage": "https://www.minimax.cn/blog/minimax-internal-model-reverse-engineering-evaluation",
+        "retrievedFrom": "https://filecdn.minimax.chat/public/minimax-cover-20261126-a6f9cb6c.png",
+        "retrievedAt": "2026-11-30T00:14:00Z"
+      }
+    },
+    {
+      "id": "2026-11-30-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Tencent",
+      "headline": "腾讯将于今天 10:00 发布 AI 原生语音助手 Chatterfly，员工将挑战不用键盘工作一天",
+      "standfirst": "腾讯预告 11 月 30 日上午 10 点通过腾讯 AI 发布间直播发布 Chatterfly，口号是“能动口绝不动手”。截稿时直播尚未开始。",
+      "paragraphs": [
+        "11 月 29 日，第一财经、IT之家等引腾讯云消息：腾讯将于 11 月 30 日上午 10 点通过腾讯 AI 发布间直播，发布 AI 原生语音助手 Chatterfly。直播中，多位腾讯员工将现场挑战不用键盘工作一天，包括写周报、做策划、写邮件和用 AI 编程。官网介绍，产品不只把语音变成文字，还能理解上下文、识别意图和场景，并按需求执行任务，宣称可在轻声、嘈杂和弱网环境下使用；目前提供 Android 和 iOS 版本，HarmonyOS 版即将发布。",
+        "Chatterfly 今年 9 月已开启电脑端内测。正式版的具体功能、开放范围和收费策略，要等今天的发布会揭晓。本报截稿时直播尚未开始，不能写成已经发布。"
+      ],
+      "whyItMatters": "腾讯把语音助手从输入法推进到“开口办事”，是国内大厂在人机交互上的一次公开亮相，也正好赶在今天上午。",
+      "caveats": [
+        "截稿时直播尚未开始，效果和能否真正替代键盘还有待实际使用验证。正式功能与收费策略以发布会为准。"
+      ],
+      "figures": [
+        "发布会预定 2026 年 11 月 30 日 10:00，经腾讯 AI 发布间直播"
+      ],
+      "publishedAt": "2026-11-29T12:17:42+08:00",
+      "publishedAtNote": "第一财经报道时间为 2026-11-29 12:17:42；IT之家为 15:03:47。产品发布会预定 11 月 30 日 10:00。",
+      "sources": [
+        {
+          "name": "第一财经｜腾讯将发布 AI 原生语音助手 Chatterfly",
+          "url": "https://www.yicai.com/news/103458789.html",
+          "role": "primary"
+        },
+        {
+          "name": "IT之家｜腾讯 Chatterfly 将于 11 月 30 日发布",
+          "url": "https://www.ithome.com/1/034/109.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "Chatterfly 官网",
+          "url": "https://chatterfly.tencent.com/",
+          "role": "secondary"
+        },
+        {
+          "name": "凤凰网科技｜腾讯将发布 Chatterfly",
+          "url": "https://original.ifeng.com/c/8yRv6CPKcrN",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-30/morning-03.jpg",
+        "alt": "Chatterfly 官方发布海报，预告腾讯将于 11 月 30 日发布 AI 原生语音助手。",
+        "credit": "Chatterfly 公众号官方发布海报，经 IT之家报道刊载",
+        "sourcePage": "https://www.ithome.com/1/034/109.htm",
+        "retrievedFrom": "https://img.ithome.com/newsuploadfiles/2026/11/efb85933-9da2-4059-b69e-9115eb7b33fe.jpg",
+        "retrievedAt": "2026-11-30T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-11-30-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Galaxy Space",
+      "headline": "银河航天两颗智能 SAR 卫星随长征六号丙升空，单星算力超 200 TOPS",
+      "standfirst": "11 月 29 日 11:53，长征六号丙遥三在太原卫星发射中心一箭四星，将银河航天研制的两颗智能 SAR 卫星送入预定轨道。",
+      "paragraphs": [
+        "11 月 29 日 11:53，长征六号丙遥三运载火箭在太原卫星发射中心发射升空，将天基云技术验证 01 星、02 星和中科卫星 12 星、13 星共四颗卫星送入预定轨道。新华社 12:32 通报发射成功，并写明这是长征系列第 683 次飞行。其中中科卫星 12、13 星由银河航天研制，用户为中科卫星。",
+        "多家稿件转述银河航天介绍：两颗均为 X 波段智能 SAR 卫星，整星最高分辨率亚米级，具备重轨干涉测量能力；单星搭载超过 200 TOPS 的星载异构算力，可在轨完成 SAR 图像预处理、智能解译、特征提取、压缩编码等。银河航天称，截至目前已成功发射其研制的 20 颗 SAR 卫星。"
+      ],
+      "whyItMatters": "国内商业航天把较高的星载算力和在轨智能解译送上两颗雷达卫星，是算力离开地面机房的一次可核对发射。",
+      "caveats": [
+        "新华社通稿确认的是发射成功和卫星名单；200 TOPS 和成像指标来自银河航天的技术说明，不是独立在轨测试结果，精度类型也未公布。"
+      ],
+      "figures": [
+        "发射时间 2026-11-29 11:53，一箭四星",
+        "长征系列第 683 次飞行",
+        "单星星载算力超过 200 TOPS",
+        "银河航天称累计已发射 20 颗其研制的 SAR 卫星"
+      ],
+      "publishedAt": "2026-11-29T12:32:16+08:00",
+      "publishedAtNote": "发射时间为 2026-11-29 11:53；新华网通稿时间为 12:32:16。",
+      "sources": [
+        {
+          "name": "新华网｜长征六号丙遥三运载火箭发射成功",
+          "url": "https://www.news.cn/20261129/efa8d9a2f59249778c752d2d56373b84/c.html",
+          "role": "primary"
+        },
+        {
+          "name": "第一财经｜银河航天两颗智能 SAR 卫星发射升空",
+          "url": "https://www.yicai.com/news/103458810.html",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家｜银河航天智能 SAR 卫星发射",
+          "url": "https://www.ithome.com/1/034/095.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "央广网｜长征六号丙遥三发射成功",
+          "url": "https://tech.cnr.cn/techph/20261129/t20261129_527887007.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-30/morning-04.jpg",
+        "alt": "2026 年 11 月 29 日，长征六号丙遥三运载火箭在太原卫星发射中心升空。",
+        "credit": "新华社发，王亚鹏摄，经新华网报道刊载",
+        "sourcePage": "https://www.news.cn/20261129/efa8d9a2f59249778c752d2d56373b84/c.html",
+        "retrievedFrom": "https://www.news.cn/20261129/efa8d9a2f59249778c752d2d56373b84/PYWqpAKdWE7A69ZO.jpg",
+        "retrievedAt": "2026-11-30T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-11-30-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Yingwei",
+      "headline": "36氪独家：端侧 AI 芯片公司影微创新近期完成超 10 亿元 C 轮，年出货量破千万颗",
+      "standfirst": "36氪 11 月 29 日报道，影微创新近期完成超 10 亿元人民币 C 轮融资，由诚通深改领投，并称年度出货量已突破千万颗。",
+      "paragraphs": [
+        "11 月 29 日 16:13，36氪硬氪独家报道，端侧大模型 AI 芯片公司影微创新近期完成超 10 亿元人民币 C 轮融资，由诚通深改领投，苏创投、亦庄国投、建投投资、梁创投等跟投，洪泰资本、泰达科投、深创投、锡创投、锡高投、弘毅资本等老股东追加。稿件称，公司 2024 年成立以来累计融资超 30 亿元，近半年融资超 20 亿元。",
+        "随着头部客户产品量产导入，公司称芯片年度出货量已突破千万颗，产品面向智能手机、智能相机、智能眼镜，并拓展边缘计算卡和机器人。CEO 张结华对硬氪介绍了自研 TensorBrain AI 推理计算平台。"
+      ],
+      "whyItMatters": "窗口内少见的国产端侧 AI 芯片大额融资披露，而且有国资领投和千万级出货量，说明这条赛道已经不只是实验室样片。",
+      "caveats": [
+        "“近期完成”并没有写明交割日历日。出货量、客户和性能对比均为公司或创始人陈述，目前主要是独家报道。"
+      ],
+      "figures": [
+        "C 轮融资超 10 亿元人民币，诚通深改领投",
+        "近半年融资超 20 亿元，成立以来累计超 30 亿元",
+        "公司称年度芯片出货量已突破千万颗"
+      ],
+      "publishedAt": "2026-11-29T16:13:00+08:00",
+      "publishedAtNote": "36氪稿件标注时间为 2026-11-29 16:13。",
+      "sources": [
+        {
+          "name": "36氪｜硬氪独家：端侧 AI 芯片公司半年融资超 20 亿元，出货量已突破千万",
+          "url": "https://www.36kr.com/p/4090559552748169",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-30/morning-05.jpg",
+        "alt": "影微创新 AG Series 官方产品效果图。",
+        "credit": "影微创新官网产品图，经 36氪报道刊载，图源标注为官网",
+        "sourcePage": "https://www.36kr.com/p/4090559552748169",
+        "retrievedFrom": "https://img.36krcdn.com/hsossms/20261129/v2_5a6281836510483188ffc2cccbc53f45@000000_oswg62649oswg1280oswg544_img_000",
+        "retrievedAt": "2026-11-30T00:14:00Z"
+      }
+    },
+    {
+      "id": "2026-11-30-morning-06",
+      "rank": 6,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Qwen",
+      "headline": "阿里千问音频团队开源 Qwen-Audio-Jev：一次前向直接输出判断，不必生成文本",
+      "standfirst": "QwenAudio 团队 11 月 29 日夜间上线音频决策模型的权重与推理代码，模型一次前向即可输出分类、判断或评分。",
+      "paragraphs": [
+        "11 月 29 日夜间，QwenAudio 团队在 GitHub 和 Hugging Face 上线音频决策模型 Qwen-Audio-Jev 的权重与推理代码。该模型把音频、自然语言问题和明确的答案空间作为输入，用专用决策头一次前向输出分类概率、真假判断或评分，不必再生成或解析文本，接口分为 Choice、Noul、Score。",
+        "开源说明给出 Base 和 Tiny 两个版本：Base 的语言模型为 Qwen3.5-35B-A3B，官方自测 MMAU 准确率 79.23%、MMSU 82.38%；Tiny 在 AISHELL-4 流式语音活动检测中准确率 92.03%，每 160 毫秒更新一次判断（官方写明这是更新间隔，不是实际推理延迟）。技术报告 10 月已出现在 arXiv，本条只写窗口内的权重和代码开源。许可证为 CC-BY-NC-SA-4.0。权重托管在 Hugging Face 账号 goodwin71，官方仓库说明指向该地址。"
+      ],
+      "whyItMatters": "通义音频线把“理解”改成可直接接入程序的决策接口，是今天早上刚被国内媒体写出的新开源动作。",
+      "caveats": [
+        "论文本身不是今天的新发表，不能按新论文来写。许可证为非商用。研究时刻仓库星标仍低，也未见 ModelScope 或 qwen.ai 的同步新闻稿。"
+      ],
+      "figures": [
+        "Base 官方自测 MMAU 准确率 79.23%、MMSU 82.38%",
+        "Tiny 在 AISHELL-4 流式语音活动检测中准确率 92.03%，判断更新间隔 160 毫秒",
+        "许可证为 CC-BY-NC-SA-4.0"
+      ],
+      "publishedAt": "2026-11-29T23:18:00+08:00",
+      "publishedAtNote": "GitHub 仓库 QwenAudio/Qwen-Audio-Jev 创建于 2026-11-29 15:18 UTC，合北京时间 23:18。Hugging Face 权重页约 15:02 UTC。凤凰网科技报道时间为 11 月 30 日 07:21:07。",
+      "sources": [
+        {
+          "name": "GitHub｜QwenAudio/Qwen-Audio-Jev",
+          "url": "https://github.com/QwenAudio/Qwen-Audio-Jev",
+          "role": "primary"
+        },
+        {
+          "name": "Qwen-Audio-Jev 项目页",
+          "url": "https://qwenaudio.github.io/qwen-audio-jev/",
+          "role": "secondary"
+        },
+        {
+          "name": "凤凰网科技｜千问开源 Qwen-Audio-Jev",
+          "url": "https://original.ifeng.com/c/8ySxc8g2JpZ",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-30/morning-06.jpg",
+        "alt": "Qwen-Audio-Jev 官方架构示意图，展示音频输入经决策头直接输出判断。",
+        "credit": "Qwen-Audio-Jev 官方仓库架构图 docs/assets/jev-architecture.png",
+        "sourcePage": "https://github.com/QwenAudio/Qwen-Audio-Jev",
+        "retrievedFrom": "https://raw.githubusercontent.com/QwenAudio/Qwen-Audio-Jev/main/docs/assets/jev-architecture.png",
+        "retrievedAt": "2026-11-30T00:14:00Z"
+      }
+    },
+    {
+      "id": "2026-11-30-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "SJTU",
+      "headline": "上海交大李政道研究所启动 AI 驱动的自主物理实验室",
+      "standfirst": "11 月 28 日，上海交通大学李政道研究所在建所十周年大会上正式启动面向大科学装置的 AI 实验室，中新网、劳动报 11 月 29 日报道。",
+      "paragraphs": [
+        "11 月 28 日，上海交通大学李政道研究所在建所十周年高质量发展大会上，正式官宣启动 AI 驱动的自主物理实验室。实验室由李所筹建，面向“极端宇宙条件下物质的起源与演化”，不追求通用大模型和大规模算力平台，而是围绕暗物质、中微子、天文观测和激光聚变等大科学装置做 AI 方法。",
+        "首批先导方向对接 PandaX 暗物质探测、海铃中微子望远镜、JUST 光谱望远镜和 DCI 激光聚变等平台，目标是三年内形成智能探测与触发原型、科学数据基础设施、领域基础模型和科学智能体等阶段性成果，让 AI 进入真实实验流程并接受数据检验。校长丁奎岭院士、所长张杰院士出席并讲话。"
+      ],
+      "whyItMatters": "这是把人工智能直接嵌进大科学装置运行和未知信号识别，而不是再做一个通用科研聊天工具。",
+      "caveats": [
+        "目前是方向启动，还没有可检验的实验成果。会上提到的 2027 年装置节点是展望，不是实验室已经完成的结果。"
+      ],
+      "figures": [
+        "目标是三年内形成智能探测与触发原型、科学数据基础设施、领域基础模型和科学智能体等阶段性成果"
+      ],
+      "publishedAt": "2026-11-29T14:16:00+08:00",
+      "publishedAtNote": "大会于 2026-11-28 举行。劳动报报道时间为 11 月 29 日 14:16，中新网为 15:17。",
+      "sources": [
+        {
+          "name": "劳动报｜李政道研究所十周年大会举行，AI 驱动的自主物理实验室正式启动",
+          "url": "https://www.51ldb.com/shsldb/ms/content/01a225d2b8aac001000066d533acd97d.html",
+          "role": "primary"
+        },
+        {
+          "name": "中新网｜上海交大李政道研究所启动 AI 驱动的自主物理实验室",
+          "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739595.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家｜上海交大李政道研究所启动 AI 物理实验室",
+          "url": "https://www.ithome.com/1/034/150.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-30/morning-07.jpg",
+        "alt": "上海交通大学李政道研究所 AI 驱动的自主物理实验室启动仪式现场。",
+        "credit": "上海交通大学供图，经劳动报报道刊载",
+        "sourcePage": "https://www.51ldb.com/shsldb/ms/content/01a225d2b8aac001000066d533acd97d.html",
+        "retrievedFrom": "https://www.51ldb.com/picture/02dc6268-09ea-4ee9-8731-67fce94be252.jpg",
+        "retrievedAt": "2026-11-30T00:14:00Z"
+      }
+    },
+    {
+      "id": "2026-11-30-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Rocket",
+      "headline": "印度 AI 应用生成公司 Rocket 通知用户：将于 12 月 31 日关停",
+      "standfirst": "TechCrunch 11 月 29 日报道，曾对标 Lovable 和 Replit 的 Rocket 已通知用户将于年底关停，并停止接受新购买。",
+      "paragraphs": [
+        "TechCrunch 11 月 29 日报道，总部位于古吉拉特邦、曾对标 Lovable 和 Replit 的 AI 应用生成公司 Rocket 已邮件通知用户，将于 12 月 31 日关停，并要求在此之前下载代码和数据。网站在用户试图购买套餐时会显示关停日期，并已停止接受新购买。",
+        "发言人告诉 TechCrunch，联合创始人兼首席执行官 Vishal Virani 9 月下旬出现严重心脏疾病后，投资人取消了原定融资，公司当时只剩大约两个月的现金流，随后决定在仍能履行义务时有序结束运营。公司 2025 年种子轮曾由 Salesforce Ventures 领投，Accel 和 Together Fund 参与，融资 1500 万美元。Moneycontrol 上周曾报道尽职调查发现收入数字存在出入，Rocket 当时对此提出异议，并称尽职调查因 Virani 健康原因未能完成。"
+      ],
+      "whyItMatters": "一度被看作印度 vibe-coding 代表的公司在融资中断后很快关停，会让更多人重新衡量这类工具公司的现金流和收入口径。",
+      "caveats": [
+        "收入争议双方说法不一，本报未独立核实财务数字。关停是公司对用户的正式通知。"
+      ],
+      "figures": [
+        "关停日期为 2026 年 12 月 31 日",
+        "2025 年种子轮融资 1500 万美元，Salesforce Ventures 领投"
+      ],
+      "publishedAt": "2026-11-29T23:36:00+08:00",
+      "publishedAtNote": "TechCrunch 报道时间为 2026-11-29 07:36 PST，合北京时间 23:36。",
+      "sources": [
+        {
+          "name": "TechCrunch｜Rocket, an Indian rival to Lovable and Replit, is shutting down",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-30/morning-08.jpg",
+        "alt": "Rocket 官网显示将于 2026 年 12 月 31 日关停的提示截图。",
+        "credit": "TechCrunch 记者拍摄的 Rocket 官网关停提示截图（Jagmeet Singh / TechCrunch）",
+        "sourcePage": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+        "retrievedFrom": "https://techcrunch.com/wp-content/uploads/2026/11/rocket-shutdown-notice.jpg",
+        "retrievedAt": "2026-11-30T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-11-30-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Moore Threads",
+      "headline": "摩尔线程披露回购报告书：5 亿至 10 亿元，并取得中行不超过 9 亿元贷款承诺",
+      "standfirst": "11 月 29 日晚间，摩尔线程正式披露《回购报告书》，并把中国银行不超过 9 亿元的专项贷款承诺写入实施文件。",
+      "paragraphs": [
+        "11 月 29 日晚间，摩尔线程（688795.SH）正式披露《回购报告书》。公司拟以集中竞价方式回购 A 股，金额不低于 5 亿元且不超过 10 亿元，价格上限 511.00 元/股，用于员工持股计划或股权激励，实施期限为董事会审议通过之日起 12 个月内。这是公司 A 股上市以来首次实施回购。方案由实控人、董事长兼总经理张建中于 11 月 20 日提议，11 月 23 日董事会通过。",
+        "窗口内的新事实是实施文件落地，以及公司已取得中国银行北京市分行不超过 9.00 亿元、期限不超过 3 年的股票回购专项贷款承诺函。按 511 元上限测算，预计回购约 97.85 万股至 195.69 万股，约占总股本 0.21% 至 0.42%。每日经济新闻称，511 元较 11 月 27 日收盘价 305 元高出 67.54%。公司强调，贷款承诺函不代表对回购金额的承诺。"
+      ],
+      "whyItMatters": "国产 GPU 上市公司把回购推进到实施文件，并披露银行专项贷款，是资本市场对国产算力公司的一个信号。",
+      "caveats": [
+        "不要写成“突然宣布回购”，预案此前已经有了。511 元是上限不是现价，贷款承诺也不等于已经提款或必须回购满 10 亿元。"
+      ],
+      "figures": [
+        "回购金额不低于 5 亿元、不超过 10 亿元，价格上限 511.00 元/股",
+        "中国银行北京市分行股票回购专项贷款承诺不超过 9.00 亿元、期限不超过 3 年",
+        "按上限测算约回购 97.85 万股至 195.69 万股，约占股本 0.21% 至 0.42%"
+      ],
+      "publishedAt": "2026-11-29T19:30:06+08:00",
+      "publishedAtNote": "每日经济新闻报道时间为 2026-11-29 19:30:06；证券时报网为 19:42:55。公司于 11 月 29 日晚间披露《回购报告书》。",
+      "sources": [
+        {
+          "name": "摩尔线程｜回购报告书 PDF",
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202611291832155088_1.pdf",
+          "role": "primary"
+        },
+        {
+          "name": "每日经济新闻｜摩尔线程披露回购报告书",
+          "url": "https://www.nbd.com.cn/articles/2026-11-29/4662164.html",
+          "role": "secondary"
+        },
+        {
+          "name": "证券时报网｜摩尔线程披露回购报告书",
+          "url": "https://stock.10jqka.com.cn/20261129/c682329958.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-30/morning-09.jpg",
+        "alt": "摩尔线程《回购报告书》首页，写明回购金额、价格上限和报告书名称。",
+        "credit": "摩尔线程官方《回购报告书》首页",
+        "sourcePage": "https://pdf.dfcfw.com/pdf/H2_AN202611291832155088_1.pdf",
+        "retrievedFrom": "https://pdf.dfcfw.com/pdf/H2_AN202611291832155088_1.pdf",
+        "retrievedAt": "2026-11-30T00:14:00Z"
+      }
+    }
+  ]
+}
