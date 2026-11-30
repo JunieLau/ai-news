@@ -1,0 +1,358 @@
+{
+  "issueDate": "2026-11-30",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-11-30T20:50:00+08:00",
+  "retrievedThrough": "2026-11-30T20:50:00+08:00",
+  "slot": "20:00",
+  "slotNote": "常规晚报档期是上海时间 20:00。本期按窗口检索至截稿时点 20:50。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "同日第一期 evening.json 已上线（红果漫剧晚会头条），本期作为第二期 evening-2.json（sequence 2）发布，不覆盖第一期。 2026 年 11 月 30 日电影晚报。取材为北京时间 11 月 28 日 20:17 至 30 日 20:50，优先过去约 24 小时、最远不超过约 48 小时。已与 11 月 28 日、29 日晚报两期及 11 月 30 日早报去重。窗口内经核实、且能配上与新闻相关真实照片的新事一共 6 条，没有硬凑满 10 条。Gossip Goblin《Gods Don't Give Gifts》的 12 月点映和 2027 年 1 月 22 日全球院线档期此前已报，今日官方提醒帖不重复。迪拜 Golden Dunes 的 AI 奖项已于 11 月 8 日公布，本日只是已公布获奖作品的放映和颁奖典礼，不作为新揭晓。北京国际视听大会的微短剧产业报告于 11 月 26 日发布，超出窗口。CapCut World London 活动在 11 月 26 日举行，官方新闻稿在 11 月 27–28 日，亦不收入。第 04、05 条是已报事件的新事实，只写增量。",
+  "stories": [
+    {
+      "id": "2026-11-30-2-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Seed Audio 1.5",
+      "headline": "火山引擎发布 Seed Audio 1.5：首次支持视频参考配声，单次生成升至 6 分钟，已登陆即梦和剪映",
+      "standfirst": "音频模型第一次把视频画面当作输入，对着 AI 视频和微短剧最常见的痛点：画面有了，声音却对不上。",
+      "paragraphs": [
+        "11 月 30 日下午，火山引擎发布新一代音频创作模型 Seed Audio 1.5。BytePlus 官方账号于 15:04 发出上线帖，即梦 AI 官方微博于 15:16 宣布「即梦 SeedAudio 1.5 音频模型正式上线」。与 1.0 以文本、音频、图片为输入不同，1.5 首次支持视频参考：上传参考视频并加上文字提示，可一次生成与画面匹配的人物配音、背景音效和配乐。",
+        "单次生成时长由约 2 分钟提升至 6 分钟，最多支持 6 个声音参考，并可独立输出人声、音乐、音效等轨道，再按角色或声音类别拆分，对接专业混音。官方称已针对 30 个语种的视频翻配做了优化，会按原视频说话区间调整句长和停顿，并尽量保留原说话人的音色、情绪、呼吸和笑声，沿用原时间线输出。目前已登陆即梦、剪映、LibTV、TapNow、芒果灵创、北影研究院和跳跃视界等应用；API 将于本周上线火山方舟。"
+      ],
+      "whyItMatters": "对正在做 AI 视频和微短剧的人来说，这是把「先出画面、再另开一条声音线」收进同一模型的一次产品变化，而且即梦和剪映当天就能用。",
+      "caveats": [
+        "未能检索到 Seed 官网或火山引擎新闻中心一篇可独立打开的正式新闻稿；第一手为 BytePlus、即梦等官方账号，以及 IT之家、第一财经、央广网对「火山引擎／字节跳动宣布」的转述。",
+        "火山引擎合作伙伴文档（署期 10 月 14 日）写明 Seed Audio 1.5 将于 12 月 2 日正式上线，与「今日登陆即梦／剪映、API 本周上火山方舟」并不矛盾，不要把 12 月 2 日写成今天才宣布的上线日。",
+        "官方评测中的可用率和对比数据是厂商内部测试，不是第三方复现。"
+      ],
+      "figures": [
+        "BytePlus 官方帖时间为 11 月 30 日 15:04，即梦官方微博为 15:16，IT之家为 15:15:38。",
+        "单次生成由约 2 分钟提升至 6 分钟；最多 6 个声音参考；支持 30 个语种翻配。",
+        "已登陆即梦、剪映等应用；API 称将于本周上线火山方舟。"
+      ],
+      "publishedAt": "2026-11-30T15:04:47+08:00",
+      "publishedAtNote": "采用能核到的最早官方社交发布时间：BytePlus 官方账号 11 月 30 日 15:04:47（亚洲/上海）。即梦官方微博为 15:16，IT之家报道为 15:15:38。",
+      "sources": [
+        {
+          "name": "BytePlus 官方账号",
+          "role": "primary",
+          "url": "https://x.com/BytePlusGlobal/status/2127297773590712359"
+        },
+        {
+          "name": "即梦 AI 官方微博（新浪核对页）",
+          "role": "secondary",
+          "url": "https://www.sina.cn/media/7902366905"
+        },
+        {
+          "name": "IT之家",
+          "role": "secondary",
+          "url": "https://www.ithome.com/1/034/440.htm"
+        },
+        {
+          "name": "第一财经",
+          "role": "secondary",
+          "url": "https://www.yicai.com/news/103459989.html"
+        },
+        {
+          "name": "央广网",
+          "role": "secondary",
+          "url": "https://edu.cnr.cn/gc/20261130/t20261130_527887835.shtml"
+        },
+        {
+          "name": "Dreamina 官方账号",
+          "role": "secondary",
+          "url": "https://x.com/dreamina_ai/status/2127302510985744881"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-30/evening-2-01.jpg",
+        "alt": "BytePlus 官方发布画面上写有 Introducing Seed Audio 1.5 以及 Video Reference、Audio Track Separation，几名工作人员围在两台监视器和调音台前。",
+        "credit": "BytePlus 官方账号发布 Seed Audio 1.5 时所配的发布视频标题画面。",
+        "sourcePage": "https://x.com/BytePlusGlobal/status/2127297773590712359",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2127280627464704000/img/2Y6TxZyGq0IaOaGa.jpg",
+        "retrievedAt": "2026-11-30T12:25:00Z"
+      }
+    },
+    {
+      "id": "2026-11-30-2-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "AI Story Lab",
+      "headline": "V+Short 与 CapCut 在 JAFF Market 启动 AI Story Lab：获奖项目可被委托制作 30 集微短剧",
+      "standfirst": "东南亚传媒集团和剪辑平台把英语微短剧孵化器摆到电影节交易市场上，目标不只是本地推广。",
+      "paragraphs": [
+        "11 月 29 日 12:00 至 13:00（亚洲/上海），在日惹 Jogja Expo Center 举行的 JAFF Market 专场上，MNC 旗下微短剧应用 V+Short 与 CapCut 介绍并启动了故事孵化项目 AI Story Lab。现场幻灯片标题为「Unlock New Possibilities: Reimagining Microdrama with AI」。发言人包括 V+Short 首席执行官 Clarissa Tanoesoedibjo、MNC Digital Entertainment AI 制作负责人 Thaleb Wahyudi，以及 CapCut 印度尼西亚内容运营负责人 Jessica Wowor。",
+        "官方网站 aistorylab.id 显示，视频赛道报名截至 12 月 20 日，剧本赛道截至 2027 年 1 月 17 日；剧本须为英语。印度尼西亚报道写明，获奖项目可被委托制作成 30 集的 V+Short Originals 系列，并提到总额为「数亿卢比」的奖金池，但官方页面未给出确切金额。Variety 30 日 16:32 报道，Tanoesoedibjo 说 V+Short 于 2026 年 5 月上线，六个月内下载量已超过 1000 万，印度尼西亚用户占比不到 15%，观看量主要来自海外。Wahyudi 说，AI 仍缺乏稳定性，因此「我们所有的制作都在 100% 的人控监督下进行」。Wowor 说，CapCut 有超过 85 个 AI 工具，但「创作控制最终必须留在人手中」。"
+      ],
+      "whyItMatters": "这是把英语微短剧的创作者招募直接放到 A 类电影节交易市场里，奖品也不是只发工具额度，而是可能进入 30 集平台剧的制作委托。",
+      "caveats": [
+        "未找到 CapCut 或 MNC 英文新闻中心的对应新闻稿；项目规则以官方网站和现场报道为准。",
+        "1000 万次下载、印度尼西亚用户不到 15%、85 个 AI 工具目前只出现在 Variety 对现场发言的引述中。",
+        "奖金只有「数亿卢比」这一量级表述，不要自行换算成美元或人民币当作报道事实。",
+        "同场演示或提及的 CapCut「AI Director」未证实是一次全球新品发布，不按新工具上市来写。"
+      ],
+      "figures": [
+        "专场时间为 11 月 29 日 11:00–12:00 西印尼时间，即北京时间 12:00–13:00。",
+        "视频赛道报名截至 12 月 20 日，剧本赛道截至 2027 年 1 月 17 日。",
+        "获奖项目可被委托制作 30 集 V+Short Originals；Variety 引述称 V+Short 六个月下载量超过 1000 万，印度尼西亚用户不到 15%。"
+      ],
+      "publishedAt": "2026-11-29T12:00:00+08:00",
+      "publishedAtNote": "采用官方专场开始时间 11 月 29 日 12:00（亚洲/上海；现场幻灯片为西印尼时间 11:00）。较早完整报道包括 Bernas.id 15:37、iNews 21:22、Okezone 21:55；Variety 为 11 月 30 日 16:32。",
+      "sources": [
+        {
+          "name": "AI Story Lab 官网",
+          "role": "primary",
+          "url": "https://aistorylab.id/"
+        },
+        {
+          "name": "Variety",
+          "role": "secondary",
+          "url": "https://variety.com/2026/film/news/ai-microdramas-need-human-hands-mnc-capcut-execs-1236960711/"
+        },
+        {
+          "name": "iNews.id",
+          "role": "secondary",
+          "url": "https://www.inews.id/lifestyle/film/vshort-bawa-microdrama-ke-jaff-market-2026-buka-peluang-baru-bagi-sineas-indonesia"
+        },
+        {
+          "name": "Okezone",
+          "role": "secondary",
+          "url": "https://celebrity.okezone.com/read/2026/11/29/598/3256956/v-short-bawa-mikro-drama-ke-jaff-market-2026-bidik-talenta-baru-dari-dunia-film"
+        },
+        {
+          "name": "Bernas.id",
+          "role": "secondary",
+          "url": "https://bernas.id/nasional/news/kolaborasi-v-short-dan-capcut-buka-peluang-talenta-indonesia-ciptakan-microdrama-berbasis-ai"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-30/evening-2-02.jpg",
+        "alt": "JAFF Market 专场舞台上四人入座，身后幻灯片写有 Unlock New Possibilities: Reimagining Microdrama with AI，以及 29 NOV 2026、V+Short 与 CapCut。",
+        "credit": "Variety 记者 Domi Eka 拍摄的 JAFF Market 专场现场照片，刊于 Variety 报道。",
+        "sourcePage": "https://variety.com/2026/film/news/ai-microdramas-need-human-hands-mnc-capcut-execs-1236960711/",
+        "retrievedFrom": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg",
+        "retrievedAt": "2026-11-30T12:27:00Z"
+      }
+    },
+    {
+      "id": "2026-11-30-2-evening-03",
+      "rank": 3,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Dreamina",
+      "headline": "豆包工作独家接入即梦插件与即梦短剧创作插件，可在对话里调用画布和 DreamScript",
+      "standfirst": "这是创作入口的变化，不是模型换代；也不要和 11 月 27 日已报的「豆包工作接入剪映」写成同一件事。",
+      "paragraphs": [
+        "11 月 30 日，豆包工作宣布独家接入「即梦插件」和「即梦短剧创作插件」。即梦 AI 官方微博于 14:13 发帖，称两款插件已独家上线豆包工作。用户在处理文档、剧本和本地资料时不必再跨软件搬素材，即可在对话里调用即梦 Web 端专业画布：产物以节点同步保存，可回溯、可改；并提供 3D 导演台、深度动作捕捉、智能粗剪等能力。电脑和手机端均可使用。",
+        "面向多集短剧，即梦短剧创作插件把工作流收进同一条 Agent：可调用自研剧本模型 DreamScript，由一句话生成剧本并定下风格、时长、画幅和分集大纲；已有剧本可识别集数、人物与场景，并附「剧本医生」。确认后可批量生成跨集复用的视听资产，按集、场、镜拆分镜，支持样片预演和多集批量生成；问题镜头可单独重拍，不必整集返工。登录即梦团队版还支持积分共享与项目互通。IT之家特别写明，本月 27 日接入的是剪映官方插件，与本次不是同一件事。"
+      ],
+      "whyItMatters": "对已经在用即梦做微短剧的人，剧本、画布、分镜和重拍被接到同一个对话入口里，少的是搬文件，不是又一个新模型名称。",
+      "caveats": [
+        "媒体统一写「豆包工作官宣」，本报能保存的第一手是即梦官方微博 14:13，以及央广网、中新网、IT之家对通稿的转载。",
+        "「独家接入」是厂商口径，未经本报实测。",
+        "官方截图里「已使用 311.4 万次」「已使用 162.1 万次」没有解释口径，不能当成今日新增的官方调用量。",
+        "免费生图、生视频次数是「活动期间」促销，以产品界面为准。"
+      ],
+      "figures": [
+        "即梦官方微博时间为 11 月 30 日 14:13；IT之家 15:33:35，央广网 16:36:30，中新网 17:10。",
+        "两款插件已在豆包工作上线，电脑和手机端均可使用。",
+        "通稿称即梦插件提供「上百种」垂类技能，未见公开清单。"
+      ],
+      "publishedAt": "2026-11-30T14:13:00+08:00",
+      "publishedAtNote": "采用即梦 AI 官方微博 11 月 30 日 14:13（亚洲/上海）。IT之家为 15:33:35，央广网为 16:36:30，中新网为 17:10。",
+      "sources": [
+        {
+          "name": "即梦 AI 官方微博（新浪核对页）",
+          "role": "primary",
+          "url": "https://www.sina.cn/news/detail/5370956262409896.html"
+        },
+        {
+          "name": "中新网",
+          "role": "secondary",
+          "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740164.shtml"
+        },
+        {
+          "name": "央广网",
+          "role": "secondary",
+          "url": "https://travel.cnr.cn/hydt/20261130/t20261130_527887785.shtml"
+        },
+        {
+          "name": "IT之家",
+          "role": "secondary",
+          "url": "https://www.ithome.com/1/034/451.htm"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-30/evening-2-03.png",
+        "alt": "豆包工作对话侧栏显示「给主角生成跳舞视频」，右侧即梦画布以节点展示角色参考、舞蹈参考、深度动作捕捉和生成中的视频。",
+        "credit": "央广网报道所用官方产品截图：在豆包工作中调用即梦插件的画布界面。",
+        "sourcePage": "https://travel.cnr.cn/hydt/20261130/t20261130_527887785.shtml",
+        "retrievedFrom": "https://mediabluk.cnr.cn/img/cnr/CNRCDP/2026/1130/33aa5643902d436f9723c08fcc0ea85610.png",
+        "retrievedAt": "2026-11-30T12:27:00Z"
+      }
+    },
+    {
+      "id": "2026-11-30-2-evening-04",
+      "rank": 4,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "The Collaboration",
+      "headline": "韩媒补充 The Collaboration 短片 Girl with a blade : happy day 的做法：先在 Blender 排走位，再交给 Kling 4.0",
+      "standfirst": "七部短片的首映已在 11 月 28 日晚报写过；今天新的是其中一部的制作路径和导演原话。",
+      "paragraphs": [
+        "第 52 届首尔独立电影节的 The Collaboration 2026 已于 11 月 27 日在狎鸥亭 CGV 试映，11 月 28 日晚报已报七部生成式 AI 短片及导演把生成失误留进终版。11 月 30 日，MyDaily、内外经济 TV 和《中央日报》补上了其中一部的细节：朴信禹与裴宰亨的 19 分钟短片 Girl with a blade : happy day（韩文片名《발도소녀 시간차공격 : 해피데이》）。",
+        "报道写，影片结合真人演员的面部、表情和动作，在 Blender 里设计运动路径，再输入 Kling 4.0 的动作参考；修改时会把关键画面与已生成镜头合在一起，以保持连续性。朴信禹在映后导演座谈中说，这部片子改写了他 20 年前做学生时的短片；他使用真人演员做参考，是因为 AI 生成的角色「无法与观众相遇」，而「演员自己能够与观众相遇，可以补上 AI 的缺口」。这不是新的首映，也不是 Kling 4.0 今天发布。"
+      ],
+      "whyItMatters": "把已经报过的电影节短片落到可核对的工艺上：人还在场，工具负责运动和迭代，导演也说清楚了为什么还要真人演员。",
+      "caveats": [
+        "放映本身在 11 月 27 日，已在 11 月 28 日晚报报道。本条只写 30 日韩媒补充的制作方法和导演表态。",
+        "可灵官方微博在检索时未见 11 月 29–30 日对应原帖。",
+        "中文通稿里「完全实拍或达 100 亿韩元」是导演自估，不是公开预算书；韩媒主稿也未把它写成官方预算，本报不把换算后的人民币当作报道事实。",
+        "稿件中「可灵全球用户 1 亿」等是公司自我介绍，且 Kling 4.0 发布远在窗口之前，不写入本条新事实。"
+      ],
+      "figures": [
+        "MyDaily 见报时间为 11 月 30 日 11:33（亚洲/上海），内外经济 TV 为 13:51，《中央日报》为 16:24。",
+        "官方节目单记录片长 19 分钟，导演为朴信禹、裴宰亨。",
+        "工具组合为 Blender 运动路径加 Kling 4.0 动作参考，并使用真人演员采集。"
+      ],
+      "publishedAt": "2026-11-30T11:33:30+08:00",
+      "publishedAtNote": "采用窗口内最早完整报道 MyDaily 11 月 30 日 11:33:30（亚洲/上海；原文为韩国时间 12:33:30）。《中央日报》电子稿时间为 16:24。放映本身在 11 月 27 日，已报过。",
+      "sources": [
+        {
+          "name": "中央日报",
+          "role": "primary",
+          "url": "https://www.joongang.co.kr/article/25483272"
+        },
+        {
+          "name": "MyDaily",
+          "role": "secondary",
+          "url": "https://www.mydaily.co.kr/page/view/2026113011192725983"
+        },
+        {
+          "name": "内外经济TV",
+          "role": "secondary",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028146"
+        },
+        {
+          "name": "首尔独立电影节官方节目单",
+          "role": "secondary",
+          "url": "https://siff.kr/screen-section/ai-%EC%8B%9C%EB%84%A4%EB%A7%88-%EA%B8%B0%ED%9A%8D%EC%A0%84/"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-30/evening-2-04.jpg",
+        "alt": "首尔独立电影节「THE COLLABORATION 2026」导演团体座谈现场：七位导演坐在舞台上，银幕上是包括朴信禹在内的导演肖像和韩文「감독 그룹 토크」。",
+        "credit": "MyDaily 报道所用现场照片：The Collaboration 2026 导演团体座谈。",
+        "sourcePage": "https://www.mydaily.co.kr/page/view/2026113011192725983",
+        "retrievedFrom": "https://img.mydaily.co.kr/photos/2026/11/30/2026113011190313018_x.jpg",
+        "retrievedAt": "2026-11-30T12:28:00Z"
+      }
+    },
+    {
+      "id": "2026-11-30-2-evening-05",
+      "rank": 5,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Raphael",
+      "headline": "韩国官方周末票房：AI 长片《Raphael》27–29 日 1516 人次，累计 3566 人",
+      "standfirst": "11 月 29 日晚报已写到 28 日累计 3399 人；这是首个完整周末的官方特种票房行。",
+      "paragraphs": [
+        "Mateo AI Studio 与 MBC C&I 制作的生成式 AI 长片《Raphael》（라파엘）11 月 25 日在 Lotte Cinema 上映。韩国电影振兴委员会 KOFIC／KOBIZ 英文周末特种票房表给出 11 月 27 日至 29 日的统计：周末观影 1516 人次，票房 9,965,350 韩元；累计观影 3566 人次，累计票房 23,823,200 韩元；银幕 53 块，特种榜排名第 6，特种票房占比 1.82%。Cine21 标题页同期显示累计观众 3566 人，与官方累计一致。",
+        "11 月 29 日晚报已记录截至 28 日的累计 3399 人。用这两次官方累计相减，29 日当天约增加 167 人；KOBIZ 综合日榜前十在 27 至 29 日都没有《Raphael》，本报不把 167 写成官方日榜一行。这仍是小规模特种档结果，不是爆款。"
+      ],
+      "whyItMatters": "一部超过两小时的 AI 长片已经有了可核对的首个完整周末官方数字：周末一千余人次，累计仍只有三千多人。",
+      "caveats": [
+        "这是已报道开画和 28 日累计之后的数据更新，不是新的首映或新的发行地区。",
+        "英文周表页面没有精确到小时的发布时间；该表包含 29 日（周日）全天，最早也只能在韩国时间 29 日结束后给出。",
+        "29 日当天 167 人次是由两次官方累计推算，不是 KOBIS 日榜公布的独立一行。",
+        "票房数字按官方韩元引用，不自行换算成美元或人民币。"
+      ],
+      "figures": [
+        "周末（11 月 27–29 日）观影 1516 人次，票房 9,965,350 韩元。",
+        "累计观影 3566 人次，累计票房 23,823,200 韩元；银幕 53 块；特种榜第 6。",
+        "此前已报截至 11 月 28 日累计 3399 人。"
+      ],
+      "publishedAt": "2026-11-30T00:00:00+09:00",
+      "publishedAtNote": "采用韩国时间 11 月 30 日 0:00，即周末（含 29 日全天）统计可以完成的最早时点。KOFIC／KOBIZ 英文周表在 11 月 30 日已可查阅，页面本身未标注精确发布时间。",
+      "sources": [
+        {
+          "name": "KOFIC／KOBIZ 周末特种票房",
+          "role": "primary",
+          "url": "https://www.koreanfilm.or.kr/eng/news/boxOffice_Weekly.jsp?category=Y&mode=BOXOFFICE_WEEKLY"
+        },
+        {
+          "name": "KOBIZ 票房主页",
+          "role": "secondary",
+          "url": "https://www.koreanfilm.or.kr/eng/news/boxOffice_Main.jsp"
+        },
+        {
+          "name": "Cine21 影片页",
+          "role": "secondary",
+          "url": "https://host.cine21.com/movie/info/?movie_id=63500"
+        },
+        {
+          "name": "HanCinema 转载",
+          "role": "secondary",
+          "url": "https://www.hancinema.net/korean-box-office-for-the-weekend-2026-11-27-~-2026-11-29-187130.html"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-30/evening-2-05.jpg",
+        "alt": "《Raphael》剧照：一名穿着深色刺绣军装的年轻男子在哥特式大厅里举手敬礼，身后是拱顶和彩色玻璃窗。",
+        "credit": "Cine21 影片页所刊《Raphael》剧照。",
+        "sourcePage": "https://host.cine21.com/movie/info/?movie_id=63500",
+        "retrievedFrom": "https://image.cine21.com/cine21/still/2026/1104/63500_6aeaa20e17b8a.jpg",
+        "retrievedAt": "2026-11-30T12:28:00Z"
+      }
+    },
+    {
+      "id": "2026-11-30-2-evening-06",
+      "rank": 6,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Zou Jing",
+      "headline": "《A Girl Unknown》导演邹静对 Variety 表示拒绝用 AI 做电影：创作不是结果导向",
+      "standfirst": "这是导演表态，不是新片或新工具发布；AI 只占这篇访谈的一节。",
+      "paragraphs": [
+        "Variety 于 11 月 30 日 13:09（亚洲/上海；原文标注太平洋时间 11 月 29 日晚上 9:09）刊出中国导演邹静访谈。她的《A Girl Unknown》入选第 21 届 Jogja-NETPAC 亚洲电影节主竞赛，此前还进入多哈电影节国际竞赛，并在戛纳国际电影节批评周获得 Gan Foundation Award。影片故事发生在 1990 年代的中国，讲述被三个家庭养大、拥有三个名字的女孩 Juan。",
+        "谈到工具时，邹静明确拒绝在电影创作中使用 AI。她认为创作并不是结果导向的工作，而 AI 是高度结果导向、追求精确的工具，两者是相反的：「电影是在探索模糊。你怎么能信任 AI 去探索那样的事情？」她说自己只用 AI 做一些事实核对，连核对也发现会不准确，于是只拿它来「算命」。这不是对某一款产品的评测，而是一位刚进入亚洲电影节竞赛的导演公开划出人机边界。"
+      ],
+      "whyItMatters": "在同一天的 JAFF 市场上有人在推 AI 微短剧孵化器，竞赛单元里一位导演把「不把创作交给 AI」说得很清楚，两边会同时被引用。",
+      "caveats": [
+        "目前主要是 Variety 一篇访谈，AI 只占其中一节，不是新的制片或发行行动。",
+        "「算命」是导演自己的说法，不是对 AI 核对功能的技术鉴定。"
+      ],
+      "figures": [
+        "Variety 发稿时间为太平洋时间 11 月 29 日 21:09，即北京时间 11 月 30 日 13:09。",
+        "《A Girl Unknown》入选 Jogja-NETPAC 亚洲电影节主竞赛，并曾进入多哈电影节国际竞赛。"
+      ],
+      "publishedAt": "2026-11-30T13:09:00+08:00",
+      "publishedAtNote": "采用 Variety 标注的太平洋时间 11 月 29 日晚上 9:09，换算为北京时间 11 月 30 日 13:09。",
+      "sources": [
+        {
+          "name": "Variety",
+          "role": "primary",
+          "url": "https://variety.com/2026/film/festivals/a-girl-unknown-director-zou-jing-childhood-cinema-ai-1236960672/"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-30/evening-2-06.png",
+        "alt": "《A Girl Unknown》剧照：一名背着双肩包、穿着红上衣和格子短裙的年轻女子骑车经过树木，背景有运动模糊。",
+        "credit": "Doha Film Festival 提供的《A Girl Unknown》剧照，刊于 Variety 报道。",
+        "sourcePage": "https://variety.com/2026/film/festivals/a-girl-unknown-director-zou-jing-childhood-cinema-ai-1236960672/",
+        "retrievedFrom": "https://variety.com/wp-content/uploads/2026/11/VARIETY-SIZING-43.png",
+        "retrievedAt": "2026-11-30T12:27:00Z"
+      }
+    }
+  ],
+  "sequence": 2
+}
