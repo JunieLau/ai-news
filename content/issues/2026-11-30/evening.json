@@ -1,0 +1,310 @@
+{
+  "issueDate": "2026-11-30",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-11-30T20:01:25+08:00",
+  "retrievedThrough": "2026-11-30T20:00:00+08:00",
+  "slot": "20:00",
+  "slotNote": "北京时间 11 月 30 日 20:00 截稿。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "本期 6 条主版，建议发送前 5 条。PixLight 尚未核到正式奖单，海外短剧占比旧数据不充作新进展。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-11-30-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "VIRTUAL CHARACTERS L1",
+      "headline": "红果披露 AI 漫剧晚会直播场观 824.2 万，13 部剧的 68 个角色同台",
+      "standfirst": "红果公布首场 AI 漫剧晚会数据，热门角色第一次在该平台的跨剧舞台集中亮相。",
+      "paragraphs": [
+        "11 月 30 日，红果短剧官方账号披露，《漫游追剧夜》直播场观为 824.2 万，活动总曝光为 11.9 亿。晚会本身在 11 月 13 日举行，这次新信息是平台公布的数据和完整角色规模，不是晚会当天开播。官方列出 13 部剧的 68 个 AI 虚拟角色。",
+        "红果回看页列出《万妖图录传》《咱家剑宗团宠小师妹》等，晚会让分属不同故事的人物同场，并把回放切成 55 个选集。平台把追某一部剧的观众带到另一个节目里，卖点变成让他们再见到喜欢的角色。"
+      ],
+      "whyItMatters": "角色能脱离原剧另做节目，是 AI 漫剧能否发展成长期 IP 的一次试验。",
+      "caveats": [
+        "场观和曝光均为红果口径，不是独立观众人数，也不是单部剧播放量。"
+      ],
+      "figures": [
+        "824.2 万直播场观",
+        "11.9 亿活动总曝光",
+        "13 部剧、68 个虚拟角色"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "11 月 30 日官方微博公开数据；原活动 11 月 13 日举办。",
+      "sources": [
+        {
+          "name": "红果短剧｜官方披露",
+          "url": "https://weibo.com/2/detail/5370650974751742",
+          "role": "primary"
+        },
+        {
+          "name": "红果短剧｜回看与片目",
+          "url": "https://hongguoduanju.com/player/7707574881889553432",
+          "role": "secondary"
+        },
+        {
+          "name": "娱乐资本论｜原发布",
+          "url": "https://wav.pub/e/WPTK_lyJVRwZUUj3z5aIE",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-30/evening-01.jpg",
+        "alt": "《漫游追剧夜》官方回看封面",
+        "credit": "红果短剧官网的节目封面，非直播人数数据卡。",
+        "sourcePage": "https://hongguoduanju.com/player/7707574881889553432",
+        "retrievedFrom": "https://p3-novel.byteimg.com/novel-pic/441ba6a7eedab4a1aabc6b09ade2de39~tplv-shrink%3A640%3A0.image",
+        "retrievedAt": "2026-11-30T20:01:25+08:00"
+      }
+    },
+    {
+      "id": "2026-11-30-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "AI FILM PRODUCTION L2",
+      "headline": "PJ Ace 放出《Nexus》最终章，称花 3 万美元额度才摸清 AI 角色表演",
+      "standfirst": "这次除了新成片，团队还把纠正角色表演的经验整理成了公开手册。",
+      "paragraphs": [
+        "美国创作者 PJ Ace 在 11 月 28 日发布科幻系列《Nexus》第八集第三部分，约 4 分 23 秒。前两部分已先后发出，这次是三段式越狱故事的收尾。他说三段合计成本为 102,725 美元，并在新帖披露，团队为解决生成角色表演僵硬的问题，用过 3 万美元的生成额度。",
+        "他还说，手册结合了创作者 second_bassoon 的经验和自己团队约一小时的表演讨论，并建议和 Nexus 的 Claude 动画流程搭配使用。成片和手册可以一起看：先在成片找一处角色反应，再回看创作者怎么给表演下指令，比单看样片更能理解制作成本花在了哪里。"
+      ],
+      "whyItMatters": "长篇里，角色几秒钟的反应自然不自然，可能比一个大场面更值得提前试拍。",
+      "caveats": [
+        "金额为创作者自述，3 万美元指额度；不是第三部分成本，也未核实账单。"
+      ],
+      "figures": [
+        "三段合计 102,725 美元（创作者口径）",
+        "3 万美元生成额度（创作者口径）"
+      ],
+      "publishedAt": "2026-11-28T14:30:01Z",
+      "publishedAtNote": "原帖发布时间为北京时间 11 月 28 日 22:30，属本期 48 小时窗口。",
+      "sources": [
+        {
+          "name": "PJ Ace｜发布最终章及表演手册",
+          "url": "https://x.com/PJaccetturo/status/2126685044114903217",
+          "role": "primary"
+        },
+        {
+          "name": "24vids｜原视频及作者回复",
+          "url": "https://www.24vids.com/video/this-is-the-final-part-of-our-102725-episodeit-took-us-30k-in-credits-to-p-tw-2126685044114903217",
+          "role": "secondary"
+        },
+        {
+          "name": "Latent Matinee｜成片简介",
+          "url": "https://latentmatinee.com/films/nexus-prison-break-part-three/",
+          "role": "secondary"
+        },
+        {
+          "name": "OpenDrama｜工作流拆解",
+          "url": "https://opendrama.ai/create/wiki/ai-actor-performance-cheat-sheet-seedance-nexus-episode",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-30/evening-02.jpg",
+        "alt": "《Nexus》最终章中，人物从燃烧的飞船舱口跃下",
+        "credit": "PJ Ace 团队成片画面，Latent Matinee 载；不是实拍现场照。",
+        "sourcePage": "https://latentmatinee.com/films/nexus-prison-break-part-three/",
+        "retrievedFrom": "https://latentmatinee.com/media/nexus-prison-break-part-three.jpg",
+        "retrievedAt": "2026-11-30T20:01:25+08:00"
+      }
+    },
+    {
+      "id": "2026-11-30-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "INTERACTIVE SCREEN L1",
+      "headline": "韩国 Mateo 定于 12 月公开三集 AI 历史剧，让观众选线索改变剧情",
+      "standfirst": "Mateo 将把三集分支历史剧放到自家平台，观众的选择会改变后续片段。",
+      "paragraphs": [
+        "韩国 Mateo AI Studio 11 月 30 日宣布，受韩国文化产业振兴院支持的《伟人剧场》将在 12 月于工作室自建平台完整公开。全剧三集，分别讲朝鲜画家金弘道、昭显世子和《漂海录》作者崔溥。制作方称影像由生成式 AI 制作，观众在关键分岔处选择，系统接续不同剧情。",
+        "金弘道一集让画作中的场景动起来；昭显世子一集以其归国后突然去世作为推理入口；崔溥一集从海上遇险展开。此前片段曾在釜山亚洲内容与电影市场作在制项目展示。这次新节点是确定完整网页发行月份，不是首次亮相。"
+      ],
+      "whyItMatters": "同一种分支机制可以服务三种叙事：看画、找线索和随人物远行。",
+      "caveats": [
+        "未确认完整三集在截稿时对公众开放，也没有证据表明剧情是现场实时生成。"
+      ],
+      "figures": [
+        "三集历史剧",
+        "12 月计划完整公开"
+      ],
+      "publishedAt": "2026-11-30T10:00:00+09:00",
+      "publishedAtNote": "Mateo 自发新闻稿标明韩国时间 11 月 30 日 10:00。",
+      "sources": [
+        {
+          "name": "Mateo AI Studio｜发布原文",
+          "url": "https://www.newswire.co.kr/newsRead.php?no=1048278",
+          "role": "primary"
+        },
+        {
+          "name": "KSW Journal｜发行报道",
+          "url": "https://world.ksw-news.com/news/mateo-ai-studio-theater-of-great-figures-release",
+          "role": "secondary"
+        },
+        {
+          "name": "Mateo AI Studio｜工作室及作品",
+          "url": "https://www.mateoaistudio.com/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-30/evening-03.jpg",
+        "alt": "金弘道、昭显世子与崔溥三集的官方宣传图",
+        "credit": "Mateo AI Studio 发布的三集宣传原图，NewsWire 发布。",
+        "sourcePage": "https://www.newswire.co.kr/newsRead.php?no=1048278",
+        "retrievedFrom": "https://file.newswire.co.kr/data/datafile2/thumb_640/2026/11/2949752596_20261127191151_2196205272.jpg",
+        "retrievedAt": "2026-11-30T20:01:25+08:00"
+      }
+    },
+    {
+      "id": "2026-11-30-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "ANIMATION CRAFT L1",
+      "headline": "LAIKA 拿 233 具偶拍《Wildwood》，导演在免费放映日谈定格动画与 AI",
+      "standfirst": "《Wildwood》回到制作地波特兰免费放映，导演把手工动画的未来交给观众选择。",
+      "paragraphs": [
+        "11 月 29 日，CNN 刊出对 LAIKA 导演兼负责人 Travis Knight 的专访。同日，《Wildwood》片方在波特兰部分影院安排免费放映。Knight 认为，决定手工定格能不能继续拍下去的，不只是工作室的技术取舍，还有观众是否愿意去看和支持这样的影片。",
+        "据这篇专访，电影用到 233 具偶、约 14.2 万个可替换的表情和 132 个手工布景。数字是制作量，不是动画帧数。影片已在 10 月上映；这次不是宣布新片，而是导演在生成式 AI 进入动画制作的背景下，公开谈这种昂贵、耗时的方式如何留下自己的观众。"
+      ],
+      "whyItMatters": "对观众而言，花时间看一部手工片，也是让这类工艺有机会再被拍出来的一种选择。",
+      "caveats": [
+        "数字按 CNN 本次采访口径；手工定格不等于制作完全不用数字工具。"
+      ],
+      "figures": [
+        "233 具偶",
+        "142,030 个可替换表情",
+        "132 个手工布景"
+      ],
+      "publishedAt": "2026-11-29T02:00:00-06:00",
+      "publishedAtNote": "CNN Newsource 美国中部时间 11 月 29 日刊出；片方网站列同日免费场。",
+      "sources": [
+        {
+          "name": "CNN 原采访｜KQ2 全文同步",
+          "url": "https://www.kq2.com/cnn-business-consumer/2026/11/29/will-ai-kill-the-stop-motion-star-this-director-says-its-up-to-you/",
+          "role": "primary"
+        },
+        {
+          "name": "《Wildwood》官网｜波特兰免费放映",
+          "url": "https://wildwoodmovie.com/",
+          "role": "secondary"
+        },
+        {
+          "name": "LAIKA｜官方制作特辑",
+          "url": "https://www.youtube.com/watch?v=q4dKRcVxjdc",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-30/evening-04.jpg",
+        "alt": "LAIKA 工作人员站在《Wildwood》森林微缩布景后",
+        "credit": "LAIKA Studios 提供的制作照，CNN Newsource 经 KQ2 刊载。",
+        "sourcePage": "https://www.kq2.com/cnn-business-consumer/2026/11/29/will-ai-kill-the-stop-motion-star-this-director-says-its-up-to-you/",
+        "retrievedFrom": "https://www.kq2.com/wp-content/uploads/2026/11/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXd4dmk5MTIwMDE0M2I2c2RxZ3I5dHZ2-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2Ntd3ZidTRubjAwMXgyN3FpNGxmNGhqNjM-scaled.jpg",
+        "retrievedAt": "2026-11-30T20:01:25+08:00"
+      }
+    },
+    {
+      "id": "2026-11-30-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "MICRODRAMA ECONOMICS L1",
+      "headline": "昆仑万维高管称 49 万部微短剧约 0.5% 成爆款，量产后盈利仍难",
+      "standfirst": "新披露的不是上线量，而是一位从业者给出的爆款估算和成片难题。",
+      "paragraphs": [
+        "新华社 11 月 29 日报道，昆仑万维副总裁黄强在北京国际视听大会称，以今年前三季度约 49 万部微短剧为分母，约 2,450 部成为爆款，比例约为 0.5%。总上线量此前已公开；本次值得看的新增内容，是制作方描述的产量和命中率之间的落差。",
+        "黄强还谈到团队用视频模型做出大量镜头、再把它们拼成一部好剧的困难，并把问题归到制作流程的衔接。澳大利亚 ABC 另访深圳从业者，报道了另一套按播放量或盈利估算的口径。两组样本和定义并不相同，但都提示不能用片单长度代替实际观众反应。"
+      ],
+      "whyItMatters": "决定作品能否被看完的仍是叙事、剪辑和分发，不只是生成镜头的速度。",
+      "caveats": [
+        "0.5% 是受访企业高管估算，分母含微短剧整体，不是经审计的 AI 短剧爆款率。"
+      ],
+      "figures": [
+        "49 万部前三季度上线量（协会数据）",
+        "约 2,450 部、0.5%（黄强估算）"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "新华社电头为北京时间 11 月 29 日；央视英文网 11 月 30 日 09:56 更新。",
+      "sources": [
+        {
+          "name": "新华社｜原报道经央视网刊载",
+          "url": "https://english.cctv.cn/2026/11/30/ARTI21TtKEQztR3WtgdHyEi8261130.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "澳大利亚 ABC｜短剧行业现场采访",
+          "url": "https://www.abc.net.au/news/2026-11-28/ai-microdramas-disrupt-china-entertainment-industry/107421952",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "报道所配照片是 4 月郑州制作现场，不是本次大会；未找到足够相关且可用的大会原图。"
+      }
+    },
+    {
+      "id": "2026-11-30-evening-06",
+      "rank": 6,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "THEATRICAL SHOWCASE L1",
+      "headline": "迪拜 Golden Dunes 排片三部 AI 获奖作，短片、广告和 MV 同场上银幕",
+      "standfirst": "迪拜 ROXY 的 AI 专场把三种片型放在一个场次，奖单已于活动前公开。",
+      "paragraphs": [
+        "Golden Dunes 官方排片显示，11 月 30 日当地 10 点，ROXY Cinemas JBR 的首场是 Artlist 呈现的 AI 获奖作品专场。排片包括 Leighanne Fernandes 的 7 分钟短片、Moritz Maus 的 1 分钟广告和 Omar Kamel 的 4 分钟音乐视频。三片分别获得对应类别奖。",
+        "其中广告的制作方 TEEP 解释，团队先把品牌的镀铬形状设计成角色的心脏，又让同一形状作为办公室雕塑出现。制作职责分给人类概念、剧本和导演，AI 则进入图像和动作环节，最后仍做后期。这是当日排片中可以拆解的一条真实制作案例。"
+      ],
+      "whyItMatters": "三种成片在同一块影院银幕上接受观众判断，能看出 AI 的用法如何随片型变化。",
+      "caveats": [
+        "按官方排片报道，未独立确认现场实际播映；不是 11 月 30 日首次公布结果。"
+      ],
+      "figures": [
+        "三部获奖作排片",
+        "7、1、4 分钟"
+      ],
+      "publishedAt": "2026-11-30T10:00:00+04:00",
+      "publishedAtNote": "当地 11 月 30 日公开排片时点；奖单在活动前已公开。",
+      "sources": [
+        {
+          "name": "Golden Dunes｜官方影院排片",
+          "url": "https://goldendunesfilmfestival.com/screenings",
+          "role": "primary"
+        },
+        {
+          "name": "Golden Dunes｜正式奖单",
+          "url": "https://goldendunesfilmfestival.com/winners-2026",
+          "role": "secondary"
+        },
+        {
+          "name": "TEEP｜广告制作拆解",
+          "url": "https://teep.studio/projects/akg-the-one-who-understands",
+          "role": "secondary"
+        },
+        {
+          "name": "News of Bahrain｜当地时段和现场安排",
+          "url": "https://public.newsofbahrain.com/en/article/dubai-film-festival-embraces-ai-cinema",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-11-30/evening-06.jpg",
+        "alt": "Moritz Maus 获奖广告的官方片方海报",
+        "credit": "Golden Dunes 官方获奖作品海报，与文中制作案例对应。",
+        "sourcePage": "https://goldendunesfilmfestival.com/winners-2026",
+        "retrievedFrom": "https://goldendunesfilmfestival.com/assets/winners-2026/the-one-who-understood.webp",
+        "retrievedAt": "2026-11-30T20:01:25+08:00"
+      }
+    }
+  ]
+}
