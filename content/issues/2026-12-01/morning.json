@@ -1,0 +1,402 @@
+{
+  "issueDate": "2026-12-01",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-01T08:20:00+08:00",
+  "retrievedThrough": "2026-12-01T08:15:00+08:00",
+  "slot": "10:00",
+  "slotNote": "北京时间 12 月 1 日早报，统一按 10:00 档期复核。实际编发约 08:00。",
+  "title": "AI新闻速报",
+  "editorsNote": "北京时间 12 月 1 日 08:15 截稿。聊天稿 10 条；网站只收入已备妥合格配图的 8 条（01 Cursor／Grok Build、02 Anthropic、03 OpenAI、05 英伟达以色列 AI 工厂、06 Google 训练退出、07 Chatterfly 正式上线、08 伦理指引、10 逐际动力）。04 英伟达出口合规与 09 OpenRouter 调用量因没有与事件对得上的合格照片，只保留在聊天稿。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-01-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Grok Build",
+      "headline": "Cursor 并入 Grok Build：桌面应用改名，官方称智能体窗口响应速度提升 3 倍",
+      "standfirst": "SpaceX 今年 8 月完成收购 Cursor 后，11 月 30 日把双方的 AI 编程产品统一到 Grok Build 品牌下，并重写了智能体窗口。",
+      "paragraphs": [
+        "Grok 官方新闻页 11 月 30 日宣布，SpaceXSI 与 Cursor 的 AI 编程产品统一使用 Grok Build 这个名字。Cursor 成为 Grok Build 桌面应用，原有集成开发环境、智能体会话和第三方模型支持保持不变；配套终端产品 Grok Build TUI 则换上 Cursor 的智能体框架，并支持 Anthropic、Google 及开源模型。官方 X 账号 @build 于北京时间 12 月 1 日 02:30 发布同一消息。",
+        "官方称，智能体窗口已从底层重写，加载更快、内存占用更低，响应速度提升 3 倍，长时间会话切换接近即时。新版本还加入多人协作的 Projects、可分享链接的托管 Apps、Agents SDK，以及本地和云端的计算机使用能力。新窗口已开放公测，将在未来数周扩大推送。自 12 月 7 日起，在 Slack、GitHub 等应用里标注时应改用 @Build 代替 @Cursor。"
+      ],
+      "whyItMatters": "Cursor 是目前最常用的 AI 编程工具之一，改名并入 Grok 产品线，会直接改写开发者日常打开的那一款应用叫什么、以及它和 xAI／SpaceX 体系怎么接在一起。",
+      "caveats": [
+        "响应速度提升 3 倍是官方自行公布的产品数据，未见独立第三方实测。官方帖还写过“3 到 10 倍更快”，与新闻页对智能体窗口“提升 3 倍”的表述不完全相同。面向 2027 年的 10 吉瓦算力和 Starmind 卫星只是规划，不是已经落地的能力。"
+      ],
+      "figures": [
+        "官方新闻页：智能体窗口响应速度提升 3 倍",
+        "官方帖：重写后“3 到 10 倍更快”",
+        "12 月 7 日起，@Cursor 改为 @Build"
+      ],
+      "publishedAt": "2026-12-01T02:30:20+08:00",
+      "publishedAtNote": "采用官方账号 @build 发布时间 2026-11-30 18:30:20 UTC（北京时间 12 月 1 日 02:30:20）。Grok 官方新闻页标注 30 Nov 2026。",
+      "sources": [
+        {
+          "name": "Grok 官方新闻页｜Cursor is now Grok Build",
+          "url": "https://grok.com/news/cursor-is-now-grok-build",
+          "role": "primary"
+        },
+        {
+          "name": "Grok Build 官方账号 @build",
+          "url": "https://x.com/build/status/2127470300136964424",
+          "role": "secondary"
+        },
+        {
+          "name": "Engadget｜Cursor has been officially Grok-ified",
+          "url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-01/morning-01.jpg",
+        "alt": "Grok Build 官方发布界面拼图，展示 Projects、Apps、Agents SDK 和 Computer use 四块产品画面，其中 Computer use 对话框写有 Allow Grok Build to use your computer。",
+        "credit": "Grok Build 官方发布界面，经 Engadget 刊载",
+        "sourcePage": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/",
+        "retrievedFrom": "https://www.engadget.com/img/gallery/cursor-has-been-officially-grok-ified/l-intro-1796076026.jpg",
+        "retrievedAt": "2026-12-01T00:10:00Z"
+      }
+    },
+    {
+      "id": "2026-12-01-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Anthropic",
+      "headline": "Anthropic 把下一代模型预训练推迟至少六周至 1 月，Amodei 提出给递归自我改进设限速",
+      "standfirst": "Dario Amodei 11 月 30 日发表长文，公布公司已推迟下一代模型预训练，并建议立法给前沿模型的自我改进设置等待期。",
+      "paragraphs": [
+        "Anthropic 首席执行官 Dario Amodei 11 月 30 日在个人站点发表《We Must Pace the Frontier, Part 2》。他写道，公司已把下一代模型的预训练从 11 月推迟到 1 月，至少延后六周，主要是为了加强模型权重的安全和对齐质量；若届时仍不满意，还会继续推迟。路透社引述他的话说，这一决定不是因为已经发生安全或安保事故，而是主动提高标准。",
+        "作为实验，Anthropic 将在每款推进能力前沿的模型训练完成后的头 14 天内，不把它用于提升未来模型能力的研究。Amodei 建议的立法等待期是 60 到 90 天，可由监管机构延长，比公司目前自愿执行的 14 天更长。他还列出五项立法原则：风险评估、测试与审计、派驻评估人员、防止完全递归自我改进的限速，以及调控前沿能力推进速度。公司称已发现并修复内部系统超过 18,000 个安全问题；近几个月已把数十名主要来自强化学习、预训练和推理团队的技术人员转到对齐与安全岗位，并正在再调动 100 多人。公司还暂停了新前沿模型的全面对外发布，直到误用分类器达到它认为更强模型所需的标准，并推迟过一款前沿模型的全面内部部署。"
+      ],
+      "whyItMatters": "一家刚上市的前沿实验室主动推迟自己的下一代预训练，并把“给 AI 自我改进加等待期”写成可立法的原则，会直接影响行业怎么比赛、政府会不会跟进设限。",
+      "caveats": [
+        "14 天等待期是公司自愿实验，短于 Amodei 自己建议的 60 到 90 天立法窗口。较小规模的内部研发并未停掉。文中的立法原则仍是建议，不是已经通过的法律。"
+      ],
+      "figures": [
+        "下一代模型预训练从 11 月推迟到 1 月，至少六周",
+        "新前沿模型训练完成后 14 天内，不用于提升未来模型能力",
+        "建议立法等待期 60 到 90 天",
+        "已发现并修复超过 18,000 个内部安全问题；正在再调动 100 多名技术人员"
+      ],
+      "publishedAt": "2026-11-30T21:34:21+08:00",
+      "publishedAtNote": "采用 Dario Amodei 官方账号发布时间 2026-11-30 13:34:21 UTC（北京时间 21:34:21）。路透社稿经 Investing.com 转发，标注 11 月 30 日 08:57；CNBC 为当天 10:32 美东（北京时间 23:32）。",
+      "sources": [
+        {
+          "name": "Dario Amodei｜We Must Pace the Frontier, Part 2",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "role": "primary"
+        },
+        {
+          "name": "Dario Amodei 官方账号",
+          "url": "https://x.com/DarioAmodei/status/2127395811915145423",
+          "role": "secondary"
+        },
+        {
+          "name": "路透社／Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-outlines-plan-to-put-speed-limit-on-ai-improving-itself-5056133",
+          "role": "secondary"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-01/morning-02.png",
+        "alt": "Dario Amodei 官方文章封面，白底上用衬线字体写着 Dario Amodei We Must Pace the Frontier, Part 2。",
+        "credit": "Dario Amodei 官方文章封面",
+        "sourcePage": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "retrievedFrom": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2/opengraph-image?31ae5ca1f2759cab",
+        "retrievedAt": "2026-12-01T00:08:00Z"
+      }
+    },
+    {
+      "id": "2026-12-01-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "OpenAI",
+      "headline": "OpenAI 发文主张对超级智能设演进中的能力上限，并称宁可不做也不能让出人类控制权",
+      "standfirst": "在 Amodei 长文数小时后，Sam Altman 和 Greg Brockman 联名提出两条原则：限制超级智能相对人类可超出的程度，并在跨越能力门槛前证明已有足够保障。",
+      "paragraphs": [
+        "OpenAI 11 月 30 日在官网发表由 Sam Altman、Greg Brockman 和 OpenAI 联名的文章《People must remain in control of the future》。文章提出两条原则：第一，应对超级智能相对人类可聪明到什么程度设置会随时间调整的上限，并随安全、安保和对齐方法的信心以及人类自身能力的提高而放宽；第二，跨越每一档能力门槛之前，开发者应证明已有足够保障。官方账号于北京时间 12 月 1 日 02:48 转发此文。",
+        "文章认为，困惑度（perplexity）是目前最接近“模型智商”的度量，应和其他评估一起作为共享标准的基础；由于模型越强越难监测，跨过第一道门槛的标准应聚焦可监测性。OpenAI 还写道，今年 9 月曾暂停训练和评估其最强模型，以进行安全与安保工作，“付出了真实的竞争代价”。文章结尾说，他们宁可不建造超级智能，也不能以放弃人类对未来控制权的方式去建造，并呼吁每家前沿实验室都作出同样承诺。与 Amodei 的文章不同，这篇官方稿没有提出政府角色或强制执行机制。"
+      ],
+      "whyItMatters": "两家最受关注的前沿实验室在同一天公开给超级智能设限，但一家点名立法和等待期，另一家只谈行业原则，对照本身就会变成政策争论的焦点。",
+      "caveats": [
+        "OpenAI 的两条原则目前没有写出执行机构或处罚办法，也没有说明 9 月的暂停是否仍在继续。困惑度来自其内部口径，外部难以直接核对。"
+      ],
+      "figures": [
+        "官方账号发布时间：北京时间 12 月 1 日 02:48",
+        "文章提到：9 月暂停了最强模型的训练和评估"
+      ],
+      "publishedAt": "2026-12-01T02:48:23+08:00",
+      "publishedAtNote": "采用 OpenAI 官方账号发布时间 2026-11-30 18:48:23 UTC（北京时间 12 月 1 日 02:48:23）。官网标注 November 30, 2026。TechCrunch 报道时间为当天 1:17 PM PST（北京时间 05:17）。",
+      "sources": [
+        {
+          "name": "OpenAI｜People must remain in control of the future",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "role": "primary"
+        },
+        {
+          "name": "OpenAI 官方账号",
+          "url": "https://x.com/OpenAI/status/2127474840118702200",
+          "role": "secondary"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-01/morning-03.png",
+        "alt": "OpenAI 官方文章封面，紫橙渐变背景上写着 People must remain in control of the future。",
+        "credit": "OpenAI 官方文章封面",
+        "sourcePage": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "retrievedFrom": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill",
+        "retrievedAt": "2026-12-01T00:08:00Z"
+      }
+    },
+    {
+      "id": "2026-12-01-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "NVIDIA Israel",
+      "headline": "英伟达与合作伙伴计划在以色列部署超过 20 万颗 GPU 的 AI 工厂，分阶段至 2030 年投用",
+      "standfirst": "英伟达 11 月 30 日宣布，与 Crusoe、Highrise AI、Nebius 和 SDS AI 合作，在以色列建设由 Blackwell 和 Rubin GPU 支撑的 AI 工厂。",
+      "paragraphs": [
+        "英伟达新闻室 11 月 30 日宣布，将与 Crusoe、Highrise AI、Nebius 和 SDS AI 合作，在以色列部署超过 20 万颗 NVIDIA GPU，并配套 Grace 与 Vera CPU、Spectrum-X 以太网和 Quantum-X800 InfiniBand 等，相关 AI 工厂将分阶段在 2030 年前投用，用于大规模训练和推理，供以色列的初创公司、企业和研究人员在本地使用。",
+        "其中，SDS AI 称将在 2027 年新增 30,240 颗 Rubin GPU，并计划把总规模分阶段扩到 10 万颗，预计 2029 年投用。Nebius 称在以色列已签约超过 200 兆瓦容量，并正在部署数万颗 Blackwell 和 Rubin GPU。这是算力产地和本地基础设施的规划公告，不是已经全部建成。"
+      ],
+      "whyItMatters": "超过 20 万颗 GPU 是明确的大数字，说明以色列被放进英伟达新一轮国家级 AI 工厂布局，也会影响后续算力落点和供应叙事。",
+      "caveats": [
+        "投用时间跨度到 2030 年，属于分阶段规划。超过 20 万颗是英伟达与合作伙伴宣布的部署计划，不是已全部到货或上线的数量。"
+      ],
+      "figures": [
+        "计划部署超过 20 万颗 NVIDIA GPU，分阶段至 2030 年投用",
+        "SDS AI：2027 年新增 30,240 颗 Rubin GPU，规划至 2029 年扩到 10 万颗",
+        "Nebius：在以色列已签约超过 200 兆瓦容量"
+      ],
+      "publishedAt": "2026-11-30T00:00:00+08:00",
+      "publishedAtNote": "英伟达新闻室标注 November 30, 2026，未写到具体钟点。美联社同日跟进。",
+      "sources": [
+        {
+          "name": "NVIDIA Newsroom｜Israel AI Infrastructure Buildout",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+          "role": "primary"
+        },
+        {
+          "name": "美联社",
+          "url": "https://apnews.com/article/nvidia-israel-blackwell-ai-eb8da43ddb57206f53777f53a6b877fe",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-01/morning-04.jpg",
+        "alt": "英伟达官方发布图：黑色背景前是一排服务器机柜，后方地球画面突出中东和以色列一带。",
+        "credit": "英伟达新闻室为本条以色列 AI 工厂公告配发的官方发布图",
+        "sourcePage": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+        "retrievedFrom": "https://iprsoftwaremedia.com/219/files/202611/e8eeb14546dd8960d36b4fd87e0da377/6b0c99873d63324991f94608_israel-ai-infrastructure-buildout/israel-ai-infrastructure-buildout_e0c3e0ee-417a-4296-b174-4ea7cadedecd-prv.jpg?v=e0c3e0ee-417a-4296-b174-4ea7cadedecd",
+        "retrievedAt": "2026-12-01T00:08:00Z"
+      }
+    },
+    {
+      "id": "2026-12-01-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Google",
+      "headline": "Google 把搜索历史与生成式 AI 训练分开：可保留历史，同时退出未来活动被用于训练",
+      "standfirst": "Google 11 月 30 日推出单独开关，用户不必再为了退出 AI 训练而关掉整个搜索服务历史。",
+      "paragraphs": [
+        "Google 官方博客 11 月 30 日写道，正在推出一项新设置：用户可以继续打开 Search Services History，同时选择退出，不让自己在搜索服务（包括 Google Search、Maps 和 Shopping）中的未来活动被用来训练生成式 AI 模型。该设置将在未来几个月内向全球逐步开放，管理入口在 Search Services History 页面。",
+        "TechCrunch 报道，此前退出 AI 训练与关闭搜索历史是绑在一起的，被电子前沿基金会等组织批评给用户增加了负担。新设置只约束未来活动，官方博文没有写过去的历史数据会如何处理，也没有说明回退原因。"
+      ],
+      "whyItMatters": "搜索历史是普通用户最日常的一类数据。这次把“记住我搜过什么”和“拿这些数据训练模型”拆开，让不愿意被训练的人不必放弃历史记录。",
+      "caveats": [
+        "设置仍在全球逐步推出，不是当天对所有人同时生效。官方只写明约束“未来活动”，没有说明已经用于训练的历史数据是否会撤回。"
+      ],
+      "figures": [
+        "覆盖 Search、Maps 和 Shopping 等搜索服务的未来活动",
+        "未来几个月内向全球逐步推出"
+      ],
+      "publishedAt": "2026-12-01T00:44:00+08:00",
+      "publishedAtNote": "Google 官方博客标注 Nov 30, 2026，未写钟点。TechCrunch 报道时间为 2026-11-30 8:44 AM PST（北京时间 12 月 1 日 00:44）。",
+      "sources": [
+        {
+          "name": "Google 官方博客｜Opt out of AI training for Google Search history",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "role": "primary"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-01/morning-05.png",
+        "alt": "Google 官方配图：一台笔记本电脑屏幕上有放大镜、双开关和齿轮三个图标，示意搜索、设置开关与控制。",
+        "credit": "Google 官方博客为这项新训练控制配发的说明图",
+        "sourcePage": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+        "retrievedFrom": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-1440x810.png",
+        "retrievedAt": "2026-12-01T00:08:00Z"
+      }
+    },
+    {
+      "id": "2026-12-01-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Chatterfly",
+      "headline": "腾讯 Chatterfly 正式上线 Windows、macOS、iOS 和 Android，首期提供六项 Skills",
+      "standfirst": "继 11 月 29 日预告之后，腾讯 11 月 30 日上午直播发布 AI 原生语音助手 Chatterfly，四端开放下载，鸿蒙版仍显示即将发布。",
+      "paragraphs": [
+        "腾讯 11 月 30 日正式发布 AI 原生语音助手 Chatterfly，口号是“不必想好，开口就好”。IT之家 11:08 报道，Windows、macOS、iOS 和 Android 已可在官网 chatterfly.tencent.com 下载，HarmonyOS 版仍显示即将发布。中国经济网援引产品介绍称，它不仅把语音转成文字，还能理解意图和场景，联网查信息、写文稿、改内容，并支持连续追问。",
+        "首期上线六项 Skills：工作汇报、会议纪要、项目推进、营销文案、备忘与待办，以及 VibeCoding 提示词优化。官方还提到声纹识别、个人词库学习和在轻声、嘈杂、弱网环境下的识别，翻译模式支持中文口述直接得到符合语境的英文文本。产品负责人肖进说，希望用户以后在任意输入框里开口，就能完成表达与执行。"
+      ],
+      "whyItMatters": "这是腾讯把语音助手从“会听写”推进到“开口办事”的正式产品，而且电脑和手机四个系统当天就能下载，不再只是预告。",
+      "caveats": [
+        "识别准确度、Skills 成稿质量和能否真正少用键盘，都还有待实际使用验证。鸿蒙版尚未上线。"
+      ],
+      "figures": [
+        "首发四端：Windows、macOS、iOS、Android",
+        "首期六项 Skills",
+        "IT之家报道时间：11 月 30 日 11:08"
+      ],
+      "publishedAt": "2026-11-30T11:08:10+08:00",
+      "publishedAtNote": "IT之家报道时间为 2026-11-30 11:08:10；中国经济网为 15:53。发布会在当天上午举行。",
+      "sources": [
+        {
+          "name": "IT之家｜腾讯 Chatterfly 发布，首发上线四端",
+          "url": "https://www.ithome.com/1/034/342.htm",
+          "role": "primary"
+        },
+        {
+          "name": "中国经济网",
+          "url": "http://scitech.ce.cn/sy/zx/202611/t20261130_3314091.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "Chatterfly 官网",
+          "url": "https://chatterfly.tencent.com/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-01/morning-06.png",
+        "alt": "Chatterfly 官网页面截图，标题为“不必想好，开口就成稿”，提供下载 Windows 版和 macOS 版按钮，并列出 Android、iOS 与即将发布的 HarmonyOS 版。",
+        "credit": "Chatterfly 官网页面，经 IT之家刊载",
+        "sourcePage": "https://www.ithome.com/1/034/342.htm",
+        "retrievedFrom": "https://img.ithome.com/newsuploadfiles/2026/11/016d7771-98cf-42fe-9617-6c2227d4709e.png",
+        "retrievedAt": "2026-12-01T00:10:00Z"
+      }
+    },
+    {
+      "id": "2026-12-01-morning-07",
+      "rank": 7,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "MOST",
+      "headline": "科技部发布《智能机器人研发伦理指引》：须标明非人类身份，人类保持最终控制",
+      "standfirst": "这份由国家科技伦理委员会人工智能伦理分委员会编制的指引，要求智能机器人不得隐瞒非人类属性，并保障人类可监督、可中止。",
+      "paragraphs": [
+        "科技部 11 月 30 日 17:00 发布《智能机器人研发伦理指引》，由国家科技伦理委员会人工智能伦理分委员会研究编制，供相关科研机构和科研人员参考使用。新华社 20:17 报道，指引提出五项原则：以人为本、增进福祉；安全可控、人类监督；隐私保护、最小必要；公平公正、普惠包容；责任担当、失责可溯。",
+        "指引要求，智能机器人应设置易于识别的身份标识，以显著方式表明其智能机器人身份，不得隐瞒非人类属性或刻意模仿人类身份导致误认；应保障人类对自主决策和行为执行的必要干预与最终控制能力，必要时可暂停、调整或终止。面向儿童、老年人、残疾人等脆弱群体，以及涉及情感交互、长期陪伴的研发，应评估情感依恋和退出困难等风险，设置退出与关系终止机制，不得以延长使用时长或增强情感依恋作为优化目标。"
+      ],
+      "whyItMatters": "“机器人必须表明自己不是人、人类要握着停止键、不能靠制造依赖来留住用户”，这些要求会直接碰到陪伴机器人、具身智能和面向老人儿童的产品该怎么做。",
+      "caveats": [
+        "科技部写明这份指引供科研机构和人员参考使用，不是已经生效的强制性行政法规。"
+      ],
+      "figures": [
+        "科技部发布时间为 11 月 30 日 17:00",
+        "五项基本原则；官方附件为 7 页 PDF"
+      ],
+      "publishedAt": "2026-11-30T17:00:00+08:00",
+      "publishedAtNote": "科技部官网标注日期为 2026年11月30日 17:00。新华网稿件时间为 20:17:54。",
+      "sources": [
+        {
+          "name": "中华人民共和国科学技术部｜《智能机器人研发伦理指引》发布",
+          "url": "https://most.gov.cn/kjbgz/202611/t20261130_197735.html",
+          "role": "primary"
+        },
+        {
+          "name": "科技部附件 PDF｜智能机器人研发伦理指引",
+          "url": "https://most.gov.cn/kjbgz/202611/P020261116341873899756.pdf",
+          "role": "secondary"
+        },
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/tech/20261130/97140c3f18ea48abbd8fc20b885af959/c.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-01/morning-07.png",
+        "alt": "科技部发布的《智能机器人研发伦理指引》官方附件首页，标题下方可见目的、术语及智能机器人、具身智能等定义。",
+        "credit": "科技部官方附件《智能机器人研发伦理指引》首页",
+        "sourcePage": "https://most.gov.cn/kjbgz/202611/t20261130_197735.html",
+        "retrievedFrom": "https://most.gov.cn/kjbgz/202611/P020261116341873899756.pdf",
+        "retrievedAt": "2026-12-01T00:09:00Z"
+      }
+    },
+    {
+      "id": "2026-12-01-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "LIMX Dynamics",
+      "headline": "逐际动力在 LIMX DAY 发布技能商城、技能工坊，并联合基石资本设立 X-World 生态基金",
+      "standfirst": "11 月 30 日在深圳举行的发布会上，逐际动力把机器人技能拆成可下载、可交易的单元，并称上传示范视频后数分钟内即可训练新动作。",
+      "paragraphs": [
+        "11 月 30 日，逐际动力在深圳举办 LIMX DAY 2026，发布 LimX Skill Store 技能商城和 LimX Skill Studio 技能工坊，并联合基石资本推出 X-World 生态基金，同步启动 X-World 全球伙伴计划。金融界报道，技能商城面向 Oli、Luna 等机型提供可下载部署的作业技能；现场演示称，购买技能后约一分钟即可部署并完成取物递水。",
+        "公司称，技能工坊覆盖从零代码到全链路的工具，开发者上传示范视频后，数分钟内即可教会机器人新动作，而过去技能开发周期长达两周；并称感知运动类技能训练效率可提升近百倍。创始人张巍还提出用机器人净值 RNV 衡量岗位价值，即工作产出减去陪护人力成本。公司介绍其业务已覆盖 30 多个国家、400 余家客户。"
+      ],
+      "whyItMatters": "具身智能公司开始把“会做什么”做成可交易的技能，而不只是再发一款新硬件，这是在试探机器人能力能不能像应用一样分发。",
+      "caveats": [
+        "演示时长、训练效率提升和客户数量均为公司现场或通稿中的说法，未见独立第三方验证。"
+      ],
+      "figures": [
+        "现场演示：技能部署约一分钟",
+        "公司称：示范视频数分钟内可训练新动作，以往开发周期约两周",
+        "公司称已覆盖 30 多个国家、400 余家客户"
+      ],
+      "publishedAt": "2026-11-30T16:54:07+08:00",
+      "publishedAtNote": "发布会于 2026-11-30 在深圳举行。金融界稿件时间为 16:54:07。",
+      "sources": [
+        {
+          "name": "金融界｜逐际动力 LIMX DAY 2026 发布技能商城、技能工坊与 X-World 生态基金",
+          "url": "https://finance.jrj.com.cn/2026/11/30165459322764.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "每日经济新闻｜逐际动力启动 X-World 全球伙伴计划",
+          "url": "https://www.nbd.com.cn/articles/2026-11-30/4663473.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-01/morning-08.png",
+        "alt": "逐际动力 LIMX DAY 2026 发布会现场，舞台屏幕写着“飞轮的基础已经有了 已经开始转动”，并展示技能工坊与技能商城流程图，台前有演讲者和观众。",
+        "credit": "LIMX DAY 2026 发布会现场图，经金融界刊载",
+        "sourcePage": "https://finance.jrj.com.cn/2026/11/30165459322764.shtml",
+        "retrievedFrom": "https://img.jrjimg.cn/2026/11/20261130165520075.png",
+        "retrievedAt": "2026-12-01T00:08:00Z"
+      }
+    }
+  ]
+}
