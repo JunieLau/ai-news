@@ -2,17 +2,142 @@
   "issueDate": "2026-12-01",
   "edition": "morning",
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-01T08:20:00+08:00",
-  "retrievedThrough": "2026-12-01T08:15:00+08:00",
+  "updatedAt": "2026-12-01T10:08:05+08:00",
+  "retrievedThrough": "2026-12-01T10:08:05+08:00",
   "slot": "10:00",
-  "slotNote": "北京时间 12 月 1 日早报，统一按 10:00 档期复核。实际编发约 08:00。",
+  "slotNote": "北京时间 12 月 1 日 10:00 档早报，已复核并补充本期。",
   "title": "AI新闻速报",
-  "editorsNote": "北京时间 12 月 1 日 08:15 截稿。聊天稿 10 条；网站只收入已备妥合格配图的 8 条（01 Cursor／Grok Build、02 Anthropic、03 OpenAI、05 英伟达以色列 AI 工厂、06 Google 训练退出、07 Chatterfly 正式上线、08 伦理指引、10 逐际动力）。04 英伟达出口合规与 09 OpenRouter 调用量因没有与事件对得上的合格照片，只保留在聊天稿。",
+  "editorsNote": "本期收录 10 条，其中 4 条国内新闻。Anthropic 延后预训练、Nuvacore 拟融资和 Cursor 品牌整合综合独立覆盖度与报道价值排在前列。",
   "showSendShortlist": true,
   "stories": [
     {
       "id": "2026-12-01-morning-01",
       "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Anthropic",
+      "headline": "Anthropic 把下一代模型预训练推迟至少六周至 1 月，Amodei 提出给递归自我改进设限速",
+      "standfirst": "Dario Amodei 11 月 30 日发表长文，公布公司已推迟下一代模型预训练，并建议立法给前沿模型的自我改进设置等待期。",
+      "paragraphs": [
+        "Anthropic 首席执行官 Dario Amodei 11 月 30 日在个人站点发表《We Must Pace the Frontier, Part 2》。他写道，公司已把下一代模型的预训练从 11 月推迟到 1 月，至少延后六周，主要是为了加强模型权重的安全和对齐质量；若届时仍不满意，还会继续推迟。路透社引述他的话说，这一决定不是因为已经发生安全或安保事故，而是主动提高标准。",
+        "作为实验，Anthropic 将在每款推进能力前沿的模型训练完成后的头 14 天内，不把它用于提升未来模型能力的研究。Amodei 建议的立法等待期是 60 到 90 天，可由监管机构延长，比公司目前自愿执行的 14 天更长。他还列出五项立法原则：风险评估、测试与审计、派驻评估人员、防止完全递归自我改进的限速，以及调控前沿能力推进速度。公司称已发现并修复内部系统超过 18,000 个安全问题；近几个月已把数十名主要来自强化学习、预训练和推理团队的技术人员转到对齐与安全岗位，并正在再调动 100 多人。公司还暂停了新前沿模型的全面对外发布，直到误用分类器达到它认为更强模型所需的标准，并推迟过一款前沿模型的全面内部部署。"
+      ],
+      "whyItMatters": "一家刚上市的前沿实验室主动推迟自己的下一代预训练，并把“给 AI 自我改进加等待期”写成可立法的原则，会直接影响行业怎么比赛、政府会不会跟进设限。",
+      "caveats": [
+        "14 天等待期是公司自愿实验，短于 Amodei 自己建议的 60 到 90 天立法窗口。较小规模的内部研发并未停掉。文中的立法原则仍是建议，不是已经通过的法律。"
+      ],
+      "figures": [
+        "下一代模型预训练从 11 月推迟到 1 月，至少六周",
+        "新前沿模型训练完成后 14 天内，不用于提升未来模型能力",
+        "建议立法等待期 60 到 90 天",
+        "已发现并修复超过 18,000 个内部安全问题；正在再调动 100 多名技术人员"
+      ],
+      "publishedAt": "2026-11-30T21:34:21+08:00",
+      "publishedAtNote": "采用 Dario Amodei 官方账号发布时间 2026-11-30 13:34:21 UTC（北京时间 21:34:21）。路透社稿经 Investing.com 转发，标注 11 月 30 日 08:57；CNBC 为当天 10:32 美东（北京时间 23:32）。",
+      "sources": [
+        {
+          "name": "Dario Amodei｜We Must Pace the Frontier, Part 2",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "role": "primary"
+        },
+        {
+          "name": "Dario Amodei 官方账号",
+          "url": "https://x.com/DarioAmodei/status/2127395811915145423",
+          "role": "secondary"
+        },
+        {
+          "name": "路透社／Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-outlines-plan-to-put-speed-limit-on-ai-improving-itself-5056133",
+          "role": "secondary"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+          "role": "secondary"
+        },
+        {
+          "name": "美联社｜独立报道",
+          "url": "https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81",
+          "role": "secondary"
+        },
+        {
+          "name": "Ars Technica｜独立报道",
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-01/morning-02.png",
+        "alt": "Dario Amodei 官方文章封面，白底上用衬线字体写着 Dario Amodei We Must Pace the Frontier, Part 2。",
+        "credit": "Dario Amodei 官方文章封面",
+        "sourcePage": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "retrievedFrom": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2/opengraph-image?31ae5ca1f2759cab",
+        "retrievedAt": "2026-12-01T00:08:00Z"
+      }
+    },
+    {
+      "region": "海外",
+      "kickerEn": "Nuvacore",
+      "headline": "前苹果芯片架构师创办 Nuvacore，拟融超 2 亿美元为 AI 数据中心造 CPU",
+      "standfirst": "Nuvacore 正敲定逾 2 亿美元 A 轮，押注 AI 智能体也需要更强的通用芯片。",
+      "paragraphs": [
+        "美国芯片初创公司 Nuvacore 于 11 月 30 日公布，正在敲定超过 2 亿美元的 A 轮融资，由 Coatue 领投，Arm 拟参与战略投资，若完成，投后估值将超过 22 亿美元。早期投资方红杉资本同日发文，称自己此前领投了种子轮。创始人包括曾在苹果负责 CPU 架构的 Gerard Williams III，以及 John Bruno 和 Ram Srinivasan。",
+        "与训练大模型用的 GPU 不同，通用处理器 CPU 处理程序控制、数据搬运以及不少必须逐步完成的任务。Nuvacore 想提高这类工作的速度和能效。公司接受 TechCrunch 采访时称芯片设计还在早期。"
+      ],
+      "whyItMatters": "如果 AI 智能体用得越来越多，系统花多少时间等数据、跑工具，也会影响实际使用成本，不只是看 GPU 跑得多快。",
+      "caveats": [
+        "公司称融资尚在敲定；没有量产芯片或独立性能实测。"
+      ],
+      "figures": [
+        "A 轮拟超 2 亿美元",
+        "完成后估值拟超 22 亿美元"
+      ],
+      "publishedAt": "2026-11-30T21:00:04+08:00",
+      "publishedAtNote": "公司公告以美国当地 11 月 30 日为日期，时间采用同日 Axios 独立报道标注。",
+      "sources": [
+        {
+          "name": "Nuvacore｜融资公告",
+          "url": "https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era",
+          "role": "primary"
+        },
+        {
+          "name": "红杉资本｜投资方说明",
+          "url": "https://sequoiacap.com/article/partnering-with-nuvacore-the-cpu-for-the-ai-era",
+          "role": "secondary"
+        },
+        {
+          "name": "Axios｜独立报道",
+          "url": "https://www.axios.com/2026/11/30/ex-apple-founders-nuvacore-funding-arm",
+          "role": "secondary"
+        },
+        {
+          "name": "TechCrunch｜创始人采访",
+          "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+          "role": "secondary"
+        },
+        {
+          "name": "路透社｜创始人采访",
+          "url": "https://www.reuters.com/legal/transactional/chip-startup-nuvacore-raises-more-than-200-million-22-billion-valuation-build-2026-11-30/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-01/morning-nuvacore.jpg",
+        "alt": "Nuvacore 三位联合创始人的合影，刊于红杉资本投资说明。",
+        "credit": "Sequoia Capital",
+        "sourcePage": "https://sequoiacap.com/article/partnering-with-nuvacore-the-cpu-for-the-ai-era",
+        "retrievedFrom": "https://framerusercontent.com/images/F5zafwyNWKCkHS3nGMB3Lmmj4.png?width=2042&height=1058",
+        "retrievedAt": "2026-12-01T10:08:05+08:00"
+      },
+      "id": "2026-12-01-morning-02",
+      "rank": 2,
+      "tier": "send"
+    },
+    {
+      "id": "2026-12-01-morning-03",
+      "rank": 3,
       "tier": "send",
       "region": "海外",
       "kickerEn": "Grok Build",
@@ -61,65 +186,173 @@
       }
     },
     {
-      "id": "2026-12-01-morning-02",
-      "rank": 2,
+      "id": "2026-12-01-morning-04",
+      "rank": 4,
       "tier": "send",
-      "region": "海外",
-      "kickerEn": "Anthropic",
-      "headline": "Anthropic 把下一代模型预训练推迟至少六周至 1 月，Amodei 提出给递归自我改进设限速",
-      "standfirst": "Dario Amodei 11 月 30 日发表长文，公布公司已推迟下一代模型预训练，并建议立法给前沿模型的自我改进设置等待期。",
+      "region": "国内",
+      "kickerEn": "Chatterfly",
+      "headline": "腾讯 Chatterfly 正式上线 Windows、macOS、iOS 和 Android，首期提供六项 Skills",
+      "standfirst": "继 11 月 29 日预告之后，腾讯 11 月 30 日上午直播发布 AI 原生语音助手 Chatterfly，四端开放下载，鸿蒙版仍显示即将发布。",
       "paragraphs": [
-        "Anthropic 首席执行官 Dario Amodei 11 月 30 日在个人站点发表《We Must Pace the Frontier, Part 2》。他写道，公司已把下一代模型的预训练从 11 月推迟到 1 月，至少延后六周，主要是为了加强模型权重的安全和对齐质量；若届时仍不满意，还会继续推迟。路透社引述他的话说，这一决定不是因为已经发生安全或安保事故，而是主动提高标准。",
-        "作为实验，Anthropic 将在每款推进能力前沿的模型训练完成后的头 14 天内，不把它用于提升未来模型能力的研究。Amodei 建议的立法等待期是 60 到 90 天，可由监管机构延长，比公司目前自愿执行的 14 天更长。他还列出五项立法原则：风险评估、测试与审计、派驻评估人员、防止完全递归自我改进的限速，以及调控前沿能力推进速度。公司称已发现并修复内部系统超过 18,000 个安全问题；近几个月已把数十名主要来自强化学习、预训练和推理团队的技术人员转到对齐与安全岗位，并正在再调动 100 多人。公司还暂停了新前沿模型的全面对外发布，直到误用分类器达到它认为更强模型所需的标准，并推迟过一款前沿模型的全面内部部署。"
+        "腾讯 11 月 30 日正式发布 AI 原生语音助手 Chatterfly，口号是“不必想好，开口就好”。IT之家 11:08 报道，Windows、macOS、iOS 和 Android 已可在官网 chatterfly.tencent.com 下载，HarmonyOS 版仍显示即将发布。中国经济网援引产品介绍称，它不仅把语音转成文字，还能理解意图和场景，联网查信息、写文稿、改内容，并支持连续追问。",
+        "首期上线六项 Skills：工作汇报、会议纪要、项目推进、营销文案、备忘与待办，以及 VibeCoding 提示词优化。官方还提到声纹识别、个人词库学习和在轻声、嘈杂、弱网环境下的识别，翻译模式支持中文口述直接得到符合语境的英文文本。产品负责人肖进说，希望用户以后在任意输入框里开口，就能完成表达与执行。"
       ],
-      "whyItMatters": "一家刚上市的前沿实验室主动推迟自己的下一代预训练，并把“给 AI 自我改进加等待期”写成可立法的原则，会直接影响行业怎么比赛、政府会不会跟进设限。",
+      "whyItMatters": "这是腾讯把语音助手从“会听写”推进到“开口办事”的正式产品，而且电脑和手机四个系统当天就能下载，不再只是预告。",
       "caveats": [
-        "14 天等待期是公司自愿实验，短于 Amodei 自己建议的 60 到 90 天立法窗口。较小规模的内部研发并未停掉。文中的立法原则仍是建议，不是已经通过的法律。"
+        "识别准确度、Skills 成稿质量和能否真正少用键盘，都还有待实际使用验证。鸿蒙版尚未上线。"
       ],
       "figures": [
-        "下一代模型预训练从 11 月推迟到 1 月，至少六周",
-        "新前沿模型训练完成后 14 天内，不用于提升未来模型能力",
-        "建议立法等待期 60 到 90 天",
-        "已发现并修复超过 18,000 个内部安全问题；正在再调动 100 多名技术人员"
+        "首发四端：Windows、macOS、iOS、Android",
+        "首期六项 Skills",
+        "IT之家报道时间：11 月 30 日 11:08"
       ],
-      "publishedAt": "2026-11-30T21:34:21+08:00",
-      "publishedAtNote": "采用 Dario Amodei 官方账号发布时间 2026-11-30 13:34:21 UTC（北京时间 21:34:21）。路透社稿经 Investing.com 转发，标注 11 月 30 日 08:57；CNBC 为当天 10:32 美东（北京时间 23:32）。",
+      "publishedAt": "2026-11-30T11:08:10+08:00",
+      "publishedAtNote": "IT之家报道时间为 2026-11-30 11:08:10；中国经济网为 15:53。发布会在当天上午举行。",
       "sources": [
         {
-          "name": "Dario Amodei｜We Must Pace the Frontier, Part 2",
-          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "name": "腾讯 Chatterfly 官网",
+          "url": "https://chatterfly.tencent.com/",
           "role": "primary"
         },
         {
-          "name": "Dario Amodei 官方账号",
-          "url": "https://x.com/DarioAmodei/status/2127395811915145423",
+          "name": "IT之家｜正式发布",
+          "url": "https://www.ithome.com/1/034/393.htm",
           "role": "secondary"
         },
         {
-          "name": "路透社／Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-outlines-plan-to-put-speed-limit-on-ai-improving-itself-5056133",
+          "name": "界面新闻｜腾讯发布语音助手",
+          "url": "https://m.jiemian.com/article/15389641.html",
           "role": "secondary"
         },
         {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+          "name": "凤凰网科技｜发布报道",
+          "url": "https://original.ifeng.com/c/8yTNFJ9YDiI",
+          "role": "secondary"
+        },
+        {
+          "name": "发布配图出处",
+          "url": "https://www.ithome.com/1/034/342.htm",
           "role": "secondary"
         }
       ],
       "image": {
         "status": "archived",
-        "file": "2026-12-01/morning-02.png",
-        "alt": "Dario Amodei 官方文章封面，白底上用衬线字体写着 Dario Amodei We Must Pace the Frontier, Part 2。",
-        "credit": "Dario Amodei 官方文章封面",
-        "sourcePage": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-        "retrievedFrom": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2/opengraph-image?31ae5ca1f2759cab",
+        "file": "2026-12-01/morning-06.png",
+        "alt": "Chatterfly 官网页面截图，标题为“不必想好，开口就成稿”，提供下载 Windows 版和 macOS 版按钮，并列出 Android、iOS 与即将发布的 HarmonyOS 版。",
+        "credit": "Chatterfly 官网页面，经 IT之家刊载",
+        "sourcePage": "https://www.ithome.com/1/034/342.htm",
+        "retrievedFrom": "https://img.ithome.com/newsuploadfiles/2026/11/016d7771-98cf-42fe-9617-6c2227d4709e.png",
+        "retrievedAt": "2026-12-01T00:10:00Z"
+      }
+    },
+    {
+      "region": "国内",
+      "kickerEn": "StepFun",
+      "headline": "阶跃星辰上线旗舰 Step 5 正式版，支持百万词元上下文及五档推理",
+      "standfirst": "阶跃星辰新旗舰已可经 API 调用，输入和输出单价均与预览版相同。",
+      "paragraphs": [
+        "阶跃星辰在北京时间 12 月 1 日凌晨确认，正式版 Step 5 已接入开发工具 Command Code。其官方文档列出接口名 step-5，可同时读文字、图片和视频并输出文字，最多接收 100 万词元上下文，单次输出上限为 6.4 万词元。词元是模型处理内容时使用的计算单位，并不等同于中文字数。新版本公开了五档推理强度，预览版文档列三档。",
+        "国际 API 未命中缓存时每百万输入词元 1 美元、输出 2.70 美元，和预览版一致。应用可以按任务难度选推理档位；如果使用高档位，花多少时间、用掉多少输出词元仍要看具体任务。"
+      ],
+      "whyItMatters": "做长文档分析、影像资料整理或互动原型的人，有了另一个能同时读图和视频的正式接口，可以拿自己的项目横向试用。",
+      "caveats": [
+        "当前可核实的是接口开放，尚未见正式版权重公开；不能把预览版的开放权重算到正式版。"
+      ],
+      "figures": [
+        "100 万词元上下文",
+        "五档推理强度",
+        "每百万输入／输出词元 1／2.70 美元"
+      ],
+      "publishedAt": "2026-12-01T01:02:37+08:00",
+      "publishedAtNote": "阶跃官方原帖嵌入元数据；北京时间。",
+      "sources": [
+        {
+          "name": "阶跃星辰｜Step 5 模型文档",
+          "url": "https://platform.stepfun.ai/docs/en/guides/models/step-5",
+          "role": "primary"
+        },
+        {
+          "name": "阶跃星辰｜国际 API 价目",
+          "url": "https://platform.stepfun.ai/docs/en/guides/pricing/details",
+          "role": "secondary"
+        },
+        {
+          "name": "阶跃星辰｜确认接入 Command Code",
+          "url": "https://x.com/StepFun_ai/status/2127448226731311268",
+          "role": "secondary"
+        },
+        {
+          "name": "OpenRouter｜模型页",
+          "url": "https://openrouter.ai/stepfun/step-5",
+          "role": "secondary"
+        },
+        {
+          "name": "发布配图出处",
+          "url": "https://x.com/StepFun_ai/status/2127248892739948792",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-01/morning-step5.jpg",
+        "alt": "阶跃星辰官方 Step 5 预告片画面。",
+        "credit": "StepFun 官方预告",
+        "sourcePage": "https://x.com/StepFun_ai/status/2127248892739948792",
+        "retrievedFrom": "https://video.twimg.com/amplify_video/2127248656952901632/vid/avc1/480x270/rxMdTKmqQQVT4Y81.mp4",
+        "retrievedAt": "2026-12-01T10:08:05+08:00"
+      },
+      "id": "2026-12-01-morning-05",
+      "rank": 5,
+      "tier": "send"
+    },
+    {
+      "id": "2026-12-01-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Google",
+      "headline": "Google 把搜索历史与生成式 AI 训练分开：可保留历史，同时退出未来活动被用于训练",
+      "standfirst": "Google 11 月 30 日推出单独开关，用户不必再为了退出 AI 训练而关掉整个搜索服务历史。",
+      "paragraphs": [
+        "Google 官方博客 11 月 30 日写道，正在推出一项新设置：用户可以继续打开 Search Services History，同时选择退出，不让自己在搜索服务（包括 Google Search、Maps 和 Shopping）中的未来活动被用来训练生成式 AI 模型。该设置将在未来几个月内向全球逐步开放，管理入口在 Search Services History 页面。",
+        "TechCrunch 报道，此前退出 AI 训练与关闭搜索历史是绑在一起的，被电子前沿基金会等组织批评给用户增加了负担。新设置只约束未来活动，官方博文没有写过去的历史数据会如何处理，也没有说明回退原因。"
+      ],
+      "whyItMatters": "搜索历史是普通用户最日常的一类数据。这次把“记住我搜过什么”和“拿这些数据训练模型”拆开，让不愿意被训练的人不必放弃历史记录。",
+      "caveats": [
+        "设置仍在全球逐步推出，不是当天对所有人同时生效。官方只写明约束“未来活动”，没有说明已经用于训练的历史数据是否会撤回。"
+      ],
+      "figures": [
+        "覆盖 Search、Maps 和 Shopping 等搜索服务的未来活动",
+        "未来几个月内向全球逐步推出"
+      ],
+      "publishedAt": "2026-12-01T00:44:00+08:00",
+      "publishedAtNote": "Google 官方博客标注 Nov 30, 2026，未写钟点。TechCrunch 报道时间为 2026-11-30 8:44 AM PST（北京时间 12 月 1 日 00:44）。",
+      "sources": [
+        {
+          "name": "Google 官方博客｜Opt out of AI training for Google Search history",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "role": "primary"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-01/morning-05.png",
+        "alt": "Google 官方配图：一台笔记本电脑屏幕上有放大镜、双开关和齿轮三个图标，示意搜索、设置开关与控制。",
+        "credit": "Google 官方博客为这项新训练控制配发的说明图",
+        "sourcePage": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+        "retrievedFrom": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-1440x810.png",
         "retrievedAt": "2026-12-01T00:08:00Z"
       }
     },
     {
-      "id": "2026-12-01-morning-03",
-      "rank": 3,
-      "tier": "send",
+      "id": "2026-12-01-morning-07",
+      "rank": 7,
+      "tier": "alternate",
       "region": "海外",
       "kickerEn": "OpenAI",
       "headline": "OpenAI 发文主张对超级智能设演进中的能力上限，并称宁可不做也不能让出人类控制权",
@@ -166,9 +399,9 @@
       }
     },
     {
-      "id": "2026-12-01-morning-04",
-      "rank": 4,
-      "tier": "send",
+      "id": "2026-12-01-morning-08",
+      "rank": 8,
+      "tier": "alternate",
       "region": "海外",
       "kickerEn": "NVIDIA Israel",
       "headline": "英伟达与合作伙伴计划在以色列部署超过 20 万颗 GPU 的 AI 工厂，分阶段至 2030 年投用",
@@ -211,151 +444,57 @@
       }
     },
     {
-      "id": "2026-12-01-morning-05",
-      "rank": 5,
-      "tier": "send",
-      "region": "海外",
-      "kickerEn": "Google",
-      "headline": "Google 把搜索历史与生成式 AI 训练分开：可保留历史，同时退出未来活动被用于训练",
-      "standfirst": "Google 11 月 30 日推出单独开关，用户不必再为了退出 AI 训练而关掉整个搜索服务历史。",
-      "paragraphs": [
-        "Google 官方博客 11 月 30 日写道，正在推出一项新设置：用户可以继续打开 Search Services History，同时选择退出，不让自己在搜索服务（包括 Google Search、Maps 和 Shopping）中的未来活动被用来训练生成式 AI 模型。该设置将在未来几个月内向全球逐步开放，管理入口在 Search Services History 页面。",
-        "TechCrunch 报道，此前退出 AI 训练与关闭搜索历史是绑在一起的，被电子前沿基金会等组织批评给用户增加了负担。新设置只约束未来活动，官方博文没有写过去的历史数据会如何处理，也没有说明回退原因。"
-      ],
-      "whyItMatters": "搜索历史是普通用户最日常的一类数据。这次把“记住我搜过什么”和“拿这些数据训练模型”拆开，让不愿意被训练的人不必放弃历史记录。",
-      "caveats": [
-        "设置仍在全球逐步推出，不是当天对所有人同时生效。官方只写明约束“未来活动”，没有说明已经用于训练的历史数据是否会撤回。"
-      ],
-      "figures": [
-        "覆盖 Search、Maps 和 Shopping 等搜索服务的未来活动",
-        "未来几个月内向全球逐步推出"
-      ],
-      "publishedAt": "2026-12-01T00:44:00+08:00",
-      "publishedAtNote": "Google 官方博客标注 Nov 30, 2026，未写钟点。TechCrunch 报道时间为 2026-11-30 8:44 AM PST（北京时间 12 月 1 日 00:44）。",
-      "sources": [
-        {
-          "name": "Google 官方博客｜Opt out of AI training for Google Search history",
-          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-          "role": "primary"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-          "role": "secondary"
-        }
-      ],
-      "image": {
-        "status": "archived",
-        "file": "2026-12-01/morning-05.png",
-        "alt": "Google 官方配图：一台笔记本电脑屏幕上有放大镜、双开关和齿轮三个图标，示意搜索、设置开关与控制。",
-        "credit": "Google 官方博客为这项新训练控制配发的说明图",
-        "sourcePage": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-        "retrievedFrom": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-1440x810.png",
-        "retrievedAt": "2026-12-01T00:08:00Z"
-      }
-    },
-    {
-      "id": "2026-12-01-morning-06",
-      "rank": 6,
-      "tier": "send",
       "region": "国内",
-      "kickerEn": "Chatterfly",
-      "headline": "腾讯 Chatterfly 正式上线 Windows、macOS、iOS 和 Android，首期提供六项 Skills",
-      "standfirst": "继 11 月 29 日预告之后，腾讯 11 月 30 日上午直播发布 AI 原生语音助手 Chatterfly，四端开放下载，鸿蒙版仍显示即将发布。",
+      "kickerEn": "Qwen Audio",
+      "headline": "阿里百炼公开推出实时语音模型 Qwen-Audio-3.1-Live，可边听边说和执行任务",
+      "standfirst": "阿里千问公开介绍全双工语音服务，用户讲话的同时，助手可以应答并在后台推进任务。",
       "paragraphs": [
-        "腾讯 11 月 30 日正式发布 AI 原生语音助手 Chatterfly，口号是“不必想好，开口就好”。IT之家 11:08 报道，Windows、macOS、iOS 和 Android 已可在官网 chatterfly.tencent.com 下载，HarmonyOS 版仍显示即将发布。中国经济网援引产品介绍称，它不仅把语音转成文字，还能理解意图和场景，联网查信息、写文稿、改内容，并支持连续追问。",
-        "首期上线六项 Skills：工作汇报、会议纪要、项目推进、营销文案、备忘与待办，以及 VibeCoding 提示词优化。官方还提到声纹识别、个人词库学习和在轻声、嘈杂、弱网环境下的识别，翻译模式支持中文口述直接得到符合语境的英文文本。产品负责人肖进说，希望用户以后在任意输入框里开口，就能完成表达与执行。"
+        "11 月 30 日，阿里千问官方账号发布 Qwen-Audio-3.1-Live。阿里云百炼文档显示，产品把实时语音和后台推理分开：前者处理说话节奏、打断和对话，后者可以继续查询信息或调用业务工具。开发团队也可以让后台接自己的系统，而不必把所有工作交给语音模型。",
+        "在实际对话中，如果用户改口说了另一个商品名，系统可以尝试接住纠正，而不必等原答案完整播完。阿里原先已在开发文档列出该服务；这里的新节点是团队公开宣布和提供试用入口，不是声称接口首次出现。语音按会话时间计费，背景模型调用费另计。"
       ],
-      "whyItMatters": "这是腾讯把语音助手从“会听写”推进到“开口办事”的正式产品，而且电脑和手机四个系统当天就能下载，不再只是预告。",
+      "whyItMatters": "这对语音助手和互动角色很实用：用户插话、临时改主意时，体验不必像对着菜单逐项作答。",
       "caveats": [
-        "识别准确度、Skills 成稿质量和能否真正少用键盘，都还有待实际使用验证。鸿蒙版尚未上线。"
+        "能否在嘈杂环境、方言切换及连续打断中保持自然，仍要看实际测试。"
       ],
       "figures": [
-        "首发四端：Windows、macOS、iOS、Android",
-        "首期六项 Skills",
-        "IT之家报道时间：11 月 30 日 11:08"
+        "11 月 30 日公开介绍",
+        "支持自接后台模型或业务系统"
       ],
-      "publishedAt": "2026-11-30T11:08:10+08:00",
-      "publishedAtNote": "IT之家报道时间为 2026-11-30 11:08:10；中国经济网为 15:53。发布会在当天上午举行。",
+      "publishedAt": "2026-11-30T17:35:19+08:00",
+      "publishedAtNote": "千问官方原帖公开嵌入元数据。",
       "sources": [
         {
-          "name": "IT之家｜腾讯 Chatterfly 发布，首发上线四端",
-          "url": "https://www.ithome.com/1/034/342.htm",
+          "name": "阿里云百炼｜全双工服务说明",
+          "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-live",
           "role": "primary"
         },
         {
-          "name": "中国经济网",
-          "url": "http://scitech.ce.cn/sy/zx/202611/t20261130_3314091.shtml",
+          "name": "千问官方发布",
+          "url": "https://x.com/Alibaba_Qwen/status/2127335657353969688",
           "role": "secondary"
         },
         {
-          "name": "Chatterfly 官网",
-          "url": "https://chatterfly.tencent.com/",
+          "name": "QwenCloud｜模型与试用",
+          "url": "https://www.qwencloud.com/models/qwen-audio-3.1-live?region=ap-southeast-1",
           "role": "secondary"
         }
       ],
       "image": {
         "status": "archived",
-        "file": "2026-12-01/morning-06.png",
-        "alt": "Chatterfly 官网页面截图，标题为“不必想好，开口就成稿”，提供下载 Windows 版和 macOS 版按钮，并列出 Android、iOS 与即将发布的 HarmonyOS 版。",
-        "credit": "Chatterfly 官网页面，经 IT之家刊载",
-        "sourcePage": "https://www.ithome.com/1/034/342.htm",
-        "retrievedFrom": "https://img.ithome.com/newsuploadfiles/2026/11/016d7771-98cf-42fe-9617-6c2227d4709e.png",
-        "retrievedAt": "2026-12-01T00:10:00Z"
-      }
+        "file": "2026-12-01/morning-qwen-live.jpg",
+        "alt": "阿里千问官方帖的 Qwen-Audio-3.1-Live 产品发布图。",
+        "credit": "Alibaba Qwen",
+        "sourcePage": "https://x.com/Alibaba_Qwen/status/2127335657353969688",
+        "retrievedFrom": "https://pbs.twimg.com/media/HYXQWyra8AA7Q8x.jpg",
+        "retrievedAt": "2026-12-01T10:08:05+08:00"
+      },
+      "id": "2026-12-01-morning-09",
+      "rank": 9,
+      "tier": "alternate"
     },
     {
-      "id": "2026-12-01-morning-07",
-      "rank": 7,
-      "tier": "send",
-      "region": "国内",
-      "kickerEn": "MOST",
-      "headline": "科技部发布《智能机器人研发伦理指引》：须标明非人类身份，人类保持最终控制",
-      "standfirst": "这份由国家科技伦理委员会人工智能伦理分委员会编制的指引，要求智能机器人不得隐瞒非人类属性，并保障人类可监督、可中止。",
-      "paragraphs": [
-        "科技部 11 月 30 日 17:00 发布《智能机器人研发伦理指引》，由国家科技伦理委员会人工智能伦理分委员会研究编制，供相关科研机构和科研人员参考使用。新华社 20:17 报道，指引提出五项原则：以人为本、增进福祉；安全可控、人类监督；隐私保护、最小必要；公平公正、普惠包容；责任担当、失责可溯。",
-        "指引要求，智能机器人应设置易于识别的身份标识，以显著方式表明其智能机器人身份，不得隐瞒非人类属性或刻意模仿人类身份导致误认；应保障人类对自主决策和行为执行的必要干预与最终控制能力，必要时可暂停、调整或终止。面向儿童、老年人、残疾人等脆弱群体，以及涉及情感交互、长期陪伴的研发，应评估情感依恋和退出困难等风险，设置退出与关系终止机制，不得以延长使用时长或增强情感依恋作为优化目标。"
-      ],
-      "whyItMatters": "“机器人必须表明自己不是人、人类要握着停止键、不能靠制造依赖来留住用户”，这些要求会直接碰到陪伴机器人、具身智能和面向老人儿童的产品该怎么做。",
-      "caveats": [
-        "科技部写明这份指引供科研机构和人员参考使用，不是已经生效的强制性行政法规。"
-      ],
-      "figures": [
-        "科技部发布时间为 11 月 30 日 17:00",
-        "五项基本原则；官方附件为 7 页 PDF"
-      ],
-      "publishedAt": "2026-11-30T17:00:00+08:00",
-      "publishedAtNote": "科技部官网标注日期为 2026年11月30日 17:00。新华网稿件时间为 20:17:54。",
-      "sources": [
-        {
-          "name": "中华人民共和国科学技术部｜《智能机器人研发伦理指引》发布",
-          "url": "https://most.gov.cn/kjbgz/202611/t20261130_197735.html",
-          "role": "primary"
-        },
-        {
-          "name": "科技部附件 PDF｜智能机器人研发伦理指引",
-          "url": "https://most.gov.cn/kjbgz/202611/P020261116341873899756.pdf",
-          "role": "secondary"
-        },
-        {
-          "name": "新华网",
-          "url": "https://www.news.cn/tech/20261130/97140c3f18ea48abbd8fc20b885af959/c.html",
-          "role": "secondary"
-        }
-      ],
-      "image": {
-        "status": "archived",
-        "file": "2026-12-01/morning-07.png",
-        "alt": "科技部发布的《智能机器人研发伦理指引》官方附件首页，标题下方可见目的、术语及智能机器人、具身智能等定义。",
-        "credit": "科技部官方附件《智能机器人研发伦理指引》首页",
-        "sourcePage": "https://most.gov.cn/kjbgz/202611/t20261130_197735.html",
-        "retrievedFrom": "https://most.gov.cn/kjbgz/202611/P020261116341873899756.pdf",
-        "retrievedAt": "2026-12-01T00:09:00Z"
-      }
-    },
-    {
-      "id": "2026-12-01-morning-08",
-      "rank": 8,
+      "id": "2026-12-01-morning-10",
+      "rank": 10,
       "tier": "alternate",
       "region": "国内",
       "kickerEn": "LIMX Dynamics",
