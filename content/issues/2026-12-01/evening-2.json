@@ -1,0 +1,441 @@
+{
+  "issueDate": "2026-12-01",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-01T20:45:00+08:00",
+  "retrievedThrough": "2026-12-01T20:45:00+08:00",
+  "slot": "20:00",
+  "slotNote": "常规晚报档期是上海时间 20:00。本期按窗口检索至截稿时点 20:45。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "同日第一期 evening.json 已上线（Equity 演员联名信头条），本期作为第二期 evening-2.json（sequence 2）发布，不覆盖第一期。2026 年 12 月 1 日电影晚报第二期。取材为北京时间 11 月 29 日 20:20 至 12 月 1 日 20:45。已与 11 月 28 日至 30 日晚报、12 月 1 日早报及同日第一期去重，第一期已写的 10 件事本期不重复。Gossip Goblin《Gods Don't Give Gifts》未进入奥斯卡动画长片资格名单是 11 月 23 日的旧闻，不收入。",
+  "stories": [
+    {
+      "id": "2026-12-01-2-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "CapCut x ChatGPT",
+      "headline": "剪映国际版 CapCut 插件在美国上线 ChatGPT：对话里就能生成视频、粗剪和套模板",
+      "standfirst": "继快手可灵上周进入 ChatGPT 之后，字节的 CapCut 也把视频生成和剪辑搬进了 OpenAI 的对话窗口。",
+      "paragraphs": [
+        "CapCut 官方账号于北京时间 12 月 1 日 02:12 宣布，CapCut 插件已在 ChatGPT 上线，首批面向美国用户：在 ChatGPT 桌面版插件目录安装后，可在桌面、网页和手机端使用，用对话生成视频、按指令剪辑，并调用 CapCut 的模板和素材库。",
+        "《南华早报》报道，插件于美国时间周一上线，10 月曾做预览，主要面向做产品广告和社交内容的商家与创作者；快手的可灵 AI 已在上周推出 ChatGPT 视频生成插件。两家中国视频工具先后进入 OpenAI 的生态。"
+      ],
+      "whyItMatters": "视频生成和剪辑的入口正在从专门的 App 挪进通用聊天助手；对普通用户来说，做一条带货短片或讲解视频，可能不再需要先学剪辑软件。",
+      "caveats": [
+        "目前只在美国上线，需先在 ChatGPT 桌面版安装；官方未公布收费方式和调用上限。",
+        "官方帖播放量约 68 万为检索时 X 平台显示数字，不代表使用人数。"
+      ],
+      "figures": [
+        "官方帖：北京时间 12 月 1 日 02:12；检索时约 68 万次浏览、2,790 个赞。",
+        "首批市场：美国。可灵 ChatGPT 插件早一周上线（据《南华早报》）。"
+      ],
+      "publishedAt": "2026-12-01T02:12:24+08:00",
+      "publishedAtNote": "采用 CapCut 官方 X 账号发帖时间；《南华早报》报道刊于 12 月 1 日 19:30（香港时间，与北京时间相同）。",
+      "sources": [
+        {
+          "name": "CapCut 官方账号",
+          "role": "primary",
+          "url": "https://x.com/capcutapp/status/2127465785681658295"
+        },
+        {
+          "name": "South China Morning Post",
+          "role": "secondary",
+          "url": "https://www.scmp.com/tech/article/3376451/bytedances-capcut-lands-chatgpt-chinese-ai-firms-press-advantage-video"
+        },
+        {
+          "name": "CapCut 官方说明页",
+          "role": "secondary",
+          "url": "https://www.capcut.com/mcp/chatgpt"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-01/evening-2-01.jpg",
+        "alt": "手机屏幕上的 CapCut - Video Editor 应用商店页面，开发者显示为 Bytedance Pte. Ltd.",
+        "credit": "《南华早报》报道配图。",
+        "sourcePage": "https://www.scmp.com/tech/article/3376451/bytedances-capcut-lands-chatgpt-chinese-ai-firms-press-advantage-video",
+        "retrievedFrom": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/01/96b5e7ac-482e-46c1-af27-044d7c213215_0f825963.jpg",
+        "retrievedAt": "2026-12-01T12:24:00Z"
+      }
+    },
+    {
+      "id": "2026-12-01-2-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Kling AI",
+      "headline": "中国电影博物馆永久收藏 10 部可灵 AI 公益短片，作者多是服务员、博士生等非专业创作者",
+      "standfirst": "AI 影像第一次以「大众样本」身份进入国家电影收藏序列。",
+      "paragraphs": [
+        "11 月 30 日，快手公益与可灵 AI 联合发起的「看见微光」AI 公益影像共创计划在北京中国电影博物馆举行发布会。计划自 9 月 4 日启动，共征集 502 部作品，其中 10 部被中国电影博物馆永久收藏。",
+        "获奖作品包括金奖《3cm》、银奖《手心里的光》、铜奖《落幕》，另有 7 部获「公益新声奖」。作者来自西餐厅服务员、高校博士、广告导演、室内设计师等。副馆长刘军说，两年前博物馆收藏的是专业导演的九部 AI 短片，这一次来自普通人。"
+      ],
+      "whyItMatters": "国家级电影机构开始把普通人用 AI 做的短片当作电影史档案收藏，这是对 AI 影像身份的一次公开认可。",
+      "caveats": [
+        "这是公益征集项目，收藏代表馆方认可，不等于院线发行或商业成绩。",
+        "「首次以大众样本身份」是馆方表述。"
+      ],
+      "figures": [
+        "502 部征集作品，10 部被永久收藏。金、银、铜奖各 1 部，「公益新声奖」7 部。"
+      ],
+      "publishedAt": "2026-11-30T14:00:00+08:00",
+      "publishedAtNote": "发布会于 11 月 30 日举行，具体时刻未公布，此处按当日下午记；中新网北京 12 月 1 日 09:50 刊发，CGTN 12 月 1 日 08:50 刊发。",
+      "sources": [
+        {
+          "name": "中新网北京",
+          "role": "primary",
+          "url": "https://www.bj.chinanews.com.cn/news/2026/1201/104134.html"
+        },
+        {
+          "name": "CGTN",
+          "role": "secondary",
+          "url": "https://news.cgtn.com/news/2026-12-01/AI-generated-charity-films-join-China-s-national-film-collection-1SvL5XxWTIs/p.html"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-01/evening-2-02.jpg",
+        "alt": "中国电影博物馆发布会舞台上，主办方与获奖创作者在蓝色背景板前合影。",
+        "credit": "中新网北京报道配图（主办方供图）。",
+        "sourcePage": "https://www.bj.chinanews.com.cn/news/2026/1201/104134.html",
+        "retrievedFrom": "https://www.bj.chinanews.com.cn/cr/2026/1201/2817940896.jpg",
+        "retrievedAt": "2026-12-01T12:24:00Z"
+      }
+    },
+    {
+      "id": "2026-12-01-2-evening-03",
+      "rank": 3,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Deepfake Rumor",
+      "headline": "一张 AI 合成合照引出金智媛、池昌旭恋爱传闻，两家经纪公司同日否认",
+      "standfirst": "不是视频生成新品，但这是名人每天都可能遇到的 AI 造假场景。",
+      "paragraphs": [
+        "12 月 1 日，韩国网络社区流传一张戴帽子、口罩的男女挽手走在街头的照片，有网友称是金智媛和池昌旭，两人曾在 2020 年合演《都市男女的爱情法》。",
+        "金智媛所属 HighZium Studio 对 MyDaily 表示，照片里的人不是金智媛，恋爱传闻不属实；池昌旭所属 Spring Company 称「这是 AI 生成的图片，完全不是事实」。"
+      ],
+      "whyItMatters": "AI 合成照片已经能在几个小时内制造明星绯闻；演员和经纪公司的危机应对，开始要先回答「这张图是不是真的」。",
+      "caveats": [
+        "「AI 生成」是池昌旭方的说法；金智媛方只说照片里的人不是她本人。"
+      ],
+      "figures": [
+        "多家韩媒同日报道（MyDaily、OSEN、Newsis、Star News）。"
+      ],
+      "publishedAt": "2026-12-01T13:45:00+08:00",
+      "publishedAtNote": "MyDaily 首篇官方回应稿为韩国时间 12 月 1 日 14:45（北京时间 13:45）；综合稿 16:55（北京时间 15:55）。",
+      "sources": [
+        {
+          "name": "MyDaily",
+          "role": "primary",
+          "url": "https://www.mydaily.co.kr/page/view/2026120116370456840"
+        },
+        {
+          "name": "MyDaily（首篇回应）",
+          "role": "secondary",
+          "url": "https://www.mydaily.co.kr/page/view/2026120114452431499"
+        },
+        {
+          "name": "OSEN",
+          "role": "secondary",
+          "url": "https://www.osen.co.kr/article/G1112917284"
+        },
+        {
+          "name": "Newsis",
+          "role": "secondary",
+          "url": "https://www.newsis.com/view/NISX20261201_0003890866"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-01/evening-2-03.jpg",
+        "alt": "演员金智媛与池昌旭的并排人物照。",
+        "credit": "MyDaily 报道配图（演员资料照，非传闻中的合成图）。",
+        "sourcePage": "https://www.mydaily.co.kr/page/view/2026120116370456840",
+        "retrievedFrom": "https://img.mydaily.co.kr/photos/2026/12/01/2026120116474162827_x.jpg",
+        "retrievedAt": "2026-12-01T12:24:00Z"
+      }
+    },
+    {
+      "id": "2026-12-01-2-evening-04",
+      "rank": 4,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Artificial",
+      "headline": "Neon 借 ChatGPT 四周年发布《Artificial》新预告：Andrew Garfield 演 Sam Altman，12 月 25 日上映",
+      "standfirst": "一部讲 OpenAI 的院线电影，把「AI 失控」的焦虑搬上大银幕。",
+      "paragraphs": [
+        "11 月 30 日是 ChatGPT 上线四周年，发行方 Neon 当天发布 Luca Guadagnino 新片《Artificial》的新预告，聚焦 ChatGPT 上线前后以及 Sam Altman 被解职又复职的那几天。",
+        "Andrew Garfield 饰演 Altman，Yura Borisov 饰演 Ilya Sutskever，Ike Barinholtz 饰演 Elon Musk。影片原由 Amazon 发行，今年夏天被放弃后由 Neon 接手；12 月 25 日在美国有限上映，2027 年 1 月 8 日扩映。"
+      ],
+      "whyItMatters": "这是一部关于 AI 的明星院线片，不是 AI 制作的电影；它会让更多普通观众在圣诞档讨论 OpenAI 和 AI 风险。",
+      "caveats": [
+        "本片未报道使用生成式 AI 制作。",
+        "上映日期为美国市场。"
+      ],
+      "figures": [
+        "12 月 25 日美国有限上映；2027 年 1 月 8 日扩映。10 月 5 日纽约电影节世界首映。"
+      ],
+      "publishedAt": "2026-12-01T03:19:00+08:00",
+      "publishedAtNote": "采用 TheWrap 报道时间：美国太平洋时间 11 月 30 日 11:19（北京时间 12 月 1 日 03:19）。",
+      "sources": [
+        {
+          "name": "TheWrap",
+          "role": "primary",
+          "url": "https://www.thewrap.com/creative-content/movies/artificial-sam-altman-movie-trailer-chatgpt-birthday/"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-01/evening-2-04.jpg",
+        "alt": "《Artificial》剧照：几名年轻人围在笔记本电脑前，神情紧张。",
+        "credit": "Neon 提供、刊于 TheWrap 的剧照。",
+        "sourcePage": "https://www.thewrap.com/creative-content/movies/artificial-sam-altman-movie-trailer-chatgpt-birthday/",
+        "retrievedFrom": "https://www.thewrap.com/wp-content/uploads/2026/11/Artificial-2026.jpg",
+        "retrievedAt": "2026-12-01T12:24:00Z"
+      }
+    },
+    {
+      "id": "2026-12-01-2-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "The Everhalls",
+      "headline": "独立创作者 GLUMLOT 的两分钟 AI 短片《The Everhalls》在 X 上约 243 万次浏览",
+      "standfirst": "一条刻意做成 1970 年代迷幻科幻风格的竖屏短片，成了这两天 AI 影像圈最热的讨论之一。",
+      "paragraphs": [
+        "独立创作者 GLUMLOT（Dev Walker）于北京时间 11 月 30 日 04:10 在 X 发布约两分钟的《The Everhalls》，属于他的「The Fold」系列。截至检索时，帖子约 243 万次浏览、近 3,000 个赞、198 条回复。",
+        "影片是竖屏，有简短对白和氛围音乐，画面是光滑的复古科幻布景、苍白的怪异生物和漂浮的行星。X 平台的新闻汇总称，支持者认为它做出了片厂不会投钱的另类作品，批评者则质疑缺少人的创作决定。"
+      ],
+      "whyItMatters": "它说明 AI 短片的传播力不一定来自写实，而可能来自鲜明、怪异、可辨认的作者风格。",
+      "caveats": [
+        "使用的工具未经创作者本人证实；X 新闻汇总提到 Midjourney 和 Runway，仅供参考。",
+        "浏览数为检索时平台显示数字。"
+      ],
+      "figures": [
+        "约 243 万次浏览，2,961 个赞，330 次转发（检索时）。片长约 2 分 0 秒。"
+      ],
+      "publishedAt": "2026-11-30T04:10:30+08:00",
+      "publishedAtNote": "采用创作者 X 帖发布时间。",
+      "sources": [
+        {
+          "name": "GLUMLOT 官方帖",
+          "role": "primary",
+          "url": "https://x.com/glumlot_/status/2127133117890912366"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-01/evening-2-05.jpg",
+        "alt": "《The Everhalls》画面：一张粉色、眼部发蓝的怪异面孔，站在石阶和草丛间。",
+        "credit": "创作者 GLUMLOT 官方帖视频的封面静帧（无播放键）。",
+        "sourcePage": "https://x.com/glumlot_/status/2127133117890912366",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2127132946725302272/img/MojlmVC0-0sf_nrr.jpg",
+        "retrievedAt": "2026-12-01T12:24:00Z"
+      }
+    },
+    {
+      "id": "2026-12-01-2-evening-06",
+      "rank": 6,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Tilly Norwood",
+      "headline": "Tilly Norwood 背后的 Particle 6 聘请《天线宝宝》Tinky Winky 扮演者任「角色总监」",
+      "standfirst": "AI 演员公司开始用真人表演者来塑造虚拟角色的性格。",
+      "paragraphs": [
+        "据 Deadline 12 月 1 日报道，打造 AI「演员」Tilly Norwood 的英国公司 Particle 6 聘请 Jeremiah Krage 担任新设的 Head of Character。Krage 以在《天线宝宝》中扮演 Tinky Winky 闻名，也做过动作捕捉、木偶和生物表演；他已参与今年秋天上线的互动版 Tilly Norwood，帮助塑造她的对话风格和性格。",
+        "公司同时聘请曾参与《The Crown》《The Great》的 Laura Hafes 任剧本制片，负责电影项目开发。Particle 6 称团队一年内扩大了六倍。Krage 说：「好的 AI 角色需要更多表演技巧，而不是更少。」"
+      ],
+      "whyItMatters": "AI 演员仍在演员圈引发反对，但公司正在把真人表演经验变成虚拟角色的核心岗位。",
+      "caveats": [
+        "团队规模「扩大六倍」为公司口径。",
+        "SAG-AFTRA 对完全合成的角色仍有明确异议。"
+      ],
+      "figures": [
+        "团队一年内扩大六倍（公司口径）。新增 2 个岗位，另有 3 人升职。"
+      ],
+      "publishedAt": "2026-12-01T17:40:00+08:00",
+      "publishedAtNote": "Deadline 标注 12 月 1 日 1:40am（美国太平洋时间），即北京时间 17:40。",
+      "sources": [
+        {
+          "name": "Deadline",
+          "role": "primary",
+          "url": "https://deadline.com/2026/12/tilly-norwood-firm-particle-6-hires-teletubbies-star-1237236760/"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-01/evening-2-06.jpg",
+        "alt": "左为 Jeremiah Krage 的肖像照，右为《天线宝宝》中的 Tinky Winky 等角色。",
+        "credit": "Particle 6／BBC Studios 提供、刊于 Deadline。",
+        "sourcePage": "https://deadline.com/2026/12/tilly-norwood-firm-particle-6-hires-teletubbies-star-1237236760/",
+        "retrievedFrom": "https://deadline.com/wp-content/uploads/2026/12/Particle-6-exec-Teletubbies.jpg",
+        "retrievedAt": "2026-12-01T12:24:00Z"
+      }
+    },
+    {
+      "id": "2026-12-01-2-evening-07",
+      "rank": 7,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "PJ Ace x Seedance",
+      "headline": "PJ Ace 公开账本：一部约 20 分钟的 AI 剧集烧掉 3.5 万美元 Seedance 额度，「八成本可避免」",
+      "standfirst": "头部 AI 广告导演第一次把一集原创剧集的生成成本和返工教训摊开来讲。",
+      "paragraphs": [
+        "AI 创作者 PJ Ace（PJ Accetturo）北京时间 11 月 30 日 23:48 发帖称，团队为一部由 Dreamina 出资的原创剧集（单集约 20 分钟）花掉 3.5 万美元 Seedance 额度，回头看约 80% 可以避免，并列出 6 条教训。",
+        "其中包括：先做到 80% 的粗剪再精修；在草稿模式检查走位，30 秒镜头全质量约 30 美元，草稿约 4.5 美元；资产先测试再锁定；每次生成只做表演或动作一件事；用 Claude 记录每次失败。他称该片导演为 BeauChroma，并有长片在开发中。"
+      ],
+      "whyItMatters": "这是少见的一手成本数据：AI 影视省下的是拍摄，烧掉的是反复生成，制作管理决定预算。",
+      "caveats": [
+        "金额和比例为创作者自述；剧集由 Dreamina 出资，属品牌合作内容。",
+        "剧集名称与上线平台未在帖中写明。"
+      ],
+      "figures": [
+        "3.5 万美元 Seedance 额度；约 80% 可避免。30 秒镜头全质量约 30 美元，草稿约 4.5 美元。约 10 万次浏览（检索时）。"
+      ],
+      "publishedAt": "2026-11-30T23:48:35+08:00",
+      "publishedAtNote": "采用创作者 X 帖发布时间。",
+      "sources": [
+        {
+          "name": "PJ Ace 官方帖",
+          "role": "primary",
+          "url": "https://x.com/PJaccetturo/status/2127429595117084877"
+        },
+        {
+          "name": "PJ Ace 帖内第 2 条（草稿成本）",
+          "role": "secondary",
+          "url": "https://x.com/PJaccetturo/status/2127429600741618034"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-01/evening-2-07.jpg",
+        "alt": "剧集画面：一名蒙面持枪的战士与一只张开大嘴的怪物对峙。",
+        "credit": "PJ Ace 官方帖所附剧集视频的封面静帧（无播放键）。",
+        "sourcePage": "https://x.com/PJaccetturo/status/2127429595117084877",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2127427991043276800/img/VxYU3t_PPDMy-jSK.jpg",
+        "retrievedAt": "2026-12-01T12:24:00Z"
+      }
+    },
+    {
+      "id": "2026-12-01-2-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "YAM Writers Room",
+      "headline": "新加坡 Gengis AI 在亚洲电视论坛期间推出微短剧剧本工具 YAM Writer's Room 内测",
+      "standfirst": "一款专为微短剧「开头钩子」和节奏打分的 AI 编剧工具。",
+      "paragraphs": [
+        "据 Variety，新加坡公司 Gengis AI 于 12 月 1 日、亚洲电视论坛（ATF）开幕当天推出 YAM Writer's Room 私测版，首批开放给微短剧和品牌短内容的编剧与制片。用户可从一句梗概起步，或上传完整剧本修改；工具会给剧本打分、提出修改，并能模拟围读和「采访」角色。",
+        "这是其 AI 制作平台 YAM 计划中七个模块的第一个，目标在 2027 年 3 月前全部上线。姊妹公司 Refinery Media 已用它做了 4 部微短剧，其中两部在 TikTok 合计约 8,500 万次播放。"
+      ],
+      "whyItMatters": "微短剧最难的是前几秒留人，工具开始针对这一点给剧本打分，编剧环节也在被产品化。",
+      "caveats": [
+        "8,500 万次播放为公司口径；目前为私测，未公布价格。"
+      ],
+      "figures": [
+        "七个模块中的第一个；2027 年 3 月前全部上线。4 部微短剧在用；两部合计约 8,500 万次 TikTok 播放。"
+      ],
+      "publishedAt": "2026-12-01T16:19:35+08:00",
+      "publishedAtNote": "采用 Variety 发布时间（UTC 08:19:35）。",
+      "sources": [
+        {
+          "name": "Variety",
+          "role": "primary",
+          "url": "https://variety.com/2026/global/markets-festivals/microdrama-ai-script-tool-yam-writers-room-beta-singapore-1236961707/"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-01/evening-2-08.jpg",
+        "alt": "一名满脸尘土的年轻男子特写，神情凝重。",
+        "credit": "Gengis AI 提供、刊于 Variety 的作品画面。",
+        "sourcePage": "https://variety.com/2026/global/markets-festivals/microdrama-ai-script-tool-yam-writers-room-beta-singapore-1236961707/",
+        "retrievedFrom": "https://variety.com/wp-content/uploads/2026/12/GengisAI.jpg",
+        "retrievedAt": "2026-12-01T12:24:00Z"
+      }
+    },
+    {
+      "id": "2026-12-01-2-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Dramagic",
+      "headline": "BytePlus 宣布 AI 短剧平台 Dramagic 正式上线：剧本拆镜、3D 走位，并能为不同市场换演员重制",
+      "standfirst": "字节海外云把「一部短剧改成多个市场版本」做成了产品功能。",
+      "paragraphs": [
+        "字节跳动旗下 BytePlus 于北京时间 12 月 1 日 16:05 宣布 Dramagic 上线。官方介绍三项功能：Script to video 把剧本拆成场次和镜头并预览成片；Canvas 可在 3D 中布置场景、调整机位；Remake Studio 可保留故事线，为新市场替换演员、声音和场景。",
+        "据 BytePlus 官网，Dramagic 此前以企业内测方式开放申请。"
+      ],
+      "whyItMatters": "出海短剧最大的成本之一是本地化重拍；平台把「换演员重制」做成按钮，会影响制作公司怎么报价。",
+      "caveats": [
+        "官方帖没有说明从内测转为正式版的具体变化、价格和开放地区。"
+      ],
+      "figures": [
+        "三项核心功能：Script to video、Canvas、Remake Studio。"
+      ],
+      "publishedAt": "2026-12-01T16:05:30+08:00",
+      "publishedAtNote": "采用 BytePlus 官方 X 账号发帖时间。",
+      "sources": [
+        {
+          "name": "BytePlus 官方账号",
+          "role": "primary",
+          "url": "https://x.com/BytePlusGlobal/status/2127675444107333979"
+        },
+        {
+          "name": "BytePlus Dramagic 页面",
+          "role": "secondary",
+          "url": "https://www.byteplus.com/en/contact-us/dramagic-x"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-01/evening-2-09.jpg",
+        "alt": "Dramagic 产品界面：写有 Upload a script. Get a short drama.，下方为上传剧本的窗口。",
+        "credit": "BytePlus 官方帖所附产品图。",
+        "sourcePage": "https://x.com/BytePlusGlobal/status/2127675444107333979",
+        "retrievedFrom": "https://pbs.twimg.com/media/HYcFayga4AMPlz7.jpg",
+        "retrievedAt": "2026-12-01T12:24:00Z"
+      }
+    },
+    {
+      "id": "2026-12-01-2-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Seed TTS 3.0",
+      "headline": "字节 Seed 发布 Seed TTS 3.0：80 多种控制标签写进台词，支持 100 多种语言和 17 种中国方言",
+      "standfirst": "继 Seed Audio 1.5 之后，字节又补上了专门的配音模型。",
+      "paragraphs": [
+        "BytePlus 官方账号于北京时间 12 月 1 日 20:07 发布文本转语音模型 Seed TTS 3.0。创作者可在剧本里直接写入 80 多种控制标签，调整每一句的读法；可复刻自己的声音，或从 1,000 多个现成音色中选择。",
+        "官方称支持 100 多种语言和 17 种中国方言。"
+      ],
+      "whyItMatters": "对做 AI 短剧和译制的人，配音的语气和方言正变成可写进剧本的参数。",
+      "caveats": [
+        "发布不到一小时，目前只有官方帖，暂无独立评测；上线平台和价格未说明。"
+      ],
+      "figures": [
+        "80 多种控制标签；1,000 多个音色；100 多种语言；17 种中国方言。"
+      ],
+      "publishedAt": "2026-12-01T20:07:42+08:00",
+      "publishedAtNote": "采用 BytePlus 官方 X 账号发帖时间。",
+      "sources": [
+        {
+          "name": "BytePlus 官方账号",
+          "role": "primary",
+          "url": "https://x.com/BytePlusGlobal/status/2127736393896227082"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-01/evening-2-10.jpg",
+        "alt": "蓝色渐变背景上写着 Introducing Seed TTS 3.0。",
+        "credit": "BytePlus 官方发布视频的标题画面（无播放键）。",
+        "sourcePage": "https://x.com/BytePlusGlobal/status/2127736393896227082",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2127733620643352577/img/KMrlkSb02G4kYrVI.jpg",
+        "retrievedAt": "2026-12-01T12:24:00Z"
+      }
+    }
+  ],
+  "sequence": 2
+}
