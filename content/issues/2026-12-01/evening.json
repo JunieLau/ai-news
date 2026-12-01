@@ -7,7 +7,7 @@
   "slot": "20:00",
   "slotNote": "北京时间 12 月 1 日 20:00 编辑档。",
   "title": "AI电影与视频速报",
-  "editorsNote": "本期 9 条，建议发送前 6 条。未确认的计划和往期数据不作新头条。",
+  "editorsNote": "本期 10 条，建议发送前 6 条。未确认的计划和往期数据不作新头条。",
   "showSendShortlist": true,
   "stories": [
     {
@@ -55,8 +55,53 @@
       }
     },
     {
+      "region": "海外",
+      "kickerEn": "FILM LOCALIZATION L1",
+      "headline": "印度 NeuralGarage 融资 300 万美元，已把 AI 对口型用进多部院线及流媒体作品",
+      "standfirst": "这家公司拿到 A 轮资金，要把已经用于电影配音的对口型技术卖给更多国际制片方。",
+      "paragraphs": [
+        "12 月 1 日，印度 NeuralGarage 的创始团队披露，公司获 300 万美元 A 轮融资，由 Navam Capital 领投、既有投资方 Exfinity Ventures 联合领投。CEO 对 Inc42 说，约六成资金会投向研发、工程和产品，其余用于市场推广、销售等。他们要扩大印度业务，也希望拓展美国制片厂和流媒体客户。",
+        "公司的 VisualDub 接收已经配好的声音，再调整画面里的嘴唇和下颌；它本身不负责配音。公司告诉 Inc42，它曾用于《War 2》的印地语到泰卢固语版本，也用于《Drishyam 3》的六个对白修正镜头。另一款在研工具拟调整已拍镜头里的表情。"
+      ],
+      "whyItMatters": "做多语发行时，后期除了换声轨，也能处理观众一眼就会看出的口型错位。",
+      "caveats": [
+        "制作案例与使用范围为公司披露；不是制片厂独立确认的质量评测，也不意味着表情编辑已普及。"
+      ],
+      "figures": [
+        "300 万美元 A 轮",
+        "约 60%–65% 投向技术（CEO 口径）",
+        "《Drishyam 3》六个对白修正镜头（公司口径）"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Inc42 与 ETEntrepreneur 均于 12 月 1 日报道，Dealroom 05:12 UTC 已记录该融资。",
+      "sources": [
+        {
+          "name": "Inc42｜CEO 原采访",
+          "url": "https://inc42.com/buzz/neuralgarage-raises-3-mn-to-take-its-ai-video-models-to-global-studios/",
+          "role": "primary"
+        },
+        {
+          "name": "ETEntrepreneur｜创始人及投资方信息",
+          "url": "https://entrepreneur.economictimes.indiatimes.com/news/funding/neuralgarage-raises-3-mn-in-series-a-round-led-by-navam-capital-exfinity-ventures/136313814",
+          "role": "secondary"
+        },
+        {
+          "name": "VisualDub｜配音所需素材官方说明",
+          "url": "https://visualdub.ai/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未核到能直接辨识为本次融资团队或所述对口型案例的可用原图；未放产品示意图。"
+      },
       "id": "2026-12-01-evening-02",
       "rank": 2,
+      "tier": "send"
+    },
+    {
+      "id": "2026-12-01-evening-03",
+      "rank": 3,
       "tier": "send",
       "region": "海外",
       "kickerEn": "BROADCAST ANIMATION L1",
@@ -105,8 +150,8 @@
       }
     },
     {
-      "id": "2026-12-01-evening-03",
-      "rank": 3,
+      "id": "2026-12-01-evening-04",
+      "rank": 4,
       "tier": "send",
       "region": "国内",
       "kickerEn": "PLATFORM POLICY L2",
@@ -144,8 +189,8 @@
       }
     },
     {
-      "id": "2026-12-01-evening-04",
-      "rank": 4,
+      "id": "2026-12-01-evening-05",
+      "rank": 5,
       "tier": "send",
       "region": "海外",
       "kickerEn": "PILOT FILM AWARDS L1",
@@ -194,8 +239,8 @@
       }
     },
     {
-      "id": "2026-12-01-evening-05",
-      "rank": 5,
+      "id": "2026-12-01-evening-06",
+      "rank": 6,
       "tier": "send",
       "region": "国内",
       "kickerEn": "MICRODRAMA DISTRIBUTION L1",
@@ -239,9 +284,9 @@
       }
     },
     {
-      "id": "2026-12-01-evening-06",
-      "rank": 6,
-      "tier": "send",
+      "id": "2026-12-01-evening-07",
+      "rank": 7,
+      "tier": "alternate",
       "region": "海外",
       "kickerEn": "ACTOR LICENSING L1",
       "headline": "AI 短剧《Inevitable》公布新授权细节：演员留住分身所有权与发布审批权",
@@ -283,8 +328,8 @@
       }
     },
     {
-      "id": "2026-12-01-evening-07",
-      "rank": 7,
+      "id": "2026-12-01-evening-08",
+      "rank": 8,
       "tier": "alternate",
       "region": "国内",
       "kickerEn": "AUDIENCE DATA L3",
@@ -322,8 +367,8 @@
       }
     },
     {
-      "id": "2026-12-01-evening-08",
-      "rank": 8,
+      "id": "2026-12-01-evening-09",
+      "rank": 9,
       "tier": "alternate",
       "region": "海外",
       "kickerEn": "FESTIVAL SELECTION L1",
@@ -367,8 +412,8 @@
       }
     },
     {
-      "id": "2026-12-01-evening-09",
-      "rank": 9,
+      "id": "2026-12-01-evening-10",
+      "rank": 10,
       "tier": "alternate",
       "region": "国内",
       "kickerEn": "PRODUCTION ECONOMICS L1",
