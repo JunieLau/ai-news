@@ -1,0 +1,455 @@
+{
+  "issueDate": "2026-12-01",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-01T20:11:52+08:00",
+  "retrievedThrough": "2026-12-01T20:11:52+08:00",
+  "slot": "20:00",
+  "slotNote": "北京时间 12 月 1 日 20:00 编辑档。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "本期 10 条，建议发送前 6 条。未确认的计划和往期数据不作新头条。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-01-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "PERFORMER RIGHTS L1",
+      "headline": "凯特·温丝莱特等逾 5,000 名工会成员联名，要求英国挡住未经授权的 AI 分身",
+      "standfirst": "英国演员工会要求给每个人对声音、外貌和动作的控制权，不只是保护明星。",
+      "paragraphs": [
+        "英国演员工会 Equity 11 月 30 日公开致文化大臣丽莎·南迪的信，称超过 5,000 名成员签署，凯特·温丝莱特、凯特·布兰切特与伊恩·麦克莱恩都在其中。工会主张，外貌、声音、动作和个人习惯都应纳入保护。",
+        "工会提出两条不同的权利：表演者可以对约定用途和期限授权，也能拒绝超出授权的使用；普通人则应能反对未经允许的数字复制，以及被错认为自己说过或做过的事。《卫报》报道，政府表示将在年底前启动有关数字复制的咨询。"
+      ],
+      "whyItMatters": "拍摄或扫描一张脸，并不自动回答这张脸能在哪些作品里使用、能用多久。",
+      "caveats": [
+        "这是工会倡议及政府咨询计划，不是新法已经通过。"
+      ],
+      "figures": [
+        "逾 5,000 名成员签署",
+        "拟覆盖外貌、声音、习惯和动作"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Equity 11 月 30 日发布，英国当地日期。",
+      "sources": [
+        {
+          "name": "Equity｜公开信与诉求",
+          "url": "https://www.equity.org.uk/news/2026/celebrities-back-protections-against-ai-abuses",
+          "role": "primary"
+        },
+        {
+          "name": "The Guardian｜原报道",
+          "url": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes",
+          "role": "secondary"
+        },
+        {
+          "name": "英国议会｜相关听证",
+          "url": "https://committees.parliament.uk/oralevidence/18282/pdf/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "工会头图为宣传拼贴；无可核实的本次签署活动现场照，未用无关旧照。"
+      }
+    },
+    {
+      "region": "海外",
+      "kickerEn": "FILM LOCALIZATION L1",
+      "headline": "印度 NeuralGarage 融资 300 万美元，已把 AI 对口型用进多部院线及流媒体作品",
+      "standfirst": "这家公司拿到 A 轮资金，要把已经用于电影配音的对口型技术卖给更多国际制片方。",
+      "paragraphs": [
+        "12 月 1 日，印度 NeuralGarage 的创始团队披露，公司获 300 万美元 A 轮融资，由 Navam Capital 领投、既有投资方 Exfinity Ventures 联合领投。CEO 对 Inc42 说，约六成资金会投向研发、工程和产品，其余用于市场推广、销售等。他们要扩大印度业务，也希望拓展美国制片厂和流媒体客户。",
+        "公司的 VisualDub 接收已经配好的声音，再调整画面里的嘴唇和下颌；它本身不负责配音。公司告诉 Inc42，它曾用于《War 2》的印地语到泰卢固语版本，也用于《Drishyam 3》的六个对白修正镜头。另一款在研工具拟调整已拍镜头里的表情。"
+      ],
+      "whyItMatters": "做多语发行时，后期除了换声轨，也能处理观众一眼就会看出的口型错位。",
+      "caveats": [
+        "制作案例与使用范围为公司披露；不是制片厂独立确认的质量评测，也不意味着表情编辑已普及。"
+      ],
+      "figures": [
+        "300 万美元 A 轮",
+        "约 60%–65% 投向技术（CEO 口径）",
+        "《Drishyam 3》六个对白修正镜头（公司口径）"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Inc42 与 ETEntrepreneur 均于 12 月 1 日报道，Dealroom 05:12 UTC 已记录该融资。",
+      "sources": [
+        {
+          "name": "Inc42｜CEO 原采访",
+          "url": "https://inc42.com/buzz/neuralgarage-raises-3-mn-to-take-its-ai-video-models-to-global-studios/",
+          "role": "primary"
+        },
+        {
+          "name": "ETEntrepreneur｜创始人及投资方信息",
+          "url": "https://entrepreneur.economictimes.indiatimes.com/news/funding/neuralgarage-raises-3-mn-in-series-a-round-led-by-navam-capital-exfinity-ventures/136313814",
+          "role": "secondary"
+        },
+        {
+          "name": "VisualDub｜配音所需素材官方说明",
+          "url": "https://visualdub.ai/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未核到能直接辨识为本次融资团队或所述对口型案例的可用原图；未放产品示意图。"
+      },
+      "id": "2026-12-01-evening-02",
+      "rank": 2,
+      "tier": "send"
+    },
+    {
+      "id": "2026-12-01-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "BROADCAST ANIMATION L1",
+      "headline": "韩国 EBS 从 429 个项目选出 5 部 AI 动画，两部今起进入电视首播档",
+      "standfirst": "AI 动画不只在网上当样片，韩国教育电视台把它排进了固定的儿童时段。",
+      "paragraphs": [
+        "韩国 EBS 公布的 12 月节目表显示，当地 12 月 1 日 17:20，EBS1 首批安排《可可妮妮童话探险队》和《夜晚讲述的故事》。这两个项目来自 429 个投稿中选出的 5 个项目。台方安排周二至周四 17:20 至 17:50 播放，其他作品分批接档，并非五部同日上线。",
+        "前一部做成音乐童话，后一部是孤独男孩学着理解情绪的成长故事。EBS 介绍，这批团队结合了定格、2D、3D 等不同手法；台方此前宣布，还将承担配音、音乐和音效等后期。值得看的不是它们是否长得像 AI，而是同一批创作怎样做出不同的作品。"
+      ],
+      "whyItMatters": "儿童固定播出时段比社媒预告更看重情节和声音能不能长期陪伴观众。",
+      "caveats": [
+        "按已到时点的官方排片报道，尚未核实实际播出回放。"
+      ],
+      "figures": [
+        "429 个投稿",
+        "5 个入选项目",
+        "首日 2 部安排首播"
+      ],
+      "publishedAt": "2026-12-01T17:20:00+09:00",
+      "publishedAtNote": "本期采用首播排片时间；排片新闻稿原发于 11 月 24 日。",
+      "sources": [
+        {
+          "name": "韩国 EBS｜首播安排",
+          "url": "https://global.ebs.co.kr/board/bbs?boardId=31&boardTypeId=1&cmd=view&no=8&pageNo=1&postId=30005673346&searchCondition=title&searchKeyword=&tabVal=&uri=",
+          "role": "primary"
+        },
+        {
+          "name": "韩联社｜节目名单",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261125087600005",
+          "role": "secondary"
+        },
+        {
+          "name": "EBS｜共制与后期分工",
+          "url": "https://about.ebs.co.kr/board/bbs?boardId=31&boardTypeId=1&cmd=view&option=respond&postId=30005103726&uri=%2Fkor%2Fpr%2Frelease",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-01/evening-03.jpg",
+        "alt": "EBS 发布的入选动画节目宣传海报",
+        "credit": "EBS 官方节目宣传图，非播出现场。",
+        "sourcePage": "https://global.ebs.co.kr/board/bbs?boardId=31&boardTypeId=1&cmd=view&no=8&pageNo=1&postId=30005673346&searchCondition=title&searchKeyword=&tabVal=&uri=",
+        "retrievedFrom": "https://about.ebs.co.kr/files/about/files/board/images/10000140/2026/11/24/51235054159606378.jpg",
+        "retrievedAt": "2026-12-01T20:11:52+08:00"
+      }
+    },
+    {
+      "id": "2026-12-01-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "PLATFORM POLICY L2",
+      "headline": "微信短剧今起至少 60 秒，含 AI 生成内容的剧集提审还要交制作证明",
+      "standfirst": "微信把 AI 制作过程从可选材料改为必交，光交成片不再够。",
+      "paragraphs": [
+        "按 IT 之家转引的微信短剧内容中心 11 月 20 日公告，12 月 1 日起，平台把短剧单集下限从 45 秒提高至 1 分钟；单集不足的新送审作品不能通过。含 AI 生成内容的剧集还要交制作证明视频，展示 AI 软件里的创作过程。",
+        "平台列举的材料包括资产清单、剧集清单、不同集与分镜的提示词，以及部分镜头的播放片段。对创作者而言，除了重新检查节奏和时长，还要保留能和最终镜头逐一对照的中间材料。对观众来说，这项要求主要针对送审与防盗版，不等于平台会向观众公开团队的提示词。"
+      ],
+      "whyItMatters": "先保留创作过程，再做最终剪辑，能省下补交材料时倒找工程版本的时间。",
+      "caveats": [
+        "当前依据媒体对平台公告的转引；这不是所有平台通用的规定。"
+      ],
+      "figures": [
+        "45 秒 → 60 秒",
+        "AI 制作证明由选填转必填"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 1 日为平台公告所列生效日，原通知 11 月 20 日。",
+      "sources": [
+        {
+          "name": "IT之家｜据微信短剧内容中心公告",
+          "url": "https://www.ithome.com/1/029/883.htm",
+          "role": "primary"
+        },
+        {
+          "name": "剧本剧｜同期报道",
+          "url": "https://duan.cn/items/msnwh4g6rn910ex81di5v9le3",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "公告配图是文件截图；未核到与这次送审规则直接相关的合格产品照片。"
+      }
+    },
+    {
+      "id": "2026-12-01-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "PILOT FILM AWARDS L1",
+      "headline": "PixLight 公布 33 个获奖项目，《OFF LEASH》拿下 10 万美元最高奖",
+      "standfirst": "PixVerse 的比赛既奖励已经拍出来的试播片，也给还在找制作机会的原创剧本留了位置。",
+      "paragraphs": [
+        "PixVerse 公布的 PixLight 2026 奖单显示，共收到 95 个国家和地区的 1,726 个投稿，选出 33 个获奖项目，总奖池 30 万美元。Karya Bang Jumawa 的《OFF LEASH》获 10 万美元；《NOUKUI — Servants of Lord AI》获 5 万美元，Yigang Wang 的《NPC》获 2 万美元。",
+        "官方把试播片和剧本分开评，前者 1,322 个投稿，后者 404 个。20 个试播片聚焦奖各获 5,000 美元。对想把 AI 短片做成更长作品的人，官方奖单还提供作品入口，可以直接对照这些获奖者如何在不长的片段里立住人物和世界规则。"
+      ],
+      "whyItMatters": "这个奖单值得当片单看，重点看哪一个开头让你想追下去，而不只是看画面。",
+      "caveats": [
+        "获奖数和奖金按主办方口径；获奖不等于签下长片或系列发行。"
+      ],
+      "figures": [
+        "33 个获奖项目",
+        "1,726 个投稿",
+        "30 万美元总奖池"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "11 月 30 日为官方原定开奖日；截至 12 月 1 日已核到奖单及当天社媒披露。",
+      "sources": [
+        {
+          "name": "PixVerse｜获奖名单",
+          "url": "https://app.pixverse.ai/challenge/pixlight/winners",
+          "role": "primary"
+        },
+        {
+          "name": "PixVerse｜比赛分轨",
+          "url": "https://app.pixverse.ai/challenge/pixlight",
+          "role": "secondary"
+        },
+        {
+          "name": "《OFF LEASH》｜平台作品页",
+          "url": "https://app.pixverse.ai/canvas/pixlight/432865746330858?from=pixlight",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-01/evening-04.jpg",
+        "alt": "《OFF LEASH》官方获奖作品海报",
+        "credit": "PixVerse 奖单刊登的影片海报，非现场照片。",
+        "sourcePage": "https://app.pixverse.ai/challenge/pixlight/winners",
+        "retrievedFrom": "https://media.pixverse.ai/upload%2Fcd89ce3a-6ed2-4077-b22c-e10156cf8518.png?x-oss-process=style/cover-webp-large",
+        "retrievedAt": "2026-12-01T20:11:52+08:00"
+      }
+    },
+    {
+      "id": "2026-12-01-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "MICRODRAMA DISTRIBUTION L1",
+      "headline": "中文在线 FlareFlow 披露新片单，两部 AI 网文改编剧将与韩剧同期出海",
+      "standfirst": "同一海外短剧平台既引进韩剧，也把国内网文改成 AI 剧，安排在明年一季度附近发行。",
+      "paragraphs": [
+        "《综艺》在新加坡亚洲电视论坛开幕之际报道，中文在线国际旗下 FlareFlow 将从 12 月到 2027 年一季度末陆续推出新片。12 月先发真人剧《From Rags to Rank One》第五季。两部 AI 改编作品《My 26-Year-Old Female Tenant》《Special District 9》计划在明年初推出。",
+        "同期排入第一季度的还有 CJ 旗下 Studio Shortnapse 的两部韩剧，其中一部由 I.O.I 成员崔有贞出演，两部韩剧并未被报道为 AI 制作。这里值得观察的是，平台把已有人气的网文和有明星的韩剧放在一个发行档期，两边都要争取让观众从第一集继续看下去。"
+      ],
+      "whyItMatters": "AI 剧和真人剧正在同一个海外入口争观众，作品能否打动当地观众比制作方法本身更重要。",
+      "caveats": [
+        "这是发行计划，不是四部剧已可观看；原作数据不等于成片成绩。"
+      ],
+      "figures": [
+        "两部 AI 网文改编剧",
+        "两部韩国短剧",
+        "计划持续至 2027 年一季度末"
+      ],
+      "publishedAt": "2026-12-01T08:50:00+08:00",
+      "publishedAtNote": "Variety 原文及官方社媒北京时间 12 月 1 日 08:50 附近发出。",
+      "sources": [
+        {
+          "name": "Variety｜原采访报道",
+          "url": "https://variety.com/2026/tv/news/cj-studio-shortnapse-k-dramas-ai-chinese-adaptations-flareflow-1236961422/",
+          "role": "primary"
+        },
+        {
+          "name": "Vertical Observer｜片单与发行阶段复核",
+          "url": "https://verticalobserver.com/news/2026-11-30-flareflow-studio-shortnapse-ai-adaptations/",
+          "role": "secondary"
+        },
+        {
+          "name": "中文在线｜三季报相关业务",
+          "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-10-26/da9db697-219f-4390-afd1-d7478d27563f.PDF",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未核到这两部 AI 剧的官方原图；不使用同片单真人剧的画面代替。"
+      }
+    },
+    {
+      "id": "2026-12-01-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "ACTOR LICENSING L1",
+      "headline": "AI 短剧《Inevitable》公布新授权细节：演员留住分身所有权与发布审批权",
+      "standfirst": "演员把脸和声音授权给一部剧，没有把自己的数字分身一起卖给片方。",
+      "paragraphs": [
+        "美国《福布斯》11 月 30 日发出的对谈中，Shortical 说明了 Aki Avni 的授权细节：这位以色列演员保有其数字分身的所有权，可以另行授权给其他制片方，也会审批发布前的素材。Shortical 持有剧集本身。11 月 13 日首播的《Inevitable》首批已有 24 集，这次的新信息是授权边界。",
+        "剧情恰好反过来：角色把自己的形象交给一家 AI 公司，随后被嫁祸。主创接受采访时说，制作团队从多个角度采集了演员的形象，并复刻了声音；剧集影像由生成流程完成。故事中的失控和现实中的审批权，构成了这次合作最值得看的反差。"
+      ],
+      "whyItMatters": "签数字替身项目时，片权、分身权、再授权权和成片审批可以分开谈。",
+      "caveats": [
+        "授权条款由片方确认，合同原文和费用没有公开。"
+      ],
+      "figures": [
+        "首播上线 24 集",
+        "演员保留分身所有权与发布审批权"
+      ],
+      "publishedAt": "2026-11-30T18:16:00-05:00",
+      "publishedAtNote": "11 月 30 日 18:16 美东时间发布当事人采访；不是首播日期。",
+      "sources": [
+        {
+          "name": "Forbes｜当事人原采访及片方回应",
+          "url": "https://tollbit.forbes.com/sites/maureenkerr/2026/11/30/aki-avnis-ai-microdrama-deal-tests-a-new-model-for-talent-licensing/",
+          "role": "primary"
+        },
+        {
+          "name": "TheWrap｜主创原采访和首播片段",
+          "url": "https://www.thewrap.com/creative-content/tv-shows/shorticals-ai-generated-microseries-inevitable-premieres-aki-avni-ai-actor/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-01/evening-05.jpg",
+        "alt": "《Inevitable》官方宣传图，画面为 Aki Avni 的数字分身",
+        "credit": "Shortical 提供的本剧宣传图，经 TheWrap 发布；人物是剧中数字分身。",
+        "sourcePage": "https://www.thewrap.com/creative-content/tv-shows/shorticals-ai-generated-microseries-inevitable-premieres-aki-avni-ai-actor/",
+        "retrievedFrom": "https://www.thewrap.com/wp-content/uploads/2026/05/894de741-4605-4349-b5ca-c6cb0b7442b6.jpg",
+        "retrievedAt": "2026-12-01T20:11:52+08:00"
+      }
+    },
+    {
+      "id": "2026-12-01-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "AUDIENCE DATA L3",
+      "headline": "红果榜单复盘：11 月真人短剧榜中占比降到 12%，漫剧与 AI 剧分流",
+      "standfirst": "这份盘点说的是红果榜单结构，不是全行业的真人剧只剩一成。",
+      "paragraphs": [
+        "流媒体网 11 月 30 日刊文引用欢网大数据对红果热度日榜的分析：11 月的榜单中，真人短剧的席位占比为 12%。在文章另列的 7 至 11 月热度前 20 名里，只有一部归为真人剧，两部归为 AI 剧，多季《万妖图录传》占据榜首三席。",
+        "这两个数字说的是不同的榜单口径，不能合成一个比例，但都显示动画形态正在争夺同一个入口。报道还提到，不同剧种的热度、收藏和商业回报不是一回事。对于观众，榜单上看到什么，除了取决于作品产量，还取决于平台选什么推荐以及你点开后是否愿意继续看。"
+      ],
+      "whyItMatters": "在红果立项或找观众时，别把“AI 剧”与“漫剧”混为一类，先看看你竞争的是哪个榜。",
+      "caveats": [
+        "数据经流媒体网援引，未取得原始榜单样本；平台热度也不等于观看人数。"
+      ],
+      "figures": [
+        "11 月真人短剧席位占比 12%",
+        "7 至 11 月热度前 20 有两部被归为 AI 剧"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "11 月 30 日流媒体网专题发布；所引数据区间结束于 11 月。",
+      "sources": [
+        {
+          "name": "流媒体网｜榜单复盘",
+          "url": "https://lmtw.com/mzw/content/detail/id/260541",
+          "role": "primary"
+        },
+        {
+          "name": "流媒体网｜另一篇数据口径说明",
+          "url": "https://products.lmtw.com/mzw/content/detail/id/260567",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "原文相关素材为榜单截屏和数据图；未以其他项目画面替代。"
+      }
+    },
+    {
+      "id": "2026-12-01-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "FESTIVAL SELECTION L1",
+      "headline": "首尔 SVAIFF 收到 56 个国家和地区共 1,213 项投稿，进入评审阶段",
+      "standfirst": "首尔赛区发出征集结果，但这个数字不全是电影，也不是入围数。",
+      "paragraphs": [
+        "SVAIFF Korea 组委会 11 月 30 日公布，电影竞赛和同期 Global AI IDOL 奖项共收到来自 56 个国家和地区的 1,213 项投稿，现进入评审阶段。12 月 17 日的首尔活动安排会议、部分获奖作品放映和颁奖，其中电影部分还区分叙事电影、动画与音乐影像等形态。",
+        "AI 电影和数字角色同场征集，但各自要回答的问题不同。前者需要用有限片长把故事讲完整；后者还要展示角色如何反复出现在节目、表演或互动场景里。观看首尔赛区后续公示时，可以先区分自己在看的是叙事成片、音乐影像，还是一个角色项目。"
+      ],
+      "whyItMatters": "看这样的比赛，要把投稿规模、公开可看作品数和实际获奖数分开。",
+      "caveats": [
+        "投稿数量为主办方口径；其中不是 1,213 部电影，截稿时也没有完整公开奖单。"
+      ],
+      "figures": [
+        "1,213 项投稿",
+        "56 个国家及地区",
+        "12 月 17 日首尔活动"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "首尔赛区 11 月 30 日发布征集结果。",
+      "sources": [
+        {
+          "name": "SVAIFF Korea｜官方征集结果",
+          "url": "https://korea.svaiff.com/news?post=press-1130-entry-close",
+          "role": "primary"
+        },
+        {
+          "name": "SVAIFF Korea｜日程与类别",
+          "url": "https://korea.svaiff.com/news?post=guide",
+          "role": "secondary"
+        },
+        {
+          "name": "URICELEB｜独立报道",
+          "url": "https://www.uriceleb.com/news/svaiff-korea-receives-1-213-entries-ahead-of-december-17-seoul-awards-70924",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "官方页面的通用活动图不是新届评审现场；无适用原图。"
+      }
+    },
+    {
+      "id": "2026-12-01-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "PRODUCTION ECONOMICS L1",
+      "headline": "昆仑万维披露 AI 短剧制作低于 2 万美元，出海仍要面对更贵的获客",
+      "standfirst": "拍一部剧变便宜了，但把它送到观众面前，可能比以前更贵。",
+      "paragraphs": [
+        "财联社 11 月 29 日晚发布出海短剧调查。昆仑万维董事长兼 CEO 方汉在报道中给出公司口径：真人短剧制作原为每部 15 万至 20 万美元，AI 剧则降到 2 万美元以内。他还称，旗下 DramaWave 每月新上的剧中，超过 95% 由 AI 生成。",
+        "报道同时采访了不同公司的运营人员与数据机构，发现新剧越来越多，付费推广也更难做。制作端可以重用角色、场景和多语种资产，发行端仍要让观众愿意点开、追完或付钱。昨日关注的是一位高管估算的国内爆款比例；这次关注的是同一产业在海外的制作与推广两本账。"
+      ],
+      "whyItMatters": "衡量一部片是否赚钱，不能只问每集花了多少钱生成，还要问用了多少钱让真正想看的人找到它。",
+      "caveats": [
+        "金额与上新占比是单一企业自述，不包含可比的观众获客支出，也不是行业平均。"
+      ],
+      "figures": [
+        "真人制作每部 15 万至 20 万美元（公司口径）",
+        "AI 制作每部低于 2 万美元（公司口径）",
+        "DramaWave 月上新 AI 占比超 95%（公司口径）"
+      ],
+      "publishedAt": "2026-11-29T20:19:00+08:00",
+      "publishedAtNote": "财联社专题给出北京时间 11 月 29 日 20:19。",
+      "sources": [
+        {
+          "name": "财联社｜公司负责人原采访",
+          "url": "https://api3.cls.cn/share/article/2547502?app=stib&os=stibWeb&sv=143",
+          "role": "primary"
+        },
+        {
+          "name": "澳大利亚 ABC｜海外需求与行业背景",
+          "url": "https://www.abc.net.au/news/2026-11-28/ai-microdramas-disrupt-china-entertainment-industry/107421952",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未核到可用于说明该成本口径的 DramaWave 制作现场或成片图，未使用公司办公楼代替。"
+      }
+    }
+  ]
+}
