@@ -1,0 +1,342 @@
+{
+  "issueDate": "2026-12-02",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-02T20:03:43+08:00",
+  "retrievedThrough": "2026-12-02T20:03:43+08:00",
+  "slot": "20:00",
+  "slotNote": "北京时间20:00编辑档，以实际核验、发布时刻为准。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "本期核验收录7条，建议发送前6条。已刊旧闻、未能确认的短剧分成和常规工具更新不重复计入。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-02-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "SHORT DRAMA L1",
+      "headline": "广电总局部署微短剧八项治理，披露清理「盗脸」「偷声」内容4.2万部次",
+      "standfirst": "短剧平台除了要人工审核，也被要求管住同质化作品在榜单和推荐流里扎堆。",
+      "paragraphs": [
+        "国家广播电视总局12月1日召开专项治理推进会，公布八方面措施。其中，个人上传的微短剧须通过专门入口，全部纳入审核；平台须落实播前审核与全量人工审核，并同时治理已经上线的作品。监管方还要求平台检查推荐算法，压降套路雷同作品的曝光，不在导航或分类里用同质化题材作引流。",
+        "总局同时披露今年以来的阶段性数据：全国下线有害低俗微短剧19.5万部次，清理同质化作品28万部次，清理「盗脸」「偷声」类内容4.2万部次。会议还要求在年底前全面取消「看剧送现金」功能。它延续了11月已启动的专项治理，这次新增的是规模披露、审核入口以及推荐和搜索的具体要求。"
+      ],
+      "whyItMatters": "对追短剧的人，变化可能先出现在榜单和推荐页；对用AI做角色的团队，未经授权的脸和声音不是可以等上线后再处理的问题。",
+      "caveats": [
+        "「部次」不等于去重后的剧目数，措施适用于微短剧行业，不是只针对AI剧。"
+      ],
+      "figures": [
+        "4.2万部次「盗脸」「偷声」类内容",
+        "八项治理举措"
+      ],
+      "publishedAt": "2026-12-01T23:50:00+08:00",
+      "publishedAtNote": "广电总局正文标注12月1日23:50，站点元数据为12月2日09:07；会议发生于12月1日。",
+      "sources": [
+        {
+          "name": "国家广播电视总局｜会议原文",
+          "url": "https://www.nrta.gov.cn/col/col112/art/2026/art_b3d6552e972a4bdaaf1143659e9e9fd7.html",
+          "role": "primary"
+        },
+        {
+          "name": "新华社｜独立报道",
+          "url": "https://www1.xinhuanet.com/politics/20261202/ffed5874fd214298a937449fd1a5d75b/c.html",
+          "role": "secondary"
+        },
+        {
+          "name": "人民日报｜独立报道",
+          "url": "https://sc.people.com.cn/n2/2026/1202/c345167-41766970.html",
+          "role": "secondary"
+        },
+        {
+          "name": "财联社｜独立市场报道",
+          "url": "https://api3.cls.cn/share/article/2550325?app=&os=ios&sv=888",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "监管公告没有可核实的现场照片；未使用图解或机关外景代替。"
+      }
+    },
+    {
+      "id": "2026-12-02-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "IMMERSIVE DRAMA L1",
+      "headline": "PICO新头显首发5集香港悬疑剧《Coltrane》，观众查案的选择会改变结局",
+      "standfirst": "第一集免费，后四集合计98元。观众戴上头显，用主角的视角进入案件现场。",
+      "paragraphs": [
+        "12月2日，澳大利亚工作室New Canvas与Jacaranda Productions、PICO合作的混合现实剧《Coltrane》在中国上线，成为PICO Space Pro首发内容之一。故事发生在香港，演员Diana Glenn饰演一名被卷入谋杀案的私家侦探。全剧五集，每集约15分钟，第一集可免费体验，后四集打包销售。",
+        "这部剧没有把传统影视的镜头简单放到头显里。观众从侦探的视角看现场，做下的选择会在后续累积，影响最终结局。制作方结合真人拍摄、实时三维场景和4D高斯泼溅，让真人表演能以随时间变化的立体影像出现在可探索的空间里。"
+      ],
+      "whyItMatters": "对想做沉浸叙事的人，这是一个能具体拆解的案例：按集推进剧情、跨集累计选择，并让观众先免费尝试再决定是否付费。",
+      "caveats": [
+        "4D高斯泼溅用在真人表演呈现，不能把本剧写成全片由生成式AI制作；海外上线日期未公布。"
+      ],
+      "figures": [
+        "5集，每集约15分钟",
+        "首集免费，第2至5集98元"
+      ],
+      "publishedAt": "2026-12-02T06:40:00Z",
+      "publishedAtNote": "Variety当日原发；制作公司官网确认作品及合作方。",
+      "sources": [
+        {
+          "name": "New Canvas｜制作方",
+          "url": "https://newcanvas.co/",
+          "role": "primary"
+        },
+        {
+          "name": "Variety｜创作者与PICO采访",
+          "url": "https://variety.com/2026/digital/news/mixed-reality-noir-coltrane-diana-glenn-china-pico-1236962926/",
+          "role": "secondary"
+        },
+        {
+          "name": "Arts & Voices｜发行报道",
+          "url": "https://artsandvoices.com/articles/diana-glenn-stars-as-a-framed-detective-in-coltrane-xr-noir-that-turns-viewers-i",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-02/evening-02.jpg",
+        "alt": "《Coltrane》片方公开的宣传图，人物侧脸叠在香港天际线之上。",
+        "credit": "New Canvas／Variety刊载的片方宣传图。",
+        "sourcePage": "https://variety.com/2026/digital/news/mixed-reality-noir-coltrane-diana-glenn-china-pico-1236962926/",
+        "retrievedFrom": "https://variety.com/wp-content/uploads/2026/12/Coltrane1.jpg?w=1000&h=563&crop=1",
+        "retrievedAt": "2026-12-02T20:03:43+08:00"
+      }
+    },
+    {
+      "id": "2026-12-02-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "HYBRID TV L1",
+      "headline": "挪威瑞典电视台联手改编47卷奇幻小说，真人表演搭配AI做历史场景",
+      "standfirst": "两家电视台已委制《The Ice People》，AI用来扩展历史环境和奇幻视觉。",
+      "paragraphs": [
+        "Banijay于12月1日宣布，旗下挪威制作公司Rubicon TV将与联合出品方把Margit Sandemo的《The Legend of the Ice People》改编成电视剧，由挪威TV 2和瑞典TV4委制，获挪威电影学院支持。原著系列自1982年起出版，共47卷，围绕一个代际相传的家族诅咒展开。",
+        "主创Anne Bjørnstad和Eilif Skodvin曾联合创作《Lilyhammer》等剧集。按制片方公布的方案，新剧将保留真人表演，用AI辅助制作大规模历史环境和超自然场面；参与制作的还有冰岛工作室New Media Arc及制作团队Reimagine。"
+      ],
+      "whyItMatters": "值得看的不是模型能不能出奇观，而是主流电视台已愿意为这种真人与AI分工的剧集下单。也能与同期《银翼杀手2099》的实景路线放在一起比较。",
+      "caveats": [
+        "目前是委制和制作方案，不代表已经拍摄完成；未披露播出日期、预算或生成镜头占比。"
+      ],
+      "figures": [
+        "47卷原著",
+        "挪威、瑞典两家电视台委制"
+      ],
+      "publishedAt": "2026-12-01T16:47:00Z",
+      "publishedAtNote": "Banijay官方新闻稿及其页面发表时间。",
+      "sources": [
+        {
+          "name": "Banijay｜委制公告",
+          "url": "https://www.banijay.com/blog/2026/12/01/rubicon-tv-realises-fantasy-phenomenon-the-ice-people-for-tv-2-norway-and-tv4-sweden/",
+          "role": "primary"
+        },
+        {
+          "name": "Production List｜制作阶段",
+          "url": "https://www.productionlist.com/production/the-ice-people",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-02/evening-03.jpg",
+        "alt": "《The Ice People》两位联合主创的肖像。",
+        "credit": "Banijay官方发布，照片署名Agnete Brun。",
+        "sourcePage": "https://www.banijay.com/blog/2026/12/01/rubicon-tv-realises-fantasy-phenomenon-the-ice-people-for-tv-2-norway-and-tv4-sweden/",
+        "retrievedFrom": "https://www.banijay.com/wp-content/uploads/2026/12/anne-eilif-agnete-brun-medium.jpg-e1796143594556.webp",
+        "retrievedAt": "2026-12-02T20:03:43+08:00"
+      }
+    },
+    {
+      "id": "2026-12-02-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "AI TRANSPARENCY L1",
+      "headline": "欧盟AI合成内容标记过渡期结束，旧工具也须能标记和检测生成视频",
+      "standfirst": "12月2日起，8月2日前已上市的相关AI系统也进入机器可读标记要求的适用范围。",
+      "paragraphs": [
+        "欧盟委员会12月1日公布《人工智能法》第50条透明度指南。此前已投入市场的部分生成式AI系统，在输出标记义务上获准过渡；12月2日起，相关供应商也要让合成图片、音频、视频和文本带有机器可读标记，并能识别。通俗地说，这类标记需要能被工具读取，而不一定是一排显示在画面角落的字。",
+        "指南还区分了供应商在技术上的标记和内容发布者面向观众的披露。对构成深度伪造的内容，相关专业使用者原则上要以观众能感知的方式披露；若它明显属于虚构、艺术或讽刺作品，可用不妨碍欣赏的适当方式。常规剪辑或不实质改变输入的辅助操作也不能一概当作深伪。"
+      ],
+      "whyItMatters": "出海的影视团队要分别考虑交付文件里的标记和观众看得到的披露，不能简单用其中一个代替另一个。",
+      "caveats": [
+        "12月2日结束的是部分旧系统供应商的过渡期，不是要求所有旧片补贴水印。"
+      ],
+      "figures": [
+        "12月2日过渡期结束",
+        "第50条标记与披露是两项义务"
+      ],
+      "publishedAt": "2026-12-02T00:00:00+01:00",
+      "publishedAtNote": "欧洲当地12月2日为要求适用节点；欧委会配套指南页面发布日期12月1日。",
+      "sources": [
+        {
+          "name": "欧盟委员会｜第50条指南",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations",
+          "role": "primary"
+        },
+        {
+          "name": "欧盟委员会｜官方问答",
+          "url": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
+          "role": "secondary"
+        },
+        {
+          "name": "2EU Brussels｜独立报道",
+          "url": "https://2eu.brussels/en/news/ai-providers-must-ensure-synthetic-content-marking-by-2-december-including-for-previously-marketed-systems",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "没有核实到本次指南发布或过渡期结束的现场照片；不配法规文档截图或欧盟大楼图库图。"
+      }
+    },
+    {
+      "id": "2026-12-02-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "PRACTICAL VFX L1",
+      "headline": "《银翼杀手2099》主创说没用生成式AI画面，全剧仍有逾2000个视效镜头",
+      "standfirst": "大型视效制作不必等于生成式AI，剧组在布拉格十余座摄影棚建景。",
+      "paragraphs": [
+        "主创Silka Luisa在12月1日发布的《连线》幕后采访中明确表示，《银翼杀手2099》没有采用生成式AI画面。团队仍完成了超过2000个视觉特效镜头，其中不少用来做飞车等无法直接拍到的画面。制作设计师Paul Inglis和服装设计师Helen Huang则与当地工匠完成大量实体布景和服饰。",
+        "团队在布拉格约十二座摄影棚搭景，也到西班牙实地取景。Luisa想做的不是照搬第一部电影里常见的冷雨和暗夜，而是给这一部的洛杉矶更多热感、饱和颜色和阳光。选址和布景因此从想要的光线和质感倒推，而不是先决定采用某种工具。"
+      ],
+      "whyItMatters": "它给创作者一个实用的比较：重视效与演员、实体布景、传统数字后期可以同在，AI不是预算表上所有虚构画面的统称。",
+      "caveats": [
+        "「没有生成式AI画面」来自主创采访，不等于没有数码合成或电脑特效。"
+      ],
+      "figures": [
+        "逾2,000个视效镜头",
+        "布拉格约12座摄影棚搭景"
+      ],
+      "publishedAt": "2026-12-01T11:00:00Z",
+      "publishedAtNote": "WIRED 12月1日对主创和制作人员的原采访。",
+      "sources": [
+        {
+          "name": "WIRED｜主创和美术部门原采访",
+          "url": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
+          "role": "primary"
+        },
+        {
+          "name": "Creative Screenwriting｜主创独立采访",
+          "url": "https://www.creativescreenwriting.com/cswcms/blade-runner-2099-silka-luisa/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-02/evening-05.jpg",
+        "alt": "《银翼杀手2099》的洛杉矶警局实体布景。",
+        "credit": "Clay Enos／Prime Video，经WIRED发布。",
+        "sourcePage": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
+        "retrievedFrom": "https://media.wired.com/photos/6b00a81f86dbfc862f91bfee/master/w_1600,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_UT_240808_ENOCLA_00126_R2.jpg",
+        "retrievedAt": "2026-12-02T20:03:43+08:00"
+      }
+    },
+    {
+      "region": "海外",
+      "kickerEn": "PERFORMANCE L2",
+      "headline": "《挽救计划》木偶师不愿把Rocky做成AI助手，红毯上谈到角色为何能打动人",
+      "standfirst": "James Ortiz确认有人谈过用AI做一个「Rocky Clippy」，但他明确表示自己没兴趣。",
+      "paragraphs": [
+        "在纽约哥谭奖红毯，电影《挽救计划》中Rocky的配音演员兼首席木偶师James Ortiz对Variety表示，曾有人讨论用AI重现这个角色，做出像早年办公软件助手Clippy那样的互动版本。他不愿参与，理由是Rocky之所以能成立，靠的是木偶团队在现场一起即兴、先从角色感受出发，再解决动作实现。",
+        "独立行业媒体Screen随后刊出幕后访谈，说明造型、照明和实景都为现场表演留了空间：例如剧组特意架高一处场景，让几名木偶师能在下方操作。制片方在官方幕后里也记录了这套多人操偶的实践。"
+      ],
+      "whyItMatters": "这是电影角色走向AI互动的一道现实问题：角色的脸和声音可以复制，但要不要复制、由谁决定，不能只当作技术问题。",
+      "caveats": [
+        "Ortiz表达的是个人立场；没有证据显示片方曾正式宣布AI产品，或确认整个计划已经取消。"
+      ],
+      "figures": [
+        "52秒红毯采访原片"
+      ],
+      "publishedAt": "2026-12-01T03:39:07Z",
+      "publishedAtNote": "Variety官方X原帖发布于12月1日03:39 UTC；纽约当地为11月30日哥谭奖当晚。",
+      "sources": [
+        {
+          "name": "Variety｜红毯原采访",
+          "url": "https://x.com/Variety/status/2127608406030569839",
+          "role": "primary"
+        },
+        {
+          "name": "Screen｜12月1日独立幕后采访",
+          "url": "https://www.screendaily.com/features/how-the-project-hail-mary-team-brought-ryan-goslings-rocky-friend-to-life-through-sheer-determination-and-lots-of-clay/5222786.article",
+          "role": "secondary"
+        },
+        {
+          "name": "Amazon MGM Studios｜官方制作花絮",
+          "url": "https://www.youtube.com/watch?v=cO5S946I588",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-02/evening-06.jpg",
+        "alt": "James Ortiz在哥谭奖红毯对Variety讲话。",
+        "credit": "Variety官方红毯采访视频缩略图。",
+        "sourcePage": "https://x.com/Variety/status/2127608406030569839",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2127607622324867072/img/Uo2gg8f9yYyFM0XV.jpg",
+        "retrievedAt": "2026-12-02T20:03:43+08:00"
+      },
+      "id": "2026-12-02-evening-06",
+      "rank": 6,
+      "tier": "send"
+    },
+    {
+      "id": "2026-12-02-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "INSTALLATION L1",
+      "headline": "Google与Dataland首批驻留作品开展，艺术家用12路影像呈现气候预测盲点",
+      "standfirst": "洛杉矶的免费展览展出4位艺术家的新作品，部分幕后和项目可以线上看。",
+      "paragraphs": [
+        "Google Arts & Culture于12月1日公布与Dataland共同推出的首期AI艺术家驻留成果。四位艺术家的新作从洛杉矶当地12月2日起展出。艺术家、建筑师Lucia Rebolino的《Mean Prognosticator》将气候数据做成12通道网页影像装置并配空间音频，让观众感知天气预测模型把极端情况平滑成平均值时，可能漏掉什么。",
+        "Maya Man的作品则借卡拉OK讨论人与生成系统的关系，把歌词和机器生成的音乐放进熟悉的唱歌体验。Google还提供驻留的幕后电影以及艺术家项目页面。展览是六个月共同开发的成果，不是向公众开放的模型发布会。"
+      ],
+      "whyItMatters": "如果你在做沉浸内容，可以比较这两种起点：一件作品让观众进入数据，另一件从一个熟悉的行为出发，让AI在体验里有具体作用。",
+      "caveats": [
+        "线上页面提供项目与幕后资料，不能替代实体空间的多通道体验。"
+      ],
+      "figures": [
+        "4位艺术家",
+        "12通道影像装置",
+        "免费展至2027年3月15日"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Google 12月1日发布艺术家作品介绍，原定12月2日洛杉矶当地开幕。",
+      "sources": [
+        {
+          "name": "Google｜四位艺术家与作品",
+          "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
+          "role": "primary"
+        },
+        {
+          "name": "Dataland｜官方展览资料",
+          "url": "https://www.dataland.art/blog/announcing-plus-ultra-datalands-ai-artist-residency-exhibition",
+          "role": "secondary"
+        },
+        {
+          "name": "Google Arts & Culture｜幕后及作品",
+          "url": "https://artsandculture.google.com/experiment/dataland-ai-artist-residency/wgGx8qzaQGOeFg",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-02/evening-07.jpg",
+        "alt": "Dataland首期四位驻留艺术家的工作室影像拼图。",
+        "credit": "Google Arts & Culture官方驻留幕后影片封面。",
+        "sourcePage": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
+        "retrievedFrom": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00_Hero_Video_Thumbnail_2096x1182.width-1300.jpg",
+        "retrievedAt": "2026-12-02T20:03:43+08:00"
+      }
+    }
+  ]
+}
