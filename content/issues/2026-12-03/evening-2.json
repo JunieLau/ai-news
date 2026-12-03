@@ -1,0 +1,185 @@
+{
+  "issueDate": "2026-12-03",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-03T20:45:00+08:00",
+  "retrievedThrough": "2026-12-03T20:30:00+08:00",
+  "slot": "20:00",
+  "slotNote": "常规晚报档期是上海时间 20:00。本期按窗口检索至截稿时点 20:30。",
+  "title": "AI电影与视频速报",
+  "sequence": 2,
+  "editorsNote": "同日第一期 evening.json 已上线（头条：字节推出 Seedance Space，PICO 把 180° 立体影像从生成做到上架，共 10 条）。本期作为第二期 evening-2.json（sequence 2）发布，不覆盖第一期，也不改动 12 月 3 日早报。只收入第一期没有写过、且已备妥合格配图的 4 条：可灵 AI 接入 Dolby Vision、Looze Cannon 新 MV、Emmay 与 Dashverse 合作片单、第三届釜山国际 AI 电影节。与第一期重合的 Val Kilmer、Gods Don't Give Gifts、Equity 98% 协议不重复。短剧整治后续、Stary Gencomic、新华社出海报道没有合格照片，只保留在聊天稿。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-03-2-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Kling AI",
+      "headline": "可灵AI接入Dolby Vision，号称首个能一键输出杜比视界的AI视频平台",
+      "standfirst": "生成好的视频可一键套用杜比视界HDR，目前只对高阶套餐开放。",
+      "paragraphs": [
+        "快手旗下可灵AI宣布与Dolby合作，把Dolby Vision高动态范围格式接入视频创作流程：生成好的视频可一键套用，获得更亮的高光、更深的暗部和更丰富的色彩，并在支持杜比视界的平台和设备上播放。双方称这是Dolby Vision第一次进入AI视频生成平台。据Camera Not Found报道，功能只对Premier、Ultra+和Team套餐开放。"
+      ],
+      "whyItMatters": "影院和流媒体使用的画质标准开始进入生成工具，AI视频从「能刷屏」走向「能交付」。",
+      "caveats": [
+        "官方未公布积分消耗、编码规格和支持的模型；一键加HDR不等于专业调色。"
+      ],
+      "figures": [
+        "仅Premier、Ultra+、Team套餐"
+      ],
+      "publishedAt": "2026-12-01T23:55:00+08:00",
+      "publishedAtNote": "Media OutReach通稿标注12月1日23:55 HKT；可灵官方博客标注12月1日。",
+      "sources": [
+        {
+          "name": "可灵AI｜官方博客",
+          "url": "https://kling.ai/blog/kling-ai-integrates-dolby-vision-for-ai-video-creation",
+          "role": "primary"
+        },
+        {
+          "name": "Media OutReach｜官方通稿",
+          "url": "https://www.media-outreach.com/news/united-states/2026/12/01/505605/kling-ai-integrates-dolby-vision-for-ai-video-creation/",
+          "role": "secondary"
+        },
+        {
+          "name": "央广网｜报道",
+          "url": "https://tech.cnr.cn/techgd/20261202/t20261202_527889828.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "Camera Not Found｜套餐说明",
+          "url": "https://cameranotfound.com/news/kling-ai-dolby-vision-hdr",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-03T20:35:00+08:00",
+        "file": "2026-12-03/evening-2-01.png",
+        "alt": "可灵AI与Dolby Vision合作公告主视觉：白衣女子悬浮在飞船舷窗前。",
+        "credit": "可灵AI官方博客公告图。",
+        "sourcePage": "https://kling.ai/blog/kling-ai-integrates-dolby-vision-for-ai-video-creation",
+        "retrievedFrom": "https://static-64.klingai-cdn-aws.com/kling-blog/file/cd9e2fdfbafdefe291e3398d679744cc2e009a0395e3b06aeb063cbb9534e057.png"
+      }
+    },
+    {
+      "id": "2026-12-03-2-evening-02",
+      "rank": 2,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Looze Cannon",
+      "headline": "iTunes榜首歌手Looze Cannon新MV被指AI生成，粉丝批评「AI垃圾」",
+      "standfirst": "《Big Michael Michael》官方MV12月2日发布，当事人尚未回应是否用了AI。",
+      "paragraphs": [
+        "靠模仿Michael Jackson走红的说唱歌手Looze Cannon于12月2日发布单曲《Big Michael Michael》官方MV，画面被大量网友认定为AI生成，评论区出现「AI slop」「太偷懒」等批评，不少人质疑他为何不拍一支真正的MV。这首歌10月24日发行，登上iTunes嘻哈/说唱榜第一；他本人走红就靠直播时用面部滤镜扮成Michael Jackson即兴说唱。"
+      ],
+      "whyItMatters": "观众对AI画面的容忍度在音乐MV这种大众场景被直接测试，爆款歌也可能因「看起来是AI」遭反噬。",
+      "caveats": [
+        "歌手本人和团队尚未确认MV是否使用AI，目前是观众的判断。"
+      ],
+      "figures": [
+        "iTunes嘻哈/说唱榜第一"
+      ],
+      "publishedAt": "2026-12-03T05:35:00+08:00",
+      "publishedAtNote": "Baller Alert标注美国东部时间12月2日16:35；MV于美国12月2日发布。",
+      "sources": [
+        {
+          "name": "Baller Alert｜报道",
+          "url": "https://balleralert.com/looze-cannon-big-michael-michael-ai-music-video/",
+          "role": "primary"
+        },
+        {
+          "name": "YouTube｜官方MV",
+          "url": "https://www.youtube.com/watch?v=wF7artHXDeo",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-03T20:35:00+08:00",
+        "file": "2026-12-03/evening-2-02.jpg",
+        "alt": "《Big Michael Michael》官方MV画面：戴墨镜的歌手手捧美钞和意大利面，背景是派对人群。",
+        "credit": "Looze Cannon官方MV封面静帧（YouTube）。",
+        "sourcePage": "https://www.youtube.com/watch?v=wF7artHXDeo",
+        "retrievedFrom": "https://i.ytimg.com/vi/wF7artHXDeo/maxresdefault.jpg"
+      }
+    },
+    {
+      "id": "2026-12-03-2-evening-03",
+      "rank": 3,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Emmay Dashverse",
+      "headline": "《Rocket Boys》出品方Emmay与Dashverse合作AI影视片单，首部动画剧集2027年夏季推出",
+      "standfirst": "首批三个项目都用Dashverse的AI制片代理Manto制作。",
+      "paragraphs": [
+        "印度制作公司Emmay Entertainment（出品《Airlift》《Rocket Boys》）与AI原生娱乐公司Dashverse宣布联合开发一批真人与AI结合的电影、剧集，首批三个项目使用Dashverse的AI制片代理Manto（原名Frameo）。第一个项目《Ascendance》改编自Sadhna Shanker的科幻三部曲，先做成AI生成的日式动画风格剧集，已在制作中，目标2027年夏季推出。Dashverse称Manto能用更少的生成次数把故事做对。"
+      ],
+      "whyItMatters": "继美国、欧洲之后，印度主流制作公司也把AI片单当作正式业务。",
+      "caveats": [
+        "未公布预算、播出平台或其余两个项目。"
+      ],
+      "figures": [
+        "首批3个项目",
+        "目标2027年夏季"
+      ],
+      "publishedAt": "2026-12-03T14:00:00+08:00",
+      "publishedAtNote": "Deadline标注2026-12-03T06:00 UTC。",
+      "sources": [
+        {
+          "name": "Deadline｜独家",
+          "url": "https://deadline.com/2026/12/emmay-entertainment-dashverse-ai-film-tv-slate-1237237037/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-03T20:35:00+08:00",
+        "file": "2026-12-03/evening-2-03.jpg",
+        "alt": "Emmay Entertainment与Dashverse两位高管的肖像拼图。",
+        "credit": "Deadline刊载的公司提供照片。",
+        "sourcePage": "https://deadline.com/2026/12/emmay-entertainment-dashverse-ai-film-tv-slate-1237237037/",
+        "retrievedFrom": "https://deadline.com/wp-content/uploads/2026/12/Emmay-Entertainment-and-Dashverse-execs.jpg"
+      }
+    },
+    {
+      "id": "2026-12-03-2-evening-04",
+      "rank": 4,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Busan AI Film",
+      "headline": "第三届釜山国际AI电影节开幕，2365部投稿选出22部",
+      "standfirst": "12月3日至5日在釜山电影殿堂举行，免费入场。",
+      "paragraphs": [
+        "釜山市政府宣布，第三届釜山国际AI电影节12月3日至5日在釜山国际电影节主场馆釜山电影殿堂举行，免费入场，放映来自7个国家的22部AI电影。本届收到2365部投稿，15部经国际公开征集入选，每部获1000美元制作补助，现场观众票选出的一部再获3000美元；开幕片是Kim Se-jun执导的《The Unnamed》。"
+      ],
+      "whyItMatters": "亚洲主流电影节场馆开始为AI电影单独办节，投稿量说明创作者基数已不小。",
+      "caveats": [
+        "入选采用非竞赛形式，奖金规模不大。"
+      ],
+      "figures": [
+        "2365部投稿",
+        "22部影片，7个国家"
+      ],
+      "publishedAt": "2026-12-02T14:16:00+08:00",
+      "publishedAtNote": "The Korea Times标注2026年12月2日15:16 KST。",
+      "sources": [
+        {
+          "name": "The Korea Times｜报道",
+          "url": "https://www.koreatimes.co.kr/lifestyle/people-events/20261202/busan-ai-film-festival-opens-thursday-with-22-films-from-7-countries",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-03T20:35:00+08:00",
+        "file": "2026-12-03/evening-2-04.png",
+        "alt": "第三届釜山国际AI电影节官方海报：卡通人物骑着火箭飞向天空，写有「Everyone's Imagination. One Big Launch.」。",
+        "credit": "釜山市提供的官方海报，The Korea Times刊载。",
+        "sourcePage": "https://www.koreatimes.co.kr/lifestyle/people-events/20261202/busan-ai-film-festival-opens-thursday-with-22-films-from-7-countries",
+        "retrievedFrom": "https://newsimg.koreatimes.co.kr/2026/12/02/cdd09c37-d8ab-415e-a9a9-1e21061590d3.png"
+      }
+    }
+  ]
+}
