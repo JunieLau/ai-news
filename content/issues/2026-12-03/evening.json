@@ -1,0 +1,489 @@
+{
+  "issueDate": "2026-12-03",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-03T20:03:45+08:00",
+  "retrievedThrough": "2026-12-03T20:03:45+08:00",
+  "slot": "20:00",
+  "slotNote": "北京时间 20:00 编辑档；实际复核与上线时间见本页。回看窗口以该档期为准。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "核验收录 10 条，建议发送 6 条。英国集体协议的投票结果、片方确认的放映等按新增事实收录。工具动态不计主版。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-03-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "SPATIAL FILM L1",
+      "headline": "字节推出 Seedance Space，PICO 把 180° 立体影像从生成做到上架",
+      "standfirst": "左右眼分别生成画面；PICO 预计首发沉浸内容超 3,000 分钟。",
+      "paragraphs": [
+        "PICO 12 月 2 日发布基于 Seedance 2.5 的 Seedance Space。不同于把普通影像投到头显里的虚拟银幕，它为左右眼分别提供画面，用视差做出纵深，再以 180° 画幅播放。官方把更高像素密度集中在视野中心，称中心清晰度达到等效 16K 级。",
+        "普通用户的入口是 PICO Story，专业制作另有桌面端 PICO Story Studio。PICO 预计首发内容覆盖自然、科幻叙事、音乐和历史。同期官宣的《三体·二向箔危机》是 PICO 与三体宇宙联合出品的 360° VR 电影，是另一种作品形态，并非这项 180° 生成能力的成片证明。"
+      ],
+      "whyItMatters": "创作者要重新想的不是平面镜头还够不够清楚，而是观众能往哪看、线索怎么放，头显里又在哪里找到片子。",
+      "caveats": [
+        "16K 是中心等效口径，不等于整幅或头显面板分辨率；3,000 分钟是厂商首发内容口径。"
+      ],
+      "figures": [
+        "180° 立体画幅",
+        "首发内容预计超过 3,000 分钟"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "厂商 12 月 2 日发布。",
+      "sources": [
+        {
+          "name": "PICO｜产品与创作工具",
+          "url": "https://www.picoxr.com/cn/products/pico-space-pro",
+          "role": "primary"
+        },
+        {
+          "name": "PICO｜发布会原帖",
+          "url": "https://m.weibo.cn/2/detail/5371734406466859",
+          "role": "secondary"
+        },
+        {
+          "name": "21 世纪经济报道｜发布会现场",
+          "url": "https://m.sfccn.com/2026/12-3/3OMDE0MDdfMjMyNTY3OA.html",
+          "role": "secondary"
+        },
+        {
+          "name": "IT 之家｜三体宇宙官宣",
+          "url": "https://www.ithome.com/1/036/000.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-03/evening-pico.webp",
+        "alt": "PICO 官方 Seedance Space 沉浸影像示例",
+        "credit": "PICO",
+        "sourcePage": "https://www.picoxr.com/cn/products/pico-space-pro",
+        "retrievedFrom": "https://lf16-statics.picovr.com/obj/pico-fe-sg/official-website/static/image/dreamland.97d54229a2.webp",
+        "retrievedAt": "2026-12-03T20:03:45+08:00"
+      }
+    },
+    {
+      "id": "2026-12-03-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "THEATRICAL RELEASE L1",
+      "headline": "Gossip Goblin 的 AI 科幻长片进洛杉矶影院，首轮排片为 104 分钟",
+      "standfirst": "Laemmle 确认 12 月 4 日开映，Fable 参与制作；先是洛杉矶的资格放映，不是全美同步上映。",
+      "paragraphs": [
+        "Gossip Goblin 本名 Zack London。他从在社交平台发科幻短片走到了电影院：Laemmle 为《Gods Don’t Give Gifts》列出正式排片，片长 104 分钟。12 月 2 日，《好莱坞报道者》刊出对导演和制片人 Edward Saatchi 的采访，把这轮放映与计划中的次年 1 月发行区分开。",
+        "这部片以同一未来世界里的数个故事串起长片。此前确认参演的 Grimes 提供了本人声音和形象；这和声称整部片没有任何人类表演或授权，是两回事。片方打出生成式 AI 电影的旗号，正式排片则给了观众不靠社交平台算法也能碰到它的机会。"
+      ],
+      "whyItMatters": "值得追踪的是观众会不会为这种影片专门进影院，而不只是愿意看几十秒的奇观。",
+      "caveats": [
+        "目前仅核实具体影院场次和行业采访，不把行业宣传的“首部”当已独立证实，也不把资格放映写成提名。"
+      ],
+      "figures": [
+        "12 月 4 日洛杉矶开映",
+        "Laemmle 片长 104 分钟"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 2 日新采访；本轮影院场次已列出。",
+      "sources": [
+        {
+          "name": "Laemmle｜正式场次",
+          "url": "https://www.laemmle.com/film/gods-dont-give-gifts",
+          "role": "primary"
+        },
+        {
+          "name": "影片官网",
+          "url": "https://godsdontgivegifts.com/",
+          "role": "secondary"
+        },
+        {
+          "name": "The Hollywood Reporter｜导演与制片人访谈",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/gossip-goblin-god-dont-give-gifts-plot-showtimes-1236767229/",
+          "role": "secondary"
+        },
+        {
+          "name": "People｜Grimes 参演与授权",
+          "url": "https://people.com/grimes-starring-in-ai-generated-movie-gods-dont-give-gifts-12228154",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-03/evening-gifts.webp",
+        "alt": "《Gods Don’t Give Gifts》影院所用海报",
+        "credit": "影片片方／Laemmle",
+        "sourcePage": "https://www.laemmle.com/film/gods-dont-give-gifts",
+        "retrievedFrom": "https://www.laemmle.com/posters/30738-47f1928d9612.jpg?v=20261106",
+        "retrievedAt": "2026-12-03T20:03:45+08:00"
+      }
+    },
+    {
+      "id": "2026-12-03-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "PERFORMER RIGHTS L1",
+      "headline": "英国影视演员以 98% 赞成通过新协议，数字替身设同意与付费条款",
+      "standfirst": "这次是实际投票通过，不是此前的联名请愿；适用制作从 2027 年元旦起按协议执行。",
+      "paragraphs": [
+        "英国表演者工会 Equity 于 12 月 2 日公布与制片方协会 Pact 的影视协议投票结果：约 8,000 名会员获投票资格，投票率为 66%，投票者中 98% 赞成。新条款将适用于自 2027 年 1 月 1 日起编列预算的制作，协议期为三年。",
+        "工会公布的细则包括数字扫描需提前 48 小时通知，制作与使用数字替身各有薪酬安排，并约束合成表演者以及把训练数据卖给第三方的做法。这个新增结果不同于 11 月底演员要求立法的公开信：它是在特定影视劳资协议内落实条款，而不是政府通过了覆盖所有影视的法律。"
+      ],
+      "whyItMatters": "对真人演员和制片组来说，分身如何使用、怎么算钱，应当在制作前谈清楚，不能等成片完成才问。",
+      "caveats": [
+        "98% 是参与投票者的赞成比例，不是全体会员；不要把集体协议扩写为英国全国立法。"
+      ],
+      "figures": [
+        "98% 赞成，66% 投票率",
+        "扫描须提前 48 小时告知"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Equity 12 月 2 日公开票决结果。",
+      "sources": [
+        {
+          "name": "Equity｜最终投票公告",
+          "url": "https://www.equity.org.uk/news/2026/performers-98-backing-for-new-tv-and-film-agreement",
+          "role": "primary"
+        },
+        {
+          "name": "Screen｜Pact 对通过结果的回应",
+          "url": "https://www.screendaily.com/news/uk-equity-members-vote-overwhelmingly-in-favour-of-pact-film-and-tv-agreements/5223000.article",
+          "role": "secondary"
+        },
+        {
+          "name": "Variety｜影视行业报道",
+          "url": "https://variety.com/2026/biz/global/pact-equity-three-year-deal-ai-self-tape-1236963066/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-03/evening-equity.webp",
+        "alt": "Equity 会员举起 Vote Yes 标语的现场照片",
+        "credit": "Equity",
+        "sourcePage": "https://www.equity.org.uk/news/2026/performers-98-backing-for-new-tv-and-film-agreement",
+        "retrievedFrom": "https://www.equity.org.uk/media/apfds35p/pact-legends.png",
+        "retrievedAt": "2026-12-03T20:03:45+08:00"
+      }
+    },
+    {
+      "id": "2026-12-03-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "DIGITAL PERFORMANCE L1",
+      "headline": "已故《壮志凌云》演员 Val Kilmer 的数字表演长片改瞄 2027 年",
+      "standfirst": "导演在 Reuters NEXT 确认，原先希望 2026 年交片，现仍在剪一版约四个半小时的素材。",
+      "paragraphs": [
+        "导演 Coerte Voorhees 于 12 月 2 日在纽约 Reuters NEXT 说，包含 Val Kilmer AI 数字表演的《As Deep as the Grave》计划在 2027 年推出，剪辑仍在进行。他与制片人 John Voorhees 原来希望在 2026 年交到观众手上；这次新增的是时间表变化以及制作所处阶段。",
+        "Kilmer 本来希望出演片中的神父，但生前因病未能完成拍摄。两兄弟表示，当时已和他聊过这个角色，并得到其子女支持。这一做法引发的问题比「AI 能不能做得像」更具体：同意由谁提供、到底同意哪种用法，以及银幕表演如何让观众辨认是谁完成的。"
+      ],
+      "whyItMatters": "同一晚报里的英国新工会协议给了另一个参照：在项目开发时就明确授权和报酬，而不是在宣传期才解释。",
+      "caveats": [
+        "2027 年是导演表态，未核到具体日或发行商；四个半小时是剪辑中的版本，不是最终片长。"
+      ],
+      "figures": [
+        "目标 2027 年推出",
+        "正在删减约 4.5 小时剪辑版"
+      ],
+      "publishedAt": "2026-12-02T22:42:48Z",
+      "publishedAtNote": "Reuters NEXT 当事人原访谈及文字报道。",
+      "sources": [
+        {
+          "name": "Reuters｜导演与制片人原访谈",
+          "url": "https://www.reuters.com/lifestyle/filmmakers-aim-release-val-kilmer-ai-generated-performance-next-year-2026-12-02/",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters 官方视频｜制片人谈授权",
+          "url": "https://www.youtube.com/watch?v=Kz-MvkBAbug",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-03/evening-kilmer.webp",
+        "alt": "Reuters NEXT 关于影视 AI 数字表演的现场",
+        "credit": "Reuters",
+        "sourcePage": "https://www.reuters.com/lifestyle/filmmakers-aim-release-val-kilmer-ai-generated-performance-next-year-2026-12-02/",
+        "retrievedFrom": "https://www.reuters.com/resizer/v2/BDUGKQVNJVLG7KCFP6IDCMUN44.jpg?auth=596d43418238f605153b78168b068d52cd30c61662603819c6afc60716a03bd3&quality=80&width=1080",
+        "retrievedAt": "2026-12-03T20:03:45+08:00"
+      }
+    },
+    {
+      "id": "2026-12-03-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "FESTIVAL PREMIERE L1",
+      "headline": "柏林电影节用 AI 法庭片《ZOMA》开幕，德国多地影院将同步放映",
+      "standfirst": "虚构故事里的 AI 不只是涉案产品，还要求自己出庭作证。",
+      "paragraphs": [
+        "柏林电影节 12 月 2 日公布，第 77 届影展将于 2027 年 2 月 10 日以 Alireza Golafshan 的《ZOMA》开幕。Leonie Benesch 饰演替一名母亲与科技公司对簿公堂的年轻律师，Barbara Sukowa 饰演那位母亲。争议围绕一款用于心理治疗的 AI 应用，剧情在 AI 主动要求作证时转向。",
+        "影片将在柏林电影宫世界首映，属非竞赛的 Berlinale Special Gala。多家德国影院会同步转播开幕礼并放映影片；德国院线发行另定于 2 月 18 日。影展选择让各地观众同晚看到它，而不是只有到场嘉宾先看，给这部关于科技责任的剧情片提供了更大的公共讨论空间。"
+      ],
+      "whyItMatters": "它把抽象的 AI 责任问题变成一个很具体的故事：如果产品自己要解释发生了什么，谁能对它说的话负责？",
+      "caveats": [
+        "AI 是剧情核心；官方未称影片由生成式 AI 制作。"
+      ],
+      "figures": [
+        "2 月 10 日开幕及同步放映",
+        "2 月 18 日德国公映"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "柏林电影节 12 月 2 日官宣。",
+      "sources": [
+        {
+          "name": "柏林电影节｜开幕公告与剧照",
+          "url": "https://www.berlinale.de/en/2027/news-press-releases/279111.html",
+          "role": "primary"
+        },
+        {
+          "name": "柏林电影节｜档期",
+          "url": "https://www.berlinale.de/en/dates.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-03/evening-zoma.webp",
+        "alt": "Leonie Benesch 饰演《ZOMA》律师的官方剧照",
+        "credit": "Story Garden Film / STUDIOCANAL",
+        "sourcePage": "https://www.berlinale.de/en/2027/news-press-releases/279111.html",
+        "retrievedFrom": "https://www.berlinale.de/media/bilder/2027/pressefotos/zoma_RWD_890.jpg",
+        "retrievedAt": "2026-12-03T20:03:45+08:00"
+      }
+    },
+    {
+      "id": "2026-12-03-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "AI XR SCREENINGS L1",
+      "headline": "韩国 43 位现役创作者带 AI 新作进 CGV，首尔 KAIX 今天开幕",
+      "standfirst": "12 月 3 日起，观众能在影院看完整版，并参加创作者映后问答。",
+      "paragraphs": [
+        "韩国艺术综合学校的 KAIX 于 12 月 3 日在首尔开幕。CGV 大学路的放映及论坛持续至 5 日，JCC 艺术中心的展览持续至 6 日。主办方说，参与计划的 43 位创作者来自电影、剧集与广告，其中包括有院线执导经验的导演。项目不是把提示词放进会议幻灯片，而是把作品完整交给影院观众。",
+        "节目把本地创作者的新片、导演对谈和海外影展获奖作品放在一起。SBS 的现场前瞻还指出，团队由韩国内容振兴院的专项培养项目支持。这给观众一条不同于在线竞赛的路径：先在大银幕看作品，再问主创哪些部分仍是他们自己在做判断。"
+      ],
+      "whyItMatters": "做沉浸内容或短片的人，可以把放映、映后讨论和展厅体验当成三种不同的观众测试，而不是只看同一条播放量。",
+      "caveats": [
+        "43 指参与创作者及其新作的活动口径，不等于所有节目同时展映，也不等于线上公开。"
+      ],
+      "figures": [
+        "43 位创作者",
+        "影院放映 12 月 3–5 日"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 3 日活动实际开幕档；12 月 2 日 SBS、韩联社报道。",
+      "sources": [
+        {
+          "name": "K-Arts AT Lab｜正式项目",
+          "url": "https://kartsat.com/en/page/51",
+          "role": "primary"
+        },
+        {
+          "name": "韩国艺术综合学校｜学校公告",
+          "url": "https://www.karts.ac.kr/nri/bbs/NuriNewsView.do?bbsId=BBSMSTR_000000000013&boardListType=information&bulet_th_id=B0000023749&grp_code=0000000630&row_id=9999976251",
+          "role": "secondary"
+        },
+        {
+          "name": "SBS｜放映与项目核实",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008874697",
+          "role": "secondary"
+        },
+        {
+          "name": "韩联社｜独立报道",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261202148400005",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-03/evening-kaix.webp",
+        "alt": "韩国艺术综合学校 KAIX 2026 官方主视觉",
+        "credit": "K-Arts AT Lab",
+        "sourcePage": "https://kartsat.com/en/page/51",
+        "retrievedFrom": "https://kartsat.com/data/file/kaix_overview_en/3690737730_0GvR5WkL_70c9e3e05d4333a5528c0a450176d3040e25320b.jpg",
+        "retrievedAt": "2026-12-03T20:03:45+08:00"
+      }
+    },
+    {
+      "id": "2026-12-03-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "CHINA BROADCAST L1",
+      "headline": "深圳约 90 分钟 AIGC 故事片《奇妙连接》登陆两家卫视和芒果 TV",
+      "standfirst": "影片在深圳卫视、湖南卫视与芒果 TV 上线，不是只贴几个生成镜头的演示。",
+      "paragraphs": [
+        "深圳政府网站 12 月 2 日确认，《奇妙连接》已于 12 月 1 日在深圳卫视、湖南卫视和芒果 TV 上线。片长约 90 分钟，由深圳阳光影业、深圳电影制片厂等联合出品，以 2026 年 APEC 中国年为故事背景。报道将它定义为网络故事片，不是院线电影。",
+        "项目没有传统实景拍摄流程，但团队先去深圳地标、街巷和园区采风，再把观察到的城市细节转为可用的数字素材。制作把剧本和角色行动放在生成画面之前，用熟悉的现实地理锚定虚构故事。这里值得记录的是成片的长度、公开播出渠道和团队说明的流程，而不是把“全 AIGC 影像制作”套到所有制作岗位上。"
+      ],
+      "whyItMatters": "当一部 AI 片从作品集走到地方卫视和大众平台，普通观众看到的不再只是技术样片，故事能否独立成立也更容易被检验。",
+      "caveats": [
+        "约 90 分钟为官方报道口径，未披露制作预算、收视或跨平台播放数据。"
+      ],
+      "figures": [
+        "片长约 90 分钟",
+        "两家卫视加芒果 TV"
+      ],
+      "publishedAt": "2026-12-02T12:05:00+08:00",
+      "publishedAtNote": "12 月 2 日政府转载深圳特区报对 12 月 1 日上线的确认。",
+      "sources": [
+        {
+          "name": "深圳政府在线／深圳特区报｜播出及制作",
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_13092585.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-03/evening-shenzhen.webp",
+        "alt": "《奇妙连接》官方播出海报",
+        "credit": "深圳特区报／深圳政府在线",
+        "sourcePage": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_13092585.html",
+        "retrievedFrom": "https://www.sz.gov.cn/img/4/4504/4504988/13092585.jpg",
+        "retrievedAt": "2026-12-03T20:03:45+08:00"
+      }
+    },
+    {
+      "id": "2026-12-03-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "STREAMING COMMISSION L1",
+      "headline": "Viu 要把 AI 动画竞赛做成一季剧，优胜作品可上平台播三年",
+      "standfirst": "新加坡主办方公布 2027 年 1 月推出 Genesis.exe，每轮优胜者的奖金为 1 万新元。",
+      "paragraphs": [
+        "12 月 2 日，新报业媒体、Viu Singapore 和动画工作室 OFFSET 宣布合作。国际征集计划在次年 1 月开跑，创作者先交 30 秒动画构想；每轮最多五名入围，获价值 300 新元的平台点数，再根据品牌命题把构想做成至少三分钟的短片。",
+        "优胜短片不是只在颁奖晚会播一次，而会合成同名动画选集，拟在 SPH Media AI Forward Festival 首映，并在 Viu 的亚洲、中东和南非覆盖市场播映三年。奖金额、品牌命题、版权周期分别说明了它的定位：平台在拿竞赛选出可编排的节目，而不单纯奖励某次效果展示。"
+      ],
+      "whyItMatters": "想从短片试水走到平台分发的人，可以关注最终参赛条款，尤其是版权是否独占、播出期满后还能在哪发行。",
+      "caveats": [
+        "目前公布的是比赛和发行计划，不是已开放报名；权利、交付规范以正式条款为准。"
+      ],
+      "figures": [
+        "每轮优胜者 1 万新元",
+        "计划播出 3 年"
+      ],
+      "publishedAt": "2026-12-02T12:59:00+08:00",
+      "publishedAtNote": "主办方旗下联合早报发布合作声明。",
+      "sources": [
+        {
+          "name": "联合早报｜三方联合公告与官方图片",
+          "url": "https://www.zaobao.com.sg/news/singapore/story20261202-10092089",
+          "role": "primary"
+        },
+        {
+          "name": "Genesis.exe｜赛事入口",
+          "url": "https://bubio.ai/genesis",
+          "role": "secondary"
+        },
+        {
+          "name": "The Straits Times｜比赛机制",
+          "url": "https://www.straitstimes.com/singapore/new-ai-animation-contest-launching-in-january-offers-10000-prize-and-viu-streaming-debut",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-03/evening-genesis.webp",
+        "alt": "Genesis.exe 动画竞赛官方合作图",
+        "credit": "SPH Media、Viu Singapore、OFFSET",
+        "sourcePage": "https://www.zaobao.com.sg/news/singapore/story20261202-10092089",
+        "retrievedFrom": "https://cassette.sphdigital.com.sg/image/zaobao/8bbc224e7822266c0dd142408d99859b2362685ba3ce3ae326d26158bd0b8767?f=webp&o=zbimg&oloc=se",
+        "retrievedAt": "2026-12-03T20:03:45+08:00"
+      }
+    },
+    {
+      "id": "2026-12-03-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "PUBLIC SCREEN L1",
+      "headline": "首尔把明洞双面广告屏变成电影屏，3 分 30 秒 AI 动画贯穿两面",
+      "standfirst": "这次不是把片子剪成竖版广告，而是按街角屏幕的物理形状安排角色运动。",
+      "paragraphs": [
+        "韩国《每日经济新闻》和创意公司 HS Ad 12 月 2 日宣布，首尔明洞 M-CITY 大屏在 12 月放映生成式 AI 圣诞短片《Santa Has Come to Myeongnyebang》。故事把圣诞老人送到 1750 年的朝鲜，目的地是今天明洞一带。HS Ad 公布的现场图可见两面屏幕衔接的效果。",
+        "短片由 HS Ad 的 AI Directors 团队策划和制作。两块屏不是左右两份相同的视频，而是组成一块转角银幕，让人物在两个面之间移动，借真实屏幕的折角制造空间层次。驻足观看的行人无需头显，也不用先下载应用，这和私人的 VR 看片条件很不一样。"
+      ],
+      "whyItMatters": "对空间叙事创作者，这是一条可以拆解的展示路径：先根据人会从哪边走近设计构图，再决定什么动作适合跨屏。",
+      "caveats": [
+        "这是户外双面屏动画，不是可互动的 VR；未披露观众人数、制作费或每日场次。"
+      ],
+      "figures": [
+        "3 分 30 秒",
+        "12 月在明洞户外屏放映"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 2 日公布并已有现场图，12 月 3 日主办方媒体补发英文稿。",
+      "sources": [
+        {
+          "name": "MK／HS Ad｜现场照片与制作说明",
+          "url": "https://www.mk.co.kr/en/society/12224905",
+          "role": "primary"
+        },
+        {
+          "name": "MK 韩文｜12 月 2 日首发",
+          "url": "https://www.mk.co.kr/news/society/12224271",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-03/evening-seoul.webp",
+        "alt": "首尔 M-CITY 双面屏现场播放圣诞 AI 短片",
+        "credit": "HS Ad／Maeil Business Newspaper",
+        "sourcePage": "https://www.mk.co.kr/en/society/12224905",
+        "retrievedFrom": "https://wimg.mk.co.kr/news/cms/202612/03/news-p.v1.20261202.7a1439974aec4a1088a3deee964066af_P1.png",
+        "retrievedAt": "2026-12-03T20:03:45+08:00"
+      }
+    },
+    {
+      "id": "2026-12-03-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "FEATURE WORKFLOW L1",
+      "headline": "AI 长片《CARBON》宣布完片，导演称花 3,600 小时还重做了前半部",
+      "standfirst": "从第一版到定稿，生成模型变化很快；维持长片统一反而吃掉了额外三个月。",
+      "paragraphs": [
+        "美国独立工作室 Lucid Dreams 12 月 1 日美东上午宣布科幻片《CARBON》完成。创作者 Joseph Takats 给出的量级是十个多月、约 3,600 小时。他说首版剪辑花了七个月，到了后半部已经能做出不同质量的画面，为让前后接得起来，又花约三个月重做前半段。",
+        "影片讲能更换身体的不死者争夺一件藏着秘密的艺术品。片方现在开放预告和片段，并称已向 SXSW、Tribeca 等影展递交作品。这个节点是完成制作与送审，不是影展选中，更不是买到院线发行。工作室公开工时的意义在于，能把“生成一段快”与“在相当长的时间内维持一部片的连贯性”拆开看。"
+      ],
+      "whyItMatters": "准备做 AI 长片的人，可以尽早锁视觉基准和版本，给补镜、角色一致和跨版本重做单列预算。",
+      "caveats": [
+        "工时来自片方，未公开人力明细或支出；影展投稿不是入围。"
+      ],
+      "figures": [
+        "约 3,600 小时",
+        "重做前半部约 3 个月"
+      ],
+      "publishedAt": "2026-12-01T13:45:00Z",
+      "publishedAtNote": "片方通告在北京时间 12 月 1 日 21:45 发布，处于计划档期回看 48 小时窗口内。",
+      "sources": [
+        {
+          "name": "Lucid Dreams｜署名完片公告",
+          "url": "https://www.einpresswire.com/article/959908715/lucid-dreams-completes-carbon-its-first-feature-film-created-with-generative-ai",
+          "role": "primary"
+        },
+        {
+          "name": "CARBON｜影片资料",
+          "url": "https://carbonthefilm.com/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-03/evening-carbon.webp",
+        "alt": "《CARBON》片方发布的官方电影海报",
+        "credit": "Lucid Dreams Entertainment",
+        "sourcePage": "https://www.einpresswire.com/article/959908715/lucid-dreams-completes-carbon-its-first-feature-film-created-with-generative-ai",
+        "retrievedFrom": "https://img.einpresswire.com/large/1262986/poster-c.png",
+        "retrievedAt": "2026-12-03T20:03:45+08:00"
+      }
+    }
+  ]
+}
