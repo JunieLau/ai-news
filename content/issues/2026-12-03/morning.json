@@ -1,0 +1,308 @@
+{
+  "issueDate": "2026-12-03",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-03T08:20:00+08:00",
+  "retrievedThrough": "2026-12-03T08:15:00+08:00",
+  "slot": "10:00",
+  "slotNote": "北京时间 12 月 3 日早报，统一按 10:00 档期复核。实际编发约 08:00。12 月 2 日早报未上线，本期覆盖 12 月 1 日 08:15 之后约 48 小时窗口内尚未报送的硬新闻。",
+  "title": "AI新闻速报",
+  "editorsNote": "北京时间 12 月 3 日 08:15 截稿。聊天稿 10 条；网站只收入已备妥合格配图的 6 条（01 黄仁勋国会问询、02 RTX PRO 5500 报道、03 Amazon Ergo、04 Gemini 4 Live、06 AWS 与 OpenAI 合作、10 Waymo 与 AMD）。05 城市治理、07 混元调用量、08 小鹏图灵芯片和 09 OpenAI 融资因没有与事件对得上的合格照片，只保留在聊天稿。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-03-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Nvidia",
+      "headline": "黄仁勋结束约 11 至 12 小时国会闭门问询，承认存在芯片转移，今日将出席公开听证",
+      "standfirst": "英伟达首席执行官 12 月 1 日接受美国众议院约 11 至 12 小时闭门问询后，委员会称他不再否认芯片转移存在；公开听证定于 12 月 3 日举行。",
+      "paragraphs": [
+        "12 月 1 日（美国时间星期二），英伟达首席执行官黄仁勋接受众议院外交事务委员会和中国问题特设委员会约 11 至 12 小时的闭门问询。众议院外交事务委员会官方新闻稿写到，黄仁勋表示自己看过芯片走私的报道，并不否认此事发生，这与他在 2025 年未宣誓时所称“没有证据表明存在人工智能芯片转移”形成变化。委员会同时指出，他回忆不起向新加坡公司 Megaspeed 出售了多少芯片、因此获得多少收入，以及英伟达对该公司和 Alice Huang 做了哪些尽职调查。",
+        "Axios 12 月 2 日报道，众议员 Ro Khanna 转述，黄仁勋称副总统 JD Vance 曾致电英伟达董事会，推动他复职；白宫和副总统办公室未回应置评请求。英国广播公司报道，参议员 Ron Wyden 和 Elizabeth Warren 12 月 2 日致信，要求英伟达解释收入按地区披露口径的调整，并在 12 月 14 日前答复。黄仁勋定于 12 月 3 日出席参议院银行委员会公开听证，北京时间将在今晚举行。"
+      ],
+      "whyItMatters": "全球最重要的人工智能芯片公司负责人在宣誓后改口承认“芯片转移存在”，又将在公开听证中面对同样问题，会直接影响美国出口管制和下一步对华芯片政策。",
+      "caveats": [
+        "闭门问询全文尚未公布，目前依据是议员和委员会的转述。黄仁勋同时否认知道英伟达芯片经 Megaspeed 流入中国，并把出口合规职责指向首席法务官 Tim Teter，后者已在 12 月 2 日接受问询。问询时长有“约 11 小时”和“约 12 小时”两种说法。"
+      ],
+      "figures": [
+        "闭门问询持续约 11 至 12 小时",
+        "参议院公开听证定于美国 12 月 3 日举行",
+        "Wyden 与 Warren 要求英伟达在 12 月 14 日前答复"
+      ],
+      "publishedAt": "2026-12-02T08:00:00+08:00",
+      "publishedAtNote": "问询于美国 12 月 1 日举行；委员会新闻稿标注 December 1, 2026。Axios 于 12 月 2 日报道 Vance 相关转述，BBC 报道 12 月 2 日信件。条目时间按主要后续披露的 12 月 2 日计。",
+      "sources": [
+        {
+          "name": "众议院外交事务委员会｜问询要点新闻稿",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+          "role": "primary"
+        },
+        {
+          "name": "Axios｜Khanna 转述 Vance 致电董事会",
+          "url": "https://www.axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna",
+          "role": "secondary"
+        },
+        {
+          "name": "英国广播公司｜问询要点与公开听证预告",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
+          "role": "secondary"
+        },
+        {
+          "name": "The Verge｜问询后续与 Teter 问询",
+          "url": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-03/morning-01.jpg",
+        "alt": "拼图左侧为美国副总统 JD Vance 近景，右侧为黄仁勋 12 月 1 日在国会山走廊离开，身穿深色大衣和蓝色领带。",
+        "credit": "Axios 刊载照片：Vance 为 Finn Gomez/Getty Images，黄仁勋为 Paul Vernon / POOL / AFP via Getty Images",
+        "sourcePage": "https://www.axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna",
+        "retrievedFrom": "https://images.axios.com/0pBh7zt3K2WtIHwD0bN97ngihTQ=/0x0:1920x1080/1366x768/2026/12/02/1796178661171.jpeg",
+        "retrievedAt": "2026-12-03T00:16:00Z"
+      }
+    },
+    {
+      "id": "2026-12-03-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "The Information",
+      "headline": "《The Information》报道中国企业大规模下单英伟达桌面芯片做训练，英伟达暂停 256 卡服务器项目",
+      "standfirst": "报道称，包括字节跳动在内的公司测试用大量 RTX PRO 5500 承担较小模型预训练；知情人士还称英伟达已暂停 256 卡机架项目。",
+      "paragraphs": [
+        "美国科技媒体《The Information》12 月 2 日援引三名知情人士报道，包括字节跳动在内的中国公司在测试中发现，把大量英伟达 RTX PRO 5500 桌面级专业显卡连接在一起，可以承担较小规模人工智能模型的预训练。这款芯片于今年 9 月发布，符合美国现行出口规定，可以销往中国。",
+        "韩联社 12 月 3 日清晨和韩国《金融新闻》转述同一报道称，一名知情人士和两名英伟达员工说，相关订单总量至少达到 1000 万张；英伟达计划在未来一到两年生产约 600 万张。报道还称，英伟达一度开发可装 256 张该芯片的服务器机架，但在等待美中两国政府进一步指导期间已暂停该项目。知情人士说，中国政府是否允许大规模采购仍不明确；使用中还出现内存不足。"
+      ],
+      "whyItMatters": "在美国收紧向为中国企业提供算力的海外数据中心出口许可之后，这是又一条可能改写训练算力来源的路径，也把英伟达自己的产品规划直接卷进了监管不确定里。",
+      "caveats": [
+        "英伟达和相关中国公司尚未公开证实这些订单和测试。1000 万张是知情人士转述，远高于英伟达规划产能，不代表已经交货。行业人士对单卡售价约 1.1 万美元的估算也尚未得到官方确认。"
+      ],
+      "figures": [
+        "知情人士称订单至少 1000 万张",
+        "英伟达规划未来一到两年生产约 600 万张",
+        "256 卡服务器机架项目据报已暂停"
+      ],
+      "publishedAt": "2026-12-03T06:31:00+08:00",
+      "publishedAtNote": "《The Information》报道日期为 12 月 2 日。韩联社稿件标注 2026年12月3日 07:31（韩国时间，约北京时间 06:31）。",
+      "sources": [
+        {
+          "name": "韩联社｜转述 The Information 报道",
+          "url": "https://www.yna.co.kr/view/AKR20261203017700009",
+          "role": "primary"
+        },
+        {
+          "name": "韩国《金融新闻》｜英文转述",
+          "url": "https://en.fnnews.com/news/202612030750164912",
+          "role": "secondary"
+        },
+        {
+          "name": "英伟达｜RTX PRO 5500 产品页",
+          "url": "https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-5500/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-03/morning-02.jpg",
+        "alt": "英伟达官方产品照片：一块黑色 RTX PRO 5500 工作站显卡位于深色背景上，侧面可见 NVIDIA 标识。",
+        "credit": "英伟达 RTX PRO 5500 官方产品图",
+        "sourcePage": "https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-5500/",
+        "retrievedFrom": "https://www.nvidia.com/content/dam/en-zz/nvidiaweb/products/workstations/professional-desktop-gpus/rtx-pro-5500/nvidia-workstation-rtx-pro-5500-og.jpg",
+        "retrievedAt": "2026-12-03T00:17:00Z"
+      }
+    },
+    {
+      "id": "2026-12-03-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Amazon Ergo",
+      "headline": "亚马逊发布开源权重模型 Ergo，并推出加速推理的 Trainium3SR",
+      "standfirst": "Amazon Ergo 在 AWS re:Invent 以开源权重形式发布，官方称标准速度为每秒 400 个输出词元，并同步推出用于加速解码的 Trainium3SR。",
+      "paragraphs": [
+        "亚马逊 12 月 1 日在 AWS re:Invent 发布开源权重模型 Amazon Ergo，面向软件工程和智能体工作。官方产品页写明，它是总参数 1.1 万亿的混合专家模型，每个词元激活 550 亿参数，上下文窗口 100 万词元，单次输出上限 12.8 万词元。在 Amazon Bedrock 上，标准速度为每秒 400 个输出词元；有限预览的 Turbo 模式可达每秒 2200 个输出词元。全球跨区域推理定价为每百万输入词元 1 美元、输出 3 美元、缓存读取 0.03 美元。权重可从 Hugging Face 下载，并允许按许可商用。",
+        "同日发布的 Trainium3SR 把 Trainium3 与一款基于 SRAM 的芯片搭配，由 Trainium3 负责预填充、新芯片负责解码。亚马逊称，Ergo 在其报告的七项编程基准中，在美国开源权重模型里全部排第一，在全部对比模型里有四项排第一。"
+      ],
+      "whyItMatters": "云计算规模最大的公司把自研模型和自研推理芯片绑在一起开源推出，会直接进入开发者选用开源模型、也选用哪家云来跑模型的比较名单。",
+      "caveats": [
+        "多数基准数字来自亚马逊自己的评测；在 DeepSWE 和 AutomationBench 等对比里，Kimi K3.1 Pro 仍排在 Ergo 前面。Turbo 模式目前只是有限预览。"
+      ],
+      "figures": [
+        "总参数 1.1 万亿，每词元激活 550 亿参数",
+        "标准每秒 400 个输出词元，Turbo 预览每秒 2200 个",
+        "定价每百万词元输入 1 美元、输出 3 美元"
+      ],
+      "publishedAt": "2026-12-01T12:00:00+08:00",
+      "publishedAtNote": "Amazon 官方介绍页标注 Published: December 01, 2026。拉斯维加斯发布对应北京时间 12 月 1 日晚至 12 月 2 日凌晨。条目采用官方发布日。",
+      "sources": [
+        {
+          "name": "Amazon 官方介绍｜Introducing Amazon Ergo",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "role": "primary"
+        },
+        {
+          "name": "Amazon Ergo 产品页",
+          "url": "https://aws.amazon.com/products/ergo/",
+          "role": "secondary"
+        },
+        {
+          "name": "Amazon Ergo 定价页",
+          "url": "https://aws.amazon.com/products/ergo/pricing/",
+          "role": "secondary"
+        },
+        {
+          "name": "Amazon｜Trainium3SR 官方说明",
+          "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-03/morning-03.jpg",
+        "alt": "Amazon 官方发布图，黑底白字写有 Introducing Amazon Ergo，副标题为开源权重模型，用于智能体编程和专业工作。",
+        "credit": "Amazon 官方发布图",
+        "sourcePage": "https://www.aboutamazon.com/amazon-ergo",
+        "retrievedFrom": "https://assets.aboutamazon.com/dims4/default/d7e762c/2147483647/strip/true/crop/1920x960+0+60/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F6b%2F67%2F1ebd35c1479095515c9910b81bb5%2Famazon-ergo-amazon-news.jpg",
+        "retrievedAt": "2026-12-03T00:16:00Z"
+      }
+    },
+    {
+      "id": "2026-12-03-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Gemini 4 Live",
+      "headline": "Google 发布 Gemini 4 Live 和 Live Translate，首次音频延迟降至 0.39 秒",
+      "standfirst": "Google 12 月 2 日发布新一代实时语音和翻译模型，并称它们已开始进入 Gemini 应用、搜索、翻译和 Meet。",
+      "paragraphs": [
+        "Google 12 月 2 日在官方博客宣布 Gemini 4 Live 和 Gemini 4 Live Translate。官方称，Gemini 4 Live 的首次音频输出延迟从五代超过 1 秒降至 0.39 秒，比 Gemini 3.8 Live 快 3 倍以上；开发者可调节思考等级，高思考模式下 Tau Voice v2 得分为 79.6%，前代为 65.1%。新模型还加入定制语音复刻和主动视频，可在画面变化时主动开口。",
+        "Gemini 4 Live Translate 覆盖 70 多种语言，翻译启动时间从超过 3 秒降至不到 2 秒，并增加自动回声消除。两款模型已在 Google AI Studio 和 Gemini Live API 上线，开发者可使用 2000 多种预设语音；Gemini 4 Live 已进入 Gemini 应用和 Antigravity，并正在推送到搜索；Live Translate 正在进入 Google 翻译和 Google Meet。Google 称，计划 12 月 10 日发布的智能眼镜也将使用这两款模型。"
+      ],
+      "whyItMatters": "这是把 Gemini 4 能力落到实时语音和现场翻译上，会直接改变手机、会议和即将上市的眼镜里“能不能立刻开口说、立刻听懂”的体验。",
+      "caveats": [
+        "延迟和评分均为 Google 自行公布。定制语音复刻面向更高用量档位，并附带同意验证。Ars Technica 将翻译启动时间具体写为从 3.2 秒降至 1.83 秒。"
+      ],
+      "figures": [
+        "首次音频延迟 0.39 秒，官方称比上一代快 3 倍以上",
+        "翻译启动时间从超过 3 秒降至不到 2 秒",
+        "开发者可使用 2000 多种预设语音；智能眼镜计划 12 月 10 日发布"
+      ],
+      "publishedAt": "2026-12-02T12:00:00+08:00",
+      "publishedAtNote": "Google 官方博客标注 Dec 02, 2026。Ars Technica 标注 Dec 2, 2026 2:21 pm。IT之家中文报道时间为 12 月 3 日 01:16。",
+      "sources": [
+        {
+          "name": "Google 官方博客｜Gemini 4 Live 与 Live Translate",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "role": "primary"
+        },
+        {
+          "name": "Ars Technica｜独立报道",
+          "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家｜中文报道",
+          "url": "https://www.ithome.com/1/036/051.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-03/morning-04.png",
+        "alt": "Google 官方博客题图，浅蓝色背景上写有 Introducing Gemini 4 Live & Gemini 4 Live Translate，下方是 Gemini 星形标识。",
+        "credit": "Google 官方博客题图",
+        "sourcePage": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "retrievedFrom": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
+        "retrievedAt": "2026-12-03T00:16:00Z"
+      }
+    },
+    {
+      "id": "2026-12-03-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "AWS x OpenAI",
+      "headline": "AWS 与 OpenAI 扩大合作：网络模型上云、提供最多 2500 万美元额度，并可把模型放到客户自己的数据中心",
+      "standfirst": "双方在 re:Invent 宣布，合格客户可在 Amazon Bedrock 使用 OpenAI 网络模型，并首次能通过 AI Factories 把模型放到自有数据中心。",
+      "paragraphs": [
+        "OpenAI 和 AWS 12 月 1 日在 re:Invent 宣布扩大合作。OpenAI 官方新闻写到，合格客户可通过 Amazon Bedrock 使用 GPT-6 Cyber 等网络模型，用于发现应用漏洞和测试防御；双方提供由 OpenAI 出资、总额最多 2500 万美元的 AWS 额度，每家合格客户最高 5 万美元，有效期至 2027 年 3 月 31 日。",
+        "AWS 称，将把安全服务 Continuum 与 OpenAI 的 Daybreak 打通，并新增联合前线工程支持，派人进入客户环境协助把人工智能投入生产。AWS 还宣布，AWS AI Factories 首次通过 Amazon Bedrock 把 OpenAI 模型放到客户自己的数据中心，供对监管、安全和数据驻留有严格要求的机构使用。OpenAI 称，其模型在 Bedrock 上线不到 6 个月，增速已超过该平台上的其他供应商。"
+      ],
+      "whyItMatters": "这让企业可以在已经使用的 AWS 环境里直接用 OpenAI 的网络和前沿模型，甚至不必把数据送出自己的机房，会改写对受监管行业来说“模型只能在哪跑”的选择。",
+      "caveats": [
+        "2500 万美元额度面向合格客户和指定模型，不是向所有用户普遍发放。“增速最快”是 OpenAI 的自我陈述。"
+      ],
+      "figures": [
+        "额度总额最多 2500 万美元，每家合格客户最高 5 万美元",
+        "额度有效期至 2027 年 3 月 31 日",
+        "OpenAI 称模型在 Bedrock 上线不到 6 个月"
+      ],
+      "publishedAt": "2026-12-01T12:00:00+08:00",
+      "publishedAtNote": "OpenAI 官方新闻标注 December 1, 2026。AWS 官方新闻标注 Published: December 01, 2026，Updated: December 02, 2026。",
+      "sources": [
+        {
+          "name": "OpenAI 官方新闻｜与 AWS 扩大合作",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+          "role": "primary"
+        },
+        {
+          "name": "AWS 官方新闻｜企业安全与落地合作",
+          "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-03/morning-05.png",
+        "alt": "OpenAI 官方新闻配图，绿色水彩背景上写有 OpenAI and AWS expand partnership at re:Invent。",
+        "credit": "OpenAI 官方新闻配图",
+        "sourcePage": "https://openai.com/index/openai-aws-reinvent-2026/",
+        "retrievedFrom": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill",
+        "retrievedAt": "2026-12-03T00:16:00Z"
+      }
+    },
+    {
+      "id": "2026-12-03-morning-06",
+      "rank": 6,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Waymo",
+      "headline": "Waymo 选择 AMD 嵌入式处理器，为自动驾驶计算平台签订多年合作",
+      "standfirst": "Waymo 12 月 1 日宣布与 AMD 达成为期多年的合作，用 AMD 嵌入式处理器支撑其自动驾驶平台的感知、规划和车辆控制。",
+      "paragraphs": [
+        "Waymo 12 月 1 日在官方博客宣布，与 AMD 达成多年战略合作，选择 AMD 的嵌入式计算技术，包括 x86 处理器，为其自动驾驶平台提供感知、规划与实时车辆控制所需的算力。Waymo 工程副总裁 Satish Jeyachandran 说，车载计算是 Waymo Driver 的重要组成部分，AMD 的产品线可以配合其自有技术和更广泛的合作伙伴生态，支撑服务规模扩大。",
+        "Waymo 称，其自动驾驶网约车已在美国 15 座城市运营，并仍在继续扩展。"
+      ],
+      "whyItMatters": "已经在路上大规模运营的自动驾驶公司选定新的计算供应商，说明自动驾驶算力并不只有单一芯片来源，AMD 也正式进入这一高要求场景。",
+      "caveats": [
+        "公告没有披露合同金额、芯片具体型号，以及这些处理器是补充现有方案还是替换其中哪一部分。"
+      ],
+      "figures": [
+        "多年战略合作",
+        "已在美国 15 座城市提供自动驾驶网约车服务"
+      ],
+      "publishedAt": "2026-12-01T12:00:00+08:00",
+      "publishedAtNote": "Waymo 官方博客标注 December 1, 2026。",
+      "sources": [
+        {
+          "name": "Waymo 官方博客｜选择 AMD 支撑自动驾驶计算",
+          "url": "https://waymo.com/blog/2026/12/waymoxamd/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-03/morning-06.jpg",
+        "alt": "Waymo 官方配图：深蓝色芯片纹理背景上并列写有 WAYMO 与 AMD 标识。",
+        "credit": "Waymo 官方博客配图",
+        "sourcePage": "https://waymo.com/blog/2026/12/waymoxamd/",
+        "retrievedFrom": "https://lh3.googleusercontent.com/_eKcSBHeRXxcfEb8d4cTv5Oeg_iEb0w6NGpdzieIhJMba184ZCCAyy0EkGs8DugcmPeJTEocj8U6XSmS8ttUQP1MozB9sC0QgU2d",
+        "retrievedAt": "2026-12-03T00:16:00Z"
+      }
+    }
+  ]
+}
