@@ -2,12 +2,12 @@
   "issueDate": "2026-12-03",
   "edition": "morning",
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-03T08:20:00+08:00",
-  "retrievedThrough": "2026-12-03T08:15:00+08:00",
+  "updatedAt": "2026-12-03T10:08:43+08:00",
+  "retrievedThrough": "2026-12-03T10:08:43+08:00",
   "slot": "10:00",
-  "slotNote": "北京时间 12 月 3 日早报，统一按 10:00 档期复核。实际编发约 08:00。12 月 2 日早报未上线，本期覆盖 12 月 1 日 08:15 之后约 48 小时窗口内尚未报送的硬新闻。",
+  "slotNote": "10:00 档期复查并补齐合格选题；初稿此前已上线。",
   "title": "AI新闻速报",
-  "editorsNote": "北京时间 12 月 3 日 08:15 截稿。聊天稿 10 条；网站只收入已备妥合格配图的 6 条（01 黄仁勋国会问询、02 RTX PRO 5500 报道、03 Amazon Ergo、04 Gemini 4 Live、06 AWS 与 OpenAI 合作、10 Waymo 与 AMD）。05 城市治理、07 混元调用量、08 小鹏图灵芯片和 09 OpenAI 融资因没有与事件对得上的合格照片，只保留在聊天稿。",
+  "editorsNote": "保留首版六条，复核措辞及来源后新增 Discovery Loop、九部门城市治理、GLM-5.4 接口与混元 Hy4 用量。各条按独立报道覆盖与新闻价值排序；缺合格照片的条目照常发。",
   "showSendShortlist": true,
   "stories": [
     {
@@ -16,13 +16,13 @@
       "tier": "send",
       "region": "海外",
       "kickerEn": "Nvidia",
-      "headline": "黄仁勋结束约 11 至 12 小时国会闭门问询，承认存在芯片转移，今日将出席公开听证",
-      "standfirst": "英伟达首席执行官 12 月 1 日接受美国众议院约 11 至 12 小时闭门问询后，委员会称他不再否认芯片转移存在；公开听证定于 12 月 3 日举行。",
+      "headline": "黄仁勋接受近 12 小时问询：议员称他未否认芯片违规转运",
+      "standfirst": "美国众议院委员会称，黄仁勋承认看过芯片走私的报道，并未否认这类转运存在；参议院公开听证另排在美国 12 月 3 日。",
       "paragraphs": [
         "12 月 1 日（美国时间星期二），英伟达首席执行官黄仁勋接受众议院外交事务委员会和中国问题特设委员会约 11 至 12 小时的闭门问询。众议院外交事务委员会官方新闻稿写到，黄仁勋表示自己看过芯片走私的报道，并不否认此事发生，这与他在 2025 年未宣誓时所称“没有证据表明存在人工智能芯片转移”形成变化。委员会同时指出，他回忆不起向新加坡公司 Megaspeed 出售了多少芯片、因此获得多少收入，以及英伟达对该公司和 Alice Huang 做了哪些尽职调查。",
         "Axios 12 月 2 日报道，众议员 Ro Khanna 转述，黄仁勋称副总统 JD Vance 曾致电英伟达董事会，推动他复职；白宫和副总统办公室未回应置评请求。英国广播公司报道，参议员 Ron Wyden 和 Elizabeth Warren 12 月 2 日致信，要求英伟达解释收入按地区披露口径的调整，并在 12 月 14 日前答复。黄仁勋定于 12 月 3 日出席参议院银行委员会公开听证，北京时间将在今晚举行。"
       ],
-      "whyItMatters": "全球最重要的人工智能芯片公司负责人在宣誓后改口承认“芯片转移存在”，又将在公开听证中面对同样问题，会直接影响美国出口管制和下一步对华芯片政策。",
+      "whyItMatters": "这轮问询增加了国会对芯片销售合规细节的追问。对依赖美国芯片的研究团队来说，更值得关注的是公开听证后是否真的出现新的出口限制。",
       "caveats": [
         "闭门问询全文尚未公布，目前依据是议员和委员会的转述。黄仁勋同时否认知道英伟达芯片经 Megaspeed 流入中国，并把出口合规职责指向首席法务官 Tim Teter，后者已在 12 月 2 日接受问询。问询时长有“约 11 小时”和“约 12 小时”两种说法。"
       ],
@@ -31,8 +31,8 @@
         "参议院公开听证定于美国 12 月 3 日举行",
         "Wyden 与 Warren 要求英伟达在 12 月 14 日前答复"
       ],
-      "publishedAt": "2026-12-02T08:00:00+08:00",
-      "publishedAtNote": "问询于美国 12 月 1 日举行；委员会新闻稿标注 December 1, 2026。Axios 于 12 月 2 日报道 Vance 相关转述，BBC 报道 12 月 2 日信件。条目时间按主要后续披露的 12 月 2 日计。",
+      "publishedAt": null,
+      "publishedAtNote": "委员会新闻稿注明美国 12 月 1 日，未标钟点；独立媒体于 12 月 2 日跟进。",
       "sources": [
         {
           "name": "众议院外交事务委员会｜问询要点新闻稿",
@@ -66,62 +66,165 @@
       }
     },
     {
-      "id": "2026-12-03-morning-02",
-      "rank": 2,
-      "tier": "send",
+      "kickerEn": "Discovery Loop",
       "region": "海外",
-      "kickerEn": "The Information",
-      "headline": "《The Information》报道中国企业大规模下单英伟达桌面芯片做训练，英伟达暂停 256 卡服务器项目",
-      "standfirst": "报道称，包括字节跳动在内的公司测试用大量 RTX PRO 5500 承担较小模型预训练；知情人士还称英伟达已暂停 256 卡机架项目。",
+      "headline": "前谷歌首席科学家联手三位旧同事创业，种子轮融到 12 亿美元",
+      "standfirst": "Jeff Dean 的新公司 Discovery Loop 宣布完成 12 亿美元种子轮，想用 AI 加快科学与工程研究。",
       "paragraphs": [
-        "美国科技媒体《The Information》12 月 2 日援引三名知情人士报道，包括字节跳动在内的中国公司在测试中发现，把大量英伟达 RTX PRO 5500 桌面级专业显卡连接在一起，可以承担较小规模人工智能模型的预训练。这款芯片于今年 9 月发布，符合美国现行出口规定，可以销往中国。",
-        "韩联社 12 月 3 日清晨和韩国《金融新闻》转述同一报道称，一名知情人士和两名英伟达员工说，相关订单总量至少达到 1000 万张；英伟达计划在未来一到两年生产约 600 万张。报道还称，英伟达一度开发可装 256 张该芯片的服务器机架，但在等待美中两国政府进一步指导期间已暂停该项目。知情人士说，中国政府是否允许大规模采购仍不明确；使用中还出现内存不足。"
+        "Discovery Loop 由 Jeff Dean、Sanjay Ghemawat、Oriol Vinyals 和 Quoc Le 创办。Dean 在公司公告中说，本轮由 Radical Ventures 和 Khosla Ventures 领投，Lightspeed、Kleiner Perkins、Doerr Capital 以及谷歌母公司 Alphabet 跟投。公司还列出 200 多名个人投资者，包括李飞飞、Geoffrey Hinton 和 Yann LeCun。",
+        "这家公司不是要再做一个通用聊天助手。它瞄准的是研究人员反复提出假设、运行实验、根据结果修改下一轮方案的过程。四位创办人今年 8 月启动项目，现阶段公开信息主要是团队、融资和研发方向，还没有供一般用户使用的产品。"
       ],
-      "whyItMatters": "在美国收紧向为中国企业提供算力的海外数据中心出口许可之后，这是又一条可能改写训练算力来源的路径，也把英伟达自己的产品规划直接卷进了监管不确定里。",
+      "whyItMatters": "谷歌一边失去研究人才，一边投资他们的新公司。对研究者来说，之后最值得看的不是融资记录，而是这些系统能否让更多团队用更少时间完成可复验的实验。",
       "caveats": [
-        "英伟达和相关中国公司尚未公开证实这些订单和测试。1000 万张是知情人士转述，远高于英伟达规划产能，不代表已经交货。行业人士对单卡售价约 1.1 万美元的估算也尚未得到官方确认。"
+        "公司没有披露估值、产品发布日期或独立验证过的科研成果。"
       ],
       "figures": [
-        "知情人士称订单至少 1000 万张",
-        "英伟达规划未来一到两年生产约 600 万张",
-        "256 卡服务器机架项目据报已暂停"
+        "种子轮 12 亿美元",
+        "超过 200 位个人投资者"
       ],
-      "publishedAt": "2026-12-03T06:31:00+08:00",
-      "publishedAtNote": "《The Information》报道日期为 12 月 2 日。韩联社稿件标注 2026年12月3日 07:31（韩国时间，约北京时间 06:31）。",
       "sources": [
         {
-          "name": "韩联社｜转述 The Information 报道",
-          "url": "https://www.yna.co.kr/view/AKR20261203017700009",
+          "name": "Discovery Loop｜Jeff Dean 融资公告",
+          "url": "https://www.discoveryloop.com/blog/our-seed-round/",
           "role": "primary"
         },
         {
-          "name": "韩国《金融新闻》｜英文转述",
-          "url": "https://en.fnnews.com/news/202612030750164912",
+          "name": "路透｜融资报道",
+          "url": "https://www.reuters.com/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
           "role": "secondary"
         },
         {
-          "name": "英伟达｜RTX PRO 5500 产品页",
-          "url": "https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-5500/",
+          "name": "金融时报｜团队与资本报道",
+          "url": "https://www.ft.com/content/58cb20e7-359f-4bc3-a30f-eeb271a57235",
+          "role": "secondary"
+        },
+        {
+          "name": "Axios｜融资报道",
+          "url": "https://www.axios.com/2026/12/02/discovery-loop-google-jeff-dean",
           "role": "secondary"
         }
       ],
+      "publishedAt": null,
+      "publishedAtNote": "公司原文标注美国 12 月 2 日，未标注具体发布时间。",
       "image": {
         "status": "archived",
-        "file": "2026-12-03/morning-02.jpg",
-        "alt": "英伟达官方产品照片：一块黑色 RTX PRO 5500 工作站显卡位于深色背景上，侧面可见 NVIDIA 标识。",
-        "credit": "英伟达 RTX PRO 5500 官方产品图",
-        "sourcePage": "https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-5500/",
-        "retrievedFrom": "https://www.nvidia.com/content/dam/en-zz/nvidiaweb/products/workstations/professional-desktop-gpus/rtx-pro-5500/nvidia-workstation-rtx-pro-5500-og.jpg",
-        "retrievedAt": "2026-12-03T00:17:00Z"
-      }
+        "file": "2026-12-03/morning-discovery-loop.jpg",
+        "alt": "Discovery Loop 联合创始人 Jeff Dean 的报道配图：他戴眼镜，身穿蓝色衬衫，坐在麦克风前。非融资现场。",
+        "credit": "David Paul Morris / Bloomberg via Getty Images，经 Axios 刊载",
+        "sourcePage": "https://www.axios.com/2026/12/02/discovery-loop-google-jeff-dean",
+        "retrievedFrom": "https://images.axios.com/B-p3OMo_wI6kGnshvK0WgpvXPDc=/0x0:4000x2250/1920x1080/2026/12/02/1796237377060.jpeg?w=3840",
+        "retrievedAt": "2026-12-03T02:08:43+00:00"
+      },
+      "rank": 2,
+      "id": "2026-12-03-morning-02",
+      "tier": "send"
     },
     {
       "id": "2026-12-03-morning-03",
       "rank": 3,
       "tier": "send",
       "region": "海外",
+      "kickerEn": "Gemini 4 Live",
+      "headline": "Google 推出 Gemini 4 Live，首段语音延迟降至 0.39 秒",
+      "standfirst": "Google 12 月 2 日发布新一代实时语音和翻译模型，并称它们已开始进入 Gemini 应用、搜索、翻译和 Meet。",
+      "paragraphs": [
+        "Google 12 月 2 日在官方博客宣布 Gemini 4 Live 和 Gemini 4 Live Translate。官方称，Gemini 4 Live 的首次音频输出延迟从五代超过 1 秒降至 0.39 秒，比 Gemini 3.8 Live 快 3 倍以上；开发者可调节思考等级，高思考模式下 Tau Voice v2 得分为 79.6%，前代为 65.1%。新模型还加入定制语音复刻和主动视频，可在画面变化时主动开口。",
+        "Gemini 4 Live Translate 覆盖 70 多种语言，翻译启动时间从超过 3 秒降至不到 2 秒，并增加自动回声消除。两款模型已在 Google AI Studio 和 Gemini Live API 上线，开发者可使用 2000 多种预设语音；Gemini 4 Live 已进入 Gemini 应用和 Antigravity，并正在推送到搜索；Live Translate 正在进入 Google 翻译和 Google Meet。Google 称，计划 12 月 10 日发布的智能眼镜也将使用这两款模型。"
+      ],
+      "whyItMatters": "这是把 Gemini 4 能力落到实时语音和现场翻译上，会直接改变手机、会议和即将上市的眼镜里“能不能立刻开口说、立刻听懂”的体验。",
+      "caveats": [
+        "延迟和评分均为 Google 自行公布。定制语音复刻面向更高用量档位，并附带同意验证。Ars Technica 将翻译启动时间具体写为从 3.2 秒降至 1.83 秒。"
+      ],
+      "figures": [
+        "首次音频延迟 0.39 秒，官方称比上一代快 3 倍以上",
+        "翻译启动时间从超过 3 秒降至不到 2 秒",
+        "开发者可使用 2000 多种预设语音；智能眼镜计划 12 月 10 日发布"
+      ],
+      "publishedAt": "2026-12-02T12:00:00+08:00",
+      "publishedAtNote": "Google 官方博客标注 Dec 02, 2026。Ars Technica 标注 Dec 2, 2026 2:21 pm。IT之家中文报道时间为 12 月 3 日 01:16。",
+      "sources": [
+        {
+          "name": "Google 官方博客｜Gemini 4 Live 与 Live Translate",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "role": "primary"
+        },
+        {
+          "name": "Ars Technica｜独立报道",
+          "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家｜中文报道",
+          "url": "https://www.ithome.com/1/036/051.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-03/morning-04.png",
+        "alt": "Google 官方博客题图，浅蓝色背景上写有 Introducing Gemini 4 Live & Gemini 4 Live Translate，下方是 Gemini 星形标识。",
+        "credit": "Google 官方博客题图",
+        "sourcePage": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "retrievedFrom": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
+        "retrievedAt": "2026-12-03T00:16:00Z"
+      }
+    },
+    {
+      "kickerEn": "City AI",
+      "region": "国内",
+      "headline": "九部门部署城市治理智能体，2030 年前瞄准燃气、桥梁与防汛预警",
+      "standfirst": "住建部等九部门公布意见，探索让 AI 从发现设施异常做起，并把预警接到现有城市应急流程。",
+      "paragraphs": [
+        "国家数据局 12 月 2 日公开了九部门联合印发的意见，提出到 2030 年建成一批标志性项目，打造面向城市治理的国产智能体。意见点名燃气、供排水、桥梁、隧道等设施：先用传感器采数据，再探索让 AI 汇总异常、辅助风险研判。交通、消防和应急部门也被要求打通部分数据和预警流程。",
+        "另一项具体要求是逐步建立建筑和市政设施的信息库，让同一栋建筑的档案能与数字模型关联。文件同时要求按规定做模型安全评估、管理算法备案，并在数据安全前提下推动公共数据开发。"
+      ],
+      "whyItMatters": "居民可能先在漏水、内涝或设施隐患的处置上感到变化。关键是预警有没有送到能处置的人手里，而不是城市多了一个聊天入口。",
+      "caveats": [
+        "2030 年是目标；文件不代表各城市已上线，也没有给出统一名单或具体建设预算。"
+      ],
+      "figures": [
+        "9 部门联合印发",
+        "目标时间：2030 年"
+      ],
+      "sources": [
+        {
+          "name": "国家数据局｜九部门意见原文",
+          "url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/1202/20261202193631146753972_pc.html",
+          "role": "primary"
+        },
+        {
+          "name": "人民网｜试点与政策报道",
+          "url": "https://finance.people.com.cn/n1/2026/1202/c1004-40844602.html",
+          "role": "secondary"
+        },
+        {
+          "name": "新华社报道｜京报网刊载",
+          "url": "https://news.bjd.com.cn/2026/12/02/12051806.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "央视新闻｜中新网刊载",
+          "url": "https://www.chinanews.com/gn/2026/12-02/10741403.shtml",
+          "role": "secondary"
+        }
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "国家数据局于 12 月 2 日公开，意见落款 11 月 19 日；官网未标钟点。",
+      "image": {
+        "status": "gap",
+        "gapReason": "政策原文无现场照片；未用文件截图、通用城市照片或无关地标代替。"
+      },
+      "rank": 4,
+      "id": "2026-12-03-morning-04",
+      "tier": "send"
+    },
+    {
+      "id": "2026-12-03-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
       "kickerEn": "Amazon Ergo",
-      "headline": "亚马逊发布开源权重模型 Ergo，并推出加速推理的 Trainium3SR",
+      "headline": "亚马逊用开放权重模型 Ergo 争编程用户，另推推理芯片",
       "standfirst": "Amazon Ergo 在 AWS re:Invent 以开源权重形式发布，官方称标准速度为每秒 400 个输出词元，并同步推出用于加速解码的 Trainium3SR。",
       "paragraphs": [
         "亚马逊 12 月 1 日在 AWS re:Invent 发布开源权重模型 Amazon Ergo，面向软件工程和智能体工作。官方产品页写明，它是总参数 1.1 万亿的混合专家模型，每个词元激活 550 亿参数，上下文窗口 100 万词元，单次输出上限 12.8 万词元。在 Amazon Bedrock 上，标准速度为每秒 400 个输出词元；有限预览的 Turbo 模式可达每秒 2200 个输出词元。全球跨区域推理定价为每百万输入词元 1 美元、输出 3 美元、缓存读取 0.03 美元。权重可从 Hugging Face 下载，并允许按许可商用。",
@@ -171,62 +274,155 @@
       }
     },
     {
-      "id": "2026-12-03-morning-04",
-      "rank": 4,
+      "id": "2026-12-03-morning-06",
+      "rank": 6,
       "tier": "send",
-      "region": "海外",
-      "kickerEn": "Gemini 4 Live",
-      "headline": "Google 发布 Gemini 4 Live 和 Live Translate，首次音频延迟降至 0.39 秒",
-      "standfirst": "Google 12 月 2 日发布新一代实时语音和翻译模型，并称它们已开始进入 Gemini 应用、搜索、翻译和 Meet。",
+      "region": "国内",
+      "kickerEn": "The Information",
+      "headline": "媒体称中国企业转向英伟达桌面卡，千万张订单尚未获证实",
+      "standfirst": "报道称，包括字节跳动在内的公司测试用大量 RTX PRO 5500 承担较小模型预训练；知情人士还称英伟达已暂停 256 卡机架项目。",
       "paragraphs": [
-        "Google 12 月 2 日在官方博客宣布 Gemini 4 Live 和 Gemini 4 Live Translate。官方称，Gemini 4 Live 的首次音频输出延迟从五代超过 1 秒降至 0.39 秒，比 Gemini 3.8 Live 快 3 倍以上；开发者可调节思考等级，高思考模式下 Tau Voice v2 得分为 79.6%，前代为 65.1%。新模型还加入定制语音复刻和主动视频，可在画面变化时主动开口。",
-        "Gemini 4 Live Translate 覆盖 70 多种语言，翻译启动时间从超过 3 秒降至不到 2 秒，并增加自动回声消除。两款模型已在 Google AI Studio 和 Gemini Live API 上线，开发者可使用 2000 多种预设语音；Gemini 4 Live 已进入 Gemini 应用和 Antigravity，并正在推送到搜索；Live Translate 正在进入 Google 翻译和 Google Meet。Google 称，计划 12 月 10 日发布的智能眼镜也将使用这两款模型。"
+        "美国科技媒体《The Information》12 月 2 日援引三名知情人士报道，包括字节跳动在内的中国公司在测试中发现，把大量英伟达 RTX PRO 5500 桌面级专业显卡连接在一起，可以承担较小规模人工智能模型的预训练。这款芯片于今年 9 月发布，符合美国现行出口规定，可以销往中国。",
+        "韩联社 12 月 3 日清晨和韩国《金融新闻》转述同一报道称，一名知情人士和两名英伟达员工说，相关订单总量至少达到 1000 万张；知情人士称英伟达计划在未来一到两年生产约 600 万张。报道还称，英伟达一度开发可装 256 张该芯片的服务器机架，但在等待美中两国政府进一步指导期间已暂停该项目。知情人士说，中国政府是否允许大规模采购仍不明确；使用中还出现内存不足。"
       ],
-      "whyItMatters": "这是把 Gemini 4 能力落到实时语音和现场翻译上，会直接改变手机、会议和即将上市的眼镜里“能不能立刻开口说、立刻听懂”的体验。",
+      "whyItMatters": "在美国收紧向为中国企业提供算力的海外数据中心出口许可之后，这是又一条可能改写训练算力来源的路径，也把英伟达自己的产品规划直接卷进了监管不确定里。",
       "caveats": [
-        "延迟和评分均为 Google 自行公布。定制语音复刻面向更高用量档位，并附带同意验证。Ars Technica 将翻译启动时间具体写为从 3.2 秒降至 1.83 秒。"
+        "英伟达和相关中国公司尚未公开证实这些订单和测试。1000 万张是知情人士转述，远高于英伟达规划产能，不代表已经交货。行业人士对单卡售价约 1.1 万美元的估算也尚未得到官方确认。"
       ],
       "figures": [
-        "首次音频延迟 0.39 秒，官方称比上一代快 3 倍以上",
-        "翻译启动时间从超过 3 秒降至不到 2 秒",
-        "开发者可使用 2000 多种预设语音；智能眼镜计划 12 月 10 日发布"
+        "知情人士称订单至少 1000 万张",
+        "英伟达规划未来一到两年生产约 600 万张",
+        "256 卡服务器机架项目据报已暂停"
       ],
-      "publishedAt": "2026-12-02T12:00:00+08:00",
-      "publishedAtNote": "Google 官方博客标注 Dec 02, 2026。Ars Technica 标注 Dec 2, 2026 2:21 pm。IT之家中文报道时间为 12 月 3 日 01:16。",
+      "publishedAt": "2026-12-03T00:30:00+08:00",
+      "publishedAtNote": "原报 12 月 2 日 08:30 PST；北京时间 12 月 3 日 00:30。多个转载共享同一报道，不重复计为独立调查。",
       "sources": [
         {
-          "name": "Google 官方博客｜Gemini 4 Live 与 Live Translate",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "name": "The Information｜调查原文",
+          "url": "https://www.theinformation.com/articles/nvidias-desktop-chips-become-chinas-fallback-ai-training",
           "role": "primary"
         },
         {
-          "name": "Ars Technica｜独立报道",
-          "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+          "name": "韩联社｜转述 The Information 报道",
+          "url": "https://www.yna.co.kr/view/AKR20261203017700009",
           "role": "secondary"
         },
         {
-          "name": "IT之家｜中文报道",
-          "url": "https://www.ithome.com/1/036/051.htm",
+          "name": "韩国《金融新闻》｜英文转述",
+          "url": "https://en.fnnews.com/news/202612030750164912",
+          "role": "secondary"
+        },
+        {
+          "name": "英伟达｜RTX PRO 5500 产品页",
+          "url": "https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-5500/",
           "role": "secondary"
         }
       ],
       "image": {
         "status": "archived",
-        "file": "2026-12-03/morning-04.png",
-        "alt": "Google 官方博客题图，浅蓝色背景上写有 Introducing Gemini 4 Live & Gemini 4 Live Translate，下方是 Gemini 星形标识。",
-        "credit": "Google 官方博客题图",
-        "sourcePage": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-        "retrievedFrom": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
-        "retrievedAt": "2026-12-03T00:16:00Z"
+        "file": "2026-12-03/morning-02.jpg",
+        "alt": "英伟达官方产品照片：一块黑色 RTX PRO 5500 工作站显卡位于深色背景上，侧面可见 NVIDIA 标识。",
+        "credit": "英伟达 RTX PRO 5500 官方产品图",
+        "sourcePage": "https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-5500/",
+        "retrievedFrom": "https://www.nvidia.com/content/dam/en-zz/nvidiaweb/products/workstations/professional-desktop-gpus/rtx-pro-5500/nvidia-workstation-rtx-pro-5500-og.jpg",
+        "retrievedAt": "2026-12-03T00:17:00Z"
       }
     },
     {
-      "id": "2026-12-03-morning-05",
-      "rank": 5,
-      "tier": "send",
+      "kickerEn": "Z.ai",
+      "region": "国内",
+      "headline": "智谱开放 GLM-5.4 API，百万词元上下文上线，定价不涨",
+      "standfirst": "此前已公布的 GLM-5.4 现在能通过正式接口接入应用，且同日进入法国 Mistral 的欧洲云服务。",
+      "paragraphs": [
+        "12 月 2 日，智谱的开放平台公布 GLM-5.4 正式接口。Mistral 同日确认，开发者可用现有的云端 API 访问该模型，也可以让它从界面截图或架构图入手协助写代码。Mistral 列出的上限为 100 万词元输入、12.8 万词元输出，并支持调用工具、按固定格式输出和复用已处理的上下文。",
+        "国内报道援引智谱称，接口定价与上代一致；Mistral 也披露了该平台上沿用 GLM-5.3 的标价。11 月 23 日的模型介绍当时仍将 API 标为即将开放，本次变化是开发者有了可接入的接口，而非模型首次亮相。"
+      ],
+      "whyItMatters": "长代码库或设计图不必先拆成几十段再交给助手；欧洲已有 Mistral 接入的团队，也多了一个现成可测试的模型。",
+      "caveats": [
+        "最长上下文不等于整份材料都能准确推理；速率、计费和数据条款以各平台为准。"
+      ],
+      "figures": [
+        "至多 100 万词元输入",
+        "至多 12.8 万词元输出"
+      ],
+      "sources": [
+        {
+          "name": "Mistral｜GLM-5.4 同日上线公告",
+          "url": "https://mistral.ai/news/glm-5-4/",
+          "role": "primary"
+        },
+        {
+          "name": "智谱｜模型首发及 API 原状态",
+          "url": "https://z.ai/blog/glm-5.4",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家｜国内开放平台上线",
+          "url": "https://m.ithome.com/html/1035646.htm",
+          "role": "secondary"
+        }
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Mistral 公告标注 12 月 2 日，未标钟点；中文报道同日 14:40。",
+      "image": {
+        "status": "gap",
+        "gapReason": "只找到通用品牌画面与产品/文件截图，未取得与此次开放相符的新闻照片。"
+      },
+      "rank": 7,
+      "id": "2026-12-03-morning-07",
+      "tier": "alternate"
+    },
+    {
+      "kickerEn": "Tencent Hunyuan",
+      "region": "国内",
+      "headline": "腾讯称混元 Hy4 日用量首破 100 万亿词元，未披露付费占比",
+      "standfirst": "腾讯披露 Hy4 系列创下单日用量纪录。这是模型处理的词元数，不是用户数，也不是收入。",
+      "paragraphs": [
+        "12 月 2 日，《每日经济新闻》、财联社与 IT 之家分别报道，腾讯混元称 Hy4 系列模型单日首次处理超过 100 万亿词元。词元是模型处理文本等信息时用的单位；一条指令及其多轮处理可以消耗大量词元。同个用户反复发起任务，也会被累计在用量中。",
+        "IT 之家引述腾讯给出的口径，成本较低的 Hy4 flash 也是系列的一部分。它的公开 API 每百万输入词元为 0.5 元，输出 2 元。腾讯未把新披露的单日数字按客户、产品或商业使用拆分，因此不能从总数推算收入。"
+      ],
+      "whyItMatters": "编程助手可以在用户没直接逐条发消息时多轮调用模型。用量破纪录说明底层消耗很大，但判断有多少人长期愿意付费，还要看另外的数据。",
+      "caveats": [
+        "多家媒体援引的是同一次腾讯披露；未见独立审计。腾讯此前披露过 WorkBuddy 的类似数量级，那是不同统计口径。"
+      ],
+      "figures": [
+        "腾讯称 Hy4 系列单日超 100 万亿词元",
+        "Hy4 flash 每百万词元输入 0.5 元、输出 2 元"
+      ],
+      "sources": [
+        {
+          "name": "每日经济新闻｜腾讯披露",
+          "url": "https://www.nbd.com.cn/articles/2026-12-02/4665912.html",
+          "role": "primary"
+        },
+        {
+          "name": "IT之家｜单日用量与公开报价",
+          "url": "https://www.ithome.com/1/035/914.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "财联社｜腾讯口径",
+          "url": "https://api3.cls.cn/share/article/2550990?app=&os=CailianpressWeb&sv=853",
+          "role": "secondary"
+        }
+      ],
+      "publishedAt": "2026-12-02T18:33:50+08:00",
+      "publishedAtNote": "每经首批报道明示北京时间。",
+      "image": {
+        "status": "gap",
+        "gapReason": "报道仅有调用量宣传卡，未取得直接相关的实拍照片。"
+      },
+      "rank": 8,
+      "id": "2026-12-03-morning-08",
+      "tier": "alternate"
+    },
+    {
+      "id": "2026-12-03-morning-09",
+      "rank": 9,
+      "tier": "alternate",
       "region": "海外",
       "kickerEn": "AWS x OpenAI",
-      "headline": "AWS 与 OpenAI 扩大合作：网络模型上云、提供最多 2500 万美元额度，并可把模型放到客户自己的数据中心",
+      "headline": "AWS 与 OpenAI 扩大合作，拟提供最多 2500 万美元额度",
       "standfirst": "双方在 re:Invent 宣布，合格客户可在 Amazon Bedrock 使用 OpenAI 网络模型，并首次能通过 AI Factories 把模型放到自有数据中心。",
       "paragraphs": [
         "OpenAI 和 AWS 12 月 1 日在 re:Invent 宣布扩大合作。OpenAI 官方新闻写到，合格客户可通过 Amazon Bedrock 使用 GPT-6 Cyber 等网络模型，用于发现应用漏洞和测试防御；双方提供由 OpenAI 出资、总额最多 2500 万美元的 AWS 额度，每家合格客户最高 5 万美元，有效期至 2027 年 3 月 31 日。",
@@ -241,8 +437,8 @@
         "额度有效期至 2027 年 3 月 31 日",
         "OpenAI 称模型在 Bedrock 上线不到 6 个月"
       ],
-      "publishedAt": "2026-12-01T12:00:00+08:00",
-      "publishedAtNote": "OpenAI 官方新闻标注 December 1, 2026。AWS 官方新闻标注 Published: December 01, 2026，Updated: December 02, 2026。",
+      "publishedAt": null,
+      "publishedAtNote": "OpenAI、AWS 公告署期美国 12 月 1 日；AWS 在 12 月 2 日更新。未使用推测钟点。",
       "sources": [
         {
           "name": "OpenAI 官方新闻｜与 AWS 扩大合作",
@@ -266,12 +462,12 @@
       }
     },
     {
-      "id": "2026-12-03-morning-06",
-      "rank": 6,
+      "id": "2026-12-03-morning-10",
+      "rank": 10,
       "tier": "alternate",
       "region": "海外",
       "kickerEn": "Waymo",
-      "headline": "Waymo 选择 AMD 嵌入式处理器，为自动驾驶计算平台签订多年合作",
+      "headline": "Waymo 选用 AMD 车载处理器，为自动驾驶平台签多年协议",
       "standfirst": "Waymo 12 月 1 日宣布与 AMD 达成为期多年的合作，用 AMD 嵌入式处理器支撑其自动驾驶平台的感知、规划和车辆控制。",
       "paragraphs": [
         "Waymo 12 月 1 日在官方博客宣布，与 AMD 达成多年战略合作，选择 AMD 的嵌入式计算技术，包括 x86 处理器，为其自动驾驶平台提供感知、规划与实时车辆控制所需的算力。Waymo 工程副总裁 Satish Jeyachandran 说，车载计算是 Waymo Driver 的重要组成部分，AMD 的产品线可以配合其自有技术和更广泛的合作伙伴生态，支撑服务规模扩大。",

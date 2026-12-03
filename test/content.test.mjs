@@ -87,7 +87,19 @@ test("the production build links originals, keeps the image gaps, and does not r
   assert.match(home, /href="\/ai-news\/search\/"/);
   assert.match(currentMorning, /125\.53/);
   assert.match(currentMorning, /cnbc\.com\/2026\/11\/20\/nvidias-7-week-losing-streak-is-longest-since-2008-financial-crisis\.html/);
-  assert.doesNotMatch(morning, /无存档图片/);
+  const latestStamp = dates.morning[0];
+  const latestDate = latestStamp.slice(0, 10);
+  const latestSuffix = latestStamp.slice(10);
+  const latestIssue = JSON.parse(fs.readFileSync(
+    path.join(issuesDir, latestDate, `morning${latestSuffix}.json`), "utf8",
+  ));
+  // Missing photos are allowed; every gap must be disclosed, not hidden.
+  for (const story of latestIssue.stories) {
+    const rendered = morning.split(`data-story-id="${story.id}">`)[1]?.split("</article>")[0];
+    assert.ok(rendered, `missing story ${story.id}`);
+    if (story.image.status === "gap") assert.match(rendered, /无存档图片/);
+    else assert.ok(rendered.includes(`/ai-news/media/${story.image.file}`));
+  }
   assert.doesNotMatch(currentMorning, /无存档图片/);
   assert.match(nov19Morning, /每股 83 美元/);
   assert.match(nov19Morning, /Gemini 4 Neon/);
