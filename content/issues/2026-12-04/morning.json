@@ -2,12 +2,12 @@
   "issueDate": "2026-12-04",
   "edition": "morning",
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-04T08:50:00+08:00",
-  "retrievedThrough": "2026-12-04T08:45:00+08:00",
+  "updatedAt": "2026-12-04T10:09:00+08:00",
+  "retrievedThrough": "2026-12-04T10:00:00+08:00",
   "slot": "10:00",
-  "slotNote": "北京时间 12 月 4 日早报，按现行 08:00 档期编发。覆盖约 12 月 2 日 08:00 至 12 月 4 日 08:45 的 48 小时窗口，优先过去 24 小时内的硬新闻，并补入昨日早报未报送、仍在窗口内的重要事件。",
+  "slotNote": "北京时间 12 月 4 日 10:00 档。本期覆盖前 48 小时，优先最新事实。",
   "title": "AI新闻速报",
-  "editorsNote": "北京时间 12 月 4 日 08:45 截稿。聊天稿 10 条；网站只收入已备妥合格配图的 8 条（01 黄仁勋公开听证、02 欧盟认定 Meta、03 Discovery Loop 融资、04 MiniMax M4、06 三大厂转向国产芯片、07 潘功胜讲话、08 CaRi-Heart 进入 NHS、09 OpenAI 与 SpaceX 新协议）。05 后量子加密联合声明只有机构标识图，10 豆包「AI 同事」未见与事件对得上的合格照片，只保留在聊天稿。07 配图为财新刊载的潘功胜讲话照片，原尺寸 560×373，未放大。",
+  "editorsNote": "本期共 10 条，国内 4 条、海外 6 条，建议发送前 6 条。先核对最近五期，Discovery Loop 同轮融资已见于 12 月 3 日早报，本期不再重复。未找到合适照片的条目仍正常刊登，并逐条说明。",
   "showSendShortlist": true,
   "stories": [
     {
@@ -16,15 +16,15 @@
       "tier": "send",
       "region": "海外",
       "kickerEn": "Nvidia",
-      "headline": "黄仁勋出席参议院公开听证约 3.5 小时，Warren 拟推动将他移送司法部，特朗普称希望全部真相出来",
-      "standfirst": "英伟达首席执行官 12 月 3 日在参议院银行委员会接受约 3 个半小时公开质询。听证结束后，参议员 Elizabeth Warren 表示他“明显向国会撒谎”，将启动向司法部刑事移送的讨论。",
+      "headline": "黄仁勋接受参议院约三个半小时公开质询，沃伦称拟讨论移送司法部",
+      "standfirst": "美国参议院 12 月 3 日公开质询英伟达 CEO 黄仁勋。这次听证不同于昨日早报报道的众议院闭门问询。",
       "paragraphs": [
-        "12 月 3 日（美国时间星期四）上午 10 时，黄仁勋到参议院银行委员会就美国出口管制出席公开听证，这是他 11 月 23 日复职后首次公开作证。CNBC 报道，听证持续近 3 个半小时，议员追问英伟达如何防止先进芯片流入中国、他与被指参与芯片转移的 Alice Huang 的关系，以及公司缺少继任安排。民主党参议员 Ruben Gallego 对他说：“你出卖了自己的国家，只是为了把股市维持在高位。”黄仁勋在开场陈述中称，自己低估了英伟达在地缘政治中的角色；并表示不认为 Alice Huang 是中国情报人员，也不认为 Megaspeed 在向中国转移芯片。他承认与 Alice Huang 的婚外情持续到“2026 年初”，并承认与一名英伟达员工有过婚外情。",
-        "听证结束后，委员会资深成员 Elizabeth Warren 对 MS NOW 说，黄仁勋“明显向国会撒谎，这是重罪”，将与委员会其他成员一起启动向司法部刑事移送的讨论，并称这是“相当严重的一步”。民主党领袖 Chuck Schumer 说，这次听证“只是开始”。商务部长 Howard Lutnick 定于 12 月 17 日到同一委员会作证，委员会已授权在其缺席时发出传票。特朗普对《纽约时报》说，“我希望全部真相出来”，并表示自己“很容易改变主意”；同时仍认为黄仁勋对英伟达很重要。司法部长 Todd Blanche 本周曾表示，英伟达目前不是司法部刑事调查对象。"
+        "参议院银行委员会举行公开听证，追问英伟达对客户和最终用途的审查，以及公司如何防止先进芯片流入受美国出口限制的市场。黄仁勋在证词中表示，出口政策由美国政府决定，英伟达有责任合规。议员则质疑，公司过去对芯片去向的核查是否足够，以及公开说法与其掌握的信息是否一致。",
+        "听证后，委员会资深民主党成员伊丽莎白·沃伦公开指控黄仁勋在宣誓证词中说谎，称将与其他委员讨论是否提请司法部处理。委员会也授权在商务部长卢特尼克不出席 12 月 17 日听证的情况下发出传票。本次公开作证和拟转介是上一期报道之后的新进展。"
       ],
       "whyItMatters": "全球最重要的人工智能芯片公司负责人在公开宣誓作证后，立刻面临可能的刑事移送讨论，也把出口管制、对华芯片流向和白宫对黄仁勋复职的支持一起放到了聚光灯下。",
       "caveats": [
-        "刑事移送仍需委员会讨论，即使提出也不等于司法部会起诉。黄仁勋否认 Megaspeed 向中国转移芯片，也否认认为 Alice Huang 是间谍；闭门问询与公开听证的完整记录仍有待对照。众议院外交事务委员会 12 月 2 日新闻稿称，英伟达首席法务官 Tim Teter 的闭门陈述在合规责任等问题上与黄仁勋的说法存在出入，目前依据仍是委员会转述。"
+        "沃伦的说法是指控；委员会未宣布已移送，司法部也未据此起诉。"
       ],
       "figures": [
         "公开听证近 3.5 小时",
@@ -35,23 +35,23 @@
       "publishedAtNote": "听证于美国东部时间 12 月 3 日 10:00 开始，约 3.5 小时，对应北京时间 12 月 3 日 23:00 至 12 月 4 日约 02:30。CNBC 综述更新时间为东部时间 12 月 3 日 17:13（北京时间 12 月 4 日 06:13）。The Hill 对 Warren 的报道更新于东部时间 18:13。",
       "sources": [
         {
-          "name": "CNBC｜黄仁勋参议院听证综述",
-          "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+          "name": "美国参议院银行委员会｜听证会公告与证词",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
           "role": "primary"
         },
         {
-          "name": "美国参议院银行委员会｜听证会公告与证词",
-          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+          "name": "CNBC｜黄仁勋参议院听证综述",
+          "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
           "role": "secondary"
         },
         {
-          "name": "The Hill｜Warren 称将启动刑事移送讨论",
-          "url": "https://thehill.com/homenews/senate/6258348-elizabeth-warren-jensen-huang-doj-referral/",
+          "name": "ABC News｜现场报道",
+          "url": "https://abcnews.com/Politics/live-updates/jensen-huang-testimony-nvidia?entryId=138643156&id=138611876",
           "role": "secondary"
         },
         {
-          "name": "The Guardian｜民主党称听证只是开始",
-          "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-hearing-senate-democrats",
+          "name": "The Guardian｜听证及沃伦表态",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
           "role": "secondary"
         }
       ],
@@ -71,15 +71,15 @@
       "tier": "send",
       "region": "海外",
       "kickerEn": "European Commission",
-      "headline": "欧盟初步认定 Meta 违反《数字服务法》，未能有效阻止含人工智能冒充名人的诈骗广告",
+      "headline": "欧盟初步认定 Meta 防诈骗不力，若最终违规最高罚全球年营收 6%",
       "standfirst": "欧盟委员会 12 月 3 日初步认定，Meta 没有充分评估并降低 Facebook 和 Instagram 上诈骗广告的风险。若最终确认，最高可处以其全球年营业额 6% 的罚款。",
       "paragraphs": [
-        "欧盟委员会 12 月 3 日发布公报，初步认定 Meta 违反《数字服务法》，原因是未能充分评估和降低 Facebook 与 Instagram 传播诈骗广告的风险。委员会称，调查发现这两家平台上的数百万条诈骗广告在欧盟累计展示数十亿次，使用户面临严重经济损失。新华社转述公报举例说，一些广告利用人工智能生成或篡改的内容冒充公众人物，谎称用户可通过某项投资获利，点击后往往被导向诈骗网页并可能被要求填写支付信息。",
-        "委员会认为，Meta 此前已在风险评估中指出这类风险，但仍未有效识别大量发布诈骗广告的账户，也未向用户提供适当的举报工具，并要求其采取广告主身份核验、简化举报等与风险相称的措施。主管数字政策的执行副总裁 Henna Virkkunen 说，用户应该能在这两个平台上互动，而不必担心被骗。Meta 发言人“坚决”否认指控，并称过去一年删除了超过 1.59 亿条诈骗广告，其中 92% 在用户举报前已被处理。Meta 可查阅案卷并书面申辩；欧洲数字服务委员会也将被征求意见。"
+        "欧盟委员会 12 月 3 日公布初步结论，称 Facebook 和 Instagram 未充分评估并降低诈骗广告风险。委员会说，欧盟用户累计看到了数十亿次此类广告，一些广告用 AI 冒充公众人物，诱导点击虚假投资项目。监管方还质疑 Meta 的广告主核验和举报流程，称这增加了用户识别、投诉和阻止欺诈的难度。",
+        "Meta 否认相关指控，称其过去一年删除逾 1.59 亿条诈骗广告，其中 92% 在收到用户举报前处理。现在轮到 Meta 查阅案卷和提交书面申辩。最终若确认违反《数字服务法》，罚款上限为其全球年营业额的 6%，而非已经确定的罚款额。"
       ],
       "whyItMatters": "这是欧盟把《数字服务法》用到普通人最常碰到的问题上：社交平台上的投资诈骗，而且明确点出人工智能冒充名人的手法，罚款上限按全球营业额计算。",
       "caveats": [
-        "目前只是初步认定，不是最终违规裁决，也尚未罚款。Meta 否认指控，并提供了自己的删除数据。路透社 2025 年曾报道 Meta 内部文件估算诈骗和违禁商品广告约占收入 10%，公司当时称这一数字过于宽泛。"
+        "初步结论并非最终裁决，Meta 可以申辩。"
       ],
       "figures": [
         "数百万条诈骗广告在欧盟累计展示数十亿次",
@@ -124,67 +124,17 @@
       "id": "2026-12-04-morning-03",
       "rank": 3,
       "tier": "send",
-      "region": "海外",
-      "kickerEn": "Discovery Loop",
-      "headline": "Jeff Dean 创立的 Discovery Loop 完成 12 亿美元种子轮，Alphabet 与 200 多名个人投资者跟投",
-      "standfirst": "前 Google 首席科学家 Jeff Dean 与同事创办的公益公司 Discovery Loop 宣布完成 12 亿美元种子轮，由 Radical Ventures 和 Khosla Ventures 领投。",
-      "paragraphs": [
-        "Discovery Loop 12 月 2 日宣布完成超额认购的 12 亿美元种子轮，领投方为 Radical Ventures 和 Khosla Ventures，跟投包括 Lightspeed、Kleiner Perkins、Doerr Capital 和 Alphabet，以及 200 多名个人投资者。官方博客列出的个人投资者包括 Geoffrey Hinton、Yann LeCun、John Hennessy、Jennifer Doudna、Fei-Fei Li、Raquel Urtasun 和 Vint Cerf。该公司由 Dean 与 Sanjay Ghemawat、Oriol Vinyals、Quoc Le 在今年 8 月创办，定位为公益公司（Public Benefit Corporation），目标是用人工智能加快机器学习、科学和工程研究。",
-        "Dean 在博客中说，公司在 24 小时内收到数千份申请，经过 400 多场面试后，创始团队现有 43 人。他称公司已自建版本控制系统、分布式文件系统、集群调度和协作式编程工具，并完成超过 5000 次由智能体改进模型与基础设施的自动循环，已开始向一小部分公司展示早期结果。路透社和 TechCrunch 均报道了这一轮融资。"
-      ],
-      "whyItMatters": "12 亿美元的种子轮在规模上已经接近许多公司的成轮融资，也表明从 Google 出走的顶级研究团队，正在把“用人工智能加速科学研究本身”做成一门被资本追捧的生意。",
-      "caveats": [
-        "公司尚未详细说明将出售何种产品。人均效率提升 10 倍、已完成 5000 次自动循环等表述来自创始人自己的介绍，尚未由独立第三方验证。"
-      ],
-      "figures": [
-        "种子轮 12 亿美元",
-        "创始团队 43 人，个人投资者超过 200 名",
-        "官方称已运行超过 5000 次自动改进循环"
-      ],
-      "publishedAt": "2026-12-03T05:42:00+08:00",
-      "publishedAtNote": "官方博客标注 December 2, 2026。TechCrunch 发布时间为太平洋时间 12 月 2 日 13:42（北京时间 12 月 3 日 05:42）。路透社稿件时间为 12 月 2 日 18:08（时区按报道页显示，约对应北京时间 12 月 3 日上午）。",
-      "sources": [
-        {
-          "name": "Discovery Loop 官方博客｜Our Seed Round",
-          "url": "https://www.discoveryloop.com/blog/our-seed-round/",
-          "role": "primary"
-        },
-        {
-          "name": "Reuters｜12 亿美元种子轮报道",
-          "url": "https://www.reuters.com/5f374b32b07b/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
-          "role": "secondary"
-        },
-        {
-          "name": "TechCrunch｜融资报道与照片",
-          "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-          "role": "secondary"
-        }
-      ],
-      "image": {
-        "status": "archived",
-        "file": "2026-12-04/morning-03.webp",
-        "alt": "Jeff Dean 身着深色外套和浅蓝色衬衫，站在带有 Google 标识的浅色背景前微笑。",
-        "credit": "Thomas SAMSON / AFP / Getty Images，刊于 TechCrunch",
-        "sourcePage": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-        "retrievedFrom": "https://techcrunch.com/wp-content/uploads/2026/12/Jeff-Dean.jpg",
-        "retrievedAt": "2026-12-04T00:07:00Z"
-      }
-    },
-    {
-      "id": "2026-12-04-morning-04",
-      "rank": 4,
-      "tier": "send",
       "region": "国内",
       "kickerEn": "MiniMax",
       "headline": "MiniMax 发布旗舰模型 M4：2.74 万亿参数，适配华为 950DT 与平头哥真武 M890",
-      "standfirst": "MiniMax 12 月 3 日发布原生多模态模型 M4，并称将在完成内部和第三方安全评测后开放权重。国内 API 定价为每百万 token 输入 5 元、输出 20 元。",
+      "standfirst": "MiniMax 发布 2.74 万亿参数的 M4，API 已上线。官方称它可在华为和平头哥的芯片上运行。",
       "paragraphs": [
-        "MiniMax 12 月 3 日发布新一代旗舰模型 M4，官方介绍其为总参数 2.74 万亿、单 token 激活 660 亿参数、支持百万 token 上下文的原生多模态模型，也是该公司迄今训练过的“最智能”模型。为降低对 HBM 容量的依赖，M4 的 68 层注意力全部使用新的稀疏注意力机制 MSA2，并配合把大部分 KV 缓存放到 SSD 的 MFlashKV。官方称，与上一版本相比，单 token 所需 KV 容量下降 4 倍，Prefilling 和 Decoding 吞吐分别提升 4.48 倍和 8 倍，从而能够适配华为 950DT 和平头哥真武 M890 等国产芯片。",
-        "官方说，强化学习投入相当于预训练算力的 20%，后续计划提升至 50%；同时发现 M4 已能破解多种现代密码方案、在生产级开源代码中发现未知高危漏洞，并组合漏洞逃逸沙箱。因此公开发布的通用版本弱化了部分网络安全能力，另向合规的安全研究机构提供 Cyber 版本。公司承诺在完成内部及第三方安全评测后继续开放模型权重。国内 API 定价为每百万 token 输入 5 元、输出 20 元、缓存读取 0.3 元；海外为输入 0.8 美元、输出 3.1 美元。官方也写道，目前“距离海外最顶尖模型还有不小的差距”。"
+        "12 月 3 日，MiniMax 上线原生多模态模型 M4。它支持最长约 100 万词元的输入，每次生成时启用约 660 亿参数。国内 API 每百万词元的输入、输出价格分别为 5 元和 20 元。MiniMax 称，新模型降低了对高带宽显存的依赖，能利用华为 950DT 与平头哥真武 M890 等硬件。",
+        "这次值得看的不是模型的总参数本身，而是在算力供给受限的情况下，国内开发者是否有更多可用的部署选项。公司表示，部分高风险能力在面向公众的版本作了限制，开放权重仍要等内部及第三方评估完成。现阶段能确认的是 API 上线，不是权重已开放，也不能仅凭公司给出的测试断定它在不同芯片上都达到同等速度。"
       ],
-      "whyItMatters": "这是国内团队把超大规模模型直接做到国产芯片上的一次正面发布，也罕见地主动披露模型已经具备攻击基础设施的能力，并因此拆出了受限的公开版。",
+      "whyItMatters": "开发者已能调用新模型；适配国产芯片意味着部署不必只看一种硬件，但实际效果要按自己的任务测试。",
       "caveats": [
-        "评测数字、吞吐对比和“从零写出浏览器”等案例均为官方自述，尚未见独立复现。开放权重尚无具体日期，需完成安全评测。公开版已主动削弱部分网络安全能力。"
+        "吞吐量和能力比较来自公司测试；开放权重没有公布日期。"
       ],
       "figures": [
         "总参数 2.74 万亿，单 token 激活 660 亿",
@@ -211,42 +161,168 @@
         }
       ],
       "image": {
-        "status": "archived",
-        "file": "2026-12-04/morning-04.jpg",
-        "alt": "MiniMax 官方博客发布的 M4 评测对比柱状图，涵盖 FrontierCode、Code Arena、Agent Arena 等六项测试。",
-        "credit": "MiniMax 官方博客发布的 M4 评测对比图",
-        "sourcePage": "https://www.minimax.cn/blog/m4",
-        "retrievedFrom": "https://filecdn.minimax.chat/public/m4-bench-overview-1796312758436.jpg",
-        "retrievedAt": "2026-12-04T00:10:00Z"
+        "status": "gap",
+        "gapReason": "官方发布页可核实的是品牌图和评测图，未找到符合本刊标准的发布现场或实物照片"
       }
+    },
+    {
+      "id": "2026-12-04-morning-04",
+      "region": "海外",
+      "kickerEn": "Post-quantum cryptography",
+      "headline": "苹果、谷歌和 OpenAI 等科技公司联署，要求加快向抗量子加密迁移",
+      "standfirst": "多家科技公司支持美国政府加快采用抗量子加密标准，政府和企业均未宣布要求立即弃用所有现行系统。",
+      "paragraphs": [
+        "美国政府 12 月 2 日发布声明，建议机构加快采用美国国家标准与技术研究院制定的抗量子加密标准。亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和甲骨文在 OpenAI 公布的联署中支持这一方向，称会协助组织和政府推进迁移。Anthropic 页面另列了 Meta，两方名单存在差异，因此本文不把签署方数量写成固定数字。"
+      ],
+      "whyItMatters": "今后给网站、支付和通讯服务更新加密方式，可能不只是换一个算法，还涉及设备、服务商和协议协同。",
+      "caveats": [
+        "声明不等于目前所有常用加密均已被破解，也没有给出统一切换日期。"
+      ],
+      "figures": [
+        "美国政府与科技公司分别发声",
+        "两家发布方网站所列署名不同"
+      ],
+      "publishedAt": "2026-12-03T18:58:01+08:00",
+      "publishedAtNote": "联署为美国日期 12 月 2 日；美联社独立报道发于北京时间 12 月 3 日 18:58。",
+      "sources": [
+        {
+          "name": "OpenAI｜联署原文",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+          "role": "primary"
+        },
+        {
+          "name": "美国白宫｜政府联合声明",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf#page=1",
+          "role": "secondary"
+        },
+        {
+          "name": "Anthropic｜联署原文",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "role": "secondary"
+        },
+        {
+          "name": "AP｜独立报道",
+          "url": "https://apnews.com/article/a3b2a091e71e6ab8c166fe07f1cbe0cf",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "联署发布材料以机构标识和文字为主，未找到可核实的同期事件照片"
+      },
+      "rank": 4,
+      "tier": "send"
     },
     {
       "id": "2026-12-04-morning-05",
       "rank": 5,
       "tier": "send",
+      "region": "海外",
+      "kickerEn": "OpenAI",
+      "headline": "OpenAI 与 SpaceX 改签协议，原 Cursor 用户可继续使用 OpenAI 模型",
+      "standfirst": "OpenAI 12 月 2 日更新公告称，已与 SpaceX 达成新协议，继续在 Grok Build 中提供其模型，并将向更多开发者和企业开放 Astra。",
+      "paragraphs": [
+        "OpenAI 在 12 月 2 日更新公告，确认与 SpaceX 达成新协议。原 Cursor、现名 Grok Build 的编程工具会继续提供 OpenAI 模型，公司还表示会让更多开发者和企业使用 Astra。这和 8 月曾拟逐步终止合作、11 月临时延长访问的安排不同；12 月 1 日早报报道的是 Cursor 并入 Grok Build，这次的新事实是模型供应确定继续。",
+        "OpenAI 表示新协议对模型及其输出的使用增加了约束，但没有公开协议期限、商业条件，也没有给出新增用户可以访问 Astra 的具体时间。对于已在 Cursor 工作流使用 OpenAI 模型的开发者，最直接的变化是不必因预期的停供立刻迁移，但仍要以自己账号内的模型列表为准。"
+      ],
+      "whyItMatters": "许多开发者已经把日常编程工作放在这个工具里，OpenAI 是否继续供模，会直接决定他们能不能继续用 GPT 和 Astra，而不是被迫一次性迁到别的模型。",
+      "caveats": [
+        "没有公布具体可用模型清单、适用账号或开通时间。"
+      ],
+      "figures": [
+        "新协议公布于 12 月 2 日",
+        "OpenAI 曾计划在 11 月 12 日切断供应，后又延期",
+        "更新明确将扩大 Astra 对开发者和企业的开放"
+      ],
+      "publishedAt": "2026-12-03T08:04:19+08:00",
+      "publishedAtNote": "OpenAI 页面将更新标为美国时间 12 月 2 日；路透原发对应北京时间 12 月 3 日 08:04。",
+      "sources": [
+        {
+          "name": "OpenAI 官方公告｜对 Cursor/Grok Build 的决定",
+          "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters｜协议报道",
+          "url": "https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/",
+          "role": "secondary"
+        },
+        {
+          "name": "TechCrunch｜协议报道",
+          "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "原公告配的是文字封面；未确认有与签约直接相关的同期照片"
+      }
+    },
+    {
+      "id": "2026-12-04-morning-06",
+      "region": "海外",
+      "kickerEn": "European Commission",
+      "headline": "欧盟非自愿亲密影像生成禁令开始执行，苹果、谷歌和 Meta 被问询",
+      "standfirst": "欧盟开始实施针对生成非自愿亲密影像等内容的禁令，并要求几家分发平台说明应对办法。",
+      "paragraphs": [
+        "欧盟委员会宣布，从 12 月 2 日起，能生成非自愿露骨或私密影像等受禁内容的 AI 系统，不得在欧盟投放、投入服务或使用。委员会同时依据《数字服务法》，向 Google Play、苹果 App Store、Google Search 和 Meta 发出信息要求，询问它们如何评估相关应用的传播与下载风险、怎样保护未成年人，以及是否采取了有效的限制措施。成员国监管机构与欧盟人工智能办公室将按各自权限执行，个人亦可向相关主管部门投诉。"
+      ],
+      "whyItMatters": "监管开始把责任往分发入口推，涉及用户如何在商店、搜索和社交平台接触到相关应用。",
+      "caveats": [
+        "信息要求不是罚单，也不是这四项服务都已被裁定违法。"
+      ],
+      "figures": [
+        "4 个服务或平台被要求提供信息",
+        "禁令自 12 月 2 日开始适用"
+      ],
+      "publishedAt": "2026-12-02T21:59:00+08:00",
+      "publishedAtNote": "欧盟委员会公告日期是 12 月 2 日；Euronews 同日 14:59 CET 发布。",
+      "sources": [
+        {
+          "name": "欧盟委员会｜实施公告",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+          "role": "primary"
+        },
+        {
+          "name": "Euronews｜独立报道",
+          "url": "https://www.euronews.com/2026/12/02/eu-ban-on-sexualised-ai-deepfake-apps-takes-effect",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "欧委会原文为示意插画，未找到足够直接相关的现场照"
+      },
+      "rank": 6,
+      "tier": "send"
+    },
+    {
+      "id": "2026-12-04-morning-07",
+      "rank": 7,
+      "tier": "alternate",
       "region": "国内",
       "kickerEn": "Reuters",
-      "headline": "路透社：腾讯、阿里巴巴、字节跳动拟将部分 2027 年英伟达预算转向国产芯片",
+      "headline": "路透：腾讯等三家公司拟转投国产算力，腾讯原定英伟达预算至少 300 亿元",
       "standfirst": "四位知情人士对路透社说，受美国新的出口限制影响，这三家公司正把 2027 年部分用于英伟达芯片和算力服务的预算转向国内方案，具体金额尚未确定。",
       "paragraphs": [
-        "路透社 12 月 2 日独家报道，四位知情人士说，腾讯、阿里巴巴和字节跳动正在调整 2027 年预算，将原计划用于英伟达芯片及相关计算服务的部分支出转向国产替代。报道称，这与美国 11 月 16 日收紧对向受限制国家远程提供大规模算力的数据中心出口有关，此前租用东南亚等地算力曾是国内公司训练前沿模型的重要路径。腾讯原计划明年在英伟达芯片上至少投入 300 亿元人民币（约 42 亿美元）；两位知情人士说，公司正考虑将租用和采购英伟达芯片及相关硬件的预算最多一半转向国内供应商，华为预计仍是其最大的国产芯片供应商，腾讯参投的燧原科技也可能获得更多投入。",
-        "知情人士说，阿里巴巴计划中的海外英伟达相关支出高于腾讯，目前也在把部分预算转向国产芯片，并计划增加对旗下平头哥的投入。字节跳动则准备扩大自研芯片支出，同时继续向华为和寒武纪采购。三家公司尚未决定具体转移规模，仍在观察华盛顿将如何执行新规。腾讯、阿里巴巴、字节跳动、英伟达、华为、燧原和寒武纪均未置评或没有回应。知情人士还提醒，国产产能能否跟上需求并不确定，整体人工智能投资节奏也可能放缓。"
+        "路透社援引四位知情人士报道，腾讯、阿里巴巴及字节跳动评估把 2027 年部分英伟达芯片和算力服务预算转向国内方案。腾讯此前规划的英伟达芯片支出据称至少为 300 亿元人民币；两位人士说，公司考虑把采购和租用相关设备的预算最多一半转给本土供应商。路透称，阿里拟增加对自家平头哥的投入，字节评估扩大自研芯片支出。",
+        "本期说的是采购与租用预算的改配，并非昨日披露的桌面显卡传闻。这些公司均未公开确认具体金额或下单，路透的信源也没有具名。真正的影响要看国产芯片产能、工程适配以及美国限制如何执行，而非看纸面上估出的总额。"
       ],
       "whyItMatters": "国内最大的三家模型采购方如果把上百亿元级预算从英伟达转向华为、平头哥、燧原和寒武纪，会直接改写 2027 年的国产算力订单，也会考验这些芯片能不能真正接住训练需求。",
       "caveats": [
-        "报道依据匿名知情人士，相关公司均未公开确认，具体转投金额也尚未确定。300 亿元是腾讯原计划的采购规模，不代表已经发生的支出，也不等于最终会有一半落地到国产芯片。"
+        "预算讨论不是交易落地；三家公司与相关供应商未公开确认。"
       ],
       "figures": [
         "腾讯原计划 2027 年至少投入 300 亿元采购英伟达芯片",
         "知情人士称腾讯考虑将相关预算最多一半转向国内供应商",
         "美国商务部相关限制发布于 11 月 16 日"
       ],
-      "publishedAt": "2026-12-02T16:50:00+08:00",
-      "publishedAtNote": "路透社稿件日期为 12 月 2 日。南华早报转载标注 2026 年 12 月 2 日 16:50。IT之家中文报道时间为 12 月 2 日 18:07。动点科技 12 月 3 日 15:10 再次转述。",
+      "publishedAt": "2026-12-02T12:19:16+08:00",
+      "publishedAtNote": "路透首发时间 12 月 2 日 04:19 UTC，北京时间 12:19。",
       "sources": [
         {
-          "name": "路透社稿｜Investing.com 转载",
-          "url": "https://www.investing.com/news/stock-market-news/exclusivetencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-5060309",
+          "name": "Reuters｜原发报道",
+          "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
           "role": "primary"
         },
         {
@@ -266,88 +342,33 @@
         }
       ],
       "image": {
-        "status": "archived",
-        "file": "2026-12-04/morning-05.jpg",
-        "alt": "2026 年世界人工智能大会上的燧原科技展台，红色灯箱和 Enflame 标识悬挂在展馆通道上方，参观者在展台前走动。",
-        "credit": "美国之音资料照片，拍摄于 2026 年 7 月 17 日上海世界人工智能大会燧原科技展位",
-        "sourcePage": "https://www.voachinese.com/a/tencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-20261202/8230407.html",
-        "retrievedFrom": "https://gdb.voanews.com/40173bad-37af-4132-0d2b-08df3efe32e2_w1200_h630.jpg",
-        "retrievedAt": "2026-12-04T00:07:00Z"
+        "status": "gap",
+        "gapReason": "现有配图是此前展会画面；本次预算未公开，未找到可核实的同期相关照片"
       }
     },
     {
-      "id": "2026-12-04-morning-06",
-      "rank": 6,
+      "id": "2026-12-04-morning-08",
+      "rank": 8,
       "tier": "alternate",
-      "region": "国内",
-      "kickerEn": "PBOC",
-      "headline": "央行行长潘功胜：将完善人工智能企业融资支持体系，并警惕金融风险跨境传染",
-      "standfirst": "潘功胜 12 月 3 日在中国人民银行与国际货币基金组织联合会议上表示，央行将完善人工智能企业融资支持，并稳妥推进人工智能在金融领域的应用。",
-      "paragraphs": [
-        "12 月 3 日，中国人民银行行长潘功胜在中国人民银行与国际货币基金组织合办的“人工智能、货币政策和金融稳定”高级别会议上致辞。央行网站发布了讲话全文。他指出，人工智能正在改变生产方式，对需求与供给的影响可能存在时差：中长期或可提升生产率、降低通胀，短期内可能拉动投资、推升通胀，且在不同国家和地区、不同行业并不均衡，这给各国货币政策带来挑战。",
-        "潘功胜提醒，有些国家的人工智能投资高度依赖高风险借贷和影子银行，一些大型人工智能企业债务融资快速扩张，并给相关中小企业提供融资，实际上变成类金融企业；全球人工智能产业链高度关联，一国相关风险可能通过金融市场跨境外溢。他同时表示，中国主要模型研发企业融资结构较为健康，较多依靠股权融资。中国人民银行将加强研究评估，进一步完善人工智能企业融资支持体系，提升融资对科技创新的支持强度和多元化水平，并稳妥推进人工智能在货币政策形势分析、金融风险识别和金融监管服务中的应用。"
-      ],
-      "whyItMatters": "这是中国央行行长把人工智能同时放到增长、通胀、企业融资和跨境金融稳定四条线上讨论，也等于对外说明：支持融资和防范风险会一起做。",
-      "caveats": [
-        "讲话提出了政策方向，但没有公布新的额度、工具名称或时间表。“完善融资支持体系”如何落地，仍有待后续具体措施。"
-      ],
-      "figures": [
-        "会议于 12 月 3 日举行",
-        "讲话提出完善人工智能企业融资支持体系",
-        "应用场景包括货币政策分析、风险识别和监管服务"
-      ],
-      "publishedAt": "2026-12-03T09:57:00+08:00",
-      "publishedAtNote": "澎湃新闻 12 月 3 日 09:57 刊发央行网站发布的致辞全文。财新报道时间为 11:49，央视新闻为 14:16。",
-      "sources": [
-        {
-          "name": "澎湃新闻｜刊发央行网站致辞全文",
-          "url": "https://www.thepaper.cn/newsDetail_forward_34613607",
-          "role": "primary"
-        },
-        {
-          "name": "央视新闻｜会议报道",
-          "url": "https://jingji.cctv.cn/2026/12/03/ARTI3xMveBO7c3Susm7wbZFt261203.shtml",
-          "role": "secondary"
-        },
-        {
-          "name": "财新｜会议报道与照片",
-          "url": "https://finance.caixin.com/2026-12-03/102511263.html",
-          "role": "secondary"
-        }
-      ],
-      "image": {
-        "status": "archived",
-        "file": "2026-12-04/morning-06.jpg",
-        "alt": "潘功胜身着深色西装和紫色花纹领带，站在白色讲台后讲话，面前有两支麦克风。",
-        "credit": "视觉中国，刊于财新；原图 560×373，未放大",
-        "sourcePage": "https://finance.caixin.com/2026-12-03/102511263.html",
-        "retrievedFrom": "https://img.caixin.com/2026-12-03/179627039536161_560_373.jpg",
-        "retrievedAt": "2026-12-04T00:07:00Z"
-      }
-    },
-    {
-      "id": "2026-12-04-morning-07",
-      "rank": 7,
-      "tier": "send",
       "region": "海外",
       "kickerEn": "NHS",
-      "headline": "英国 NICE 批准 CaRi-Heart 用于 NHS：用现有心脏 CT 评估未来十年心脏病发作风险",
-      "standfirst": "英国国家卫生与临床优化研究所 12 月 2 日发布指导，建议在符合条件的心脏 CT 检查中使用牛津大学衍生公司 Caristo Diagnostics 的人工智能工具 CaRi-Heart。",
+      "headline": "英格兰 NHS 获建议用 AI 复读心脏 CT，辅助识别未来十年的心梗风险",
+      "standfirst": "英国 NICE 发布指导，建议英格兰 NHS 在符合条件的心脏 CT 检查中引入 CaRi-Heart，辅助评估心梗风险。",
       "paragraphs": [
-        "NICE 于 12 月 2 日发布指导 HTG788，建议为疑似冠心病、已做心脏 CT 血管造影且未显示阻塞性病变的成年人，将 CaRi-Heart 用于常规风险评估。该工具分析冠状动脉周围脂肪中的炎症信号，给出个性化的心血管疾病风险。牛津大学说，英格兰每年约有 30 万人做这类扫描；研究团队的模型测算是，每 5000 名接受分析的人中，可能减少 129 例心脏死亡、96 次心脏病发作。若一年内所有相关扫描都使用该工具，模型估算一生中可能减少 7740 例心脏死亡和 5760 次心脏病发作。一项超过 1600 人的 NHS 试点中，约一半人在风险被重新分级后首次使用他汀或增加了剂量。",
-        "对已有阻塞性冠心病的患者，NICE 允许在为期三年的证据收集期内使用。推广还须通过 NHS England 的数字技术评估标准（DTAC）等监管要求。CaRi-Heart 近期已获得美国食品药品监督管理局授权，并在英国、欧洲和澳大利亚商业使用。英国心脏基金会参与资助了相关研究。"
+        "牛津大学 12 月 2 日公布英国国家卫生与临床优化研究所的新指导。CaRi-Heart 读取原有的冠脉 CT 图像，分析常规阅片难以直接看到的冠状动脉周围炎症信号。它主要面向因胸痛接受检查、且未显示阻塞性病变的患者，给医生增加一个评估未来风险的依据，而不是要求另做一次扫描。",
+        "牛津研究团队指出，英格兰每年约有 30 万人接受冠脉 CT 检查；在正在进行的 NHS 试点中，已有超过 1600 人参与，部分患者在风险被重新归类后首次获开或调整了他汀处方。这表明结果可能改变医生的 预防治疗决策，但不能由此推断已经有多少心梗被避免。"
       ],
-      "whyItMatters": "这把人工智能直接放进了普通人已经在做的心脏检查里：不是另做一次扫描，而是从现有影像里找出医生原来看不见的炎症风险，并进入国家医疗服务体系。",
+      "whyItMatters": "有些人的 CT 没显示血管阻塞，但仍有风险；这项工具能给医生一个额外信号。",
       "caveats": [
-        "减少死亡和心脏病发作的数字来自研究团队的模型测算，不是已经发生的临床结果。常规推荐目前主要覆盖 CT 未显示阻塞性病变的患者；阻塞性病变患者仍处在证据收集阶段。正式铺开还需通过 DTAC 等审批。"
+        "风险预测不等于诊断；阻塞性病变患者还需要更多证据，指导也不等于所有医院已经部署。"
       ],
       "figures": [
         "英格兰每年约 30 万次心脏 CT 血管造影",
         "模型测算：一年全部使用或可减少 7740 例心脏死亡、5760 次心脏病发作",
         "NHS 试点超过 1600 人，约一半因此首次使用或增加他汀"
       ],
-      "publishedAt": "2026-12-02T08:01:00+08:00",
-      "publishedAtNote": "NICE 指导 HTG788 发布日期为 2026 年 12 月 2 日。牛津大学新闻稿标注 02 December 2026。BBC 随后报道。Caristo 新闻稿时间为 12 月 1 日 19:01 ET（约北京时间 12 月 2 日 08:01）。",
+      "publishedAt": "2026-12-02T16:00:00+08:00",
+      "publishedAtNote": "NICE 与牛津公布日期为英国当地 12 月 2 日；未披露时分，刊物以日期精度记录。",
       "sources": [
         {
           "name": "NICE｜HTG788 指导",
@@ -376,44 +397,85 @@
       }
     },
     {
-      "id": "2026-12-04-morning-08",
-      "rank": 8,
-      "tier": "alternate",
-      "region": "海外",
-      "kickerEn": "OpenAI",
-      "headline": "OpenAI 与 SpaceX 达成新协议，Grok Build（原 Cursor）将继续使用 OpenAI 模型",
-      "standfirst": "OpenAI 12 月 2 日更新公告称，已与 SpaceX 达成新协议，继续在 Grok Build 中提供其模型，并将向更多开发者和企业开放 Astra。",
+      "id": "2026-12-04-morning-09",
+      "region": "国内",
+      "kickerEn": "Doubao Work",
+      "headline": "豆包工作把团队「AI 同事」向企业开放，可在飞书群聊和文档中协作",
+      "standfirst": "豆包工作将原「工作伙伴」升级为面向企业开放的团队智能体，不只服务一位使用者。",
       "paragraphs": [
-        "OpenAI 在题为“Our decision on Cursor following its acquisition by SpaceX”的页面上，于 12 月 2 日发布更新：已与 SpaceX 达成新协议，继续在 Grok Build（原 Cursor）中提供 OpenAI 模型，并将扩大 Astra 模型对开发者和企业的开放。公告称，新协议对模型及其输出的使用设置了更强的保护，并与 OpenAI 近期对自身安全措施的投入一并实施。财务条款没有披露。",
-        "OpenAI 曾在 8 月宣布，因认为无法确信 SpaceX 会遵守服务条款，打算终止向被收购后的 Cursor 提供模型。页面还提到，马斯克收购 Twitter 后相关公司曾违反合同；马斯克今年曾在宣誓后承认，现已并入 SpaceX 的 xAI 违反过 OpenAI 的服务条款。这一更新改变了此前的断供计划。Grok Build 是 Cursor 被 SpaceX 收购后的新名称。"
+        "豆包工作 12 月 3 日将原先的团队智能体升级并更名为「AI 同事」。飞书帮助文档称，成员可以在私聊、群聊、云文档或会议里与它协作；企业管理员可以配置权限、管理记忆及自动化任务，也可以停用智能体。飞书公布了用量和额度说明，正式收费日期因企业情形而异，新增团队型智能体有规定的试用条件。"
       ],
-      "whyItMatters": "许多开发者已经把日常编程工作放在这个工具里，OpenAI 是否继续供模，会直接决定他们能不能继续用 GPT 和 Astra，而不是被迫一次性迁到别的模型。",
+      "whyItMatters": "变化不是聊天窗口多了个入口，而是一个团队可以共享这个工具，并给它设定职责、记忆和权限。",
       "caveats": [
-        "协议细节和商业条款未公布，“更强的保护”具体指什么也没有展开。页面没有逐一列出将继续提供的模型名单。"
+        "是否能接触某份文档或系统取决于管理员授权；开放不等于免费或默认可读取所有资料。"
       ],
       "figures": [
-        "新协议公布于 12 月 2 日",
-        "OpenAI 曾计划在 11 月 12 日切断供应，后又延期",
-        "更新明确将扩大 Astra 对开发者和企业的开放"
+        "12 月 3 日对企业开放",
+        "可在群聊、文档及会议等场景协作"
       ],
-      "publishedAt": "2026-12-02T12:00:00+08:00",
-      "publishedAtNote": "OpenAI 官方页面将此次更新标注为 Update on December 2, 2026，未给出具体钟点。",
+      "publishedAt": "2026-12-03T11:39:00+08:00",
+      "publishedAtNote": "企业开放由当天媒体快讯报道，飞书帮助页 12 月 2 日更新。",
       "sources": [
         {
-          "name": "OpenAI 官方公告｜对 Cursor/Grok Build 的决定",
-          "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
+          "name": "飞书｜了解 AI 同事",
+          "url": "https://www.feishu.cn/hc/zh-CN/articles/265490945728-%E4%BA%86%E8%A7%A3-ai-%E5%90%8C%E4%BA%8B",
           "role": "primary"
+        },
+        {
+          "name": "飞书｜用量与额度",
+          "url": "https://www.feishu.cn/hc/zh-CN/articles/102579641613-ai-%E5%90%8C%E4%BA%8B%E7%94%A8%E9%87%8F%E4%B8%8E%E9%A2%9D%E5%BA%A6%E8%AF%B4%E6%98%8E",
+          "role": "secondary"
+        },
+        {
+          "name": "电商派｜开放报道",
+          "url": "https://pai-nextjs.s5.pai.com.cn/news/01m8x0m6mpbjxppqx0dx9x899v",
+          "role": "secondary"
         }
       ],
       "image": {
-        "status": "archived",
-        "file": "2026-12-04/morning-08.png",
-        "alt": "OpenAI 官方公告题图，橙色渐变背景上写着 Our decision on Cursor following its acquisition by SpaceX。",
-        "credit": "OpenAI 官方公告图",
-        "sourcePage": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
-        "retrievedFrom": "https://images.ctfassets.net/kftzwdyauwt9/6RFKP8tysuxOLxVaiCRlu/ac31b03c2aeb6e3da620f2db89c7b6e9/index-our-decision-on-cursor-following-its-acquisition-by-spacex.png?w=1600&h=900&fit=fill",
-        "retrievedAt": "2026-12-04T00:07:00Z"
-      }
+        "status": "gap",
+        "gapReason": "找到的是产品界面和活动文案，未核实有同期真实照片"
+      },
+      "rank": 9,
+      "tier": "alternate"
+    },
+    {
+      "id": "2026-12-04-morning-10",
+      "region": "国内",
+      "kickerEn": "Xiaomi Robotics",
+      "headline": "小米开源机器人训练模型 U1，可同时修改头部与双手三个机位画面",
+      "standfirst": "小米公布 U1 模型权重和代码：让同一个环境变化出现在机器人三路摄像头画面里。",
+      "paragraphs": [
+        "小米机器人团队于 12 月 2 日公开 U1 技术报告、权重及训练与推理代码。该模型有 340 亿参数，可在机器人头部和双腕的画面中同时改动桌布、环境光等元素，尽量保持机器人和被操作物不变。这让研究人员能改造既有示范录像里的环境，而不用每换一套背景就重新拍动作。团队将这些数据加入 XR-1 训练后，在装水果、收耳机等五类任务的陌生环境测试中，报告平均成功率由 11.1% 升至 82.2%。"
+      ],
+      "whyItMatters": "给机器人换一个新环境不一定要全部重拍；训练数据可能比单纯多买设备更容易扩充。",
+      "caveats": [
+        "结果来自团队测试，每场景每方案三次，不能推广到更广的日常任务。"
+      ],
+      "figures": [
+        "340 亿参数",
+        "五项任务在陌生环境平均 11.1%→82.2%，团队自测"
+      ],
+      "publishedAt": "2026-12-02T16:00:00+08:00",
+      "publishedAtNote": "以小米项目记录 12 月 2 日为准；未公布发布时分，刊物以日期精度记录。",
+      "sources": [
+        {
+          "name": "小米机器人｜代码和权重",
+          "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-U1",
+          "role": "primary"
+        },
+        {
+          "name": "小米机器人｜原始实验与实机演示",
+          "url": "https://robotics.xiaomi.com/xiaomi-robotics-u1.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "官方有实机演示，页面配图同时混有生成结果，本期未采用未单独核实的图片"
+      },
+      "rank": 10,
+      "tier": "alternate"
     }
   ]
 }
