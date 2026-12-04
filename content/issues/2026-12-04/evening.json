@@ -1,0 +1,460 @@
+{
+  "issueDate": "2026-12-04",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-04T20:09:58+08:00",
+  "retrievedThrough": "2026-12-04T20:09:58+08:00",
+  "slot": "20:00",
+  "slotNote": "北京时间 20:00 档。实际截稿 2026-12-04T20:09:58+08:00。优先过去 24 小时，补查 48 小时内首次发布和当天发生的展映节点。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "本期覆盖分发规则、电影工作流、国内发行与生成影像。缺少可靠原图的条目照常上线，按条说明。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-04-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Meta",
+      "headline": "Meta 开始把未标注的拟真 AI 影像排除出 Instagram 和 Facebook 推荐",
+      "standfirst": "对创作者来说，漏打 AI 标签现在可能影响分发，不只是少一个提示。",
+      "paragraphs": [
+        "Meta 在 12 月 2 日的官方更新中说，Instagram 和 Facebook 开始取消未标注的拟真 AI 内容的推荐资格；在部分情况下，发布这类内容的账号也可能失去推荐资格。范围是普通发布的逼真图片、视频和音频，不是只有换脸视频。平台检测到需要披露却没有披露的内容时，会通知创作者。创作者可以补充披露，认为系统误判则可申请复核。Instagram 和 Edits 还会在发布流程中提示检测到的生成信号。"
+      ],
+      "whyItMatters": "用 AI 做得越像真实拍摄，就越有必要在发布前决定怎样标注。修复标签可恢复推荐资格，不代表保证得到推荐。",
+      "caveats": [
+        "这是逐步推出的推荐规则，不等于所有相关帖子立即被删；不要把一般调色或剪辑一概写成全生成。"
+      ],
+      "figures": [
+        "12 月 2 日 08:00 太平洋标准时间，合北京时间 12 月 3 日 00:00"
+      ],
+      "publishedAt": "2026-12-03T00:00:00+08:00",
+      "publishedAtNote": "Meta 年度更新段明确 12 月 2 日 08:00 PST，合北京时间 12 月 3 日 00:00。",
+      "sources": [
+        {
+          "name": "Meta 官方规则",
+          "url": "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/",
+          "role": "primary"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+          "role": "secondary"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
+          "role": "secondary"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "没有本轮推荐规则的真实上线界面；旧版规则示意不作新图。"
+      }
+    },
+    {
+      "id": "2026-12-04-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Google Labs",
+      "headline": "Google 开放 Pillowfort 预览，草图可变成能边试玩边改的 3D 场景",
+      "standfirst": "Google 把空间叙事的第一轮测试，做成了浏览器里能玩的草图。",
+      "paragraphs": [
+        "Google Labs 发布 Gemini 4 系列驱动的 Pillowfort。可以从一段文字、上传的草图或已有游戏出发，生成浏览器可玩的 2D 或 3D 作品。与只用提示词来回改不同，创作者可以直接在场景上画出想改的地方，也可以试玩再调整，或者从展示区改编别人的作品。官方首批案例有 ustwo studios 的《Prism Garden》和 plai 的《Bloom》。这个变化不只是出图更快：一个导演可以先试观众走哪条路、先看到什么，再决定是否把这个空间继续做下去。"
+      ],
+      "whyItMatters": "对互动短片来说，可以先测观众能不能顺着空间找到故事，而不用等整套素材做完。",
+      "caveats": [
+        "这是限地区、限用量的实验预览，不是 MR 发布管线；没有把公开案例当作本报已试玩。"
+      ],
+      "figures": [
+        "首批覆盖 7 个国家；不含中国大陆",
+        "Gemini 4 系列"
+      ],
+      "publishedAt": "2026-12-04T02:00:00+08:00",
+      "publishedAtNote": "Google 博文原始日期 12 月 3 日；同批 TechCrunch 10:00 PST 报道对应北京时间 12 月 4 日 02:00。",
+      "sources": [
+        {
+          "name": "Google 官方发布",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+          "role": "primary"
+        },
+        {
+          "name": "Google Labs 帮助",
+          "url": "https://labs.google.com/pillowfort/help",
+          "role": "secondary"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+          "role": "secondary"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+          "role": "secondary"
+        },
+        {
+          "name": "Digital Trends",
+          "url": "https://www.digitaltrends.com/cool-tech/google-pillowfort-lets-you-create-tweak-and-remix-lightweight-video-games-without-writing-code/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-04/evening-02.webp",
+        "alt": "Pillowfort 官方发布视觉，展示不同游戏对象。",
+        "credit": "Google Labs 官方发布图",
+        "sourcePage": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+        "retrievedFrom": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ss_pillowfort_still.width-1300.png",
+        "retrievedAt": "2026-12-04T20:09:58+08:00"
+      }
+    },
+    {
+      "id": "2026-12-04-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Wonder Studios",
+      "headline": "Wonder 推出 AI 电影创作者平台，称逾 4000 人参与测试和共建",
+      "standfirst": "英国 AI 电影工作室把作品、幕后、课程与工作机会放进了同一个平台。",
+      "paragraphs": [
+        "Wonder Studios 对外公开 Wonder 创作者平台，面向导演、制片人和其他 AI 影像从业者。它跟单独的影片播放站不一样：创作者可展示作品过程、找到合作者，并在平台集中看到课程及工作线索。工作室说，公开之前已与逾 4,000 名创作者共同打磨约半年；这个数字描述参与过程，不是月活或付费用户。英国行业媒体 Broadcast 和制作媒体 VP Land 分别报道了平台。对独立创作者来说，值得观察的是作品和制作过程能否真的带来项目机会，而不是又多一个要维护的主页。"
+      ],
+      "whyItMatters": "做出片子之后，能否被同行看到、找到下一位合作伙伴，也是 AI 电影生产的一部分。",
+      "caveats": [
+        "官网仍显示申请加入，不能写成所有人已经能进；没有公开的成交率或创作者收入数据。"
+      ],
+      "figures": [
+        "工作室自述 4,000+ 名创作者参与约半年"
+      ],
+      "publishedAt": "2026-12-03T00:00:03+08:00",
+      "publishedAtNote": "Wonder 发布原帖 12 月 2 日 16:00 UTC，合北京时间 12 月 3 日 00:00；后续媒体在窗内独立报道。",
+      "sources": [
+        {
+          "name": "Wonder 官方平台",
+          "url": "https://joinwonder.film/",
+          "role": "primary"
+        },
+        {
+          "name": "Wonder Studios 发布原帖",
+          "url": "https://x.com/WonderStudiosX/status/2128157252582355238",
+          "role": "secondary"
+        },
+        {
+          "name": "Broadcast",
+          "url": "https://www.broadcastnow.co.uk/production-and-post/wonder-studios-creates-substack-for-ai-filmmakers/5223056.article",
+          "role": "secondary"
+        },
+        {
+          "name": "VP Land",
+          "url": "https://www.vp-land.com/stories/wonder-studios-launches-wonder-a-free-community-where-ai-filmmakers-train-post-work-and-fi",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "暂未取得可验证并存档的发布现场或正式平台原图。"
+      }
+    },
+    {
+      "id": "2026-12-04-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Hongguo",
+      "headline": "时代财经统计红果单日上新约 500 部 AI 剧和漫剧，创作者反映审核拖长",
+      "standfirst": "监管表态之后，媒体第一次把平台上新的实际变化和创作者遇到的卡点摆在一起。",
+      "paragraphs": [
+        "时代财经 12 月 4 日刊登实地采访和统计：12 月 2 日红果新上线约 500 部 AI 剧和漫剧。一位受访的个人创作者称，自己曾等待审核 14 天，续集断更后分发走弱。同一报道引用 DataEye 的一季度日均约 2,000 部漫剧，能作为行业背景，但统计时期和范围不完全一致，不能相除得出准确跌幅。《每日经济新闻》此前也独立采访到卡审案例，但没有证实平台设定了固定日限额。"
+      ],
+      "whyItMatters": "对追剧的人，审核拉长可能意味着已开始看的故事突然断更；对团队，是否先做整季、手里留多少可连发的集数，都会影响排期。",
+      "caveats": [
+        "约 500 部是记者对一天上新的统计，不是平台公布的审核上限，也不是获审量。"
+      ],
+      "figures": [
+        "12 月 2 日上新约 500 部，媒体统计",
+        "单一受访创作者称等审 14 天"
+      ],
+      "publishedAt": "2026-12-04T12:29:00+08:00",
+      "publishedAtNote": "时代财经 12 月 4 日 12:29 原发，统计发生在 12 月 2 日。",
+      "sources": [
+        {
+          "name": "时代财经原始采访及统计",
+          "url": "https://www.tfcaijing.com/article/page/5563325a364a536c44314148436b56354d3369666d413d3d",
+          "role": "primary"
+        },
+        {
+          "name": "每日经济新闻独立采访",
+          "url": "https://www.nbd.com.cn/articles/2026-12-03/4666404.html",
+          "role": "secondary"
+        },
+        {
+          "name": "界面新闻行业采访",
+          "url": "https://www.jiemian.com/article/15411146.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "记者原文附图为聊天截图或未核实与该批上新有关的物料，不采用。"
+      }
+    },
+    {
+      "id": "2026-12-04-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "BEYOND",
+      "headline": "无限自在引进六部 AI 影视作品，片单含林正英数字形象与真人动捕",
+      "standfirst": "这次新增的是中国发行方确认引进，不是新加坡亮相的同一条消息重发。",
+      "paragraphs": [
+        "无限自在 12 月 4 日确认引进 AHHA Media 和 GoShort 推出的「破界 BEYOND」首批片单。六部作品覆盖港式灵异、犯罪和机甲等类型：一部《烬武72》用真人动作捕捉配合 AI；《茅山斗降头》则要以数字形象呈现林正英的「九叔」。口袋娱乐报道，这个数字形象由无限自在与广东竖店合作开发，并称获得家属授权；授权范围和合同未公开。发行方说会联动院线做宣发，但目前公布的重点仍是引进与片单，不是每部片都已有公映日期。"
+      ],
+      "whyItMatters": "数字形象进入商业片单之后，名单上的演员是谁、以什么方式参与以及谁授权，都值得单独说清。",
+      "caveats": [
+        "不把引进宣布写成已上映，不推断全片没有真人参与。"
+      ],
+      "figures": [
+        "首批 6 部"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 4 日，作者原帖与同期行业稿；未把检索钟点当发布时间。",
+      "sources": [
+        {
+          "name": "无限自在官方原帖",
+          "url": "https://m.weibo.cn/2/detail/5372357747148012",
+          "role": "primary"
+        },
+        {
+          "name": "口袋娱乐",
+          "url": "https://www.yulekoudai.com/news/detail/id/14857.html",
+          "role": "secondary"
+        },
+        {
+          "name": "六部片单及项目物料",
+          "url": "https://m.weibo.cn/2/detail/5372361761359123",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-04/evening-05.webp",
+        "alt": "片单中的港式灵异项目宣传画面，非现场拍摄照片。",
+        "credit": "无限自在官宣发布物料",
+        "sourcePage": "https://m.weibo.cn/2/detail/5372357747148012",
+        "retrievedFrom": "https://wx1.sinaimg.cn/large/7ed78d41ly1ijonblr0zqj20zk0jxgql.jpg",
+        "retrievedAt": "2026-12-04T20:09:58+08:00"
+      }
+    },
+    {
+      "id": "2026-12-04-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "HIIFF",
+      "headline": "海南 AI 电影展收到 3658 部投稿，六个电影智能体项目获现场路演席位",
+      "standfirst": "新公布的是入选数字与项目名单，不只是电影节日期。",
+      "paragraphs": [
+        "海南岛国际电影节 12 月 3 日公布 AI FILM GALA 年度征集结果：影片征集收到来自国内外的 3,658 部作品，另有 6 个项目入选电影智能体展示日，将赴三亚展示。两组数字对应不同征集单元，不可计算成同一个入围率。公开名单包括侧重三维电影场景生成与流程控制的 CinePilot，以及制作方案 OnlyFilm。从公开材料看，名单已经具体到项目名称和团队，但还没有把每个工具能控制什么、输出什么全部列出来。主办方另安排创作者拉片，并将公布 AI 电影年度报告。"
+      ],
+      "whyItMatters": "看片之外，也有机会比较场景生成、控制与后续修改到底能不能留在同一套制作流程里。",
+      "caveats": [
+        "六项为路演入选，不是获奖、产品开放或跑通实测；尚未核实具体演示时间及回放。"
+      ],
+      "figures": [
+        "3,658 部影片投稿；6 个技术路演项目",
+        "12 月 7–9 日三亚湾会场活动"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "主办方公告 12 月 3 日，未提供可靠钟点。",
+      "sources": [
+        {
+          "name": "海南岛国际电影节官方公告",
+          "url": "https://www.hiiff.net/news/20261203-03/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-04/evening-06.webp",
+        "alt": "海南岛国际电影节发布的 Film Agent Demo Day 六项目入选长海报。",
+        "credit": "海南岛国际电影节官方名单图",
+        "sourcePage": "https://www.hiiff.net/news/20261203-03/",
+        "retrievedFrom": "https://www.hiiff.net/_astro/39382da79ea4a61ed3e11b67b5600e69_StrkE.webp",
+        "retrievedAt": "2026-12-04T20:09:58+08:00"
+      }
+    },
+    {
+      "id": "2026-12-04-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Art Basel",
+      "headline": "迈阿密巴塞尔向公众开放 Zero 10，艺术家用生成视频改写街景旧照片",
+      "standfirst": "同一张真实街景照片，可以是记录，也可以变成虚构影像的起点。",
+      "paragraphs": [
+        "迈阿密海滩巴塞尔艺术展 12 月 4 日至 6 日开放公众参观。数字艺术单元 Zero 10 汇集 21 家画廊呈现的 19 个项目，里面并非全是 AI。Jon Rafman 展出的两件影像作品从他整理的 Google 街景照片出发，以生成工具延伸出虚构情节；另一边，Refik Anadol 与亚马孙地区 Yawanawá 社区的生成动画以更早的作品及社区原创图像共同呈现。两个案例都不是简单写一句提示词出片：输入从哪来、艺术家选择保留什么、观众看到的是记录还是虚构，都是展示本身要回答的问题。"
+      ],
+      "whyItMatters": "对影像作者，这是电影节以外的一种展示方式：生成影像可以跟原始素材一起摆出来，让观众理解它如何被改写。",
+      "caveats": [
+        "12 月 4 日是公众展期的起点，本期截稿时不宣称所有作品已现场开演；Rafman 的作品并非当天创作完成。"
+      ],
+      "figures": [
+        "19 个项目；21 家画廊",
+        "公众展期 12 月 4–6 日（迈阿密当地）"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "主办方明确公众开展为 12 月 4 日迈阿密当地日期；本期核实为开幕日程，非当日现场确认。",
+      "sources": [
+        {
+          "name": "Art Basel 官方作品与展期",
+          "url": "https://www.artbasel.com/stories/digital-artists-zero-10-shaping-art-basel-miami-beach-2026",
+          "role": "primary"
+        },
+        {
+          "name": "Art Basel 现场单元",
+          "url": "https://www.artbasel.com/miami-beach/zero-10?lang=en",
+          "role": "secondary"
+        },
+        {
+          "name": "The Guardian 原发报道",
+          "url": "https://www.theguardian.com/artanddesign/2026/dec/03/art-basel-miami-ai-technology",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-04/evening-07.webp",
+        "alt": "Zero 10 介绍所列生成影像作品展示图，并非本次公众展现场照片。",
+        "credit": "Art Basel 官方文章配图",
+        "sourcePage": "https://www.artbasel.com/stories/digital-artists-zero-10-shaping-art-basel-miami-beach-2026",
+        "retrievedFrom": "https://dza2a2ql7zktf.cloudfront.net/binaries-cdn/dqzqcuqf9/image/fetch/q_auto,w_500/https://d2u3kfwd92fzu7.cloudfront.net/asset/news/How_digital_artists_are_shaping_Art_Basel_Miami_Beach_2026_THMB.p.png",
+        "retrievedAt": "2026-12-04T20:09:58+08:00"
+      }
+    },
+    {
+      "id": "2026-12-04-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "DataEye",
+      "headline": "DataEye 发布 11 月 AI 剧榜，《莞城人生》抖音播放增量超过 41 亿",
+      "standfirst": "抖音的月榜头部出现了新高，也暴露了抖音和红果的不同计量方式。",
+      "paragraphs": [
+        "DataEye 研究院发布 11 月两份 AI 剧、漫剧百强榜。按其统计，抖音上榜剧合计播放增量约 916.71 亿，环比增加 18.12%；11 月 11 日上线的《莞城人生》以约 41.4 亿增量排第一。报告中仿真人作品占抖音榜 81 席，但红果端则是 3D 漫剧占 67 席。两平台分别按播放增量与峰值热度衡量，报告展示的是入榜内容，不是全平台录像数或实际收益。即使题材相同、做法看起来接近，也不能把一个平台的相对表现直接搬到另一个平台。"
+      ],
+      "whyItMatters": "比起只问「AI 漫剧还有没有流量」，创作者更该先问自己的发行平台奖励哪类作品。",
+      "caveats": [
+        "数字为 DataEye 样本统计，不是独立用户、人均完整观看次数或财务流水。"
+      ],
+      "figures": [
+        "抖音百强播放增量 916.71 亿",
+        "《莞城人生》约 41.4 亿播放增量"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "DataEye 署名稿 12 月 3 日；未核到独立发布时间。",
+      "sources": [
+        {
+          "name": "DataEye 短剧观察署名原稿",
+          "url": "https://lmtw.com/mzw/content/detail/id/260656/keyword_id/-1",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "原稿里的排名表不是新闻配图，未核实可存档的榜首作品官方剧照。"
+      }
+    },
+    {
+      "id": "2026-12-04-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "The Dor Brothers",
+      "headline": "The Dor Brothers 放出近 16 分钟 AI 短片《REVIVER》4K 正片",
+      "standfirst": "先有预告，几个月后才公开正片；这次可以看团队怎样把概念撑过十几分钟。",
+      "paragraphs": [
+        "The Dor Brothers 的作品页记录，《REVIVER》在 12 月 2 日于工作室 YouTube 频道发布 4K 正片，时长 15 分 54 秒；8 月放出的只是预告。工作室把它描述为跨时段的旅程，围绕人类不断创造、摧毁、重复，以及面对未来的选择。官方署名将创作归给 Aleksey，声音设计归给 Eugenio Fonseca。片长和制作分工比「用了哪个模型」更有参考价值：观众现在可以对照预告与完整版，判断概念、影像和声音在更长的结构里怎样接得住。"
+      ],
+      "whyItMatters": "习惯看几十秒 AI 高光的人，可以拿真实完整版判断同一工作室在段落连贯性、铺垫和声音上的选择。",
+      "caveats": [
+        "工作室未在项目页公开完整模型、成本和镜头流程；不能从上线规格反推制作方式。"
+      ],
+      "figures": [
+        "15 分 54 秒",
+        "4K 正片"
+      ],
+      "publishedAt": "2026-12-03T02:05:47+08:00",
+      "publishedAtNote": "2026-12-03T02:05:47+08:00",
+      "sources": [
+        {
+          "name": "The Dor Brothers 作品与完整版入口",
+          "url": "https://thedorbrothers.com/work/reviver/",
+          "role": "primary"
+        },
+        {
+          "name": "工作室 YouTube 完整版",
+          "url": "https://www.youtube.com/watch?v=OZNN85TWzeo",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-04/evening-09.webp",
+        "alt": "《REVIVER》官方黑白封面及片名。",
+        "credit": "The Dor Brothers 官方项目图",
+        "sourcePage": "https://thedorbrothers.com/work/reviver/",
+        "retrievedFrom": "https://thedorbrothers.com/assets/site/shared/work/OZNN85TWzeo.jpg",
+        "retrievedAt": "2026-12-04T20:09:58+08:00"
+      }
+    },
+    {
+      "id": "2026-12-04-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "PICO Space Pro",
+      "headline": "海辛与 Simon 阿文公开《兔子洞》幕后，用 PICO CLI 把网页场景带进头显",
+      "standfirst": "这次公开的不是新头显参数，而是一条已用在正式作品里的制作路线。",
+      "paragraphs": [
+        "创作者 Simon 阿文公开他与海辛 Hyacinth 为 PICO Space Pro 开发《掉进客厅的兔子洞》的幕后，视频长 7 分 23 秒。作者在发布帖里说明，他们把此前用 Three.js 制作的网页场景，经 PICO CLI 带进 MR／VR 游戏。Three.js 是浏览器三维图形库，CLI 是开发者用命令操作的工具；这个案例把在网页上做空间实验，和在头显中测试观众如何进入空间，接成了两步。作者也明确说，视频没有展开完整的游戏资产制作流程，之后可能单独解释。"
+      ],
+      "whyItMatters": "做空间影像时，先用浏览器确定场景，再在头显里核对尺度与交互，是比一开始做完整作品更具体的试作路线。",
+      "caveats": [
+        "单个项目不是所有 Three.js 页面一键适配的承诺；未验证头显运行或完整迁移步骤。"
+      ],
+      "figures": [
+        "幕后视频 7 分 23 秒"
+      ],
+      "publishedAt": "2026-12-03T14:30:00+08:00",
+      "publishedAtNote": "同一作者的新浪带时间正文：12 月 3 日 14:30，发布地马来西亚与北京时间同为 UTC+8。",
+      "sources": [
+        {
+          "name": "Simon 阿文微博原视频",
+          "url": "https://m.weibo.cn/2/detail/5372047576532745",
+          "role": "primary"
+        },
+        {
+          "name": "作者带日期原文",
+          "url": "https://www.sina.cn/news/detail/5372047576532745.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-04/evening-10.webp",
+        "alt": "《掉进客厅的兔子洞》作者幕后视频的项目封面。",
+        "credit": "Simon 阿文的原帖封面",
+        "sourcePage": "https://m.weibo.cn/2/detail/5372047576532745",
+        "retrievedFrom": "https://wx1.sinaimg.cn/orj480/68c4467dgy1ijno67kaxwj20u00gwn66.jpg",
+        "retrievedAt": "2026-12-04T20:09:58+08:00"
+      }
+    }
+  ]
+}
