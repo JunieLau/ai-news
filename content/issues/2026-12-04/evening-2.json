@@ -1,0 +1,143 @@
+{
+  "issueDate": "2026-12-04",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-04T20:50:00+08:00",
+  "retrievedThrough": "2026-12-04T20:30:00+08:00",
+  "slot": "20:00",
+  "slotNote": "常规晚报档期是上海时间 20:00。本期按窗口检索至截稿时点 20:30。",
+  "title": "AI电影与视频速报",
+  "sequence": 2,
+  "editorsNote": "同日第一期 evening.json 已上线（头条：Meta 开始把未标注的拟真 AI 影像排除出 Instagram 和 Facebook 推荐，共 10 条）。本期作为第二期 evening-2.json（sequence 2）发布，不覆盖第一期，只收第一期没有写过、且备妥合格配图的 3 条：AI 动画长片《疍家风云》首映、Higgsfield 推出 Higgsline、编剧软件 Screenburn。火山引擎就 Seedance API 转售诈骗发声明、字节剪映系换帅、即梦桌面端上线等没有合格照片，只保留在聊天稿。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-04-2-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Kling AI",
+      "headline": "《姜子牙》导演李炜的 AI 动画长片《疍家风云》北京首映，12月5日登陆腾讯视频等四家平台",
+      "standfirst": "105 分钟，可灵 AI 提供技术支持，周深演唱主题曲。",
+      "paragraphs": [
+        "AI 动画长片《疍家风云》12 月 4 日在北京举行首映礼，12 月 5 日在腾讯视频、优酷、爱奇艺、B 站上线。影片长 105 分钟，讲广东疍家（水上人家）的故事，由东莞沙田实业控股集团等出品，李炜任总导演，可灵 AI 提供独家战略技术支持，主题曲由周深演唱，MV 同日发布。据东莞日报，全片历时 19 个月，31 场戏，分镜超过 2300 个，生成镜头超过 10 万个。联合导演、AI 制作总监曹汉在首映礼上说，大部分分镜由导演手绘，先用三维 layout 定构图，再让 AI 在框定的边界里生成。"
+      ],
+      "whyItMatters": "这是院线动画班底按工业流程做出的 AI 长片，直接上大平台，观众口碑会检验「人定构图、AI 生成」这条路能否撑起整部电影。",
+      "caveats": [
+        "「团队从几千人缩到几十人」来自观影团宣传稿，片方未公布预算；首映礼口碑和平台播放量尚待观察。"
+      ],
+      "figures": [
+        "105 分钟；历时 19 个月",
+        "分镜 2300+，生成镜头 10 万+"
+      ],
+      "publishedAt": "2026-12-04T12:36:00+08:00",
+      "publishedAtNote": "东莞日报官方账号 12 月 4 日 12:36 发布；时光网 12 月 4 日 17:19 发布首映礼现场发言。",
+      "sources": [
+        {
+          "name": "东莞日报｜报道",
+          "url": "https://k.sina.cn/article_2145932164_7fe8538402703o1e3.html",
+          "role": "primary"
+        },
+        {
+          "name": "时光网｜首映礼现场",
+          "url": "https://www.sina.cn/news/detail/5372452465283470.html",
+          "role": "secondary"
+        },
+        {
+          "name": "壹娱观察｜首映礼信息",
+          "url": "https://www.163.com/dy/article/LCR27V3N05199IRV.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-04T20:40:00+08:00",
+        "file": "2026-12-04/evening-2-01.jpg",
+        "alt": "《疍家风云》影片画面：夕阳下，一家人围坐在水边木棚的饭桌旁。",
+        "credit": "《疍家风云》影片画面，东莞日报刊载。",
+        "sourcePage": "https://k.sina.cn/article_2145932164_7fe8538402703o1e3.html",
+        "retrievedFrom": "https://n.sinaimg.cn/sinakd20112/88/w1080h608/20261204/9995-cb0f159d29c12df77d0fb5e330c128ec.jpg"
+      }
+    },
+    {
+      "id": "2026-12-04-2-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Higgsfield",
+      "headline": "Higgsfield 推出 2D 动画工具 Higgsline：AI 补中间帧，每一帧都能手绘重画",
+      "standfirst": "两位导演用它 3 周、约 9 万美元做出 9 分钟短片《REC》，工具 12 月 11 日上线。",
+      "paragraphs": [
+        "AI 视频公司 Higgsfield 在吉隆坡 SIGGRAPH Asia 发布 Higgsline：动画师画关键帧，AI 生成中间帧，任何一帧都可以用同一支画笔直接重画，或插入新关键帧后重新生成。导演 Stepan Abramov 与 Shakhnazar Borboev 用它在 3 周内、花约 9 万美元做出 9 分钟素描本风格短片《REC》，并把约 4890 帧打印在纹理纸上手工加笔再扫描回片。Higgsfield 称同类手绘短片曾需两年、每分钟逾 10 万美元。Higgsline 与《REC》都在 12 月 11 日上线，网页版和桌面版先行，iPad 版随后。"
+      ],
+      "whyItMatters": "生成工具开始把「逐帧可改」交还给动画师，AI 进动画管线的方式可能从整段抽卡转向辅助中间帧。",
+      "caveats": [
+        "成本与工期对比是公司自己的口径；工具尚未上线，定价未公布。"
+      ],
+      "figures": [
+        "《REC》9 分钟，3 周，约 9 万美元",
+        "12 月 11 日上线"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "AWN 标注 2026 年 12 月 3 日 8:58，未注明时区；发布会在 12 月 2 日吉隆坡 SIGGRAPH Asia（与北京同为 UTC+8）。",
+      "sources": [
+        {
+          "name": "Animation World Network｜报道",
+          "url": "https://www.awn.com/news/higgsfields-higgsline-lets-2d-animators-redraw-every-ai-between",
+          "role": "primary"
+        },
+        {
+          "name": "Higgsline｜官方页面",
+          "url": "https://higgsline-animation.higgsfield.app/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-04T20:40:00+08:00",
+        "file": "2026-12-04/evening-2-02.jpg",
+        "alt": "短片《REC》片头画面：水彩风格的水果店里，店主端着茶杯，门外男孩和小狗玩耍。",
+        "credit": "Higgsfield 提供的《REC》画面，Animation World Network 刊载。",
+        "sourcePage": "https://www.awn.com/news/higgsfields-higgsline-lets-2d-animators-redraw-every-ai-between",
+        "retrievedFrom": "https://www.awn.com/sites/default/files/image/attached/1081963-higgs1.jpg"
+      }
+    },
+    {
+      "id": "2026-12-04-2-evening-03",
+      "rank": 3,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Screenburn",
+      "headline": "AI 编剧软件 Screenburn 公测吸引 600 多名编剧和 5 家微短剧公司，可一键生成初稿",
+      "standfirst": "AI 自动起草是可选项，创始人称用户稿件不会被拿去训练模型。",
+      "paragraphs": [
+        "据 Deadline，编剧软件 Screenburn 在测试期已有 600 多名编剧和 5 家微短剧公司使用，即将全面开放。它先用一连串关于人物、故事和形式的问题帮编剧搭出故事弧，用户可再启用 AI 自动起草整份剧本。创始人 Katharina Gellein Viken 与 Charles Kriel 说，任何一步都要用户同意 AI 才会读取剧本，作品不会用于训练；一位知名流媒体剧集主创和一家英国制片公司在用，但不便具名。Viken 认为最需要自动起草的是竖屏短剧制片方，因为他们「明天就要稿」。"
+      ],
+      "whyItMatters": "AI 写剧本最先在微短剧这类要量、要速度的赛道落地，编剧行业的争议会从「能不能用」转向「谁在用、怎么署名」。",
+      "caveats": [
+        "用户数和「初稿可用」都是创始人说法；匿名用户无法核实。"
+      ],
+      "figures": [
+        "600+ 名编剧，5 家微短剧公司"
+      ],
+      "publishedAt": "2026-12-03T20:12:06+08:00",
+      "publishedAtNote": "Deadline 页面元数据 2026-12-03T12:12:06Z，合北京时间 12 月 3 日 20:12。",
+      "sources": [
+        {
+          "name": "Deadline｜报道",
+          "url": "https://deadline.com/2026/12/screenburn-ai-screenwriting-tool-writers-launch-1237239402/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-04T20:40:00+08:00",
+        "file": "2026-12-04/evening-2-03.jpg",
+        "alt": "Deadline 报道配图：Screenburn 两位创始人的肖像并列。",
+        "credit": "Deadline 报道配图。",
+        "sourcePage": "https://deadline.com/2026/12/screenburn-ai-screenwriting-tool-writers-launch-1237239402/",
+        "retrievedFrom": "https://deadline.com/wp-content/uploads/2026/12/screenburn.jpg"
+      }
+    }
+  ]
+}
