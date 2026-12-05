@@ -1,0 +1,340 @@
+{
+  "issueDate": "2026-12-05",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-05T20:40:00+08:00",
+  "retrievedThrough": "2026-12-05T20:25:00+08:00",
+  "slot": "20:00",
+  "slotNote": "常规晚报档期是上海时间 20:00。本期按窗口检索至截稿时点 20:25。",
+  "title": "AI电影与视频速报",
+  "sequence": 2,
+  "editorsNote": "同日第一期 evening.json 已上线（头条：《疍家风云》上线四家平台，共 5 条）。本期作为第二期 evening-2.json（sequence 2）发布，不覆盖第一期，只收第一期没有写过、且备妥合格配图的 7 条：YouTube 音乐 AI 新规、Matt Damon 谈 AI、Emmy 生成式 AI 申报新规、Higgsfield 百万美元短片大赛结果、「九叔」AI 片单亮相 ATF、海南岛国际电影节 AI 电影展、Fly Media 融资。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-05-2-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "YouTube",
+      "headline": "YouTube 把全 AI 歌曲踢出订阅分成，并上线歌手声音克隆检测",
+      "standfirst": "Universal Music、Recording Academy 和 Daddy Yankee 同日表态支持。",
+      "paragraphs": [
+        "YouTube 官方博客宣布三项音乐新规：一是开始推出歌手声音相似度检测，自动扫描平台上模仿已加入歌手歌声的 AI 内容，由歌手决定申请下架还是保留；二是把完全由 AI 生成的曲目排除在音乐订阅分成之外，让付费用户的钱流向真人音乐人；三是推荐系统优先推送真人作品、压低低质 AI 曲目，并给 AI 起重要作用的歌曲加标签。此前 YouTube 的相似度检测只针对人脸。"
+      ],
+      "whyItMatters": "做 AI MV 或用 AI 人声的创作者，在 YouTube 上的收益和推荐开始和「是否真人创作」直接挂钩；冒用歌手声音的视频也更容易被找出来。",
+      "caveats": [
+        "「完全 AI」的判定标准没有公布；声音检测只覆盖主动加入的歌手，正在逐步推出。"
+      ],
+      "figures": [
+        "3 项新规",
+        "声音检测由歌手自愿加入"
+      ],
+      "publishedAt": "2026-12-05T05:40:00+08:00",
+      "publishedAtNote": "YouTube 官方博客页面元数据 2026-12-04T21:40Z，合北京时间 12 月 5 日 05:40；The Hollywood Reporter 05:50、Los Angeles Times 06:50 跟进。",
+      "sources": [
+        {
+          "name": "YouTube 官方博客",
+          "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+          "role": "primary"
+        },
+        {
+          "name": "The Hollywood Reporter｜报道",
+          "url": "https://www.hollywoodreporter.com/music/music-industry-news/youtube-to-add-voice-likeness-detection-tool-1236769616/",
+          "role": "secondary"
+        },
+        {
+          "name": "Digital Music News｜报道",
+          "url": "https://www.digitalmusicnews.com/2026/12/04/youtube-ai-guardrails-announced/",
+          "role": "secondary"
+        },
+        {
+          "name": "Axios｜报道",
+          "url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-05T20:27:00+08:00",
+        "file": "2026-12-05/evening-2-01.png",
+        "alt": "YouTube 官方博客这篇公告的头图：白底上的 YouTube 标识。",
+        "credit": "YouTube 官方博客公告页头图（YouTube 标识）；原图 810×810，未放大。",
+        "sourcePage": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+        "retrievedFrom": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/youtube-logo.width-1600.format-webp.max-1440x810.png"
+      }
+    },
+    {
+      "id": "2026-12-05-2-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "BAFTA",
+      "headline": "Matt Damon 谈 AI：孩子们看的是「AI slop」，不担心演员被取代",
+      "standfirst": "他认为 AI 会成为工具，会冲击部分岗位，但观众还是想看真人。",
+      "paragraphs": [
+        "Matt Damon 12 月 4 日晚在伦敦 BAFTA「A Life in Pictures」活动上接受导演 Paul Greengrass 对谈。被问到 AI 对电影的影响时，他说 AI 会是一种工具，会冲击某些部门，但离取代演员和导演还很远；「我的孩子们看那些东西，有点像 AI slop」，人们还是想看到其他人类。谈到 AI 能否写出好剧本，他说如果是程式化的剧集也许能写得不错，但写不出有个人声音的剧本，「你写作是因为你有话要说，别人替不了你」。"
+      ],
+      "whyItMatters": "一线明星公开用「slop」形容 AI 表演，代表好莱坞主流的观众判断：AI 可以进工具链，但「真人可信」仍是卖点。",
+      "caveats": [
+        "这是现场对谈里的个人观点，不代表片厂或工会立场。"
+      ],
+      "figures": [
+        "与 Greengrass 合作 4 部电影"
+      ],
+      "publishedAt": "2026-12-05T04:56:52+08:00",
+      "publishedAtNote": "Variety 页面元数据 2026-12-04T20:56:52Z，合北京时间 12 月 5 日 04:56；活动为伦敦当地 12 月 4 日（周五）晚。",
+      "sources": [
+        {
+          "name": "Variety｜报道",
+          "url": "https://variety.com/2026/film/news/matt-damon-not-worried-ai-replacing-actors-slop-1236966116/",
+          "role": "primary"
+        },
+        {
+          "name": "The Washington Times｜报道",
+          "url": "https://www.washingtontimes.com/news/2026/dec/4/matt-damon-says-ai-never-replace-actors-slop/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-05T20:27:00+08:00",
+        "file": "2026-12-05/evening-2-02.jpg",
+        "alt": "Matt Damon 的近期人物照片，背景是 Variety 活动背板；不是本场 BAFTA 活动现场。",
+        "credit": "Variety 报道配图（Getty Images 人物照片，非本场现场）；原图 1000×667，未放大。",
+        "sourcePage": "https://variety.com/2026/film/news/matt-damon-not-worried-ai-replacing-actors-slop-1236966116/",
+        "retrievedFrom": "https://variety.com/wp-content/uploads/2026/12/matt-damon.jpg"
+      }
+    },
+    {
+      "id": "2026-12-05-2-evening-03",
+      "rank": 3,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Emmys",
+      "headline": "2027 年 Emmy 新规：纪录片用了生成式 AI 要申报比例并附时间码清单",
+      "standfirst": "可以用，但要说清用在哪里、生成了哪些画面、声音或肖像。",
+      "paragraphs": [
+        "美国电视学院公布第 79 届 Emmy 规则修订：纪录片与非虚构类别可以使用生成式 AI，但参评作品必须披露在哪里、怎样使用，标明 AI 生成的图像、声音或肖像，并可能接受同业执行委员会额外审查。报名表新增问题包括：是否含生成式 AI 元素；是新造素材（如重演、配音）还是增强既有素材（如改画幅、让静态照片动起来）；有没有向观众披露；AI 占全片比例多少；并须提交带时间码的使用记录。视效类别也保留索取 AI 使用资料的权利。"
+      ],
+      "whyItMatters": "电视奖项把 AI 使用变成可审计的申报项，做纪录片和非虚构内容的团队需要从制作阶段就记录每一处 AI 用法。",
+      "caveats": [
+        "新规只针对纪录片与非虚构类别的申报要求，没有禁止使用；具体审查尺度由委员会决定。"
+      ],
+      "figures": [
+        "第 79 届 Emmy",
+        "申报 AI 占比 + 时间码记录"
+      ],
+      "publishedAt": "2026-12-04T23:36:19+08:00",
+      "publishedAtNote": "Variety 页面元数据 2026-12-04T15:36:19Z，合北京时间 12 月 4 日 23:36；The Hollywood Reporter 12 月 5 日 01:20 发布全文条款。",
+      "sources": [
+        {
+          "name": "Television Academy｜规则文件",
+          "url": "https://www.televisionacademy.com/files/assets/Downloads/79th-emmy-rules-changes-v1.pdf",
+          "role": "primary"
+        },
+        {
+          "name": "The Hollywood Reporter｜报道",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/2027-emmy-rule-changes-guest-acting-generative-ai-docs-1236769551/",
+          "role": "secondary"
+        },
+        {
+          "name": "Variety｜报道",
+          "url": "https://variety.com/2026/tv/news/emmys-tv-academy-2027-rule-changes-calendar-1236965736/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-05T20:27:00+08:00",
+        "file": "2026-12-05/evening-2-03.png",
+        "alt": "美国电视学院 2027 年 Emmy 规则修订文件第 3 页「DOCUMENTARY PROGRAMMING」一节截图，列出生成式 AI 申报要求。",
+        "credit": "Television Academy 官方规则文件（PDF）第 3 页截图，按原文渲染，未改动文字。",
+        "sourcePage": "https://www.televisionacademy.com/files/assets/Downloads/79th-emmy-rules-changes-v1.pdf",
+        "retrievedFrom": "https://www.televisionacademy.com/files/assets/Downloads/79th-emmy-rules-changes-v1.pdf"
+      }
+    },
+    {
+      "id": "2026-12-05-2-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Higgsfield",
+      "headline": "Higgsfield 百万美元 AI 短片赛揭晓，冠军《ANTHROPY》获 20 万美元",
+      "standfirst": "官方称两周收到 3000 多部 AI 电影，评审由《The Mandalorian》概念美术 Jama Jurabaev 领衔。",
+      "paragraphs": [
+        "Higgsfield 公布 Talent Contest 结果：总奖金 100 万美元，20 部作品获奖。第一名是 kasheev 的《ANTHROPY》，讲父母注意力缺席与技术介入家庭生活，评审称它「有话要说，带着 Black Mirror 式的锋利」；第二名《Googly》获 15 万美元；第三名是一部讽刺 AI 短片比赛本身的作品，片名就叫《And first place and $200,000 goes to…》，获 10 万美元。另有两部观众选择奖各 5 万美元、15 个单项奖各 3 万美元。比赛 11 月 12 日至 26 日征片，限 3 到 7 分钟。"
+      ],
+      "whyItMatters": "AI 短片的奖金已到职业短片节量级，评委看重的是题材、表演和美术统一，而不是炫技，这正在成为 AI 创作者的晋升通道。",
+      "caveats": [
+        "「3000 多部」是 Higgsfield 自己的说法，第三方评论站 Kineograph 称投稿超过 2500 部；奖金发放未另行核实。"
+      ],
+      "figures": [
+        "总奖金 100 万美元",
+        "20 部获奖，冠军 20 万美元"
+      ],
+      "publishedAt": "2026-12-05T04:03:54+08:00",
+      "publishedAtNote": "Higgsfield 官方 X 帖 2026-12-04T20:03:54Z，合北京时间 12 月 5 日 04:03；获奖页同时更新。",
+      "sources": [
+        {
+          "name": "Higgsfield｜获奖名单",
+          "url": "https://higgsfield.ai/contests/talent-contest?tab=winners",
+          "role": "primary"
+        },
+        {
+          "name": "Higgsfield 官方 X",
+          "url": "https://x.com/higgsfield_ai/status/2128943398979858519",
+          "role": "secondary"
+        },
+        {
+          "name": "Kineograph｜报道",
+          "url": "https://kineograph.us/higgsfield-talent-contest-winners/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-05T20:27:00+08:00",
+        "file": "2026-12-05/evening-2-04.jpg",
+        "alt": "冠军短片《ANTHROPY》片名画面：昏暗蓝光中一名女子的侧脸，前景是发光的片名字样。",
+        "credit": "Higgsfield 获奖页刊载的《ANTHROPY》画面；原图 1920×1080，未放大。",
+        "sourcePage": "https://higgsfield.ai/contests/talent-contest?tab=winners",
+        "retrievedFrom": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M6IPXkXhyiEHn9YEnhUWFn94nP/f7ed20ed-2929-49ee-9731-265dda979c5e.jpg"
+      }
+    },
+    {
+      "id": "2026-12-05-2-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "GoShort",
+      "headline": "「九叔」AI 片单在新加坡 ATF 亮相：六部全 AI 影片平均预算约 100 万美元",
+      "standfirst": "GoShort 与 AHHA Media 推出「破界 BEYOND」，称四天展会见了 100 多家公司。",
+      "paragraphs": [
+        "此前国内发行方无限自在已宣布引进这批片单；这次是出品方 GoShort 与新加坡 AHHA Media 在亚洲电视论坛及市场（ATF 2026）正式推介，并给出新数字：六部全 AI 制作影片平均预算约 100 万美元；王晶编剧的《茅山斗降头》（英文名《Chinese Kung Fu vs Evil Dead》）经家属授权，用 AI 数字形象重现 1997 年去世的林正英；王晶监制的《Queen of Triads 4》定在 2027 年第一季度。片方称机甲剧《烬武72》11 月 30 日上线后 24 小时内播放超 50 万次。展会期间有来自东南亚、日韩、北美和中东的 100 多家公司与团队会面。"
+      ],
+      "whyItMatters": "港片 IP 和已故明星的 AI「复出」开始进入国际版权市场，买家关心的是能否达到院线质量、AI 表演是否「眼神空洞」。",
+      "caveats": [
+        "预算、播放量和会面数都来自片方新闻稿；授权范围和发行合同未公开。"
+      ],
+      "figures": [
+        "6 部影片，平均约 100 万美元",
+        "100 多家公司会面"
+      ],
+      "publishedAt": "2026-12-05T00:50:00+08:00",
+      "publishedAtNote": "Newswire 新闻稿标注 2026-12-04 11:50 EST，合北京时间 12 月 5 日 00:50；联合早报 12 月 4 日 16:20 报道林正英 AI 形象。",
+      "sources": [
+        {
+          "name": "GoShort 新闻稿｜Newswire",
+          "url": "https://www.newswire.com/newsroom/en/sports-leisure-and-entertainment/goshort-and-ahha-media-unveil-project-beyond-a-slate-of-six-ai-produced-1549229",
+          "role": "primary"
+        },
+        {
+          "name": "联合早报｜报道",
+          "url": "https://www.zaobao.com.sg/en/entertainment/vampire-slaying-taoist-master-lam-ching-ying-return-screen-through-ai-29-years-after-his-death",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-05T20:27:00+08:00",
+        "file": "2026-12-05/evening-2-05.jpg",
+        "alt": "新加坡 ATF 2026 展会入口：彩色「ATF」立体字和 2026 标牌，后方是 Sands Grand Ballroom 展区人流。",
+        "credit": "GoShort 新闻稿随附的 ATF 2026 现场照片（Newswire 刊载）；原图 2800×1866，未放大。",
+        "sourcePage": "https://www.newswire.com/newsroom/en/sports-leisure-and-entertainment/goshort-and-ahha-media-unveil-project-beyond-a-slate-of-six-ai-produced-1549229",
+        "retrievedFrom": "https://app.accessnewswire.com/imagelibrary/b4ae9780-2f3f-4f8e-8e4b-8a833ce0bd7a/1549229/s1.jpg"
+      }
+    },
+    {
+      "id": "2026-12-05-2-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "HIIFF",
+      "headline": "海南岛国际电影节 AI 电影展 12 月 6 日启幕：3901 部投稿选出 47 部",
+      "standfirst": "陆川领衔故事推荐团，15 组「编剧 + AI 创作者」将在三亚做 36 小时现场创作。",
+      "paragraphs": [
+        "第八届海南岛国际电影节 AI 电影展（AI FILM GALA）12 月 6 日随电影节在三亚开幕，7 日至 9 日在三亚湾红树林度假世界展映和路演。据海南日报，年度征集收到 3901 部海内外作品，47 部入选；王红卫任首席影片推荐人，陈廖宇、费俊、梁龙、薛晓路共同选出「2026 AI 电影年度之选」。「我的人生电影」计划从 210 个真实故事、159 支 AI 创作团队中组成 15 组编剧与 AI 创作者，由陆川领衔推荐团选拔；「Film Agent Demo Day」展示 33 个 AI 影视工具。北京电影学院将同场发布 AI 电影年度报告。"
+      ],
+      "whyItMatters": "电影节为 AI 电影设年度之选、同场发布年度报告，会影响平台和片方怎样认定一部「AI 电影」，入选名单也是国内 AI 创作者的一次集中亮相。",
+      "caveats": [
+        "投稿数口径不一：电影节官网 12 月 3 日写 3658 部，海南日报与 CGTN 写 3901 部；完整日程尚未公布。"
+      ],
+      "figures": [
+        "3901 部投稿，47 部入选",
+        "15 组 36 小时现场创作"
+      ],
+      "publishedAt": "2026-12-04T08:32:15+08:00",
+      "publishedAtNote": "海南日报（新华网海南频道）12 月 4 日 08:32；电影节官网 12 月 3 日公布名单；CGTN 12 月 5 日 16:03 发布展前报道。",
+      "sources": [
+        {
+          "name": "海南日报｜新华网",
+          "url": "http://www.hainan.news.cn/20261204/4dffea1d250747f0b29956831eef02cc/c.html",
+          "role": "primary"
+        },
+        {
+          "name": "海南岛国际电影节｜官方公告",
+          "url": "https://www.hiiff.net/news/20261203-03/",
+          "role": "secondary"
+        },
+        {
+          "name": "CGTN｜报道",
+          "url": "https://news.cgtn.com/news/2026-12-05/AI-film-gala-set-to-open-at-Hainan-film-festival-1SCVg18MH96/p.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-05T20:27:00+08:00",
+        "file": "2026-12-05/evening-2-06.jpg",
+        "alt": "2026 AI FILM GALA 官方海报：海面与光圈上写着「2026 AI FILM GALA」「影像新生 Beyond Generation」。",
+        "credit": "第八届海南岛国际电影节 AI 电影展官方海报（主办方提供，CGTN 刊载）；原图 1280×720，未放大。",
+        "sourcePage": "https://news.cgtn.com/news/2026-12-05/AI-film-gala-set-to-open-at-Hainan-film-festival-1SCVg18MH96/p.html",
+        "retrievedFrom": "https://news.cgtn.com/news/2026-12-05/AI-film-gala-set-to-open-at-Hainan-film-festival-1SCVg18MH96/img/4295a09f59444a6580d616b604c44f42/4295a09f59444a6580d616b604c44f42-1280.jpeg"
+      }
+    },
+    {
+      "id": "2026-12-05-2-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Fly Media",
+      "headline": "「AI 版 Neymar」出品方 Fly Media 融资 1000 万美元，迁往迈阿密",
+      "standfirst": "不到一年，旗下 AI 角色累计 20 亿次播放、580 万粉丝。",
+      "paragraphs": [
+        "巴西 AI 原生工作室 Fly Media 宣布完成 1000 万美元融资，由 CazéTV 母公司 LiveMode 领投，FJ Labs、法国风投 Daphni 等跟投，创始团队整体从圣保罗搬到迈阿密。公司 2025 年 12 月起做 AI 动画角色：会说话的足球 Zuka 40 天、零投放涨到 50 万粉丝；与 NR Sports 合作的 Neymar Jr. AI 角色 Ney Ney 上线以来播放超 7000 万次。它用短视频先养观众，再把角色做成每集 30 分钟以上的长篇连续剧。MTV 联合创始人 Fred Seibert 任顾问。"
+      ],
+      "whyItMatters": "资本开始按「AI 角色 IP」而不是按单条爆款投钱：先用数据筛角色、再做长剧和授权，这是和片厂开发流程相反的路径。",
+      "caveats": [
+        "播放与粉丝数据来自公司通稿；估值未公布。"
+      ],
+      "figures": [
+        "融资 1000 万美元",
+        "20 亿次播放，580 万粉丝"
+      ],
+      "publishedAt": "2026-12-03T22:35:00+08:00",
+      "publishedAtNote": "PR Newswire 标注 2026-12-03 09:35 ET，合北京时间 12 月 3 日 22:35。",
+      "sources": [
+        {
+          "name": "Fly Media 新闻稿｜PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/fly-media-raises-10-million-to-build-the-next-generation-of-entertainment-ip-and-opens-miami-headquarters-302956969.html",
+          "role": "primary"
+        },
+        {
+          "name": "Refresh Miami｜报道",
+          "url": "https://refreshmiami.com/news/brazils-ai-native-studio-fly-media-moves-to-miami-with-10m-just-raised/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-05T20:27:00+08:00",
+        "file": "2026-12-05/evening-2-07.jpg",
+        "alt": "Fly Media CEO Victor Trindade 与公司 AI 角色 Ney Ney、Malu Sinistra、Gorilacast、Zuka 合影的官方宣传照。",
+        "credit": "Fly Media 通过 PR Newswire 发布的官方图片；原图 1566×889，未放大。",
+        "sourcePage": "https://www.prnewswire.com/news-releases/fly-media-raises-10-million-to-build-the-next-generation-of-entertainment-ip-and-opens-miami-headquarters-302956969.html",
+        "retrievedFrom": "https://mmx.prnewswire.com/media/MS2046800/Fly-Media-Image.jpg?p=original"
+      }
+    }
+  ]
+}
