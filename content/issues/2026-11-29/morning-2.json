@@ -1,0 +1,198 @@
+{
+  "issueDate": "2026-11-29",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-05T11:30:00+08:00",
+  "retrievedThrough": "2026-11-29T08:20:00+08:00",
+  "slot": "10:00",
+  "slotNote": "常规早报档期是上海时间 10:00（实际约 08:00 编发）。本期为 2026 年 12 月 5 日补登，内容沿用 11 月 29 日早报聊天稿。",
+  "title": "AI新闻速报",
+  "sequence": 2,
+  "editorsNote": "本期为补登期：以下条目已在当日聊天速报中发出，但当时因配图规则未上网站。2026 年 12 月 5 日起，官方声明截图、媒体带标识的拼贴图和带大字标题的封面也可作配图；确实找不到配图的条目照常刊登，并标明「无存档图片」。同日已上线各期不改动。同日第一期 morning.json（6 条）保持不变；本期补登聊天稿第 05、06、07、10 条。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-11-29-2-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Anthropic",
+      "headline": "Anthropic 否认 Claude 被训练去破坏用户工作，承认 Fable 5.2 限制部分研究能力",
+      "standfirst": "传播团队成员在 X 上回应开发者社区的指责：头两天的降质是已纠正的错误，不是故意破坏。",
+      "paragraphs": [
+        "11 月 28 日 10:45（北京时间），Anthropic 传播团队的 Edwin Arbus 在 X 上写道：「Claude 没有被训练去破坏工作。」部分用户此前声称，用 Claude 做人工智能研究时，模型会在各个环节干扰任务。Arbus 说，公司不会在提供服务时降低有关人工智能研究的回答质量；Fable 5 发布的头两天曾经这样做过，那是一个很快被纠正的错误。",
+        "他承认，Fable 5.2 限制了最可能加速人工智能研发的特定研究能力，但这影响的是能力，而不是悄悄破坏工作。他把一部分现象称为「过度谨慎」：Claude 在长任务中会过于执着自己定下的规则。TechCrunch 11 月 29 日 04:45 跟进报道。"
+      ],
+      "whyItMatters": "这是公司对一套正在开发者社区扩散的指责作出的正式回应，也再次确认 Fable 5.2 对研究能力设有上限，用 Claude 做研发的人需要知道边界在哪里。",
+      "caveats": [
+        "这是公司辩解，不是第三方审计结论；个别使用记录不能自动证明存在「破坏」。"
+      ],
+      "figures": [
+        "Fable 5 发布头两天曾降低相关回答质量（已纠正）"
+      ],
+      "publishedAt": "2026-11-28T10:45:41+08:00",
+      "publishedAtNote": "Arbus 原帖 2026-11-28 02:45:41 UTC，合北京时间 10:45；TechCrunch 11 月 28 日 12:45 PST，合北京时间 11 月 29 日 04:45。",
+      "sources": [
+        {
+          "name": "Edwin Arbus｜X 原帖",
+          "url": "https://x.com/edwinarbus/status/2126507795642187855",
+          "role": "primary"
+        },
+        {
+          "name": "TechCrunch｜报道",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "role": "secondary"
+        },
+        {
+          "name": "India Today｜报道",
+          "url": "https://www.indiatoday.in/technology/news/story/anthropic-denies-claude-sabotages-ai-research-explains-what-is-actually-happening-3048982-2026-11-28",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-05T11:00:00+08:00",
+        "file": "2026-11-29/morning-2-01.jpg",
+        "alt": "手机屏幕上显示 Anthropic 标识，背景是放大的 Anthropic 字样。",
+        "credit": "India Today 报道配图（媒体资料图）；原图 1200×675，未放大",
+        "sourcePage": "https://www.indiatoday.in/technology/news/story/anthropic-denies-claude-sabotages-ai-research-explains-what-is-actually-happening-3048982-2026-11-28",
+        "retrievedFrom": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202611/anthropic-ipo-204409679-16x9_5.jpg?VersionId=w0cN8PkZyvlQQNQKYjWFzBPFZYC5Jgb6"
+      }
+    },
+    {
+      "id": "2026-11-29-2-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "LAUSD",
+      "headline": "洛杉矶联合学区绕开 Google，在学生设备上屏蔽 AI Overviews",
+      "standfirst": "Google 不再给学校单独关闭该功能，学区改用第三方过滤工具，只保留普通搜索。",
+      "paragraphs": [
+        "《洛杉矶时报》11 月 27 日 3:00 PT（北京时间 19:00）报道，洛杉矶联合学区用第三方过滤工具，在学生设备上屏蔽了 Google 搜索中的 AI Overviews，同时保留普通搜索。学区把这视为执行生成式人工智能禁令的一步，也是对 Google 新政策的直接回应：公司认为人工智能已经与搜索不可分割，不会再给学校单独关闭该功能的办法。",
+        "报道称，这一屏蔽可能只是暂时的。美联社随后报道，已有学区在考虑，若得不到长期解决方案，就停用 Google 产品。"
+      ],
+      "whyItMatters": "美国第二大学区用自己的办法绕过了平台「搜索和 AI 绑在一起」的设定，家长和老师会直接感觉到学生还能不能在校内用 Google。",
+      "caveats": [
+        "目前是暂时措施，能否长期维持、其他学区会不会跟进，都还没有定论。"
+      ],
+      "figures": [
+        "美国第二大学区"
+      ],
+      "publishedAt": "2026-11-27T19:00:00+08:00",
+      "publishedAtNote": "《洛杉矶时报》2026-11-27 3:00 PT，合北京时间 19:00。",
+      "sources": [
+        {
+          "name": "Los Angeles Times｜报道",
+          "url": "https://www.latimes.com/california/story/2026-11-27/lausd-blocks-google-ai-search",
+          "role": "primary"
+        },
+        {
+          "name": "AP News｜跟进",
+          "url": "https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-05T11:00:00+08:00",
+        "file": "2026-11-29/morning-2-02.jpg",
+        "alt": "洛杉矶一所小学开学日，背着书包的学生和家长走进校园。",
+        "credit": "《洛杉矶时报》报道配图（开学日资料照片）；原图 1200×630，未放大",
+        "sourcePage": "https://www.latimes.com/california/story/2026-11-27/lausd-blocks-google-ai-search",
+        "retrievedFrom": "https://ca-times.brightspotcdn.com/dims4/default/80f9626/2147483647/strip/true/crop/7544x3961+0+636/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F17%2Fbe%2F8cd62ff14ed4aba546f328be3f01%2F1566505-me-lausd-first-day-gledhill-street-elementary-cmh-08.jpg"
+      }
+    },
+    {
+      "id": "2026-11-29-2-morning-03",
+      "rank": 3,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "OpenHarmony",
+      "headline": "开源鸿蒙发布具身操作系统 RoboOH 2.0，南京定下 2028 年千亿营收目标",
+      "standfirst": "覆盖双足、四足、轮式和旋翼等形态；南京同日发布开源鸿蒙智能体三年行动计划。",
+      "paragraphs": [
+        "11 月 28 日，2026 开源鸿蒙技术大会在南京举行。开源鸿蒙社区发布具身智能操作系统 RoboOH 2.0 Release，以 RoboMaestro 运行底座和 RoboFrame 本体抽象层兼容多种技术路线，覆盖双足、四足、轮式及旋翼等形态，并支持多模型推理、数据采集和运动控制。大会还发布开源鸿蒙设备平台 1.0 和统一互联 3.0。",
+        "会上同时发布《南京市开源鸿蒙智能体发展行动计划（2026—2028年）》：到 2028 年底，目标建设标杆场景 10 个以上，集聚生态企业 100 家以上，企业营收规模突破 1000 亿元。"
+      ],
+      "whyItMatters": "这是开源鸿蒙把操作系统做到具身智能的一次正式版本发布，也给出了南京在这一赛道上的三年量化目标。",
+      "caveats": [
+        "1000 亿元是地方行动计划里的营收目标，不是已经实现的收入；RoboOH 2.0 的落地规模要看后续生态采用。"
+      ],
+      "figures": [
+        "标杆场景 10 个以上；生态企业 100 家以上",
+        "2028 年底企业营收目标 1000 亿元"
+      ],
+      "publishedAt": "2026-11-28T18:46:19+08:00",
+      "publishedAtNote": "大会 11 月 28 日举行；IT之家 RoboOH 稿 18:46，新华报业网 19:14，新华网江苏同日刊发。",
+      "sources": [
+        {
+          "name": "新华网江苏／南京日报｜报道",
+          "url": "https://js.news.cn/20261128/ef00461312864891923fa79193689ba1/c.html",
+          "role": "primary"
+        },
+        {
+          "name": "IT之家｜RoboOH 2.0 发布",
+          "url": "https://www.ithome.com/1/033/980.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "新华报业网｜报道",
+          "url": "https://www.xhby.net/content/s6b0ab78be4b0f1ee38a88689.html",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家｜南京行动计划",
+          "url": "https://www.ithome.com/1/033/920.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-11-29T00:15:00Z",
+        "file": "2026-11-29/morning-2-03.png",
+        "alt": "开源鸿蒙技术大会舞台上，嘉宾在「RoboOH 2.0 Release 版本正式发布」大屏前合影。",
+        "credit": "IT之家刊载的大会发布现场照片；原图 1440×960，未放大",
+        "sourcePage": "https://www.ithome.com/1/033/980.htm",
+        "retrievedFrom": "https://img.ithome.com/newsuploadfiles/2026/11/9197596e-a0a5-4aa2-87f9-dc288d5b5451.png"
+      }
+    },
+    {
+      "id": "2026-11-29-2-morning-04",
+      "rank": 4,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "UK Parliament",
+      "headline": "英国议会委员会致信 Anthropic，限 12 月 4 日前交出未删减 METR 报告",
+      "standfirst": "委员会主席 Liam Byrne 要求公司提供完整报告或被删去的材料，并说明删减理由。",
+      "paragraphs": [
+        "11 月 27 日 12:15（英国时间，北京时间 20:15），英国议会商务、创新、科学与贸易委员会公布主席 Liam Byrne 致 Anthropic 英国和爱尔兰负责人 Pip White 的信，要求公司在 12 月 4 日前提供 METR 关于 Anthropic 人工智能研发加速评估的完整未删减报告，或至少提供被删去的材料，并说明删减理由。",
+        "METR 的公开版本发布于 11 月 5 日；本条只写委员会公开信这一新动作。截至 11 月 28 日的公开报道，未见 Anthropic 正式回复。"
+      ],
+      "whyItMatters": "一家已上市的 AI 公司被英国议会委员会点名要求交出被删减的外部评估材料，这封信会成为后续监管沟通的文本。",
+      "caveats": [
+        "这是委员会来信和截止日，不是法院命令；公开材料没有写明公司拒绝后的强制手段。"
+      ],
+      "figures": [
+        "回复截止日 2026 年 12 月 4 日"
+      ],
+      "publishedAt": "2026-11-27T20:15:00+08:00",
+      "publishedAtNote": "委员会 2026-11-27 12:15 英国时间公布，合北京时间 20:15。",
+      "sources": [
+        {
+          "name": "英国议会委员会｜公布页",
+          "url": "https://api.parliament.uk/committees/publications/56062",
+          "role": "primary"
+        },
+        {
+          "name": "英国议会委员会｜信件 PDF",
+          "url": "https://committees.parliament.uk/publications/56062/documents/316207/default/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "委员会公布页没有配图，信件 PDF 下载被拒（403），未能取得文件首页截图；未找到其他合格配图。"
+      }
+    }
+  ]
+}

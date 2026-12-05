@@ -1,0 +1,139 @@
+{
+  "issueDate": "2026-12-03",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-05T11:30:00+08:00",
+  "retrievedThrough": "2026-12-03T20:30:00+08:00",
+  "slot": "20:00",
+  "slotNote": "常规晚报档期是上海时间 20:00。本期为 2026 年 12 月 5 日补登，内容沿用 12 月 3 日晚报聊天稿，事实截至当晚 20:30 检索。",
+  "title": "AI电影与视频速报",
+  "sequence": 3,
+  "editorsNote": "本期为补登期：以下条目已在当日聊天速报中发出，但当时因配图规则未上网站。2026 年 12 月 5 日起，官方声明截图、媒体带标识的拼贴图和带大字标题的封面也可作配图；确实找不到配图的条目照常刊登，并标明「无存档图片」。同日已上线各期不改动。同日第一期（10 条）与第二期 evening-2.json（4 条）保持不变；本期补登聊天稿第 05 条短剧整治后续、第 06 条 Stary Gencomic、第 10 条微短剧借 AI 下南洋。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-03-3-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Douyin",
+      "headline": "短剧整治后续：抖音上半年原生 AI 短剧 22.19 万部，播放破亿的只有 1055 部",
+      "standfirst": "广电总局部署八项治理后，制作方开始自查剧本；业内流传的「每日限审」仍未获平台确认。",
+      "paragraphs": [
+        "12 月 1 日广电总局部署微短剧八项治理后，第一财经 12 月 2 日 22:15 追访从业者：平台还没下发明确的改动政策，但制作方已开始自查剧本，有个人创作者称后台审核时长被延到 2027 年。",
+        "头部短剧厂牌听花岛提供的数据显示，抖音端原生 AI 短剧今年上半年达到 22.19 万部，播放破亿的只有 1055 部，「大量产能其实在空转」。业内流传部分平台每日限审约 200 部、每月约 6000 部，但平台未确认。"
+      ],
+      "whyItMatters": "靠 AI 低成本「冲量」、用算法挑爆款的玩法被点名之后，短剧可能从「谁发得多」转向「谁做得好」，对做精品的团队反而是机会。",
+      "caveats": [
+        "新事实是行业反应和厂牌数据，不是新的监管文件；「配额制」仍是传闻。"
+      ],
+      "figures": [
+        "上半年抖音原生 AI 短剧 22.19 万部",
+        "播放破亿 1055 部",
+        "传闻日限审约 200 部（未确认）"
+      ],
+      "publishedAt": "2026-12-02T22:15:00+08:00",
+      "publishedAtNote": "第一财经 12 月 2 日 22:15 发布。",
+      "sources": [
+        {
+          "name": "第一财经｜追访报道",
+          "url": "https://www.yicai.com/news/103465147.html",
+          "role": "primary"
+        },
+        {
+          "name": "每日经济新闻｜报道",
+          "url": "https://www.nbd.com.cn/articles/2026-12-02/4665786.html",
+          "role": "secondary"
+        },
+        {
+          "name": "新华网｜报道",
+          "url": "https://www.news.cn/20261202/5f6ea4b0d229482c9df8e306875549b7/c.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "第一财经、新华网报道均无本条配图，每经原链接已失效，未找到合格配图。"
+      }
+    },
+    {
+      "id": "2026-12-03-3-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "AWS",
+      "headline": "Stary 在 AWS 上做出 AI 短剧平台 Gencomic，称成片每分钟不到 3 美元",
+      "standfirst": "多个 AI 代理把剧本一路做成成片，官方称效率是传统 AI 工具的四倍以上。",
+      "paragraphs": [
+        "在 AWS re:Invent 大会上，AWS 公布短剧公司 Stary 的案例：Stary 在 Amazon Bedrock 上做了 Gencomic，用多个 AI 代理把作者的剧本一路做成短剧成片，覆盖拆剧本、分镜、角色素材、视频生成和合成，作者还能逐场修改，不必整条重做。",
+        "官方称成片成本每分钟不到 3 美元，效率是传统 AI 工具的四倍以上，同时运行的视频生成任务提升 60 倍到 180 个，过去要做一周的活现在几小时完成。Stary 用 20 多种语言发行内容，有 30 多万活跃创作者和用户。"
+      ],
+      "whyItMatters": "「3 美元一分钟」把 AI 短剧的成本压到很低，小语种市场和个人作者也做得起，但供给也会更泛滥，正好与国内的同质化治理形成对照。",
+      "caveats": [
+        "数字来自 AWS 与 Stary 自述的客户案例，没有第三方核验成片质量。"
+      ],
+      "figures": [
+        "成片每分钟不到 3 美元",
+        "并发生成任务 180 个（提升 60 倍）",
+        "20 多种语言；30 多万创作者和用户"
+      ],
+      "publishedAt": "2026-12-02T00:00:00+08:00",
+      "publishedAtNote": "AWS 新闻稿署拉斯维加斯当地 12 月 1 日，未标钟点；此处按北京时间约 12 月 2 日标注。",
+      "sources": [
+        {
+          "name": "AWS｜新闻稿",
+          "url": "https://press.aboutamazon.com/aws/2026/12/stary-builds-an-ai-powered-video-production-platform-on-aws-boosts-short-drama-production-efficiency-4x",
+          "role": "primary"
+        },
+        {
+          "name": "AWS｜客户案例",
+          "url": "https://aws.amazon.com/solutions/case-studies/stary-bedrock/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-05T11:00:00+08:00",
+        "file": "2026-12-03/evening-3-02.jpg",
+        "alt": "深色背景上的 Amazon 微笑箭头标识。",
+        "credit": "AWS 新闻稿页官方头图（Amazon 标识）；原图 1200×600，未放大",
+        "sourcePage": "https://press.aboutamazon.com/aws/2026/12/stary-builds-an-ai-powered-video-production-platform-on-aws-boosts-short-drama-production-efficiency-4x",
+        "retrievedFrom": "https://assets.aboutamazon.com/dims4/default/3039ed1/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fb3%2F79%2Fb0e61293471b9d35c5ff02e46f37%2Famazon-logo-hero-images-2024.jpg"
+      }
+    },
+    {
+      "id": "2026-12-03-3-evening-03",
+      "rank": 3,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Xinhua",
+      "headline": "新华社：中国微短剧借 AI 下南洋，越南团队 4 部 AI 仙侠剧播放量达 1 亿次",
+      "standfirst": "东盟国家微短剧应用前 9 个月下载 7.24 亿次，占全球三成以上。",
+      "paragraphs": [
+        "新华社 12 月 3 日报道，《中国-东盟微短剧国际传播发展报告》显示，今年前 9 个月海外下载量前十的微短剧应用都有中国背景；同期东盟国家微短剧应用下载量 7.24 亿次，占全球三成以上。",
+        "AI 正成为合作的新方式：吉隆坡平台 Omirol AI 整合 50 多个国内外模型，与马来西亚导演四天做出一部三分钟短片；广西华丽播文化传媒借助中国广电的 AIGC 系统，在越南让 10 余人团队独立完成全流程制作，今年 4 部中国仙侠题材 AI 短剧和动漫剧在越南播放量达 1 亿次。"
+      ],
+      "whyItMatters": "国内收紧同质化的同时，出海正在从「译制剧」转向「用中国 AI 工具在当地一起拍」。",
+      "caveats": [
+        "播放量为企业自述；本土剧在出海短剧中占比仍只有 11%。"
+      ],
+      "figures": [
+        "东盟微短剧应用下载 7.24 亿次",
+        "越南 4 部 AI 剧播放 1 亿次"
+      ],
+      "publishedAt": "2026-12-03T15:23:00+08:00",
+      "publishedAtNote": "新华网 12 月 3 日 15:23 发布。",
+      "sources": [
+        {
+          "name": "新华网｜报道",
+          "url": "https://www.news.cn/20261203/d2c6aea426d8477794b6e9eb72fda253/c.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "新华社原稿没有照片，12 月 5 日复查时页面无法访问，未找到合格配图。"
+      }
+    }
+  ]
+}

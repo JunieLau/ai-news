@@ -1,0 +1,158 @@
+{
+  "issueDate": "2026-12-01",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-05T11:30:00+08:00",
+  "retrievedThrough": "2026-12-01T08:20:00+08:00",
+  "slot": "10:00",
+  "slotNote": "常规早报档期是上海时间 10:00（实际约 08:00 编发）。本期为 2026 年 12 月 5 日补登，内容沿用 12 月 1 日早报聊天稿。",
+  "title": "AI新闻速报",
+  "sequence": 2,
+  "editorsNote": "本期为补登期：以下条目已在当日聊天速报中发出，但当时因配图规则未上网站。2026 年 12 月 5 日起，官方声明截图、媒体带标识的拼贴图和带大字标题的封面也可作配图；确实找不到配图的条目照常刊登，并标明「无存档图片」。同日已上线各期不改动。同日第一期 morning.json（10 条）保持不变；本期补登聊天稿第 04 条英伟达出口合规、第 08 条科技部智能机器人伦理指引、第 09 条 OpenRouter 周榜。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-01-2-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "NVIDIA",
+      "headline": "英伟达新设首席合规官，要求非美算力云用 Fleet Intelligence 核验 GPU 位置",
+      "standfirst": "公司扩大出口管制合规项目，同时新设首席安全官和全球情报／国家安全副总裁。",
+      "paragraphs": [
+        "英伟达 11 月 30 日宣布扩大国家安全和出口管制合规项目，新设向首席执行官和董事会汇报的首席合规官、向首席执行官汇报的首席安全官，以及全球情报／国家安全副总裁。为应对走私和转用，公司将要求非美国的 neocloud（租售算力的云厂商）使用 Fleet Intelligence，让客户核验产品身份和位置，供美国工业和安全局审计。",
+        "官方称该工具 2025 年推出，已覆盖现场超过 10 万颗数据中心 GPU，并将继续做发货后核查；公司也在全球落实美国商务部新的远程访问规则。TechCrunch 写道，Fleet Intelligence 不会把数据直接交给英伟达，也不能单方面识别被走私的库存。这些措施出现在黄仁勋本周国会作证前夕。"
+      ],
+      "whyItMatters": "在先进芯片转用争议最高的时候，英伟达把合规提到高管层级，并要求海外算力云装上可审计的定位工具，会直接影响非美云厂商怎么买、怎么用这些 GPU。",
+      "caveats": [
+        "官方没有给出落实截止日期，也没写明现有部署是否必须补装、不遵守有什么处罚。"
+      ],
+      "figures": [
+        "Fleet Intelligence 已覆盖超过 10 万颗数据中心 GPU",
+        "新设 3 个高管职位"
+      ],
+      "publishedAt": "2026-12-01T00:15:00+08:00",
+      "publishedAtNote": "官方新闻室 11 月 30 日发布；TechCrunch 11 月 30 日 8:15 PST，合北京时间 12 月 1 日 00:15。",
+      "sources": [
+        {
+          "name": "英伟达新闻室｜公告",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+          "role": "primary"
+        },
+        {
+          "name": "TechCrunch｜报道",
+          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+          "role": "secondary"
+        },
+        {
+          "name": "The Register｜报道",
+          "url": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-05T11:00:00+08:00",
+        "file": "2026-12-01/morning-2-01.jpg",
+        "alt": "英伟达总部 Endeavor 大楼外景，草坪前立着 NVIDIA 标识。",
+        "credit": "英伟达新闻室公告配图（官方图片）；原图 700×466，未放大",
+        "sourcePage": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+        "retrievedFrom": "https://iprsoftwaremedia.com/219/files/201910/5dc092aa2cfac24ba40e9c30_NVIDIA-Endeavor-building-logo/NVIDIA-Endeavor-building-logo_7d2f8234-cc86-4279-9cf8-80a6b485b660-prv.jpg?v=7d2f8234-cc86-4279-9cf8-80a6b485b660"
+      }
+    },
+    {
+      "id": "2026-12-01-2-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "MOST",
+      "headline": "科技部发布《智能机器人研发伦理指引》：须标明非人类身份，人类保持最终控制",
+      "standfirst": "这份由国家科技伦理委员会人工智能伦理分委员会编制的指引，要求智能机器人不得隐瞒非人类属性，并保障人类可监督、可中止。",
+      "paragraphs": [
+        "科技部 11 月 30 日 17:00 发布《智能机器人研发伦理指引》，由国家科技伦理委员会人工智能伦理分委员会研究编制，供相关科研机构和科研人员参考使用。新华社 20:17 报道，指引提出五项原则：以人为本、增进福祉；安全可控、人类监督；隐私保护、最小必要；公平公正、普惠包容；责任担当、失责可溯。",
+        "指引要求，智能机器人应设置易于识别的身份标识，以显著方式表明其智能机器人身份，不得隐瞒非人类属性或刻意模仿人类身份导致误认；应保障人类对自主决策和行为执行的必要干预与最终控制能力，必要时可暂停、调整或终止。面向儿童、老年人、残疾人等脆弱群体，以及涉及情感交互、长期陪伴的研发，应评估情感依恋和退出困难等风险，设置退出与关系终止机制，不得以延长使用时长或增强情感依恋作为优化目标。"
+      ],
+      "whyItMatters": "“机器人必须表明自己不是人、人类要握着停止键、不能靠制造依赖来留住用户”，这些要求会直接碰到陪伴机器人、具身智能和面向老人儿童的产品该怎么做。",
+      "caveats": [
+        "科技部写明这份指引供科研机构和人员参考使用，不是已经生效的强制性行政法规。"
+      ],
+      "figures": [
+        "科技部发布时间为 11 月 30 日 17:00",
+        "五项基本原则；官方附件为 7 页 PDF"
+      ],
+      "publishedAt": "2026-11-30T17:00:00+08:00",
+      "publishedAtNote": "科技部官网标注日期为 2026年11月30日 17:00。新华网稿件时间为 20:17:54。",
+      "sources": [
+        {
+          "name": "中华人民共和国科学技术部｜《智能机器人研发伦理指引》发布",
+          "url": "https://most.gov.cn/kjbgz/202611/t20261130_197735.html",
+          "role": "primary"
+        },
+        {
+          "name": "科技部附件 PDF｜智能机器人研发伦理指引",
+          "url": "https://most.gov.cn/kjbgz/202611/P020261116341873899756.pdf",
+          "role": "secondary"
+        },
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/tech/20261130/97140c3f18ea48abbd8fc20b885af959/c.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-01T00:09:00Z",
+        "file": "2026-12-01/morning-2-02.png",
+        "alt": "科技部发布的《智能机器人研发伦理指引》官方附件首页，标题下方可见目的、术语及智能机器人、具身智能等定义。",
+        "credit": "科技部官方附件《智能机器人研发伦理指引》首页",
+        "sourcePage": "https://most.gov.cn/kjbgz/202611/t20261130_197735.html",
+        "retrievedFrom": "https://most.gov.cn/kjbgz/202611/P020261116341873899756.pdf"
+      }
+    },
+    {
+      "id": "2026-12-01-2-morning-03",
+      "rank": 3,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "OpenRouter",
+      "headline": "OpenRouter 周榜：DeepSeek 连续六周第一，单模型一周调用 100 万亿 Token",
+      "standfirst": "腾讯混元 Hy4 flash 升至第二；平台一周总调用量 252 万亿 Token，环比增长 20%。",
+      "paragraphs": [
+        "第一财经和每日经济新闻 11 月 30 日根据 OpenRouter 最新数据报道：11 月 23 日至 29 日，该平台全球大模型总调用量为 252 万亿 Token，环比增长 20%。DeepSeek V4.1-Flash-1017 连续第六周位居第一，周调用量 100 万亿 Token，环比增长 54%，创该榜单历史新高；腾讯混元 Hy4 flash 升至第二，周调用量 26.6 万亿 Token，环比增长 47%。",
+        "DeepSeek V4.1 Flash 第三（13.5 万亿，环比下滑 12%），智谱 GLM 5.3 Flash 第四（12 万亿，环比下滑 2%）。每经测算，上榜模型中中国大模型周调用量约 165.94 万亿 Token，美国约 13.94 万亿 Token，前者约为后者的 11.9 倍，且连续 31 周超过美国。"
+      ],
+      "whyItMatters": "在一个公开的跨模型调用榜上，中国模型连续占据前排，还出现单模型一周 100 万亿 Token 的新高，会被用来讨论国产模型的实际使用规模。",
+      "caveats": [
+        "数字只反映 OpenRouter 平台上的调用，不能等同于各模型的全部流量或市场份额；中美对比为每经测算。"
+      ],
+      "figures": [
+        "平台周调用 252 万亿 Token（+20%）",
+        "DeepSeek V4.1-Flash-1017 周调用 100 万亿 Token（+54%）",
+        "Hy4 flash 26.6 万亿 Token（+47%）"
+      ],
+      "publishedAt": "2026-11-30T12:15:27+08:00",
+      "publishedAtNote": "第一财经 11 月 30 日 12:15 发布；每日经济新闻 12:36 发布。",
+      "sources": [
+        {
+          "name": "第一财经｜报道",
+          "url": "https://www.yicai.com/news/103459651.html",
+          "role": "primary"
+        },
+        {
+          "name": "每日经济新闻｜报道",
+          "url": "https://www.nbd.com.cn/articles/2026-11-30/4662712.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-05T11:00:00+08:00",
+        "file": "2026-12-01/morning-2-03.jpg",
+        "alt": "OpenRouter 大模型调用量排行榜截图，列出 DeepSeek、Claude、Gemini 等模型的周调用量。",
+        "credit": "第一财经报道配图（OpenRouter 榜单截图）；原图 1327×581，未放大",
+        "sourcePage": "https://www.yicai.com/news/103459651.html",
+        "retrievedFrom": "https://imgcdn.yicai.com/uppics/images/2026/11/0891dcd0ddfbb43b786a611742732ca7.jpg"
+      }
+    }
+  ]
+}

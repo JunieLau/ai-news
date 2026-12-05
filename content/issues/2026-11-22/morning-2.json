@@ -1,0 +1,283 @@
+{
+  "issueDate": "2026-11-22",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-05T11:30:00+08:00",
+  "retrievedThrough": "2026-11-22T23:13:00+08:00",
+  "slot": "10:00",
+  "slotNote": "常规早报档期是上海时间 10:00。本期为 2026 年 12 月 5 日补登，内容沿用 11 月 22 日早报聊天稿（补做稿检索至 11 月 22 日 23:13）。",
+  "title": "AI新闻速报",
+  "sequence": 2,
+  "editorsNote": "本期为补登期：以下条目已在当日聊天速报中发出，但当时因配图规则未上网站。2026 年 12 月 5 日起，官方声明截图、媒体带标识的拼贴图和带大字标题的封面也可作配图；确实找不到配图的条目照常刊登，并标明「无存档图片」。同日已上线各期不改动。同日第一期 morning.json（10 条，头条黎曼猜想证明）保持不变；本期补登聊天稿中未上网站的 6 条：日内瓦自主武器谈判、纳斯达克最差一周与 Anthropic 收盘、Cognition 融资谈判、江苏「人工智能+金融」方案、ChatGPT Space 向 Plus 开放、Apple Depth Pro 2。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-11-22-2-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "UN CCW",
+      "headline": "联合国日内瓦自主武器谈判未能达成有法律约束力的谈判授权，改为在 2028 年前「拟订」文书",
+      "standfirst": "128 个缔约方须协商一致。这不是一项新的国际禁令，法律形式也尚未锁定为条约。",
+      "paragraphs": [
+        "联合国《特定常规武器公约》缔约方会议在周六凌晨结束通宵谈判后，未能就启动一项有法律约束力的自主武器条约谈判授权达成共识。会议改为同意在未来两年「拟订」一份关于致命自主武器系统的国际文书，并向 2028 年的缔约方会议报告。",
+        "由于必须全体一致，俄罗斯的反对卡住了更强方案。POLITICO 援引两名欧盟外交官，将美国、英国、韩国、日本、土耳其和以色列也列为抵制约束性规则的国家。民间组织批评这是最低限度结果。"
+      ],
+      "whyItMatters": "自主武器国际规则已经讨论多年，这次有明确的会议结果：没有约束性谈判授权，只把「拟订文书」推到 2028 年，会直接影响后续防务和治理讨论。",
+      "caveats": [
+        "最终决定没有写明必须在 2028 年前通过有法律约束力的条约。中国等国「表示支持或愿意考虑新议定书」是会议态度，不是已经签字的条约。不能写成联合国已经禁止自主武器。"
+      ],
+      "figures": [
+        "128 个缔约方须协商一致。swissinfo 称近 100 个国家主张就有法律约束力的禁令展开谈判。文书工作面向 2028 年的缔约方会议。"
+      ],
+      "publishedAt": "2026-11-21T21:15:00+08:00",
+      "publishedAtNote": "The Guardian 首发 11-21 08:15 ET，合 21:15；更新 11:36 ET，合 11-22 00:36。POLITICO 17:43 CET，合 11-22 00:43。谈判在周六凌晨结束。",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/nov/21/international-talks-control-ai-autonomous-weapons-collapse",
+          "role": "primary"
+        },
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/effort-regulate-killer-robots-delayed-until-2028-ai-un/",
+          "role": "secondary"
+        },
+        {
+          "name": "SWI swissinfo.ch",
+          "url": "https://www.swissinfo.ch/eng/international-geneva/rules-for-killer-robots-talks-end-with-a-minimal-consensus/92416572",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-11-22T02:27:00Z",
+        "file": "2026-11-22/morning-2-01.jpg",
+        "alt": "日内瓦《特定常规武器公约》会议现场：一张桌子上立着「STOP KILLER ROBOTS」名牌，两侧代表在笔记本电脑前开会，远处是会场座位。",
+        "credit": "Fabrice Coffrini / AFP via Getty Images，见于 POLITICO 该报道。",
+        "sourcePage": "https://www.politico.eu/article/effort-regulate-killer-robots-delayed-until-2028-ai-un/",
+        "retrievedFrom": "https://www.politico.eu/cdn-cgi/image/width=1600,quality=80,onerror=redirect/wp-content/uploads/2026/11/21/GettyImages-2304868307-scaled.jpg"
+      }
+    },
+    {
+      "id": "2026-11-22-2-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Nasdaq",
+      "headline": "纳斯达克当周跌约 10%，为 2020 年新冠疫情初期以来最差一周；Anthropic 周五收于 88.91 美元",
+      "standfirst": "本条只补指数和 Anthropic 周五收盘，不重复已报的英伟达收盘价和 SEC 审查。",
+      "paragraphs": [
+        "CNBC 报道，在英伟达当周下跌约 23% 的带动下，纳斯达克一周下跌约 10%，为 2020 年新冠疫情初期以来最差一周。Anthropic 周四开盘 111.50 美元，周五收于 88.91 美元；报道称一周结束时全面摊薄市值约 1.6 万亿美元。",
+        "这是对周五收盘和当周指数的补报。CNBC 把 Anthropic 的上市和科技股抛售写成同一周的对照：IPO 仍被风险投资视为里程碑，但周五股价回落显示市场对高估值仍有怀疑。"
+      ],
+      "whyItMatters": "科技股经历近年最差一周之一，直接影响对人工智能上市公司和相关开支链条的风险判断；Anthropic 周五收盘是此前速报没有写出的新数字。",
+      "caveats": [
+        "不要把已报的英伟达收于 125.53 美元、连续第七周下跌，或路透关于 SEC 审查的报道，再写成今天的新消息。周四开盘 111.50 美元只作对照。"
+      ],
+      "figures": [
+        "CNBC：纳斯达克当周跌约 10%；英伟达当周跌约 23%，为 18 年来最陡一周跌幅。Anthropic 周五收于 88.91 美元，报道称全面摊薄市值约 1.6 万亿美元。"
+      ],
+      "publishedAt": "2026-11-21T21:00:00+08:00",
+      "publishedAtNote": "CNBC 11-21 08:00 ET，合 21:00；更新 11:40 ET，合 11-22 00:40。周五收盘为 11-20 16:00 ET，合 11-21 05:00。",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/21/anthropic-ipo-tech-selloff.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-11-22T02:27:00Z",
+        "file": "2026-11-22/morning-2-02.jpg",
+        "alt": "2026 年 11 月 19 日，Anthropic 首席执行官 Dario Amodei 在 Nasdaq MarketSite、公司上市交易前出现在现场，旁边可见 Daniela Amodei，他正伸手示意。",
+        "credit": "Charly Triballeau / AFP / Getty Images，见于 CNBC 该报道。",
+        "sourcePage": "https://www.cnbc.com/2026/11/21/anthropic-ipo-tech-selloff.html",
+        "retrievedFrom": "https://image.cnbcfm.com/api/v1/image/108555254-1795098552302-gettyimages-2305298530-AFP_D7ZG87P.jpeg?v=1795137591&w=1920&h=1080"
+      }
+    },
+    {
+      "id": "2026-11-22-2-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Cognition",
+      "headline": "Bloomberg：Cognition 正商谈以约 750 亿美元估值再融资 20 亿美元或更多，交易尚未完成",
+      "standfirst": "这是融资谈判，不是已经交割的估值。",
+      "paragraphs": [
+        "Bloomberg 援引知情人士报道，开发编程智能体 Devin 的 Cognition 正商谈新一轮融资，估值约 750 亿美元，规模可能达到 20 亿美元或更多。约两个月前，该公司完成约 20 亿美元的 E 轮，估值 480 亿美元。",
+        "The Next Web 转述，现有股东是此轮主要意向方，提到 Avenir、Accel、Lightspeed Venture Partners、Lux Capital 和 Bessemer Venture Partners 在洽谈参与。谈判仍在进行，条款可能变化，不能写成估值已经敲定。"
+      ],
+      "whyItMatters": "编程智能体公司的估值如果按这一水平再跳一档，会成为观察人工智能编程工具融资热度的新参照，但目前仍只是谈判。",
+      "caveats": [
+        "交易尚未完成，条款可能变化。Cognition、Bessemer 和 Lightspeed 当时未回应置评；CNA 亦写明公司未立即回应路透置评请求。不能写成新估值已经落地。"
+      ],
+      "figures": [
+        "新一轮估值约 750 亿美元，融资规模可能达到 20 亿美元或更多。约两个月前的 E 轮估值为 480 亿美元、融资约 20 亿美元；同年 5 月一轮估值为 260 亿美元、融资 10 亿美元。The Next Web 称，如完成将是该公司 2026 年的第三轮，年内已融资超过 30 亿美元。"
+      ],
+      "publishedAt": "2026-11-21T04:47:00+08:00",
+      "publishedAtNote": "Bloomberg 11-20 15:47 ET，合 11-21 04:47。CNA 11-21 05:20（更新 05:31）。The Next Web 11-21 16:46 GMT，合 11-22 00:46。",
+      "sources": [
+        {
+          "name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/business/cognition-in-talks-new-funding-75-billion-valuation-bloomberg-news-reports-6570606",
+          "role": "primary"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/cognition-funding-75bn-valuation-bloomberg-devin",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-11-22T15:13:00Z",
+        "file": "2026-11-22/morning-2-03.jpg",
+        "alt": "Cognition 首席执行官 Scott Wu 的肖像：他戴着眼镜对镜头微笑，背景是虚化的户外绿色，画面右下角有 TNW 角标。这不是融资谈判现场。",
+        "credit": "Cognition 首席执行官 Scott Wu 照片，见于 The Next Web 该报道，画面带有 TNW 角标。",
+        "sourcePage": "https://thenextweb.com/news/cognition-funding-75bn-valuation-bloomberg-devin",
+        "retrievedFrom": "https://media.thenextweb.com/2026/11/scott-wu-cognition-ceo-headshot.jpg"
+      }
+    },
+    {
+      "id": "2026-11-22-2-morning-04",
+      "rank": 4,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Jiangsu",
+      "headline": "江苏发布「人工智能+金融」三年行动方案，到 2028 年培育约 100 个典型应用场景",
+      "standfirst": "这是省级三年安排，不是全国性新法。",
+      "paragraphs": [
+        "11 月 20 日，江苏省委金融办会同 6 个部门发布《江苏省「人工智能+金融」行动方案（2026—2028 年）》，并同步发布首批五张清单。到 2028 年，目标是建成省级金融可信数据空间、打造约 60 个高质量数据集、培育约 100 个可复制推广的典型应用场景。",
+        "官方介绍，现有金融可信数据空间已覆盖 473 万户经营主体、归集 637.9 亿条数据。方案还提出「最终决策由人作出、关键环节有人监督、紧急时刻有人干预」。路演上的个案是活动介绍，不能写成已经在全省全面铺开。"
+      ],
+      "whyItMatters": "这是江苏第一次把人工智能与金融的融合写成三年制度安排，并给出可检查的数据集和场景数量目标。",
+      "caveats": [
+        "这是省级方案，不是国家立法或全国统一标准。路演案例不能写成已经全面落地。"
+      ],
+      "figures": [
+        "到 2028 年：约 60 个高质量数据集、约 100 个典型应用场景。现有空间覆盖 473 万户、归集 637.9 亿条数据。"
+      ],
+      "publishedAt": "2026-11-21T15:41:00+08:00",
+      "publishedAtNote": "路演活动在 11-20。新华网江苏稿件标注 11-21。上海证券报经东方财富转载时间为 11-21 15:41。",
+      "sources": [
+        {
+          "name": "新华网江苏",
+          "url": "https://js.news.cn/20261121/9ce364254e1c471a8f269b98a5574b7f/c.html",
+          "role": "primary"
+        },
+        {
+          "name": "上海证券报",
+          "url": "https://finance.eastmoney.com/news/1355,202611213936821469.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-11-22T02:27:00Z",
+        "file": "2026-11-22/morning-2-04.jpg",
+        "alt": "11 月 20 日江苏「人工智能+金融」路演现场：宴会厅里与会者按桌就坐，前方大屏显示「人工智能+金融」路演字样。",
+        "credit": "上海证券报报道配图，见于东方财富 2026 年 11 月 21 日转载。",
+        "sourcePage": "https://finance.eastmoney.com/news/1355,202611213936821469.html",
+        "retrievedFrom": "https://np-newspic.dfcfw.com/download/D25103579968534865722_w1578h1006.jpg"
+      }
+    },
+    {
+      "id": "2026-11-22-2-morning-05",
+      "rank": 5,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "ChatGPT Space",
+      "headline": "OpenAI 向 ChatGPT Plus 用户开放 Space 协作空间",
+      "standfirst": "这是原来面向更高档订阅的功能下放到 Plus，不是新模型。",
+      "paragraphs": [
+        "OpenAI 把原先面向 Pro、Business 和 Enterprise 的 ChatGPT Space，扩展到每月 20 美元的 Plus 订阅用户。Space 出现在原 Library 的位置，可用于创建和共享页面、幻灯片、表格和网站，并可邀请他人协作；官方称页面也能随已连接工具自动更新。",
+        "官方帮助文档称，此次向年满 18 岁的符合条件 Plus 用户滚动开放，可能仍按账户分批到账。Engadget 写明，Plus 用户目前还不能在 Space 里使用 Dot。"
+      ],
+      "whyItMatters": "Plus 是目前最常见的付费档，Space 会把 ChatGPT 从对话框扩展成可以共同编辑的工作区。",
+      "caveats": [
+        "不是全量立刻到账。Plus 用户目前不能在 Space 中使用 Dot。"
+      ],
+      "figures": [
+        "Plus 为每月 20 美元。向 18 岁及以上符合条件的 Plus 用户滚动开放。"
+      ],
+      "publishedAt": "2026-11-21T02:00:00+08:00",
+      "publishedAtNote": "Engadget 标注 11-20 13:00 EST，合 11-21 02:00。",
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2323016/openai-brings-its-collaborative-space-hubs-to-plus-users/",
+          "role": "primary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/030/288.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "OpenAI Help Center",
+          "url": "https://help.openai.com/en/articles/20001549-getting-started-with-space-in-chatgpt",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-11-22T02:32:00Z",
+        "file": "2026-11-22/morning-2-05.jpg",
+        "alt": "ChatGPT Space 界面：左侧是 Space 列表和最近项目，右侧以卡片展示 Pages、Slides、Sheets、Images 和 Sites 等条目。",
+        "credit": "IT之家该报道中的产品界面截图。",
+        "sourcePage": "https://www.ithome.com/1/030/288.htm",
+        "retrievedFrom": "https://img.ithome.com/newsuploadfiles/2026/11/a3d5e3d8-edfc-4b7c-bb95-be1a3721f1d1.jpg"
+      }
+    },
+    {
+      "id": "2026-11-22-2-morning-06",
+      "rank": 6,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Apple Depth Pro 2",
+      "headline": "Apple 发布 Depth Pro 2，并公开代码与研究用途权重",
+      "standfirst": "这是研究发布，不是消费级相机或 iPhone 功能更新。",
+      "paragraphs": [
+        "Apple 发布 Depth Pro 2：用同一套网络处理单张照片、视频或实时画面，在输入的原始分辨率上估计以米为单位的逐像素深度，并称同时兼顾边缘锐度和时间一致性。官方同时发布代码和一组不同规模的模型权重。",
+        "仓库说明默认模型 H+ 权重约 3.5 GB，较小的 S 模型约 97 MB。不能把官方演示效果写成已经在所有消费设备上线。"
+      ],
+      "whyItMatters": "这是 Apple 把可度量、可在视频里保持稳定的单目深度估计，连同可运行的权重一起公开，对三维重建和影像研究有直接用处。",
+      "caveats": [
+        "发布页时间刚进入约 48 小时窗口。这不是已经随某款 iPhone 功能一起上线的产品更新。"
+      ],
+      "figures": [
+        "官方提供一组模型；默认 H+ 约 3.5 GB，S 模型约 97 MB、2400 万参数。深度以米为单位，并在原始分辨率上估计。"
+      ],
+      "publishedAt": "2026-11-20T10:18:00+08:00",
+      "publishedAtNote": "Apple 机器学习研究页可见时间为 11-20 02:18:15 UTC，合 10:18，刚进入约 48 小时窗口。",
+      "sources": [
+        {
+          "name": "Apple Machine Learning Research",
+          "url": "https://machinelearning.apple.com/research/depth-pro-2-monocular",
+          "role": "primary"
+        },
+        {
+          "name": "GitHub",
+          "url": "https://github.com/apple-aiml-research/ml-depth-pro-2",
+          "role": "secondary"
+        },
+        {
+          "name": "arXiv",
+          "url": "https://arxiv.org/abs/2611.26603",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-11-22T02:32:00Z",
+        "file": "2026-11-22/morning-2-06.jpg",
+        "alt": "官方对比图：上排是乡间小路、牛、电线、仙人掌和山羊等真实照片，下排是 Depth Pro 2 输出的彩色深度图。",
+        "credit": "Apple 官方 GitHub 仓库 README 公开图 assets/images.jpg。",
+        "sourcePage": "https://github.com/apple-aiml-research/ml-depth-pro-2",
+        "retrievedFrom": "https://raw.githubusercontent.com/apple-aiml-research/ml-depth-pro-2/main/assets/images.jpg"
+      }
+    }
+  ]
+}

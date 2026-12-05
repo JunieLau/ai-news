@@ -1,0 +1,64 @@
+{
+  "issueDate": "2026-11-29",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-05T11:30:00+08:00",
+  "retrievedThrough": "2026-11-29T20:50:00+08:00",
+  "slot": "20:00",
+  "slotNote": "常规晚报档期是上海时间 20:00。本期为 2026 年 12 月 5 日补登，内容沿用 11 月 29 日晚报第二期聊天稿，事实截至当晚检索。",
+  "title": "AI电影与视频速报",
+  "sequence": 3,
+  "editorsNote": "本期为补登期：以下条目已在当日聊天速报中发出，但当时因配图规则未上网站。2026 年 12 月 5 日起，官方声明截图、媒体带标识的拼贴图和带大字标题的封面也可作配图；确实找不到配图的条目照常刊登，并标明「无存档图片」。同日已上线各期不改动。同日第一期（7 条）与第二期 evening-2.json（3 条）保持不变；本期补登聊天稿第 05 条中非 AI 视听培训班。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-11-29-3-evening-01",
+      "rank": 1,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "NRTA",
+      "headline": "广电总局与塞内加尔在达喀尔办 AI 视听培训班，教 AI 微短剧制作",
+      "standfirst": "约 30 名当地公共机构、媒体和企业人员参加，课程从剧本分镜一直讲到成片生成。",
+      "paragraphs": [
+        "由中国国家广播电视总局与塞内加尔通信和机构关系部主办、广电总局广播电视科学研究院承办的「中非广电视听人工智能应用培训班」11 月 27 日在达喀尔开班，为期两天，约 30 名当地公共机构、主流媒体和创新企业人员参加。课程包括 AI 微短剧制作和电视广告创意，教学从剧本分镜到成片生成；现场展播了肯尼亚站学员的 AI 短片，广科院与塞方交换了合作备忘录。",
+        "塞方部长 Bacary Sarr 在开班仪式上说，AI 应被看作增强人的专业能力的工具，「而不是判断力、批判精神和编辑责任的替代品」（据塞内加尔《太阳报》）。"
+      ],
+      "whyItMatters": "监管部门在国内治理 AI 魔改的同时，也把 AI 微短剧制作当作对非视听培训的实操课程，国产 AI 制作流程正在随培训走出去。",
+      "caveats": [
+        "这是培训活动，不是新的国内禁令或产业政策；开班在 11 月 27 日。Sarr 的引语只见于《太阳报》。"
+      ],
+      "figures": [
+        "约 30 名学员",
+        "培训为期两天（11 月 27—28 日）"
+      ],
+      "publishedAt": "2026-11-28T10:02:46+08:00",
+      "publishedAtNote": "新华社中文 11 月 28 日 10:02 报道；《太阳报》11 月 28 日 12:30 UTC（北京时间 20:30）发布。",
+      "sources": [
+        {
+          "name": "新华网｜报道",
+          "url": "https://www.news.cn/20261128/8c0f79d9f8a04f7980d78a6e827ad2e6/c.html",
+          "role": "primary"
+        },
+        {
+          "name": "新华社英文｜报道",
+          "url": "https://english.news.cn/africa/20261128/e24c97fa2852439fbe05cf240b98dfe3/c.html",
+          "role": "secondary"
+        },
+        {
+          "name": "Le Soleil｜开班报道与现场照片",
+          "url": "https://lesoleil.sn/actualites/lancement-a-dakar-dune-formation-sur-lia-au-service-de-la-production-audiovisuelle/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-11-29T12:41:00Z",
+        "file": "2026-11-29/evening-3-01.jpg",
+        "alt": "达喀尔培训班开班现场合影：中塞双方人员站在会议桌后，桌上摆着两国小国旗。",
+        "credit": "塞内加尔《太阳报》（Le Soleil）报道配图；原图 1600×1200，未放大",
+        "sourcePage": "https://lesoleil.sn/actualites/lancement-a-dakar-dune-formation-sur-lia-au-service-de-la-production-audiovisuelle/",
+        "retrievedFrom": "https://lesoleil.sn/wp-content/uploads/2026/11/IA-et-audiovisuel.jpeg"
+      }
+    }
+  ]
+}

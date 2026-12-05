@@ -1,0 +1,107 @@
+{
+  "issueDate": "2026-12-03",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-05T11:30:00+08:00",
+  "retrievedThrough": "2026-12-03T08:20:00+08:00",
+  "slot": "10:00",
+  "slotNote": "常规早报档期是上海时间 10:00（实际约 08:00 编发）。本期为 2026 年 12 月 5 日补登，内容沿用 12 月 3 日早报聊天稿。",
+  "title": "AI新闻速报",
+  "sequence": 2,
+  "editorsNote": "本期为补登期：以下条目已在当日聊天速报中发出，但当时因配图规则未上网站。2026 年 12 月 5 日起，官方声明截图、媒体带标识的拼贴图和带大字标题的封面也可作配图；确实找不到配图的条目照常刊登，并标明「无存档图片」。同日已上线各期不改动。同日第一期 morning.json（10 条）保持不变；本期补登聊天稿第 08 条小鹏图灵芯片对外销售、第 09 条 OpenAI 融资难收官。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-03-2-morning-01",
+      "rank": 1,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "XPeng",
+      "headline": "小鹏总裁称将向其他车企和机器人公司出售图灵芯片，在售车型已全部换装",
+      "standfirst": "顾宏地接受 CNBC 采访时说，公司还在探索对外出售 AI 模型和自动驾驶系统。",
+      "paragraphs": [
+        "小鹏汽车总裁顾宏地 12 月 1 日接受 CNBC 采访时表示，公司计划把自研图灵芯片卖给其他汽车和机器人企业，并探索对外出售人工智能模型和自动驾驶系统。CNBC 报道发布于北京时间 12 月 1 日 14:00。动点科技 12 月 2 日报道同一采访称，小鹏当前在售车型已全部搭载图灵芯片，替代此前使用的英伟达芯片；顾宏地还说，大众汽车已在中国市场车型上采用小鹏芯片。",
+        "他表示，自研方案能让芯片、软件和模型更紧密协同，并掌握供应链和成本。图灵也可用于 Robotaxi 和人形机器人 IRON；IRON 将先在小鹏门店和办公室等内部场景试用，并于 2027 年下半年对外销售。"
+      ],
+      "whyItMatters": "一家整车厂把自研芯片从「给自己的车用」推向对外供货，意味着自动驾驶和机器人的算力多了一个中国选项，也会影响它与英伟达和其他车企的关系。",
+      "caveats": [
+        "对外供货仍是计划；除已披露的大众合作外，其他客户和出货规模尚未公布。"
+      ],
+      "figures": [
+        "IRON 计划 2027 年下半年对外销售"
+      ],
+      "publishedAt": "2026-12-01T14:00:00+08:00",
+      "publishedAtNote": "CNBC 2026-12-01 01:00 美东，合北京时间 14:00；动点科技 12 月 2 日 13:07 报道。",
+      "sources": [
+        {
+          "name": "CNBC｜专访报道",
+          "url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
+          "role": "primary"
+        },
+        {
+          "name": "动点科技｜报道",
+          "url": "https://cn.technode.com/post/2026-12-02/xpeng-turing-chip-external-sales/",
+          "role": "secondary"
+        },
+        {
+          "name": "小鹏官网｜图灵 AI 芯片",
+          "url": "https://www.xpeng.com/technology/turing_ai_chip",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-02T00:09:00Z",
+        "file": "2026-12-03/morning-2-01.jpg",
+        "alt": "深色背景中，一块标有 TURING 字样的芯片立在台座上，边缘透出暖色灯光。",
+        "credit": "小鹏官网图灵 AI 芯片介绍页官方图片；原图 3000×1688，未放大",
+        "sourcePage": "https://www.xpeng.com/technology/turing_ai_chip",
+        "retrievedFrom": "https://s-cdn.xpeng.com/commoncms/prod/2026-09-23/bec919e9df0945a394aede0d22f455c4.jpg?name=Turing+AI+Chip"
+      }
+    },
+    {
+      "id": "2026-12-03-2-morning-02",
+      "rank": 2,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "OpenAI",
+      "headline": "《金融时报》称 OpenAI 200 亿美元融资仍难收官，路透社表示无法立即核实",
+      "standfirst": "Quartz 转述称，这轮融资目标已从 300 亿美元下调，估值目标约从 1.4 万亿美元调至约 1.25 万亿美元。",
+      "paragraphs": [
+        "路透社 12 月 1 日引述《金融时报》当天报道称，OpenAI 仍难以完成 200 亿美元融资，投资者对其估值和后续融资能力的疑虑在增加；Anthropic 上市估值低于预期，也给这轮融资增加了压力。",
+        "Quartz 12 月 2 日更新的转述写到，这轮融资目标已从此前的 300 亿美元下调，估值目标约从 1.4 万亿美元调至约 1.25 万亿美元。路透社在稿件中写明，无法立即核实该报道。"
+      ],
+      "whyItMatters": "如果最受关注的 AI 公司迟迟无法按目标收官融资，会强化资本市场对 AI 投入节奏的怀疑，也会被拿来和已经上市的 Anthropic 比较。",
+      "caveats": [
+        "核心事实来自《金融时报》匿名消息，路透社尚未独立核实；下调目标的消息 10 月底已有报道，这次新的是「仍未完成、压力增大」。"
+      ],
+      "figures": [
+        "融资目标 200 亿美元（此前 300 亿美元）",
+        "估值目标约 1.25 万亿美元（此前约 1.4 万亿美元）"
+      ],
+      "publishedAt": "2026-12-01T12:00:00+08:00",
+      "publishedAtNote": "路透社与《金融时报》报道日期均为 12 月 1 日，具体钟点未能核实，此处以北京时间 12 月 1 日中午标注；Quartz 12 月 2 日更新。",
+      "sources": [
+        {
+          "name": "路透社／Investing.com｜转述《金融时报》",
+          "url": "https://www.investing.com/news/stock-market-news/openai-struggles-to-close-20-billion-fundraise-as-investor-doubts-grow-ft-reports-5057454",
+          "role": "primary"
+        },
+        {
+          "name": "Quartz｜转述",
+          "url": "https://qz.com/openai-struggles-close-20-billion-funding-round-120126",
+          "role": "secondary"
+        },
+        {
+          "name": "《金融时报》｜原报道",
+          "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "路透社与《金融时报》页面拒绝抓取，Quartz 只有站点标识图，未找到合格配图。"
+      }
+    }
+  ]
+}

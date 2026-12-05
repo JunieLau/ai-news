@@ -1,0 +1,54 @@
+{
+  "issueDate": "2026-11-19",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-05T11:30:00+08:00",
+  "retrievedThrough": "2026-11-19T20:30:00+08:00",
+  "slot": "20:00",
+  "slotNote": "常规晚报档期是上海时间 20:00。本期为 2026 年 12 月 5 日补登，内容沿用 11 月 19 日晚报聊天稿，事实截至当晚检索。",
+  "title": "AI电影与视频速报",
+  "sequence": 2,
+  "editorsNote": "本期为补登期：以下条目已在当日聊天速报中发出，但当时因配图规则未上网站。2026 年 12 月 5 日起，官方声明截图、媒体带标识的拼贴图和带大字标题的封面也可作配图；确实找不到配图的条目照常刊登，并标明「无存档图片」。同日已上线各期不改动。同日第一期 evening.json（9 条，头条 Pika Enact）保持不变；本期只补聊天稿第 09 条 Higgsfield MCP 2.0。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-11-19-2-evening-01",
+      "rank": 1,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Higgsfield",
+      "headline": "Higgsfield 发布 MCP 2.0，把图像、视频和音频工具接进 Claude Fable 5.2",
+      "standfirst": "官方称现已在 Claude 中可用，可免费试用 3 天；试用结束后默认续订 Higgsfield Ultra。",
+      "paragraphs": [
+        "Higgsfield 官方 X 账号 11 月 19 日 06:57（北京时间）发布 MCP 2.0，把它的图像、视频和音频工具接到 Claude Fable 5.2，官方博客同步介绍「把 Claude 变成完整创意工作室」的工作流。官方列出专业工具集成、多智能体工作流和内置质量控制，称试用期内在 MCP 2.0 里可不限次数生成。",
+        "同一线程写明：72 小时试用结束后，除非取消，将自动续订 Higgsfield Ultra，首月有折扣。当晚约 20:26 读取时，主帖约 7.68 万次曝光、1161 个赞、265 次转帖。这与 11 月 18 日晚报写过的、尚未推出的视频局部编辑功能不是同一件事。"
+      ],
+      "whyItMatters": "已经在用 Claude 写分镜、整理镜头的人，可以直接在对话里调用 Higgsfield 出图出片，少一次在工具之间来回导出。",
+      "caveats": [
+        "「免费试用」到期会自动续订付费档，不是永久免费；11 月 18 日公布的视频局部编辑功能仍是「即将推出」，不能写成已经上线。"
+      ],
+      "figures": [
+        "免费试用 3 天（72 小时）",
+        "主帖约 7.68 万次曝光、1161 个赞（11 月 19 日约 20:26 读取）"
+      ],
+      "publishedAt": "2026-11-19T06:57:51+08:00",
+      "publishedAtNote": "官方 X 主帖 2026-11-18 22:57:51 UTC，合北京时间 11 月 19 日 06:57。",
+      "sources": [
+        {
+          "name": "Higgsfield 官方 X｜发布帖",
+          "url": "https://x.com/higgsfield/status/2123188968472948999",
+          "role": "primary"
+        },
+        {
+          "name": "Higgsfield 官方博客｜工作流介绍",
+          "url": "https://higgsfield.ai/blog/claude-higgsfield-mcp-creative-studio",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "官方博客与发布帖配图均为工具生成的示意成片，本刊不用 AI 生成图；未找到产品界面截图、声明截图或活动现场照片。"
+      }
+    }
+  ]
+}
