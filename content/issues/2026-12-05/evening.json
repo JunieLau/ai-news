@@ -1,0 +1,261 @@
+{
+  "issueDate": "2026-12-05",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-05T20:09:55+08:00",
+  "retrievedThrough": "2026-12-05T20:09:55+08:00",
+  "slot": "20:00",
+  "slotNote": "北京时间20:00档，实际截稿 2026-12-05T20:09:55+08:00；优先24小时，补查完整48小时。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "本期5条主版，4条建议发送。报道国内长片实际发行、海外院线及观众参与；包含一条先锋实拍沉浸影像。重复奖单、单纯工具升级及无法核实首发的作品没有计入。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-05-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Kling AI",
+      "headline": "《疍家风云》上线四家平台，105分钟动画磨了19个月",
+      "standfirst": "剧组生成超10万个测试镜头，不是成片里有10万个镜头。",
+      "paragraphs": [
+        "12月5日10时，由《姜子牙》导演李炜执导的《疍家风云》在哔哩哔哩、腾讯视频、爱奇艺和优酷上线。此前报道的是北京首映和上线预告，这次观众已能在平台找到正片。故事发生在晚清，少年阿诚流落海上，通过一群以船为家的疍民重新找到归属。广东发布披露，影片长105分钟，历时19个月，共31场戏、2300多个分镜镜头。制作方先做分镜和三维预演，再用可灵生成和筛选画面。超过10万个是制作过程的累计生成量，不是成片镜头数。这个区别也说明了为什么长片不能直接套用短剧的出片速度。"
+      ],
+      "whyItMatters": "想看 AI 怎样参与院线动画团队的长片制作，现在不用看演示，可以直接看完整作品。",
+      "caveats": [
+        "公开材料没有提供完整制作成本或上线后的有效播放量，不据此判断盈利。"
+      ],
+      "figures": [
+        "105分钟",
+        "19个月",
+        "4家平台",
+        "超10万个累计生成镜头"
+      ],
+      "publishedAt": "2026-12-05T10:00:00+08:00",
+      "publishedAtNote": "B站发行页显示12月5日10时上线。",
+      "sources": [
+        {
+          "name": "哔哩哔哩正片",
+          "url": "https://www.bilibili.com/bangumi/play/ss373535?theme=movie",
+          "role": "primary"
+        },
+        {
+          "name": "广东发布",
+          "url": "https://webzdg.sun0769.com/web/news/content/958117?share=1",
+          "role": "secondary"
+        },
+        {
+          "name": "每日经济新闻",
+          "url": "https://www.nbd.com.cn/articles/2026-12-05/4669862.html",
+          "role": "secondary"
+        },
+        {
+          "name": "发行封面来源",
+          "url": "https://www.bilibili.com/bangumi/media/md538292525",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-05/evening-01.webp",
+        "alt": "《疍家风云》正式发行封面",
+        "credit": "哔哩哔哩官方发行封面",
+        "sourcePage": "https://www.bilibili.com/bangumi/media/md538292525",
+        "retrievedFrom": "https://i0.hdslb.com/bfs/bangumi/image/5f13a61aa4416e65839a6495ec85b7250ce268de.png",
+        "retrievedAt": "2026-12-05T20:09:55+08:00"
+      }
+    },
+    {
+      "id": "2026-12-05-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Fable",
+      "headline": "《Gods Don’t Give Gifts》在洛杉矶开映，动画奥斯卡资格仍成争议",
+      "standfirst": "此前公布的排片已开始；洛杉矶首轮上映与全美扩大公映不是同一件事。",
+      "paragraphs": [
+        "12月4日当地时间，Zack London 执导的科幻长片《Gods Don’t Give Gifts》在北好莱坞开始限映。片方官网给出的洛杉矶档期为12月4日至10日，更大范围的发行计划是次年1月22日。CBS 当天报道，影片的每幅画面由生成式 AI 制作，Grimes 为片中角色贡献声音和肖像。影片在开映前已经因不符合学院动画长片类别的要求而引发争议，制片方此前表示想申诉；这不等于作品被禁止上映，也不能由此推断所有奖项类别都不合格。影院开始放映才是这次的新进展。"
+      ],
+      "whyItMatters": "一部 AI 影像长片能进院线、能否进入动画奖项，是两件不同的事。前者交给观众，后者受奖项定义约束。",
+      "caveats": [
+        "尚无经核实的首周票房，也没有查到新的申诉结果。"
+      ],
+      "figures": [
+        "12月4日至10日洛杉矶限映",
+        "2027年1月22日拟扩大公映"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "片方排片按洛杉矶日期；CBS 的放映报道发布于北京时间12月5日10:05。",
+      "sources": [
+        {
+          "name": "影片官网",
+          "url": "https://godsdontgivegifts.com/",
+          "role": "primary"
+        },
+        {
+          "name": "CBS News 现场报道",
+          "url": "https://www.cbsnews.com/news/gods-dont-give-gifts-first-fully-ai-movie-theaters/",
+          "role": "secondary"
+        },
+        {
+          "name": "放映合作方 Bello Cinema",
+          "url": "https://bellocinema.com/events/rsvp-for-complimentary-screenings-of-gods-dont-give-gifts-in-los-angeles-december-4-6/",
+          "role": "secondary"
+        },
+        {
+          "name": "Screen 制片方回应",
+          "url": "https://www.screendaily.com/news/producer-of-ai-rendered-gods-dont-give-gifts-responds-after-academy-animation-ruling/5222796.article",
+          "role": "secondary"
+        },
+        {
+          "name": "发行封面来源",
+          "url": "https://www.laemmle.com/film/gods-dont-give-gifts",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-05/evening-02.webp",
+        "alt": "《Gods Don’t Give Gifts》影片官网宣传图",
+        "credit": "片方 / Laemmle 影院官方海报",
+        "sourcePage": "https://www.laemmle.com/film/gods-dont-give-gifts",
+        "retrievedFrom": "https://www.laemmle.com/posters/30738-47f1928d9612.jpg?v=20261106",
+        "retrievedAt": "2026-12-03T20:03:45+08:00"
+      }
+    },
+    {
+      "id": "2026-12-05-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Apple Vision Pro",
+      "headline": "五月天25分钟沉浸演唱会登陆Vision Pro，内地上线咪咕视频",
+      "standfirst": "它不是平面演唱会录像，也不是 AI 生成电影：观众戴上头显进入舞台前排。",
+      "paragraphs": [
+        "五月天《搖滾區第一排》把《回到那一天》25周年巡演做成约25分钟的头显作品。相信音乐公告称，作品12月3日登陆 Apple TV；中国内地的咪咕视频 Vision App 则于12月4日上线。片中不只保留摇滚区前排视角，也让观众跟着乐队下机、登台，再走进合唱和灯光之间。团队使用 Blackmagic 沉浸式摄影设备拍摄；另外做了一版5分25秒的体验，安排在指定 Apple Store。这个案例最值得看的是它怎么选机位：把观众安放到普通演唱会买票也不一定到得了的位置。"
+      ],
+      "whyItMatters": "对沉浸影像创作者，最可借鉴的不是复刻舞美，而是把「坐得近」变成只有这种媒介才能交付的体验。",
+      "caveats": [
+        "这是实拍立体沉浸影像，不把它归为 AI 生成影片；门店与平台的可用性随地区而异。"
+      ],
+      "figures": [
+        "25分钟正片",
+        "5分25秒门店体验"
+      ],
+      "publishedAt": "2026-12-04T15:20:36+08:00",
+      "publishedAtNote": "内地上线由12月4日15:20报道核实；时间是报道时间，不是精确上架时间。",
+      "sources": [
+        {
+          "name": "相信音乐项目原文",
+          "url": "https://www.bin-music.com.tw/news/2577",
+          "role": "primary"
+        },
+        {
+          "name": "Apple TV 作品页",
+          "url": "https://tv.apple.com/hk/movie/mayday-between-us--the-front-row/umc.cmc.5zn0lu3ot4mk0jb9bjzp7evwb",
+          "role": "secondary"
+        },
+        {
+          "name": "内地上线报道",
+          "url": "https://www.ithome.com/1/036/932.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-05/evening-03.webp",
+        "alt": "五月天沉浸式演唱会官方宣传图",
+        "credit": "相信音乐官方发布物料",
+        "sourcePage": "https://www.bin-music.com.tw/news/2577",
+        "retrievedFrom": "https://www.bin-music.com.tw/album/album/6b0e854c9fa79%2Bw800.jpg",
+        "retrievedAt": "2026-12-05T20:09:55+08:00"
+      }
+    },
+    {
+      "id": "2026-12-05-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "EOS Festival",
+      "headline": "墨尔本 EOS 把16地短片和MV搬进影院，现场观众投票",
+      "standfirst": "首届活动把 AI 短片从单条刷屏变成一场近两小时的现场放映。",
+      "paragraphs": [
+        "12月5日，澳大利亚墨尔本的首届 EOS Innovative Film Festival 按主办方排片在 Village Cinemas Crown 放映入围作品。官网称，节目汇集来自16个国家和地区的短片和音乐录像，安排了创作者见面和观众投票；常规票价为25澳元。节目展示了澳大利亚《The Explorer: Cleopatra’s Egypt》、台湾《Homeward》和美国《Three》等不同题材，观众一场可以并排比较。它和把 AI 短片上传到社交平台不同：影片共享同一个大银幕和观众，现场投票也不以创作者已有粉丝量为唯一信号。"
+      ],
+      "whyItMatters": "对独立 AI 影像，院线不一定要从90分钟长片开始，短片合辑也能做成观众可买票、可参与的一晚。",
+      "caveats": [
+        "截稿未查到官方奖单或上座数据，不将排片当成获奖、票房或商业模式已验证。"
+      ],
+      "figures": [
+        "16个国家和地区",
+        "常规票价25澳元"
+      ],
+      "publishedAt": "2026-12-05T16:00:00+08:00",
+      "publishedAtNote": "排片当地12月5日19时，合北京时间16时。",
+      "sources": [
+        {
+          "name": "EOS 官方节目与票价",
+          "url": "https://eosfestival.com.au/tickets",
+          "role": "primary"
+        },
+        {
+          "name": "墨尔本市活动目录",
+          "url": "https://whatson.melbourne.vic.gov.au/things-to-do/eos-innovative-film-festival",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-05/evening-04.webp",
+        "alt": "澳大利亚入围片《The Explorer: Cleopatra’s Egypt》官方节目剧照",
+        "credit": "EOS 官方节目剧照",
+        "sourcePage": "https://eosfestival.com.au/tickets",
+        "retrievedFrom": "https://eosfestival.com.au/assets/stills/cleopatra.jpg",
+        "retrievedAt": "2026-12-05T20:09:55+08:00"
+      }
+    },
+    {
+      "id": "2026-12-05-evening-05",
+      "rank": 5,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Yangzhou",
+      "headline": "扬州凤凰岛 AI 短剧上线，预约页面可兑换景区入园",
+      "standfirst": "把观众在手机上的一个动作，接到了现实中可以去探索的地方。",
+      "paragraphs": [
+        "扬州生态科技新城打造的 AIGC 微短剧《凤凰岛上凤凰游：我捡了个大唐转运使判官》于12月4日上线红果。剧集把唐代诗人刘长卿、水乡和扬州地方治水史放进古今穿越的悬疑轻喜剧。官宣还把预约设计成一张线下通行证：凭符合活动要求的预约页面，观众可获得凤凰岛入园、当地豆浆和航空馆5D电影体验等权益。故事把地理和历史变成线索，线下活动再让观众回到真实地点。它不是让观众决定剧情，但比一个只在结尾贴景区名字的宣传片，多了一步可以亲自完成的参与。"
+      ],
+      "whyItMatters": "文旅短剧最难核算的不是播放量，而是有没有人真的到场。这次至少看得到从观看到到访的路径。",
+      "caveats": [
+        "预约福利以主办方实际兑换细则为准；无公开核销人数，不宣称带动客流。"
+      ],
+      "figures": [
+        "12月4日上线",
+        "预约兑换入园等权益"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "地方官宣与短剧行业报道确认12月4日上线，未见精确到小时的时间。",
+      "sources": [
+        {
+          "name": "地方上线公告",
+          "url": "https://m.weibo.cn/2/detail/5371699944230121",
+          "role": "primary"
+        },
+        {
+          "name": "流媒体网 短剧上新",
+          "url": "https://www.products.lmtw.com/mzw/content/detail/id/260712",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-05/evening-05.webp",
+        "alt": "扬州凤凰岛短剧上线宣传物料",
+        "credit": "上线公告官方宣传图",
+        "sourcePage": "https://m.weibo.cn/2/detail/5371699944230121",
+        "retrievedFrom": "https://wx2.sinaimg.cn/large/7208fc53gy1ijmkbpjn3hj20zi0k0aer.jpg",
+        "retrievedAt": "2026-12-05T20:09:55+08:00"
+      }
+    }
+  ]
+}
