@@ -2,12 +2,12 @@
   "issueDate": "2026-12-05",
   "edition": "morning",
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-05T08:50:00+08:00",
+  "updatedAt": "2026-12-05T09:57:54+08:00",
   "retrievedThrough": "2026-12-05T08:45:00+08:00",
   "slot": "10:00",
   "slotNote": "北京时间 12 月 5 日早报（网站早报档位记为 10:00，实际约 08:45 截稿）。覆盖约 12 月 3 日 08:00 至 12 月 5 日 08:45 的 48 小时窗口，优先过去 24 小时内的硬新闻。",
   "title": "AI新闻速报",
-  "editorsNote": "北京时间 12 月 5 日 08:45 截稿。聊天稿 10 条；网站收入已备妥合格配图的 7 条（01 英伟达季报延期、02 OpenAI 营收与 AI 股抛售、03 比特币跌破 5 万美元、04 台积电亚利桑那、05 Dumfries House 原则、06 Cognition 与 Baseten 融资、09 Qwen4-35B-A3B）。07 DeepSeek 风险政策只有文件封面，08 Anthropic 入选纳斯达克 100 只有更早场合的资料照片，10 工信部计费通知没有照片，按配图规则只保留在聊天稿。英伟达与后量子加密两条只写 12 月 4 日早报之后的新事实。",
+  "editorsNote": "北京时间 12 月 5 日 08:45 截稿。复核后补入 DeepSeek 模型发布政策、Anthropic 纳入纳指 100、工信部词元计费三条。未找到可靠配图的条目注明原因，仍在本期刊出。",
   "showSendShortlist": true,
   "stories": [
     {
@@ -16,7 +16,7 @@
       "tier": "send",
       "region": "海外",
       "kickerEn": "Nvidia",
-      "headline": "英伟达季报延期并承认内控存在“重大缺陷”，董事会调查扩至前销售主管，股价单日跌 7.81%",
+      "headline": "英伟达季报延期，自认财务内控存在重大缺陷，股价收跌 7.81%",
       "standfirst": "英伟达 12 月 4 日向美国证券交易委员会提交延期通知，称无法按时提交季度报告。黄仁勋已同意 12 月 10 日出席众议院情报委员会闭门涉密听证。",
       "paragraphs": [
         "英伟达称无法按时提交截至 10 月 25 日的 10-Q 季报，将在五天宽限期内补交；CNBC 称这是 2006 年以来首次。文件披露，董事会 11 月 8 日起对黄仁勋与 Megaspeed 前高管的关系开展独立调查，范围还包括黄仁勋与员工的关系、前执行副总裁 Ajay Puri 与 Super Micro 一名前销售负责人的关系，以及是否违反出口管制。公司认定“高层未能树立恰当基调”，财务报告内部控制存在重大缺陷，此前年报中内控有效的结论和普华永道相关意见“不应再被依赖”，但称历史财报没有错报。",
@@ -35,13 +35,13 @@
       "publishedAtNote": "SEC 延期申报文件签署日期为 2026 年 12 月 4 日。CNBC 报道发布于美国东部时间 12 月 4 日 16:50（北京时间 12 月 5 日 05:50）；众议院情报委员会消息为东部时间 17:15。",
       "sources": [
         {
-          "name": "CNBC｜英伟达季报延期",
-          "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+          "name": "美国 SEC｜英伟达延期申报原件",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
           "role": "primary"
         },
         {
-          "name": "SEC｜英伟达 12b-25 延期申报文件",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "name": "CNBC｜英伟达季报延期",
+          "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
           "role": "secondary"
         },
         {
@@ -52,6 +52,11 @@
         {
           "name": "Reuters｜特朗普力挺黄仁勋",
           "url": "https://www.reuters.com/3fec1b0a85a0/technology/trump-says-told-republicans-do-what-they-want-do-nvidias-huang-2026-12-04/",
+          "role": "secondary"
+        },
+        {
+          "name": "美联社｜延期和董事会调查",
+          "url": "https://apnews.com/article/0c915a08f80750566fd90d8086f9e270",
           "role": "secondary"
         }
       ],
@@ -71,13 +76,13 @@
       "tier": "send",
       "region": "海外",
       "kickerEn": "OpenAI",
-      "headline": "《华尔街日报》：OpenAI 第四季度营收落后内部目标近 20%，全球 AI 股遭抛售，KOSPI 跌 5.01%",
+      "headline": "《华尔街日报》称 OpenAI 营收低于内部预期近两成，AI 股普跌",
       "standfirst": "知情人士称，OpenAI 11 月底年化营收约 500 亿美元，与两个月前大致持平。消息公布后，亚洲和美国的芯片、算力股普遍下跌。",
       "paragraphs": [
         "《华尔街日报》援引知情人士称，OpenAI 11 月底的年化营收约 500 亿美元，比第四季度内部目标低近 20%，主要原因是最新模型 GPT-6.2 反响平平。OpenAI 发言人回应称，企业收入年化规模在第三季度翻倍，广告业务正在快速扩大。路透社表示无法立即核实该报道。",
-        "消息引发 AI 产业链抛售：韩国 KOSPI 收跌 5.01% 至 5,241.55 点，盘中触发卖方程序交易暂停；恒生科技指数跌 1.38%，长飞光纤跌超 12%；美股纳斯达克指数跌 2.37%，CoreWeave 跌 12.23%，Arm 跌 10.15%，AMD 跌 8.01%。"
+        "同日，AI 产业链多只股票遭抛售：韩国 KOSPI 收跌 5.01% 至 5,241.55 点，盘中触发卖方程序交易暂停；恒生科技指数跌 1.38%，长飞光纤跌超 12%；美股纳斯达克指数跌 2.37%，CoreWeave 跌 12.23%，Arm 跌 10.15%，AMD 跌 8.01%。"
       ],
-      "whyItMatters": "OpenAI 是芯片和云算力公司的大客户，它的增长放缓会直接传导到整条 AI 投资链，也关系到其可能在 2027 年上市的估值。",
+      "whyItMatters": "OpenAI 是芯片和云算力公司的大客户。这次市场反应反映出，投资者也在问：新模型的销量能不能跟上算力投入。",
       "caveats": [
         "营收与内部目标数字来自匿名知情人士，OpenAI 未公布正式财务数据；OpenAI 方面称内部目标可能波动，整体趋势仍然向好。"
       ],
@@ -90,8 +95,8 @@
       "publishedAtNote": "《华尔街日报》于美国东部时间 12 月 3 日晚首发。韩联社收盘稿发布于首尔时间 12 月 4 日 16:32（北京时间 15:32）；CNBC 报道发布于东部时间 12 月 4 日 04:13（北京时间 17:13），其后更新美股收盘数据。",
       "sources": [
         {
-          "name": "Reuters｜转述《华尔街日报》报道（Investing.com 转载）",
-          "url": "https://www.investing.com/news/stock-market-news/openai-trails-internal-fourthquarter-revenue-targets-wsj-reports-5066184",
+          "name": "《华尔街日报》｜营收原始报道",
+          "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
           "role": "primary"
         },
         {
@@ -131,15 +136,15 @@
       "tier": "send",
       "region": "海外",
       "kickerEn": "Bitcoin",
-      "headline": "比特币两年来首次跌破 5 万美元，市场担心人工智能破解加密；报道称 NSA 曾要求 OpenAI、Anthropic 暂停相关研究",
+      "headline": "比特币两年来首次跌破 5 万美元，市场担忧加密技术能否跟上 AI",
       "standfirst": "美国机构和科技公司呼吁尽快迁移到后量子加密后，比特币 12 月 4 日跌至两年低位。《纽约时报》和《金融时报》披露了更多背景。",
       "paragraphs": [
         "比特币 12 月 4 日跌破 5 万美元，为两年来首次，盘中最低约 47,468 美元。Glassnode 称，12 月 3 日比特币持有者实现亏损 40 亿美元，是史上最大的“投降日”；全市场加密货币当日爆仓超过 27 亿美元。",
         "《纽约时报》和《金融时报》报道，NSA 近几周曾要求 OpenAI 和 Anthropic 暂停密码学研究，只保留与该机构紧密协调的小团队；《金融时报》称，引发警报的是两家公司尚未公开的发现，英国国家网络安全中心技术负责人 Ollie Whitehouse 说这项发现“是新的，也是站得住的”。白宫同日称，SpaceX、Google、Meta、Nvidia、OpenAI、Anthropic 承诺在 12 月 31 日前组建内部团队并聘请外部审计机构监督模型安全。"
       ],
-      "whyItMatters": "加密不只是币圈的事，网银、聊天软件和网站都依赖它；人工智能可能提前削弱现有加密的担忧，已经直接打到市场价格上。",
+      "whyItMatters": "比特币下跌不等于加密技术已经被攻破。和普通用户更直接相关的问题，是提供账户和支付服务的机构如何更新保护措施。",
       "caveats": [
-        "NSA、OpenAI 和 Anthropic 均未确认暂停请求，具体发现也未公开。各方都强调目前没有“迫在眉睫且广泛的威胁”。"
+        "没有公开证据表明比特币或常用加密系统已被破解，也不能把币价下跌归因于单一消息。"
       ],
       "figures": [
         "比特币盘中最低约 47,468 美元，两年来首次跌破 5 万美元",
@@ -191,28 +196,33 @@
       "tier": "send",
       "region": "海外",
       "kickerEn": "TSMC",
-      "headline": "台积电在亚利桑那再加码 1000 亿美元，美国总投资增至 2650 亿美元；黄仁勋缺席动土仪式",
-      "standfirst": "台积电 12 月 4 日为亚利桑那第五座晶圆厂动土，并启用扩建的南园区。特朗普、Tim Cook、Lisa Su 等出席。",
+      "headline": "台积电在美国亚利桑那动工建第五座晶圆厂，园区将覆盖 2 纳米工艺",
+      "standfirst": "台积电 12 月 4 日在凤凰城为第五座先进晶圆厂动工，并启用扩建后的南园区。",
       "paragraphs": [
-        "台积电在美国凤凰城宣布再追加 1000 亿美元投资，在美总投资增至 2650 亿美元，并称这是美国史上最大的外国直接投资。园区将生产 4、3、2 纳米及未来的 A14 制程，配套先进封装，预计提供超过 1.8 万个现场岗位。特朗普称这是“美国史上最大的单笔工业投资”。",
-        "台积电董事长魏哲家开玩笑说“没有更多晶圆可以分给客户了”，AMD 的 Lisa Su 随后上台说还要“更多晶圆”；Apple 的 Tim Cook 说，这里今年将为 Apple 产品生产超过 1 亿颗芯片。英伟达黄仁勋没有到场，公司称有其他高管出席。"
+        "台积电称，南北园区合计约 2,000 英亩，未来将生产 4、3、2 纳米和 A14 芯片，并配套美国本地先进封装。特朗普、美国商务部长卢特尼克，以及 AMD、苹果等客户代表到场。",
+        "公司预计，多年建设过程将创造逾 4 万个建筑岗位，园区长期支撑逾 1.8 万个现场岗位。眼下能确认的是第五座厂动工，不是这些制程已经投产。"
       ],
-      "whyItMatters": "AI 芯片产能仍然紧张，最先进的制程和封装正在往美国本土搬，这会改变全球芯片供应格局。",
+      "whyItMatters": "做 AI 芯片的公司不只要找到晶圆厂，还得有地方把零件封装成可用芯片。园区计划把这两步放得更近。",
       "caveats": [
-        "2650 亿美元是多年累计投资规划，并非一次投入；各座晶圆厂的投产时间以台积电后续公布为准。"
+        "不同媒体对现场所述新增投资及累计承诺额口径不一；台积电当日新闻稿未列确切总额。"
       ],
       "figures": [
-        "追加 1000 亿美元，在美总投资 2650 亿美元",
-        "预计超过 1.8 万个现场岗位",
-        "Apple 称今年这里将生产超过 1 亿颗芯片"
+        "第五座先进晶圆厂动工",
+        "南北园区约 2,000 英亩",
+        "公司预计长期支撑逾 1.8 万个现场岗位"
       ],
       "publishedAt": "2026-12-05T03:08:00+08:00",
       "publishedAtNote": "台积电新闻稿日期为 2026 年 12 月 4 日（美国时间）。CNBC 报道发布于美国东部时间 12 月 4 日 14:08（北京时间 12 月 5 日 03:08）。",
       "sources": [
         {
+          "name": "台积电｜第五座晶圆厂动工公告",
+          "url": "https://pr.tsmc.com/english/news/3358",
+          "role": "primary"
+        },
+        {
           "name": "CNBC｜台积电亚利桑那动土",
           "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
-          "role": "primary"
+          "role": "secondary"
         },
         {
           "name": "台积电｜官方新闻稿",
@@ -241,7 +251,7 @@
       "tier": "send",
       "region": "海外",
       "kickerEn": "Buckingham Palace",
-      "headline": "英国国王查尔斯三世与 Google DeepMind、Nvidia、OpenAI、Anthropic 等发布《Dumfries House 原则》，提出十条人工智能准则",
+      "headline": "英国发布十条 AI 原则，多家科技公司参与，尚非强制法规",
       "standfirst": "这份框架由 Ditchley 基金会牵头起草，12 月 4 日在白金汉宫发布。它不是法规，没有约束力。",
       "paragraphs": [
         "查尔斯三世在白金汉宫宣布《Dumfries House 人工智能原则》，Google DeepMind、Nvidia、OpenAI、Anthropic、Microsoft、Amazon 等公司以及政府、学界人士参与制定。十条原则包括“在前沿领域保持审慎是常识”“权力伴随责任，不应不受问责”“在后果最严重的地方必须由人负责”，以及人工智能应服务于人和环境、利益与负担应公平分担等。",
@@ -260,13 +270,13 @@
       "publishedAtNote": "Ditchley 基金会与 BBC 均标注 2026 年 12 月 4 日（英国时间）发布。ABC News 刊发路透社稿件的时间为北京时间 12 月 5 日 06:26。",
       "sources": [
         {
-          "name": "BBC｜科技公司与国王会面后同意十条原则",
-          "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo",
+          "name": "Ditchley Foundation｜十项原则原文及发布",
+          "url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai",
           "role": "primary"
         },
         {
-          "name": "Ditchley 基金会｜官方发布",
-          "url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai",
+          "name": "BBC｜科技公司与国王会面后同意十条原则",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo",
           "role": "secondary"
         },
         {
@@ -291,7 +301,7 @@
       "tier": "send",
       "region": "海外",
       "kickerEn": "Cognition",
-      "headline": "Cognition 以 780 亿美元估值融资超 30 亿美元，三个月估值涨六成；Baseten 同日宣布 30 亿美元融资",
+      "headline": "Devin 母公司融资逾 30 亿美元，估值三个月从 480 亿升至 780 亿",
       "standfirst": "开发编程智能体 Devin 的 Cognition 12 月 3 日宣布新一轮融资；AI 推理基础设施公司 Baseten 同日宣布 G 轮。",
       "paragraphs": [
         "Cognition 宣布完成超过 30 亿美元的新融资，估值 780 亿美元，Founders Fund、General Catalyst、Lightspeed、Khosla Ventures、Avenir 参与。距离 9 月以 480 亿美元估值融资 20 亿美元只过了三个月；公司称年化营收从 9 月的近 9 亿美元增至超过 14 亿美元。",
@@ -310,13 +320,23 @@
       "publishedAtNote": "TechCrunch 的 Cognition 报道发布于太平洋时间 12 月 3 日 13:43（北京时间 12 月 4 日 05:43），Baseten 报道发布于 15:49（北京时间 07:49）。",
       "sources": [
         {
+          "name": "Cognition｜融资公告",
+          "url": "https://cognition.com/blog/cognition-at-78b",
+          "role": "primary"
+        },
+        {
           "name": "TechCrunch｜Cognition 估值 780 亿美元",
           "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
-          "role": "primary"
+          "role": "secondary"
         },
         {
           "name": "TechCrunch｜Baseten 融资 30 亿美元",
           "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+          "role": "secondary"
+        },
+        {
+          "name": "Baseten｜G 轮融资公告",
+          "url": "https://www.baseten.co/blog/announcing-our-series-g/",
           "role": "secondary"
         }
       ],
@@ -336,7 +356,7 @@
       "tier": "alternate",
       "region": "国内",
       "kickerEn": "Qwen",
-      "headline": "阿里开源 Qwen4 首款中型模型 Qwen4-35B-A3B：百万上下文、原生多模态，量化后单张显卡可跑",
+      "headline": "阿里开放 Qwen4 首款中型模型权重，支持百万词元和图像输入",
       "standfirst": "阿里 12 月 4 日开源 Qwen4 系列首款中小尺寸模型，采用 Apache 2.0 协议，可免费下载和商用。",
       "paragraphs": [
         "Qwen4-35B-A3B 采用混合专家架构，官方口径为总参数 350 亿、激活约 30 亿（Hugging Face 博客写作约 38 亿激活，另有约 205 亿每层 N-gram 嵌入参数），原生支持文本、图像和视频输入及 100 万 token 上下文。官方称在 12 项核心评测中有 10 项超过稠密模型 Qwen3.8-27B，部分智能体和专业评测超过千亿参数的 Qwen3.8-Flash。",
@@ -352,12 +372,17 @@
         "12 项核心评测中 10 项超过 Qwen3.8-27B"
       ],
       "publishedAt": "2026-12-04T10:35:00+08:00",
-      "publishedAtNote": "阿里云官方稿经新浪财经转载，标注 2026 年 12 月 4 日 10:35。Hugging Face 博客标注 12 月 4 日发布。",
+      "publishedAtNote": "千问团队的发布记录标注 12 月 4 日；阿里云中文稿同日 10:35 发布。",
       "sources": [
+        {
+          "name": "阿里千问团队｜发布记录",
+          "url": "https://github.com/QwenLM/qwen4",
+          "role": "primary"
+        },
         {
           "name": "阿里云｜官方发布（新浪财经转载）",
           "url": "https://finance.sina.com.cn/roll/2026-12-04/doc-inkaxtci1879361.shtml",
-          "role": "primary"
+          "role": "secondary"
         },
         {
           "name": "Hugging Face｜Qwen4 博客",
@@ -378,6 +403,132 @@
         "sourcePage": "https://finance.sina.com.cn/roll/2026-12-04/doc-inkaxtci1879361.shtml",
         "retrievedFrom": "https://n.sinaimg.cn/front20261204ac/225/w1280h545/20261204/bf34-b5ae3d83fca1f3517b44f6e2e089b5e4.jpg",
         "retrievedAt": "2026-12-05T00:40:00Z"
+      }
+    },
+    {
+      "rank": 8,
+      "id": "2026-12-05-morning-08",
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "DeepSeek",
+      "headline": "DeepSeek 公布模型安全规则，高风险模型不一定开放权重",
+      "standfirst": "DeepSeek 公布一套模型风险评估规则，模型能否提供下载，要看发布前的评估结果。",
+      "paragraphs": [
+        "文件区分公开权重和提供在线服务两种发布方式。对达到特定风险等级的模型，公开发布需要额外评估和委员会审批；如果最高风险档的评估无法确认留有足够安全余量，就不能公开发布权重。",
+        "路透社与彭博均报道了这一变化。它意味着未来可能出现能在线使用、但不能把权重下载到自己的机器上运行的 DeepSeek 模型。"
+      ],
+      "whyItMatters": "能不能下载，关系到用户能否离线运行、自己修改模型，或在不把资料上传给供应商的前提下使用。",
+      "caveats": [
+        "这是内部发布框架，不是既有开放模型下架的公告，也未点名哪款新模型会被限制。"
+      ],
+      "figures": [
+        "区分公开权重与在线服务",
+        "部分等级须经委员会审批"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "DeepSeek 原文标注 2026 年 12 月；路透于美国时间 12 月 3 日报道。",
+      "sources": [
+        {
+          "name": "DeepSeek｜系统性风险管理政策摘要",
+          "url": "https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf",
+          "role": "primary"
+        },
+        {
+          "name": "彭博｜开放权重限制",
+          "url": "https://bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "原始配图只有政策文件封面，未找到与本次发布直接相关的可核验照片"
+      }
+    },
+    {
+      "rank": 9,
+      "id": "2026-12-05-morning-09",
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Nasdaq",
+      "headline": "纳斯达克宣布 Anthropic 将于 12 月 21 日纳入纳斯达克 100",
+      "standfirst": "纳斯达克宣布，Claude 母公司 Anthropic 将在 12 月 21 日美股开盘前进入纳斯达克 100 指数。",
+      "paragraphs": [
+        "这是纳指 100 的年度调整之一。这个指数由纳斯达克上市的大型非金融公司组成，不等于范围更广的纳斯达克综合指数。即便没有单独买入 Anthropic 股票，持有跟踪该指数的基金，也可能在调整后间接持有。",
+        "金融时报和彭博分别报道了这次变动。眼下公布的是纳入决定及生效时间，不能从中读出届时具体有多少资金会买入。"
+      ],
+      "whyItMatters": "今后看纳指 100 基金时，可以从持仓表看到这类 AI 公司在指数里占了多少。",
+      "caveats": [
+        "纳入指数尚未生效，与公司这一轮融资或 IPO 是不同的事。"
+      ],
+      "figures": [
+        "2026 年 12 月 21 日开盘前生效"
+      ],
+      "publishedAt": "2026-12-04T09:00:00+08:00",
+      "publishedAtNote": "纳斯达克公告 12 月 3 日美东时间 20:00，即北京时间 12 月 4 日 09:00。",
+      "sources": [
+        {
+          "name": "纳斯达克｜纳入公告",
+          "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
+          "role": "primary"
+        },
+        {
+          "name": "金融时报｜纳入时间",
+          "url": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d",
+          "role": "secondary"
+        },
+        {
+          "name": "彭博｜指数调整",
+          "url": "https://news.bloomberglaw.com/capital-markets/anthropic-to-join-nasdaq-100-at-annual-index-review",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "公告未配本次事件照片，早前上市照片不代表本次指数调整"
+      }
+    },
+    {
+      "rank": 10,
+      "id": "2026-12-05-morning-10",
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "AI Billing",
+      "headline": "工信部公开大模型计费通知，要求账单列明词元用量和费用构成",
+      "standfirst": "国内云和算力业务的账单要写得更清楚，尤其是智能体执行任务和多轮对话这两种不容易看明白的收费。",
+      "paragraphs": [
+        "工信部 12 月 4 日公开通知，要求经营者把计费方案说清楚，账单列出服务规格、用量和费用构成，并提供必要的提醒与用量预警。词元是模型计量文本等输入与输出的基本单位，不等于一个汉字或一个英文单词。",
+        "配套解读称，北京、浙江、安徽、贵州已于 8 月开展大模型词元计费试点。用户为一次智能体任务付费时，后续应更容易看出是哪些调用或服务带来了费用。"
+      ],
+      "whyItMatters": "遇到一段对话或一个后台任务账单异常时，用户应能拿到更清楚的明细，而不是只能看到最后的总金额。",
+      "caveats": [
+        "通知不是统一定价，没说所有平台从当天起就采用同一套词元口径。"
+      ],
+      "figures": [
+        "4 地已开展词元计费试点",
+        "账单须列明服务规格、用量和费用构成"
+      ],
+      "publishedAt": "2026-12-04T16:18:00+08:00",
+      "publishedAtNote": "工信部网页显示北京时间 12 月 4 日 16:18 公开；文件成文日期为 9 月 24 日。",
+      "sources": [
+        {
+          "name": "工信部｜通知原文",
+          "url": "https://wap.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_251a00b61a8e40b89aca16012e059fed.html",
+          "role": "primary"
+        },
+        {
+          "name": "工信部｜政策解读与试点",
+          "url": "https://www.miit.gov.cn/jgsj/xgj/gzdt/art/2026/art_6d361085b8c9420c9d21dd6985b75eec.html",
+          "role": "secondary"
+        },
+        {
+          "name": "北京日报｜计费争议场景",
+          "url": "https://news.bjd.com.cn/2026/12/04/12055005.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "通知及政策解读没有发布现场照片，未使用文件截图或通用机房配图"
       }
     }
   ]
