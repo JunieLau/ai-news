@@ -116,7 +116,7 @@
       "image": {
         "status": "archived",
         "file": "2026-12-05/evening-02.webp",
-        "alt": "《Gods Don’t Give Gifts》影片官网宣传图",
+        "alt": "《Gods Don’t Give Gifts》影院官方海报",
         "credit": "片方 / Laemmle 影院官方海报",
         "sourcePage": "https://www.laemmle.com/film/gods-dont-give-gifts",
         "retrievedFrom": "https://www.laemmle.com/posters/30738-47f1928d9612.jpg?v=20261106",
@@ -243,7 +243,7 @@
         },
         {
           "name": "流媒体网 短剧上新",
-          "url": "https://www.products.lmtw.com/mzw/content/detail/id/260712",
+          "url": "https://v2024.lmtw.com/mzw/content/detail/id/260712",
           "role": "secondary"
         }
       ],
