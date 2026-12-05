@@ -1,0 +1,384 @@
+{
+  "issueDate": "2026-12-05",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-05T08:50:00+08:00",
+  "retrievedThrough": "2026-12-05T08:45:00+08:00",
+  "slot": "10:00",
+  "slotNote": "北京时间 12 月 5 日早报（网站早报档位记为 10:00，实际约 08:45 截稿）。覆盖约 12 月 3 日 08:00 至 12 月 5 日 08:45 的 48 小时窗口，优先过去 24 小时内的硬新闻。",
+  "title": "AI新闻速报",
+  "editorsNote": "北京时间 12 月 5 日 08:45 截稿。聊天稿 10 条；网站收入已备妥合格配图的 7 条（01 英伟达季报延期、02 OpenAI 营收与 AI 股抛售、03 比特币跌破 5 万美元、04 台积电亚利桑那、05 Dumfries House 原则、06 Cognition 与 Baseten 融资、09 Qwen4-35B-A3B）。07 DeepSeek 风险政策只有文件封面，08 Anthropic 入选纳斯达克 100 只有更早场合的资料照片，10 工信部计费通知没有照片，按配图规则只保留在聊天稿。英伟达与后量子加密两条只写 12 月 4 日早报之后的新事实。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-05-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Nvidia",
+      "headline": "英伟达季报延期并承认内控存在“重大缺陷”，董事会调查扩至前销售主管，股价单日跌 7.81%",
+      "standfirst": "英伟达 12 月 4 日向美国证券交易委员会提交延期通知，称无法按时提交季度报告。黄仁勋已同意 12 月 10 日出席众议院情报委员会闭门涉密听证。",
+      "paragraphs": [
+        "英伟达称无法按时提交截至 10 月 25 日的 10-Q 季报，将在五天宽限期内补交；CNBC 称这是 2006 年以来首次。文件披露，董事会 11 月 8 日起对黄仁勋与 Megaspeed 前高管的关系开展独立调查，范围还包括黄仁勋与员工的关系、前执行副总裁 Ajay Puri 与 Super Micro 一名前销售负责人的关系，以及是否违反出口管制。公司认定“高层未能树立恰当基调”，财务报告内部控制存在重大缺陷，此前年报中内控有效的结论和普华永道相关意见“不应再被依赖”，但称历史财报没有错报。",
+        "英伟达当日收跌 7.81%。众议院情报委员会主席 Rick Crawford 同日宣布，黄仁勋将于 12 月 10 日出席闭门涉密听证。特朗普当天对记者说“没看到任何犯罪的东西”，并称没有黄仁勋“就不会有英伟达”。"
+      ],
+      "whyItMatters": "风波已从个人丑闻延伸到全球最重要的人工智能芯片公司的财报内控和出口合规，投资者、审计机构和国会都会继续追问。",
+      "caveats": [
+        "董事会调查仍在进行，尚无结论；公司称以往财报没有错报。英伟达还在重新评估在台湾的部分受管制产品出货，结果未公布。"
+      ],
+      "figures": [
+        "股价 12 月 4 日收跌 7.81%",
+        "10-Q 将在五天宽限期内补交，CNBC 称为 2006 年以来首次逾期",
+        "黄仁勋 12 月 10 日出席众议院情报委员会涉密听证"
+      ],
+      "publishedAt": "2026-12-05T05:50:00+08:00",
+      "publishedAtNote": "SEC 延期申报文件签署日期为 2026 年 12 月 4 日。CNBC 报道发布于美国东部时间 12 月 4 日 16:50（北京时间 12 月 5 日 05:50）；众议院情报委员会消息为东部时间 17:15。",
+      "sources": [
+        {
+          "name": "CNBC｜英伟达季报延期",
+          "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+          "role": "primary"
+        },
+        {
+          "name": "SEC｜英伟达 12b-25 延期申报文件",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "CNBC｜黄仁勋将出席众议院情报委员会听证",
+          "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+          "role": "secondary"
+        },
+        {
+          "name": "Reuters｜特朗普力挺黄仁勋",
+          "url": "https://www.reuters.com/3fec1b0a85a0/technology/trump-says-told-republicans-do-what-they-want-do-nvidias-huang-2026-12-04/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-05/morning-01.jpg",
+        "alt": "黄仁勋身着深色西装，在国会大厦听证结束后与身边人员一同离场。",
+        "credit": "Anna Moneymaker / Getty Images，刊于 CNBC 报道；摄于 12 月 3 日参议院银行委员会听证结束后，是人物近照，不是季报延期本身的现场",
+        "sourcePage": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+        "retrievedFrom": "https://image.cnbcfm.com/api/v1/image/108565065-1796422729930-gettyimages-2308121663-090a3139_ltnucw7h.jpeg?v=1796422804&w=1920&h=1080",
+        "retrievedAt": "2026-12-05T00:40:00Z"
+      }
+    },
+    {
+      "id": "2026-12-05-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "OpenAI",
+      "headline": "《华尔街日报》：OpenAI 第四季度营收落后内部目标近 20%，全球 AI 股遭抛售，KOSPI 跌 5.01%",
+      "standfirst": "知情人士称，OpenAI 11 月底年化营收约 500 亿美元，与两个月前大致持平。消息公布后，亚洲和美国的芯片、算力股普遍下跌。",
+      "paragraphs": [
+        "《华尔街日报》援引知情人士称，OpenAI 11 月底的年化营收约 500 亿美元，比第四季度内部目标低近 20%，主要原因是最新模型 GPT-6.2 反响平平。OpenAI 发言人回应称，企业收入年化规模在第三季度翻倍，广告业务正在快速扩大。路透社表示无法立即核实该报道。",
+        "消息引发 AI 产业链抛售：韩国 KOSPI 收跌 5.01% 至 5,241.55 点，盘中触发卖方程序交易暂停；恒生科技指数跌 1.38%，长飞光纤跌超 12%；美股纳斯达克指数跌 2.37%，CoreWeave 跌 12.23%，Arm 跌 10.15%，AMD 跌 8.01%。"
+      ],
+      "whyItMatters": "OpenAI 是芯片和云算力公司的大客户，它的增长放缓会直接传导到整条 AI 投资链，也关系到其可能在 2027 年上市的估值。",
+      "caveats": [
+        "营收与内部目标数字来自匿名知情人士，OpenAI 未公布正式财务数据；OpenAI 方面称内部目标可能波动，整体趋势仍然向好。"
+      ],
+      "figures": [
+        "年化营收约 500 亿美元，低于内部目标近 20%",
+        "KOSPI 跌 5.01%，纳斯达克指数跌 2.37%",
+        "CoreWeave 跌 12.23%，Arm 跌 10.15%"
+      ],
+      "publishedAt": "2026-12-04T17:13:00+08:00",
+      "publishedAtNote": "《华尔街日报》于美国东部时间 12 月 3 日晚首发。韩联社收盘稿发布于首尔时间 12 月 4 日 16:32（北京时间 15:32）；CNBC 报道发布于东部时间 12 月 4 日 04:13（北京时间 17:13），其后更新美股收盘数据。",
+      "sources": [
+        {
+          "name": "Reuters｜转述《华尔街日报》报道（Investing.com 转载）",
+          "url": "https://www.investing.com/news/stock-market-news/openai-trails-internal-fourthquarter-revenue-targets-wsj-reports-5066184",
+          "role": "primary"
+        },
+        {
+          "name": "CNBC｜芯片与算力股下跌",
+          "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+          "role": "secondary"
+        },
+        {
+          "name": "韩联社｜KOSPI 收跌 5%",
+          "url": "https://en.yna.co.kr/view/AEN20261204005352320",
+          "role": "secondary"
+        },
+        {
+          "name": "The Guardian｜OpenAI 营收引发科技股抛售",
+          "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+          "role": "secondary"
+        },
+        {
+          "name": "每日经济新闻｜港股收盘",
+          "url": "https://www.nbd.com.cn/articles/2026-12-04/4668347.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-05/morning-02.jpg",
+        "alt": "首尔韩亚银行交易室，大屏幕显示 KOSPI 收于 5,241.55 点、下跌 276.72 点（5.01%），KOSDAQ 收于 711.39 点，屏幕前有交易员走过。",
+        "credit": "韩联社（Yonhap）；摄于 12 月 4 日收盘后首尔韩亚银行交易室",
+        "sourcePage": "https://en.yna.co.kr/view/AEN20261204005352320",
+        "retrievedFrom": "https://img3.yna.co.kr/photo/yna/YH/2026/12/04/PYH2026120413220001300_P4.jpg",
+        "retrievedAt": "2026-12-05T00:40:00Z"
+      }
+    },
+    {
+      "id": "2026-12-05-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Bitcoin",
+      "headline": "比特币两年来首次跌破 5 万美元，市场担心人工智能破解加密；报道称 NSA 曾要求 OpenAI、Anthropic 暂停相关研究",
+      "standfirst": "美国机构和科技公司呼吁尽快迁移到后量子加密后，比特币 12 月 4 日跌至两年低位。《纽约时报》和《金融时报》披露了更多背景。",
+      "paragraphs": [
+        "比特币 12 月 4 日跌破 5 万美元，为两年来首次，盘中最低约 47,468 美元。Glassnode 称，12 月 3 日比特币持有者实现亏损 40 亿美元，是史上最大的“投降日”；全市场加密货币当日爆仓超过 27 亿美元。",
+        "《纽约时报》和《金融时报》报道，NSA 近几周曾要求 OpenAI 和 Anthropic 暂停密码学研究，只保留与该机构紧密协调的小团队；《金融时报》称，引发警报的是两家公司尚未公开的发现，英国国家网络安全中心技术负责人 Ollie Whitehouse 说这项发现“是新的，也是站得住的”。白宫同日称，SpaceX、Google、Meta、Nvidia、OpenAI、Anthropic 承诺在 12 月 31 日前组建内部团队并聘请外部审计机构监督模型安全。"
+      ],
+      "whyItMatters": "加密不只是币圈的事，网银、聊天软件和网站都依赖它；人工智能可能提前削弱现有加密的担忧，已经直接打到市场价格上。",
+      "caveats": [
+        "NSA、OpenAI 和 Anthropic 均未确认暂停请求，具体发现也未公开。各方都强调目前没有“迫在眉睫且广泛的威胁”。"
+      ],
+      "figures": [
+        "比特币盘中最低约 47,468 美元，两年来首次跌破 5 万美元",
+        "12 月 3 日实现亏损 40 亿美元，爆仓超过 27 亿美元",
+        "白宫要求 12 月 31 日前组建团队并聘请外部审计"
+      ],
+      "publishedAt": "2026-12-04T20:04:00+08:00",
+      "publishedAtNote": "CNBC 报道发布于美国东部时间 12 月 4 日 07:04（北京时间 20:04）。heise 转述《纽约时报》《金融时报》的报道发布于中欧时间 12 月 4 日 06:52（北京时间 13:52）。白宫会谈在美国时间 12 月 3 日。",
+      "sources": [
+        {
+          "name": "CNBC｜比特币跌破 5 万美元",
+          "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+          "role": "primary"
+        },
+        {
+          "name": "BBC｜比特币跌至两年低位",
+          "url": "https://www.bbc.com/news/articles/cw5y12262y5no",
+          "role": "secondary"
+        },
+        {
+          "name": "heise｜转述 NYT、FT 关于 NSA 请求暂停研究的报道",
+          "url": "https://www.heise.de/news/KI-Forschung-an-Kryptografie-NSA-hat-OpenAI-und-Anthropic-um-Pause-gebeten-11548772.html",
+          "role": "secondary"
+        },
+        {
+          "name": "Reuters｜白宫与协议签署方会谈（The Economic Times 转载）",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/us-administration-officials-meet-with-signers-of-ai-accord/articleshow/136438926.cms",
+          "role": "secondary"
+        },
+        {
+          "name": "金融新闻（fnnews）｜韩国交易所比特币跌破 7000 万韩元，配图来源",
+          "url": "https://www.fnnews.com/news/202612041519449526",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-05/morning-03.jpg",
+        "alt": "首尔江南区 Bithumb 交易休息室的大屏幕显示比特币价格 70,327,000 韩元及下跌走势图，一名身穿橙色制服的工作人员站在屏幕前（面部已由原媒体模糊处理）。",
+        "credit": "News1 记者 Oh Dae-il 拍摄，刊于韩国《金融新闻》（fnnews）12 月 4 日报道",
+        "sourcePage": "https://www.fnnews.com/news/202612041519449526",
+        "retrievedFrom": "https://image.fnnews.com/resource/media/image/2026/12/04/202612041604582339_e.jpg",
+        "retrievedAt": "2026-12-05T00:40:00Z"
+      }
+    },
+    {
+      "id": "2026-12-05-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "TSMC",
+      "headline": "台积电在亚利桑那再加码 1000 亿美元，美国总投资增至 2650 亿美元；黄仁勋缺席动土仪式",
+      "standfirst": "台积电 12 月 4 日为亚利桑那第五座晶圆厂动土，并启用扩建的南园区。特朗普、Tim Cook、Lisa Su 等出席。",
+      "paragraphs": [
+        "台积电在美国凤凰城宣布再追加 1000 亿美元投资，在美总投资增至 2650 亿美元，并称这是美国史上最大的外国直接投资。园区将生产 4、3、2 纳米及未来的 A14 制程，配套先进封装，预计提供超过 1.8 万个现场岗位。特朗普称这是“美国史上最大的单笔工业投资”。",
+        "台积电董事长魏哲家开玩笑说“没有更多晶圆可以分给客户了”，AMD 的 Lisa Su 随后上台说还要“更多晶圆”；Apple 的 Tim Cook 说，这里今年将为 Apple 产品生产超过 1 亿颗芯片。英伟达黄仁勋没有到场，公司称有其他高管出席。"
+      ],
+      "whyItMatters": "AI 芯片产能仍然紧张，最先进的制程和封装正在往美国本土搬，这会改变全球芯片供应格局。",
+      "caveats": [
+        "2650 亿美元是多年累计投资规划，并非一次投入；各座晶圆厂的投产时间以台积电后续公布为准。"
+      ],
+      "figures": [
+        "追加 1000 亿美元，在美总投资 2650 亿美元",
+        "预计超过 1.8 万个现场岗位",
+        "Apple 称今年这里将生产超过 1 亿颗芯片"
+      ],
+      "publishedAt": "2026-12-05T03:08:00+08:00",
+      "publishedAtNote": "台积电新闻稿日期为 2026 年 12 月 4 日（美国时间）。CNBC 报道发布于美国东部时间 12 月 4 日 14:08（北京时间 12 月 5 日 03:08）。",
+      "sources": [
+        {
+          "name": "CNBC｜台积电亚利桑那动土",
+          "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+          "role": "primary"
+        },
+        {
+          "name": "台积电｜官方新闻稿",
+          "url": "https://pr.tsmc.com/japanese/news/3358",
+          "role": "secondary"
+        },
+        {
+          "name": "AP｜特朗普出席台积电动土",
+          "url": "https://apnews.com/article/trump-tsmc-arizona-jensen-huang-nvidia-66ca03be56e2b6c5606e1bb82b4d3b06",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-05/morning-04.jpg",
+        "alt": "台积电亚利桑那动土仪式现场，特朗普与身着西装的嘉宾手持铁锹铲土，身旁和身后是戴安全帽、穿反光背心的工人。",
+        "credit": "Getty Images，刊于 CNBC 报道；摄于 12 月 4 日凤凰城动土仪式",
+        "sourcePage": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+        "retrievedFrom": "https://image.cnbcfm.com/api/v1/image/108564991-1796417525009-gettyimages-2308304197-aw1a9492_z355lnx4.jpeg?v=1796417569&w=1920&h=1080",
+        "retrievedAt": "2026-12-05T00:40:00Z"
+      }
+    },
+    {
+      "id": "2026-12-05-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Buckingham Palace",
+      "headline": "英国国王查尔斯三世与 Google DeepMind、Nvidia、OpenAI、Anthropic 等发布《Dumfries House 原则》，提出十条人工智能准则",
+      "standfirst": "这份框架由 Ditchley 基金会牵头起草，12 月 4 日在白金汉宫发布。它不是法规，没有约束力。",
+      "paragraphs": [
+        "查尔斯三世在白金汉宫宣布《Dumfries House 人工智能原则》，Google DeepMind、Nvidia、OpenAI、Anthropic、Microsoft、Amazon 等公司以及政府、学界人士参与制定。十条原则包括“在前沿领域保持审慎是常识”“权力伴随责任，不应不受问责”“在后果最严重的地方必须由人负责”，以及人工智能应服务于人和环境、利益与负担应公平分担等。",
+        "国王说，世界“没有多少时间可以浪费”；Google DeepMind 的 Demis Hassabis 在现场说，人类应始终掌控这项技术。原则得名于国王 9 月在苏格兰 Dumfries House 召集的会议，黄仁勋当时也曾出席。"
+      ],
+      "whyItMatters": "英国王室出面，把几家头部 AI 公司拉到同一份公开的价值承诺上，之后它们的做法可以被拿来对照。",
+      "caveats": [
+        "这些原则没有法律约束力，也没有执行或问责机制；BBC 称这是 AI 公司一系列承诺中的最新一份。"
+      ],
+      "figures": [
+        "十条原则",
+        "Google DeepMind、Nvidia、OpenAI、Anthropic、Microsoft、Amazon 等参与",
+        "源自 9 月 Dumfries House 会议"
+      ],
+      "publishedAt": "2026-12-05T06:26:00+08:00",
+      "publishedAtNote": "Ditchley 基金会与 BBC 均标注 2026 年 12 月 4 日（英国时间）发布。ABC News 刊发路透社稿件的时间为北京时间 12 月 5 日 06:26。",
+      "sources": [
+        {
+          "name": "BBC｜科技公司与国王会面后同意十条原则",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo",
+          "role": "primary"
+        },
+        {
+          "name": "Ditchley 基金会｜官方发布",
+          "url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai",
+          "role": "secondary"
+        },
+        {
+          "name": "ABC News｜转载路透社报道",
+          "url": "https://www.abc.net.au/news/2026-12-05/king-charles-tech-giants-set-out-ai-principles/107465164",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-05/morning-05.jpg",
+        "alt": "查尔斯三世在白金汉宫金色装饰的厅内站在讲台前讲话，左上角带 ABC NEWS 标识。",
+        "credit": "Chris Jackson（Pool）via Reuters，刊于 ABC News；摄于白金汉宫发布原则当天",
+        "sourcePage": "https://www.abc.net.au/news/2026-12-05/king-charles-tech-giants-set-out-ai-principles/107465164",
+        "retrievedFrom": "https://live-production.wcms.abc-cdn.net.au/b871fcb56791b73a6e92149aee59c1d8?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+        "retrievedAt": "2026-12-05T00:40:00Z"
+      }
+    },
+    {
+      "id": "2026-12-05-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Cognition",
+      "headline": "Cognition 以 780 亿美元估值融资超 30 亿美元，三个月估值涨六成；Baseten 同日宣布 30 亿美元融资",
+      "standfirst": "开发编程智能体 Devin 的 Cognition 12 月 3 日宣布新一轮融资；AI 推理基础设施公司 Baseten 同日宣布 G 轮。",
+      "paragraphs": [
+        "Cognition 宣布完成超过 30 亿美元的新融资，估值 780 亿美元，Founders Fund、General Catalyst、Lightspeed、Khosla Ventures、Avenir 参与。距离 9 月以 480 亿美元估值融资 20 亿美元只过了三个月；公司称年化营收从 9 月的近 9 亿美元增至超过 14 亿美元。",
+        "Baseten 宣布 30 亿美元 G 轮，分两档估值 260 亿和 300 亿美元，由 Sands Capital 和 Altimeter Capital 领投，Nvidia、CapitalG 等跟投，公司称年化营收翻了三倍。11 月 22 日早报曾报 Cognition 洽谈约 750 亿美元估值，本次为正式宣布。"
+      ],
+      "whyItMatters": "资本仍在重仓“AI 写代码”和“AI 推理算力”这两条最能直接收钱的赛道，估值上涨速度远超多数软件公司。",
+      "caveats": [
+        "年化营收等数据为公司自述；Cognition 未披露超过 30 亿美元部分的具体金额。"
+      ],
+      "figures": [
+        "Cognition 估值 780 亿美元，融资超过 30 亿美元",
+        "Cognition 年化营收超过 14 亿美元",
+        "Baseten 30 亿美元 G 轮，估值 260 亿 / 300 亿美元"
+      ],
+      "publishedAt": "2026-12-04T05:43:00+08:00",
+      "publishedAtNote": "TechCrunch 的 Cognition 报道发布于太平洋时间 12 月 3 日 13:43（北京时间 12 月 4 日 05:43），Baseten 报道发布于 15:49（北京时间 07:49）。",
+      "sources": [
+        {
+          "name": "TechCrunch｜Cognition 估值 780 亿美元",
+          "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+          "role": "primary"
+        },
+        {
+          "name": "TechCrunch｜Baseten 融资 30 亿美元",
+          "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-05/morning-06.webp",
+        "alt": "Cognition 首席执行官 Scott Wu 戴眼镜、穿白色 T 恤，在绿色背景前微笑。",
+        "credit": "Cognition 提供，刊于 TechCrunch。这是人物照片，不是本次融资现场。",
+        "sourcePage": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+        "retrievedFrom": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png",
+        "retrievedAt": "2026-12-05T00:40:00Z"
+      }
+    },
+    {
+      "id": "2026-12-05-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Qwen",
+      "headline": "阿里开源 Qwen4 首款中型模型 Qwen4-35B-A3B：百万上下文、原生多模态，量化后单张显卡可跑",
+      "standfirst": "阿里 12 月 4 日开源 Qwen4 系列首款中小尺寸模型，采用 Apache 2.0 协议，可免费下载和商用。",
+      "paragraphs": [
+        "Qwen4-35B-A3B 采用混合专家架构，官方口径为总参数 350 亿、激活约 30 亿（Hugging Face 博客写作约 38 亿激活，另有约 205 亿每层 N-gram 嵌入参数），原生支持文本、图像和视频输入及 100 万 token 上下文。官方称在 12 项核心评测中有 10 项超过稠密模型 Qwen3.8-27B，部分智能体和专业评测超过千亿参数的 Qwen3.8-Flash。",
+        "模型量化后可在单张显卡上运行，已在魔搭社区和 Hugging Face 上线，并在千问 AI 平台基于平头哥真武芯片提供推理服务。"
+      ],
+      "whyItMatters": "这是本地和私有化部署最常用的尺寸，协议宽松，企业和个人开发者都能直接拿来用。",
+      "caveats": [
+        "评测数据为官方自述；激活参数在阿里官方稿与 Hugging Face 博客中口径不同。"
+      ],
+      "figures": [
+        "总参数 350 亿、激活约 30 亿（官方口径）",
+        "100 万 token 上下文",
+        "12 项核心评测中 10 项超过 Qwen3.8-27B"
+      ],
+      "publishedAt": "2026-12-04T10:35:00+08:00",
+      "publishedAtNote": "阿里云官方稿经新浪财经转载，标注 2026 年 12 月 4 日 10:35。Hugging Face 博客标注 12 月 4 日发布。",
+      "sources": [
+        {
+          "name": "阿里云｜官方发布（新浪财经转载）",
+          "url": "https://finance.sina.com.cn/roll/2026-12-04/doc-inkaxtci1879361.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "Hugging Face｜Qwen4 博客",
+          "url": "https://huggingface.co/blog/qwen4",
+          "role": "secondary"
+        },
+        {
+          "name": "Hugging Face｜模型页",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-05/morning-07.jpg",
+        "alt": "阿里云官方发布图，浅色背景上写着“Qwen4-35B-A3B 开源发布”，右侧为蓝紫色立方体组成的立体图形。",
+        "credit": "阿里云官方发布图，经新浪财经转载",
+        "sourcePage": "https://finance.sina.com.cn/roll/2026-12-04/doc-inkaxtci1879361.shtml",
+        "retrievedFrom": "https://n.sinaimg.cn/front20261204ac/225/w1280h545/20261204/bf34-b5ae3d83fca1f3517b44f6e2e089b5e4.jpg",
+        "retrievedAt": "2026-12-05T00:40:00Z"
+      }
+    }
+  ]
+}
