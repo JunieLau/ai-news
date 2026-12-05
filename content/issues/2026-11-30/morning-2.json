@@ -1,0 +1,114 @@
+{
+  "issueDate": "2026-11-30",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-05T11:30:00+08:00",
+  "retrievedThrough": "2026-11-30T08:30:00+08:00",
+  "slot": "10:00",
+  "slotNote": "常规早报档期是上海时间 10:00（实际约 08:00 编发）。本期为 2026 年 12 月 5 日补登，内容沿用 11 月 30 日早报聊天稿。",
+  "title": "AI新闻速报",
+  "sequence": 2,
+  "editorsNote": "本期为补登期：以下条目已在当日聊天速报中发出，但当时因配图规则未上网站。2026 年 12 月 5 日起，官方声明截图、媒体带标识的拼贴图和带大字标题的封面也可作配图；确实找不到配图的条目照常刊登，并标明「无存档图片」。同日已上线各期不改动。同日第一期 morning.json（9 条）保持不变；本期补登聊天稿第 02 条 College Board 安全事件和第 10 条摩尔线程回购报告书。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-11-30-2-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "College Board",
+      "headline": "College Board 称攻击者用「复杂 AI 工具」侵入账户系统，助学金表格仍关闭",
+      "standfirst": "SAT 主办方说部分用户基本信息外泄、密码被重置；发言人称初步迹象指向开源渗透工具 ARTEX。",
+      "paragraphs": [
+        "美国 SAT、AP 考试和院校助学金表格 CSS Profile 的主办方 College Board 在官方安全更新页写明：未经授权的活动进入了用于创建新账户、提交 CSS Profile 的系统，攻击者获得一部分用户的基本账户信息，并在部分情况下发起密码重置。页面初步判断，活动「涉及近来也被用来侵入其他大型机构系统的复杂 AI 工具」。学院已通报联邦执法部门，称迄今没有证据显示考试成绩和题库被不当访问。",
+        "现有账户仍可登录但功能受限，新开户和 CSS Profile 暂时关闭；官方页 11 月 30 日 03:00（北京时间）更新时仍未恢复。发言人 Massie Ritsch 对路透社和 NPR 说，受影响的是「数百万账户中的一小部分」，初步迹象显示攻击由开源智能体渗透测试工具 ARTEX 促成。许多美国院校助学金优先截止日期集中在 12 月 1 日前后。"
+      ],
+      "whyItMatters": "美国大学申请季临近截止日期，主办方自己把这次入侵与 AI 工具联系起来，而且密码重置已经触及账户身份层，不只是数据泄露。",
+      "caveats": [
+        "ARTEX 是发言人的初步说法，官方页没有点名，也没有公布受影响人数；调查仍在进行。"
+      ],
+      "figures": [
+        "发言人称受影响的是「数百万账户中的一小部分」",
+        "CSS Profile 与新开户截至 11 月 30 日仍关闭"
+      ],
+      "publishedAt": "2026-11-28T09:30:00+08:00",
+      "publishedAtNote": "官方页首发 2026-11-27 20:30 美东，合北京时间 11 月 28 日 09:30；11 月 29 日 14:00 美东（北京时间 11 月 30 日 03:00）更新。",
+      "sources": [
+        {
+          "name": "College Board｜官方安全更新",
+          "url": "https://newsroom.collegeboard.org/securityupdate",
+          "role": "primary"
+        },
+        {
+          "name": "NPR｜报道",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+          "role": "secondary"
+        },
+        {
+          "name": "路透社／Investing.com｜报道",
+          "url": "https://www.investing.com/news/world-news/cyberattack-on-sat-administrator-college-board-exposed-user-data-organization-says-5054413",
+          "role": "secondary"
+        },
+        {
+          "name": "CBS News｜报道",
+          "url": "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "官方页只有 200×105 的标识小图，NPR 与 CBS 配图为通用示意图和旧资料图，未找到合格配图。"
+      }
+    },
+    {
+      "id": "2026-11-30-2-morning-02",
+      "rank": 2,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Moore Threads",
+      "headline": "摩尔线程披露回购报告书：5 亿至 10 亿元，并取得中行不超过 9 亿元贷款承诺",
+      "standfirst": "11 月 29 日晚间，摩尔线程正式披露《回购报告书》，并把中国银行不超过 9 亿元的专项贷款承诺写入实施文件。",
+      "paragraphs": [
+        "11 月 29 日晚间，摩尔线程（688795.SH）正式披露《回购报告书》。公司拟以集中竞价方式回购 A 股，金额不低于 5 亿元且不超过 10 亿元，价格上限 511.00 元/股，用于员工持股计划或股权激励，实施期限为董事会审议通过之日起 12 个月内。这是公司 A 股上市以来首次实施回购。方案由实控人、董事长兼总经理张建中于 11 月 20 日提议，11 月 23 日董事会通过。",
+        "窗口内的新事实是实施文件落地，以及公司已取得中国银行北京市分行不超过 9.00 亿元、期限不超过 3 年的股票回购专项贷款承诺函。按 511 元上限测算，预计回购约 97.85 万股至 195.69 万股，约占总股本 0.21% 至 0.42%。每日经济新闻称，511 元较 11 月 27 日收盘价 305 元高出 67.54%。公司强调，贷款承诺函不代表对回购金额的承诺。"
+      ],
+      "whyItMatters": "国产 GPU 上市公司把回购推进到实施文件，并披露银行专项贷款，是资本市场对国产算力公司的一个信号。",
+      "caveats": [
+        "不要写成“突然宣布回购”，预案此前已经有了。511 元是上限不是现价，贷款承诺也不等于已经提款或必须回购满 10 亿元。"
+      ],
+      "figures": [
+        "回购金额不低于 5 亿元、不超过 10 亿元，价格上限 511.00 元/股",
+        "中国银行北京市分行股票回购专项贷款承诺不超过 9.00 亿元、期限不超过 3 年",
+        "按上限测算约回购 97.85 万股至 195.69 万股，约占股本 0.21% 至 0.42%"
+      ],
+      "publishedAt": "2026-11-29T19:30:06+08:00",
+      "publishedAtNote": "每日经济新闻报道时间为 2026-11-29 19:30:06；证券时报网为 19:42:55。公司于 11 月 29 日晚间披露《回购报告书》。",
+      "sources": [
+        {
+          "name": "摩尔线程｜回购报告书 PDF",
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202611291832155088_1.pdf",
+          "role": "primary"
+        },
+        {
+          "name": "每日经济新闻｜摩尔线程披露回购报告书",
+          "url": "https://www.nbd.com.cn/articles/2026-11-29/4662164.html",
+          "role": "secondary"
+        },
+        {
+          "name": "证券时报网｜摩尔线程披露回购报告书",
+          "url": "https://stock.10jqka.com.cn/20261129/c682329958.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-11-30T00:14:00Z",
+        "file": "2026-11-30/morning-2-02.jpg",
+        "alt": "摩尔线程《回购报告书》首页，写明回购金额、价格上限和报告书名称。",
+        "credit": "摩尔线程官方《回购报告书》首页",
+        "sourcePage": "https://pdf.dfcfw.com/pdf/H2_AN202611291832155088_1.pdf",
+        "retrievedFrom": "https://pdf.dfcfw.com/pdf/H2_AN202611291832155088_1.pdf"
+      }
+    }
+  ]
+}

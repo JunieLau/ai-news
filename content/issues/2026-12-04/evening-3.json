@@ -1,0 +1,211 @@
+{
+  "issueDate": "2026-12-04",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-05T11:30:00+08:00",
+  "retrievedThrough": "2026-12-04T20:30:00+08:00",
+  "slot": "20:00",
+  "slotNote": "常规晚报档期是上海时间 20:00。本期为 2026 年 12 月 5 日补登，内容沿用 12 月 4 日晚报聊天稿，事实截至当晚 20:30 检索。",
+  "title": "AI电影与视频速报",
+  "sequence": 3,
+  "editorsNote": "本期为补登期：以下条目已在当日聊天速报中发出，但当时因配图规则未上网站。2026 年 12 月 5 日起，官方声明截图、媒体带标识的拼贴图和带大字标题的封面也可作配图；确实找不到配图的条目照常刊登，并标明「无存档图片」。同日已上线各期不改动。同日第一期（10 条）与第二期 evening-2.json（3 条）保持不变；本期补登聊天稿第 02 条 Seedance API 转售诈骗、第 03 条字节剪映系换帅、第 07 条陆川专访、第 11 条即梦桌面客户端。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-04-3-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Volcano Engine",
+      "headline": "火山引擎警示：有人买「低价 Seedance API」被骗 700 余万元，中转代充都未获授权",
+      "standfirst": "官方称已对 5 家公司限流、封号、索赔乃至起诉，过去半年追责超过 100 起转售案例。",
+      "paragraphs": [
+        "火山引擎 12 月 4 日发布声明称，近期收到上海警方协查通知，有人因购买非官方 Seedance API 被骗，涉案 700 余万元。市面上打着「低价中转」「代充代调」旗号卖 Seedance 接口的主体都没有官方授权，属于侵权。",
+        "火山引擎已对 5 家公司采取限流、封号、索赔乃至诉讼，过去半年累计追责超过 100 起 API 转售案例，并强调只有官方渠道能合法接入。"
+      ],
+      "whyItMatters": "AI 短剧、漫剧团队普遍在第三方平台找便宜的 Seedance 额度，这次是官方第一次用警方案件和金额公开划线，除了被骗，还有数据泄露和内容合规风险。",
+      "caveats": [
+        "声明没有点名涉事公司，也没有公布哪些第三方平台属于官方授权，选平台时要问清授权来源。"
+      ],
+      "figures": [
+        "涉案 700 余万元",
+        "5 家公司被处置",
+        "半年追责 100 多起"
+      ],
+      "publishedAt": "2026-12-04T13:21:00+08:00",
+      "publishedAtNote": "每日经济新闻 12 月 4 日 13:21 发布；新浪财经 12:30 刊发声明内容，第一财经同日报道。",
+      "sources": [
+        {
+          "name": "每日经济新闻｜报道",
+          "url": "https://www.nbd.com.cn/articles/2026-12-04/4668111.html",
+          "role": "primary"
+        },
+        {
+          "name": "第一财经｜报道",
+          "url": "https://www.yicai.com/news/103467993.html",
+          "role": "secondary"
+        },
+        {
+          "name": "新浪财经｜声明全文截图",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-04/doc-inkaxxmr5758283.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-04T12:20:00Z",
+        "file": "2026-12-04/evening-3-01.png",
+        "alt": "火山引擎《关于 Seedance API 转售事件的声明》全文截图。",
+        "credit": "火山引擎声明截图，新浪财经刊载；原图 1476×1416，未放大",
+        "sourcePage": "https://finance.sina.com.cn/jjxw/2026-12-04/doc-inkaxxmr5758283.shtml",
+        "retrievedFrom": "https://n.sinaimg.cn/sinakd20261204s/492/w1476h1416/20261204/b69d-4b15dcddb79d11b754745ba1005dcd26.png"
+      }
+    },
+    {
+      "id": "2026-12-04-3-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "ByteDance",
+      "headline": "字节剪映系换帅：剪映、CapCut、即梦、Dreamina 归 TikTok 负责人支颖",
+      "standfirst": "支持即梦的模型算法团队改向 Seedance 负责人曾妍汇报，前抖音集团 CEO 张楠转任内部顾问。",
+      "paragraphs": [
+        "据 36氪《智能涌现》12 月 2 日独家报道，剪映系整体交由 TikTok 产品与运营负责人支颖负责，支持即梦的模型算法团队改由 Seedance 负责人曾妍管理，带了剪映系近三年的前抖音集团 CEO 张楠转任内部顾问。",
+        "钛媒体 12 月 3 日补充：据媒体报道，今年火山 MaaS 一半以上收入来自 Seedance，远超即梦等自有产品；即梦已作为插件接入豆包工作，竞争对手 LibTV 用同一个 Seedance 做成了最大收入来源，其母公司演语科技估值 32 亿美元。"
+      ],
+      "whyItMatters": "中国最大的 AI 视频工具矩阵重新分工，模型往 Seed 集中、产品往 TikTok 生态和海外收费靠拢，即梦和 Dreamina 后面的功能、价格和会员体系都可能跟着变。",
+      "caveats": [
+        "字节未公开回应；「火山 MaaS 一半以上收入来自 Seedance」为钛媒体转引的媒体报道。"
+      ],
+      "figures": [
+        "演语科技估值 32 亿美元"
+      ],
+      "publishedAt": "2026-12-02T10:43:00+08:00",
+      "publishedAtNote": "36氪 12 月 2 日 10:43 首发；钛媒体 12 月 3 日 16:11 发布深度稿。",
+      "sources": [
+        {
+          "name": "36氪｜独家报道",
+          "url": "https://www.36kr.com/p/4094470921847554",
+          "role": "primary"
+        },
+        {
+          "name": "钛媒体｜深度稿",
+          "url": "https://www.tmtpost.com/8226891.html",
+          "role": "secondary"
+        },
+        {
+          "name": "腾讯新闻｜转载",
+          "url": "https://news.qq.com/rain/a/20261202A077KQ00",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-04T12:20:00Z",
+        "file": "2026-12-04/evening-3-02.png",
+        "alt": "36氪头图拼贴：支颖肖像与 TikTok、剪映标识及海浪背景。",
+        "credit": "36氪报道头图（人像与标识拼贴设计图）；原图 1053×495，未放大",
+        "sourcePage": "https://www.36kr.com/p/4094470921847554",
+        "retrievedFrom": "https://img.36krcdn.com/hsossms/20261202/v2_864ab5e8446843fb8615a4a378b51b5f@2057308263_oswg1244993oswg1053oswg495_img_png"
+      }
+    },
+    {
+      "id": "2026-12-04-3-evening-03",
+      "rank": 3,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Lu Chuan",
+      "headline": "导演陆川：一年多来白天拍戏、晚上学编程，自研 AI 剧本工具",
+      "standfirst": "他说国产视频模型极大降低了影像门槛，但「最重要的仍是作者性表达」。",
+      "paragraphs": [
+        "《可可西里》《南京！南京！》导演陆川接受新京报专访，说自己过去一年多「白天修炮楼，晚上挖地道」：学编程、研究模型、开发 AI 剧本工具和电影工作流。",
+        "他认为 Seedance 2.5 等国产视频模型极大降低了影像门槛，年轻人在用「编码式」方法直接出片；但也坦言自己处于「分裂的状态」，担心电影工业从业者的生计，希望技术平稳融入而不是「革命式」替代，最终衡量标准仍是好作品。"
+      ],
+      "whyItMatters": "一线大导演亲自下场做 AI 工具，说明「导演 + AI」正在成为国内主流电影人的正式选项。",
+      "caveats": [
+        "这是观点访谈，没有公布他的工具名称、项目或上线时间。"
+      ],
+      "figures": [
+        "学习编程与开发工具一年多"
+      ],
+      "publishedAt": "2026-12-04T10:49:00+08:00",
+      "publishedAtNote": "新京报视频专访 12 月 4 日 10:49 发布；新浪财经 15:04 转载文字版。",
+      "sources": [
+        {
+          "name": "新京报｜专访",
+          "url": "https://m.bjnews.com.cn/detail/1796351777129657.html",
+          "role": "primary"
+        },
+        {
+          "name": "新浪财经｜转载文字版",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-04/doc-inkayctk9595019.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-04T12:20:00Z",
+        "file": "2026-12-04/evening-3-03.png",
+        "alt": "新京报访谈视频封面：陆川与主持人对坐，画面中央是红色大字标题。",
+        "credit": "新京报专访视频封面（带标题字）；原图 750×470，未放大",
+        "sourcePage": "https://m.bjnews.com.cn/detail/1796351777129657.html",
+        "retrievedFrom": "https://media.bjnews.com.cn/cover/2026/12/04/5792867507254161067.png"
+      }
+    },
+    {
+      "id": "2026-12-04-3-evening-04",
+      "rank": 4,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Jimeng",
+      "headline": "即梦上线桌面客户端，本地 Agent 可调用 ComfyUI 和 Blender，同期推 SeedAudio 1.5",
+      "standfirst": "音频模型单次最长生成 6 分钟，可拆最多 6 条音轨，支持 30 种语言翻配。",
+      "paragraphs": [
+        "即梦 12 月 3 日上线桌面客户端，支持 macOS 和 Windows，面向专业视频创作者：本地 Agent 能操作浏览器搜参考、调用本地素材，联动飞书、百度网盘、ComfyUI、Blender；整个文件夹可拖进画布，再接导演台和时间线；生成结果按项目自动存到本地原格式。",
+        "同期上线的音频模型 SeedAudio 1.5 可按画面生成对白、音效和配乐，单次最长 6 分钟，能把一段音频拆成最多 6 条音轨，并支持 30 种语言一键翻配。"
+      ],
+      "whyItMatters": "桌面端能在本机直接联动 Blender 和本地素材，6 分钟连续出声和分轨对短剧、MV 后期很实用。",
+      "caveats": [
+        "即梦正在组织调整，后续定价与权益可能变化；Agent 实际能操作 Blender 到什么程度，官方没有演示细节。"
+      ],
+      "figures": [
+        "音频单次最长 6 分钟",
+        "最多 6 条音轨",
+        "30 种语言翻配"
+      ],
+      "publishedAt": "2026-12-04T18:59:00+08:00",
+      "publishedAtNote": "即梦 12 月 3 日发布；雷峰网稿经新浪财经 12 月 4 日 18:59 转载，ITBear 12 月 3 日 20:51 报道 SeedAudio 1.5。",
+      "sources": [
+        {
+          "name": "雷峰网（新浪财经转载）｜报道",
+          "url": "https://finance.sina.com.cn/stock/t/2026-12-04/doc-inkayizu5556804.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "AIbase｜报道",
+          "url": "https://www.aibase.com/zh/news/32687",
+          "role": "secondary"
+        },
+        {
+          "name": "ITBear｜SeedAudio 1.5",
+          "url": "https://www.itbear.com.cn/html/2026-12/1610644.html",
+          "role": "secondary"
+        },
+        {
+          "name": "Dreamina 官方 X",
+          "url": "https://x.com/dreamina_ai/status/2128761224213237932",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-04T12:20:00Z",
+        "file": "2026-12-04/evening-3-04.jpg",
+        "alt": "即梦桌面端宣传图：太空人背景上写着「即梦桌面端，让创作更进一步」。",
+        "credit": "即梦桌面端官方宣传图（带标题字），雷峰网稿经新浪财经刊载；原图 660×354，未放大",
+        "sourcePage": "https://finance.sina.com.cn/stock/t/2026-12-04/doc-inkayizu5556804.shtml",
+        "retrievedFrom": "https://n.sinaimg.cn/spider20261204/214/w660h354/20261204/faa8-fd1f9f5ca24321e3db6fbb9668088ab4.jpg"
+      }
+    }
+  ]
+}
