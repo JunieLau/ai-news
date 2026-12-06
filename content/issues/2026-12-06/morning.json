@@ -2,12 +2,12 @@
   "issueDate": "2026-12-06",
   "edition": "morning",
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-06T08:30:00+08:00",
+  "updatedAt": "2026-12-06T09:57:43+08:00",
   "retrievedThrough": "2026-12-06T08:30:00+08:00",
   "slot": "10:00",
   "slotNote": "北京时间 12 月 6 日早报（网站早报档位记为 10:00，实际约 08:30 截稿）。覆盖约 12 月 4 日 08:00 至 12 月 6 日 08:30 的 48 小时窗口，优先过去 24 小时内的硬新闻。",
   "title": "AI新闻速报",
-  "editorsNote": "北京时间 12 月 6 日 08:30 截稿。本期 10 条全部刊出。按 12 月 5 日起的规则，找不到合格配图的条目注明原因，仍在本期刊出，页面显示「无存档图片」。",
+  "editorsNote": "12 月 6 日早报共 10 条；没有合格现场照或相关原图的条目照常刊出。原刊之后复核了来源链接、时间及配图。",
   "showSendShortlist": true,
   "stories": [
     {
@@ -65,13 +65,8 @@
         }
       ],
       "image": {
-        "status": "archived",
-        "file": "2026-12-06/morning-01.png",
-        "alt": "紫色到蓝色渐变背景上，白色大字写着 Joint statement from OpenAI and Anthropic on recent advances in cryptography。",
-        "credit": "OpenAI 官方声明封面图，带大字标题",
-        "sourcePage": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-        "retrievedFrom": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png",
-        "retrievedAt": "2026-12-06T00:10:00Z"
+        "status": "gap",
+        "gapReason": "官方配图为公告标题字卡，其他报道未找到与这次联合披露直接相关的真实照片。"
       }
     },
     {
@@ -93,7 +88,7 @@
       "figures": [
         "CNN 引述：全球每年人工智能投入超过 2 万亿英镑，英国人工智能安全研究所经费约 8000 万英镑，相当于 0.004%"
       ],
-      "publishedAt": "2026-12-05T00:00:00+08:00",
+      "publishedAt": null,
       "publishedAtNote": "英国政府官网将演讲日期标注为 2026 年 12 月 5 日，未写钟点。CNN 稿经 Egypt Independent 同日转载。",
       "sources": [
         {
@@ -142,13 +137,18 @@
         "最快本月启动，也可能推迟到 2027 年 1 月",
         "最高可罚全球年营业额 3%"
       ],
-      "publishedAt": "2026-12-05T02:07:00+08:00",
-      "publishedAtNote": "彭博报道于 12 月 4 日发出。Investing.com 转载标注 12 月 4 日 13:07，按美东时间折合北京时间 12 月 5 日 02:07；36氪中文快讯为 12 月 5 日 10:27。",
+      "publishedAt": "2026-12-05T01:58:00+08:00",
+      "publishedAtNote": "彭博原文标注 12 月 4 日 17:58 GMT，即北京时间 12 月 5 日 01:58。",
       "sources": [
+        {
+          "name": "彭博｜原始报道",
+          "url": "https://bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
+          "role": "primary"
+        },
         {
           "name": "彭博（Livemint 转载）",
           "url": "https://www.livemint.com/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-11796409049280.html",
-          "role": "primary"
+          "role": "secondary"
         },
         {
           "name": "Investing.com｜转载报道",
@@ -186,8 +186,8 @@
         "新增 6 篇手稿及配套 Lean 形式化",
         "报道称一次改动涉及 2,669 个文件、净增约 45 万行"
       ],
-      "publishedAt": "2026-12-05T18:08:00+08:00",
-      "publishedAtNote": "GitHub 提交日期为 2026 年 12 月 5 日，未写精确钟点。机器之心稿经 36氪于北京时间 12 月 5 日 18:08 刊发。",
+      "publishedAt": "2026-12-05T09:03:00+08:00",
+      "publishedAtNote": "GitHub 拉取请求于 12 月 5 日 01:03 UTC 合并，合北京时间 09:03；手稿标注 12 月 4 日。",
       "sources": [
         {
           "name": "GitHub｜提交说明",
@@ -207,6 +207,11 @@
         {
           "name": "GitHub｜仓库首页",
           "url": "https://github.com/openai/math",
+          "role": "secondary"
+        },
+        {
+          "name": "GitHub｜合并记录",
+          "url": "https://github.com/openai/math/pull/7",
           "role": "secondary"
         }
       ],
@@ -240,8 +245,13 @@
       "sources": [
         {
           "name": "澎湃新闻｜腾讯致歉并调整额度试点",
-          "url": "https://www.thepaper.cn/newsDetail_forward_34632767",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34632767",
           "role": "primary"
+        },
+        {
+          "name": "每日经济新闻｜12 月 4 日获悉全员信",
+          "url": "https://www.nbd.com.cn/articles/2026-12-05/4669574.html",
+          "role": "secondary"
         }
       ],
       "image": {
@@ -269,7 +279,7 @@
         "138 次 “I do not recall”，122 次 “I don't know”",
         "美国之音报道称对华芯片销售分成定为 25%"
       ],
-      "publishedAt": "2026-12-04T00:00:00+08:00",
+      "publishedAt": null,
       "publishedAtNote": "众议院外交事务委员会新闻稿标注 2026 年 12 月 4 日，未写钟点。美国之音中文报道刊于 12 月 5 日。",
       "sources": [
         {
@@ -388,23 +398,23 @@
         "无按用户计的月度平台费，用量 50% 折扣",
         "无最低席位数或支出承诺；加州约有 4000 万居民"
       ],
-      "publishedAt": "2026-12-04T00:00:00+08:00",
-      "publishedAtNote": "OpenAI 官方公告标注 2026 年 12 月 4 日，未写钟点。",
+      "publishedAt": null,
+      "publishedAtNote": "OpenAI 公告和加州技术部门新闻稿均标注 12 月 4 日，未见可核实的精确钟点。",
       "sources": [
         {
           "name": "OpenAI｜加州公务人员协议",
           "url": "https://openai.com/index/expanding-ai-access-california-government/",
           "role": "primary"
+        },
+        {
+          "name": "加州技术部门｜合作公告",
+          "url": "https://www.cdt.ca.gov/newsroom/2026/12/california-department-of-technology-advances-responsible-generative-artificiai-intelligence-adoption-across-state-government/",
+          "role": "secondary"
         }
       ],
       "image": {
-        "status": "archived",
-        "file": "2026-12-06/morning-09.png",
-        "alt": "蓝色到粉色渐变背景上，白色大字写着 Expanding AI access for California’s public servants。",
-        "credit": "OpenAI 官方公告封面图，带大字标题",
-        "sourcePage": "https://openai.com/index/expanding-ai-access-california-government/",
-        "retrievedFrom": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png",
-        "retrievedAt": "2026-12-06T00:10:00Z"
+        "status": "gap",
+        "gapReason": "官方公告配图只有标题文字，未找到此次加州合作的现场或机构相关原照。"
       }
     },
     {
