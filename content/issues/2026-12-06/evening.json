@@ -2,17 +2,102 @@
   "issueDate": "2026-12-06",
   "edition": "evening",
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-06T20:09:24+08:00",
+  "updatedAt": "2026-12-06T20:25:03+08:00",
   "retrievedThrough": "2026-12-06T20:00:00+08:00",
   "slot": "20:00",
-  "slotNote": "按北京时间20:00截稿，核验后上线。",
+  "slotNote": "北京时间20:00档；增补版复核原始来源并更新至10条。",
   "title": "AI电影与视频速报",
-  "editorsNote": "本期筛选过去24小时，不足时扩至48小时。去除同一事件的重复稿及普通工具更新后，收录5条。",
+  "editorsNote": "本期为12月6日晚报完整更新：10条主版，其中6条建议发送。原始资料优先；无合格配图的不使用替代占位图。",
   "showSendShortlist": true,
   "stories": [
     {
+      "region": "国内",
+      "kickerEn": "AI Short Drama",
+      "headline": "港资Grande拟以2亿美元买下AI短剧公司，对价不含现金",
+      "standfirst": "协议买的是Qidian的全部股权，并非给短剧制作投入2亿美元现金。",
+      "paragraphs": [
+        "总部位于香港的纳斯达克上市公司Grande Group签约拟买下Qidian Media Culture全部股权。Qidian经香港子公司从事AI短剧制作、授权和海外发行，也做内容创作及交易平台，以及儿童绘本IP的海外商业化。短剧行业媒体Vertical Observer于北京时间12月5日上午报道了这份协议及对价结构。",
+        "美国证交会所载协议显示，2亿美元由1亿美元股票和1亿美元可转换票据构成，没有现金或订金。票据分为三段，标的在各业绩年度达成对应净利润目标后，相关部分才有资格转成股票。"
+      ],
+      "whyItMatters": "买方看中的不只是拍片，还包括授权、海外分销和相关平台服务。金额很大，但要看对价结构，而不能把它当成创作者已经收到的预算。",
+      "caveats": [
+        "仅签约，尚未交割，仍需满足约定条件及必要批准。"
+      ],
+      "figures": [
+        "2亿美元约定对价",
+        "1亿美元股票 + 1亿美元可转换票据"
+      ],
+      "publishedAt": "2026-12-05T10:16:11+08:00",
+      "publishedAtNote": "北京时间为Vertical Observer该篇原发行业报道的结构化时标；SEC签约及披露日期在美国当地为12月4日。",
+      "sources": [
+        {
+          "name": "美国证交会｜Grande披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/2027722/000121390026126643/ea0314541-6k_grande.htm",
+          "role": "primary"
+        },
+        {
+          "name": "Vertical Observer｜短剧行业报道",
+          "url": "https://verticalobserver.com/news/2026-12-04-grande-group-qidian-ai-short-drama-acquisition/",
+          "role": "secondary"
+        },
+        {
+          "name": "资本市场报道｜Capital Dispatch",
+          "url": "https://www.capitaldispatch.media/dispatches/2026-12-04-grande-qidian-short-drama/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "官方披露无交易现场照；未用公告截图或泛化的企业图片代替。"
+      },
       "id": "2026-12-06-evening-01",
       "rank": 1,
+      "tier": "send"
+    },
+    {
+      "region": "国内",
+      "kickerEn": "Interactive Cinema",
+      "headline": "中文动画长片《Replica》首曝预告，影院观众用手机投票决定走向",
+      "standfirst": "全场的票合在一起，决定大银幕上的下一段剧情。",
+      "paragraphs": [
+        "Next Interactive Studio于12月5日通过《综艺》公开《Replica》第一支预告。故事里，男主发现自己的成功其实早被写好，要想重新掌控人生，就得抹掉自己的成就。预告同时展示了动画画面和影院投票是如何接进叙事的。",
+        "到关键节点，观众通过配套手机应用为主角做选择。系统汇总同一影厅的选票，再切进对应分支，连结局也受影响。项目此前在富川国际奇幻电影节介绍过；这次是首次公开预告，不是正式公映。"
+      ],
+      "whyItMatters": "它把「该不该替主角决定」变成整场观众一起做的事。对做沉浸式电影的人，值得观察的是分支怎么接回主线，以及投票是否会中断情绪。",
+      "caveats": [
+        "未公布发行日期、应用开放时间或生成式AI的制作占比；此条为互动影像案例，不把它称为AI生成长片。"
+      ],
+      "figures": [],
+      "publishedAt": "2026-12-05T18:17:42+08:00",
+      "publishedAtNote": "Variety原页结构化发布时间10:17:42 UTC，换算为北京时间。",
+      "sources": [
+        {
+          "name": "Variety｜首支预告与制作方访谈",
+          "url": "https://variety.com/2026/digital/news/interactive-animated-feature-replica-first-trailer-1236966484/",
+          "role": "primary"
+        },
+        {
+          "name": "Yahoo｜Variety授权同稿",
+          "url": "https://malaysia.news.yahoo.com/interactive-animated-feature-replica-unveils-101742167.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-06/evening-full-02.webp",
+        "alt": "《Replica》片方预告画面",
+        "credit": "Next Interactive Studio / Variety",
+        "sourcePage": "https://variety.com/2026/digital/news/interactive-animated-feature-replica-first-trailer-1236966484/",
+        "retrievedFrom": "https://variety.com/wp-content/uploads/2026/12/Replica.jpg?w=1000&h=563&crop=1",
+        "retrievedAt": "2026-12-06T20:25:03+08:00"
+      },
+      "id": "2026-12-06-evening-02",
+      "rank": 2,
+      "tier": "send"
+    },
+    {
+      "id": "2026-12-06-evening-03",
+      "rank": 3,
       "tier": "send",
       "region": "国内",
       "kickerEn": "Hainan AI Film Gala",
@@ -51,13 +136,18 @@
         }
       ],
       "image": {
-        "status": "gap",
-        "gapReason": "已查主办方图组及报道，未能归档经核实可用的本次配图。"
+        "status": "archived",
+        "file": "2026-12-06/evening-full-03.webp",
+        "alt": "联想在三亚AI电影展现场展示离线创作设备",
+        "credit": "爱范儿",
+        "sourcePage": "https://www.ifanr.com/digest/1699029",
+        "retrievedFrom": "https://s3.ifanr.com/wp-content/uploads/2026/12/LXS-1.jpg",
+        "retrievedAt": "2026-12-06T20:25:03+08:00"
       }
     },
     {
-      "id": "2026-12-06-evening-02",
-      "rank": 2,
+      "id": "2026-12-06-evening-04",
+      "rank": 4,
       "tier": "send",
       "region": "海外",
       "kickerEn": "PixVerse Originals",
@@ -95,13 +185,18 @@
         }
       ],
       "image": {
-        "status": "gap",
-        "gapReason": "已定位创作者上传的正式封面，未能归档源图，不以其他童话图片替代。"
+        "status": "archived",
+        "file": "2026-12-06/evening-full-04.webp",
+        "alt": "木偶匹诺曹和影片标题出现在城市大屏上",
+        "credit": "The Blue Horizon｜YouTube原片封面",
+        "sourcePage": "https://www.youtube.com/watch?v=b4OHQS23PiU",
+        "retrievedFrom": "https://i.ytimg.com/vi/b4OHQS23PiU/maxresdefault.jpg",
+        "retrievedAt": "2026-12-06T20:25:03+08:00"
       }
     },
     {
-      "id": "2026-12-06-evening-03",
-      "rank": 3,
+      "id": "2026-12-06-evening-05",
+      "rank": 5,
       "tier": "send",
       "region": "海外",
       "kickerEn": "EOS Festival",
@@ -140,8 +235,8 @@
       }
     },
     {
-      "id": "2026-12-06-evening-04",
-      "rank": 4,
+      "id": "2026-12-06-evening-06",
+      "rank": 6,
       "tier": "send",
       "region": "海外",
       "kickerEn": "Creator Watch",
@@ -184,8 +279,87 @@
       }
     },
     {
-      "id": "2026-12-06-evening-05",
-      "rank": 5,
+      "region": "海外",
+      "kickerEn": "Video Advertising",
+      "headline": "Higgsfield公开广告对照实验，同一条成片换出3个开头",
+      "standfirst": "这次公开的是一条10秒样片及三个可逐段对照的版本，不是普通版本号更新。",
+      "paragraphs": [
+        "Higgsfield展示了如何在Claude聊天里生成一条蜂蜜商品的样片，再只替换最前面的口播。原版开场约2.75秒，三个版本的开场约2.54至2.71秒；官方称从随后的固定机位镜头到收尾台词保持不变。工作流把首稿、改开头和批量对照拆开，而不是每试一次就整条重做。",
+        "最有用的反而是失败细节：改稿没有要求移动商品，但有两个版本里罐子跑到人物脸的另一侧。官方还公开了点数估算、样片和逐段提示。"
+      ],
+      "whyItMatters": "要给客户交多组版本，可以把产品演示和收尾锁定，仅测试开头。这个例子也给了一个明确的质检点：台词对了，还得核对商品位置和接缝。",
+      "caveats": [
+        "样片为厂商自测，没有公开投放转化数据；估算不是实际广告制作的总成本。"
+      ],
+      "figures": [
+        "约10秒成片",
+        "3个新开场",
+        "1080p"
+      ],
+      "publishedAt": "2026-12-05T03:00:00+08:00",
+      "publishedAtNote": "Higgsfield页面标记12月4日19:00 UTC，换算为北京时间。",
+      "sources": [
+        {
+          "name": "Higgsfield｜完整样片与测试记录",
+          "url": "https://higgsfield.ai/blog/full-ad-campaign-inside-claude",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未能归档与实验样片直接对应的官方清晰画面。"
+      },
+      "id": "2026-12-06-evening-07",
+      "rank": 7,
+      "tier": "alternate"
+    },
+    {
+      "region": "海外",
+      "kickerEn": "Character Continuity",
+      "headline": "Lume公开电影选角流程，用一张自拍做出同一人的四组角色",
+      "standfirst": "团队把真人参考、角色表和镜头里的表演分开制作。",
+      "paragraphs": [
+        "12月5日，Lume公开九分钟幕后，展示如何用同一位团队成员的自拍开发多个电影角色，包括《Perimeter》中同一角色年轻和年长的版本。团队称他们先确定脸，再写角色表提示、做年龄和服装变化，最后把对白与表演交给视频模型。演示里由Claude帮助整理角色表提示、Nano Banana制作形象、Seedance生成动态和对白。",
+        "创作者称他们会做十到十五种版本再挑，而不是直接使用第一张结果。视频也给出已上线作品的正片入口，观众能把幕后和成片放在一起看。"
+      ],
+      "whyItMatters": "用在系列片上，先把同一人的正面、不同年龄和几套衣服做成对照，再开始出镜头，比成片后补脸更容易发现跑样。",
+      "caveats": [
+        "版本数是团队自述，不代表通用成本或每个镜头都需要同样次数。"
+      ],
+      "figures": [
+        "约9分钟幕后",
+        "单张自拍衍生四组角色/造型"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "创作者YouTube原页显示12月5日，未填未经确认的时分。",
+      "sources": [
+        {
+          "name": "Lume｜创作者幕后原片",
+          "url": "https://www.youtube.com/watch?v=Sf6xZTeyr-o",
+          "role": "primary"
+        },
+        {
+          "name": "Lume Studio｜制作团队",
+          "url": "https://lume-studio.ai/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-06/evening-full-08.webp",
+        "alt": "Lume选角幕后原片的封面",
+        "credit": "Lume｜YouTube原片封面",
+        "sourcePage": "https://www.youtube.com/watch?v=Sf6xZTeyr-o",
+        "retrievedFrom": "https://i.ytimg.com/vi/Sf6xZTeyr-o/maxresdefault.jpg",
+        "retrievedAt": "2026-12-06T20:25:03+08:00"
+      },
+      "id": "2026-12-06-evening-08",
+      "rank": 8,
+      "tier": "alternate"
+    },
+    {
+      "id": "2026-12-06-evening-09",
+      "rank": 9,
       "tier": "alternate",
       "region": "海外",
       "kickerEn": "Independent Film",
@@ -218,9 +392,58 @@
         }
       ],
       "image": {
-        "status": "gap",
-        "gapReason": "已定位创作者上传的对应封面，但未能归档可用源图。"
+        "status": "archived",
+        "file": "2026-12-06/evening-full-09.webp",
+        "alt": "雾中巨人与沼泽小舟",
+        "credit": "Thousand Words FilmS｜YouTube原片封面",
+        "sourcePage": "https://www.youtube.com/watch?v=8WU0BIxEFIU",
+        "retrievedFrom": "https://i.ytimg.com/vi/8WU0BIxEFIU/maxresdefault.jpg",
+        "retrievedAt": "2026-12-06T20:25:03+08:00"
       }
+    },
+    {
+      "region": "海外",
+      "kickerEn": "Seasonal Short Film",
+      "headline": "哥伦比亚导演推出4分半AI短片，从流浪猫视角看节日烟火",
+      "standfirst": "《Una Estrella Más》用烟火改变角色命运，而不是只拿它烘托节庆。",
+      "paragraphs": [
+        "哥伦比亚创作者Jun Pabón公开《Una Estrella Más》（One More Star）。故事发生在麦德林：节日的烟火把流浪母猫吓跑，留下三只幼猫。作者说，作品灵感来自他自己领养的猫，发布时也请观众考虑不放鞭炮、以领养代替购买。",
+        "这支4分半短片署名由Pabón执导、编写和创作，并标明使用Higgsfield。影片用市场、街道和猫的寻食建立日常；有限的角色和同一个节日事件承担了整支短片的冲突。"
+      ],
+      "whyItMatters": "它提供一种给节日短片找主题的办法：从同一个节日细节出发，换到通常不会被镜头照顾的角色，让大家熟悉的欢庆声音有另一层意思。",
+      "caveats": [
+        "创作者没有披露具体模型版本、耗时和预算。"
+      ],
+      "figures": [
+        "4分30秒",
+        "3只幼猫"
+      ],
+      "publishedAt": "2026-12-05T14:01:35+08:00",
+      "publishedAtNote": "YouTube原页uploadDate为美西12月4日22:01:35，换算为北京时间。",
+      "sources": [
+        {
+          "name": "Jun Pabón｜完整影片",
+          "url": "https://www.youtube.com/watch?v=iyXKQazXZnU",
+          "role": "primary"
+        },
+        {
+          "name": "Latent Matinee｜影片及制作资料",
+          "url": "https://latentmatinee.com/films/una-estrella-mas/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-06/evening-full-10.webp",
+        "alt": "影片《Una Estrella Más》原始封面",
+        "credit": "Jun Pabón｜YouTube原片封面",
+        "sourcePage": "https://www.youtube.com/watch?v=iyXKQazXZnU",
+        "retrievedFrom": "https://i.ytimg.com/vi/iyXKQazXZnU/maxresdefault.jpg",
+        "retrievedAt": "2026-12-06T20:25:03+08:00"
+      },
+      "id": "2026-12-06-evening-10",
+      "rank": 10,
+      "tier": "alternate"
     }
   ]
 }
