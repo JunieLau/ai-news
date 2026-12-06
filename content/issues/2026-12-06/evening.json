@@ -1,0 +1,226 @@
+{
+  "issueDate": "2026-12-06",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-06T20:09:24+08:00",
+  "retrievedThrough": "2026-12-06T20:00:00+08:00",
+  "slot": "20:00",
+  "slotNote": "按北京时间20:00截稿，核验后上线。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "本期筛选过去24小时，不足时扩至48小时。去除同一事件的重复稿及普通工具更新后，收录5条。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-06-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Hainan AI Film Gala",
+      "headline": "海影节公布8组晋级队伍，36小时把真实故事拍成先导片",
+      "standfirst": "本期新消息是晋级名单，不是此前的影片入选名单。",
+      "paragraphs": [
+        "12月6日，单向空间旗下「单读」公布「我的人生电影」最终晋级名单。活动先征集原创人生故事，又征集AI影像创作团队，让编剧和影像创作者双向选择。此前进入闭门预路演的是15组，最终有8组赴三亚。每组要用36小时做出一支能拿去路演的先导预告，成果计划于12月9日在海南岛国际电影节AI电影展放映。",
+        "爱范儿同日披露，比赛安排在12月7日至8日，新增一小时离线创作环节。制作团队得在不依赖在线生成的情况下做出限时片段。"
+      ],
+      "whyItMatters": "值得看的是编剧和影像团队怎么分工，以及先导片能否让没读过剧本的人也看懂人物为何行动。",
+      "caveats": [
+        "36小时交付的是先导片，不是完整长片；截稿时作品尚未公开。"
+      ],
+      "figures": [
+        "210个故事",
+        "159支团队报名",
+        "8组晋级"
+      ],
+      "publishedAt": "2026-12-06T10:11:10+08:00",
+      "publishedAtNote": "单读认证账号原帖北京时间。",
+      "sources": [
+        {
+          "name": "单读｜晋级名单",
+          "url": "https://www.sina.cn/news/detail/5373069550161683.html",
+          "role": "primary"
+        },
+        {
+          "name": "海南岛国际电影节｜项目背景",
+          "url": "https://www.hiiff.net/news/20261203-03/",
+          "role": "secondary"
+        },
+        {
+          "name": "爱范儿｜比赛安排",
+          "url": "https://www.ifanr.com/digest/1699029",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "已查主办方图组及报道，未能归档经核实可用的本次配图。"
+      }
+    },
+    {
+      "id": "2026-12-06-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "PixVerse Originals",
+      "headline": "PixVerse与西班牙团队推出首支合作短片，匹诺曹成了网红",
+      "standfirst": "经典童话里让木偶变成人的蓝仙女，在这支片里变成了认证蓝勾。",
+      "paragraphs": [
+        "PixVerse与西班牙创作团队The Blue Horizon公布合作短片《Pinocchio #Verified》；PixVerse在社交平台也把它称为《Urban Pinocchio》。在这个版本里，匹诺曹靠浏览量赚钱，有人花钱看他挨打，父亲甚至卖他的木屑。等到他终于有机会成为真人，给他开条件的却是手机上的蓝色认证标记。",
+        "PixVerse称这是双方在PixVerse Originals下的首部合作，用PixVerse Canvas制作。公开演职员表把编剧、导演、AI影像艺术家、剪辑、调色、作曲和合成分开列出。"
+      ],
+      "whyItMatters": "对做原创短片的人，有意思的不仅是成片，还有童话改编和岗位分工：平台供给工具，故事和镜头仍由一支有不同技能的团队做出来。",
+      "caveats": [
+        "片中420万粉丝是剧情设定，不是实际播放或账号数据；未公开预算和逐镜头模型配置。"
+      ],
+      "figures": [
+        "约3分半",
+        "3名AI影像艺术家列名"
+      ],
+      "publishedAt": "2026-12-04T22:02:03+08:00",
+      "publishedAtNote": "PixVerse原帖北京时间；创作者频道先于平台原帖发布正片。",
+      "sources": [
+        {
+          "name": "PixVerse｜发布原帖",
+          "url": "https://x.com/PixVerse/status/2128852335078330811",
+          "role": "primary"
+        },
+        {
+          "name": "The Blue Horizon｜完整正片",
+          "url": "https://www.youtube.com/watch?v=b4OHQS23PiU",
+          "role": "secondary"
+        },
+        {
+          "name": "Muscle Beach / LBB｜作品与制作名单",
+          "url": "https://lbbonline.com/work/189290",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "已定位创作者上传的正式封面，未能归档源图，不以其他童话图片替代。"
+      }
+    },
+    {
+      "id": "2026-12-06-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "EOS Festival",
+      "headline": "墨尔本EOS公布AI电影奖单，《Homeward》拿下两个奖",
+      "standfirst": "EOS公布首轮结果，评委奖和预告片人气奖的片名并不相同。",
+      "paragraphs": [
+        "12月5日，墨尔本EOS电影节公布获奖作品。《Homeward》为Tove Liu执导的短片，拿下最佳影片和最佳爱情故事；主奖奖金为500澳元。Arielko的《field notes》拿到最佳故事。法国创作者IAtwist的《Dehydrated》获最佳国际影片，波兰创作者Rafał Kijas的《SHIKŌ UIRUSU》拿到最佳视觉。",
+        "主办方另设线上社交人气奖，以各入围作品30秒预告在官方YouTube频道的点赞数决定；获奖的是新加坡创作者Kenneth Ching的《The Quest – Chapter 1 (Hide and Seek)》。这是奖单的新进展，和此前报道的影院展映安排是两件事。"
+      ],
+      "whyItMatters": "把评审长项和网友在30秒里愿意停下来的东西分开看，比把所有作品只按一张人气榜排更有参考价值。",
+      "caveats": [
+        "官方线上人气奖不同于现场观众奖；截稿时查到的奖单未列现场观众奖结果。"
+      ],
+      "figures": [
+        "《Homeward》获2奖",
+        "主奖500澳元",
+        "线上人气票以30秒预告的点赞计"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "主办方标注12月5日墨尔本颁奖，网页没有精确发稿钟点。",
+      "sources": [
+        {
+          "name": "EOS Festival｜获奖名单",
+          "url": "https://eosfestival.com.au/",
+          "role": "primary"
+        },
+        {
+          "name": "EOS Festival｜官方预告频道",
+          "url": "https://www.youtube.com/@EOSFestival_Au",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未取得对应获奖作的可归档原始剧照或颁奖现场照；未使用通用节展图代替。"
+      }
+    },
+    {
+      "id": "2026-12-06-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Creator Watch",
+      "headline": "一条跨IP打戏在X获逾万赞，60秒让角色轮番上场",
+      "standfirst": "创作者nachos2d在X发出约一分钟的跨作品动画。",
+      "paragraphs": [
+        "北京时间12月4日晚，创作者nachos2d公开《The Great Crossover War》的视频原帖。片段把跨作品相遇本身当成看点，用熟悉的角色组合代替大量前情铺垫。原帖在多个公开快照中的浏览数不同，但较晚的快照一致显示点赞已过万。这是社交平台表现，不是独立发行或票房成绩。",
+        "这一类短片的天然优势是观众不用先认识一个全新的世界。真正做原创时，更值得拆的是镜头怎么交接：一个角色出现后，下一位怎么接住观众视线，让动作保持可读，而不是只用快速剪辑把角色挨个塞进去。"
+      ],
+      "whyItMatters": "对做动作短片的人，这是一个可拆解的传播案例：开头尽快让观众知道是谁在交手，比在短片里解释整个游戏世界更直接。",
+      "caveats": [
+        "未见完整生成工作流或授权信息，不把这一例写成商业可复用的授权方案。"
+      ],
+      "figures": [
+        "约60秒",
+        "公开快照显示点赞逾1万"
+      ],
+      "publishedAt": "2026-12-04T22:19:42+08:00",
+      "publishedAtNote": "原帖标识对应北京时间；互动为公开快照，非截稿实时数。",
+      "sources": [
+        {
+          "name": "nachos2d｜创作者原帖",
+          "url": "https://x.com/NACHOS2D_/status/2128856775499907518",
+          "role": "primary"
+        },
+        {
+          "name": "OffMedian｜原帖与视频索引",
+          "url": "https://offmedian.com/kol/nachos2d_",
+          "role": "secondary"
+        },
+        {
+          "name": "Instalker｜原帖公开快照",
+          "url": "https://instalker.org/NACHOS2D_",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "找到对应的原帖专属视频封面，未能下载归档。"
+      }
+    },
+    {
+      "id": "2026-12-06-evening-05",
+      "rank": 5,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Independent Film",
+      "headline": "约27分钟AI奇幻片《沼泽龙》上线，用真实民俗铺出一个世界",
+      "standfirst": "独立团队把中世纪英格兰捕鳗人的生活和从篮子里冒出来的小龙放在同一个故事里。",
+      "paragraphs": [
+        "Thousand Words FilmS在YouTube公开《The Fen Dragon》。故事放在1380年的英格兰沼泽地：一名捕鳗人接下一只会吐雾的小龙，三个巨人随后出现。片中有一根标了刻度的柱子，水面不断下降；巨人不说话，伸出的手要到几晚之后才读出第二层意思。这两处都能让环境推动剧情，而不必先停下来讲世界观。",
+        "团队发布作品时把历史和虚构拆开：缴鳗鱼作租、沼泽地独木舟和古老的沼泽橡木来自现实采集，人物和生物则为虚构。"
+      ],
+      "whyItMatters": "它给做架空题材的人一个具体办法：用一种地方生计定住世界，再让观众从一件反常的小事开始相信这个地方。",
+      "caveats": [
+        "片中的设定不是历史记录；未见公开预算或完整的逐镜头模型清单。"
+      ],
+      "figures": [
+        "约27分钟",
+        "故事设在1380年"
+      ],
+      "publishedAt": "2026-12-05T12:31:17+08:00",
+      "publishedAtNote": "YouTube原页结构化发布日期为12月4日20:31美西时间，折北京时间12月5日12:31。",
+      "sources": [
+        {
+          "name": "Thousand Words FilmS｜完整正片",
+          "url": "https://www.youtube.com/watch?v=8WU0BIxEFIU",
+          "role": "primary"
+        },
+        {
+          "name": "Latent Matinee｜创作资料与评论",
+          "url": "https://latentmatinee.com/films/the-fen-dragon/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "已定位创作者上传的对应封面，但未能归档可用源图。"
+      }
+    }
+  ]
+}
