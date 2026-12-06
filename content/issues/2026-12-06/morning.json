@@ -2,7 +2,7 @@
   "issueDate": "2026-12-06",
   "edition": "morning",
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-06T09:57:43+08:00",
+  "updatedAt": "2026-12-06T09:58:41+08:00",
   "retrievedThrough": "2026-12-06T08:30:00+08:00",
   "slot": "10:00",
   "slotNote": "北京时间 12 月 6 日早报（网站早报档位记为 10:00，实际约 08:30 截稿）。覆盖约 12 月 4 日 08:00 至 12 月 6 日 08:30 的 48 小时窗口，优先过去 24 小时内的硬新闻。",
@@ -104,6 +104,11 @@
         {
           "name": "美联社现场照片（goshennews 刊载）",
           "url": "https://www.goshennews.com/news/national_news/qatar-doha-forum/image_201c5064-ce80-5edf-aad0-bc72aac9f52a.html",
+          "role": "secondary"
+        },
+        {
+          "name": "美联社｜多哈论坛原发报道",
+          "url": "https://apnews.com/article/0bed11c8e8a1962f0fe7afad612bf75e",
           "role": "secondary"
         }
       ],
@@ -213,6 +218,11 @@
           "name": "GitHub｜合并记录",
           "url": "https://github.com/openai/math/pull/7",
           "role": "secondary"
+        },
+        {
+          "name": "Nature｜数学界反应",
+          "url": "https://www.nature.com/articles/d41586-026-03994-0",
+          "role": "secondary"
         }
       ],
       "image": {
@@ -304,8 +314,8 @@
       "tier": "alternate",
       "region": "海外",
       "kickerEn": "Binance",
-      "headline": "Binance 推出 1000 万美元计划，资助加密行业应对人工智能带来的密码学风险",
-      "standfirst": "路透社 12 月 5 日报道，全球最大加密货币交易所宣布资助有利于全行业的研究和工具，并与现有后量子工作合作。",
+      "headline": "币安承诺至少投入 1000 万美元，资助加密行业准备抗量子迁移",
+      "standfirst": "币安 12 月 5 日公布一项初始资金不少于 1000 万美元的计划，称将资助全行业可用的研究与工具。",
       "paragraphs": [
         "Binance 称，该计划将帮助加密行业为人工智能进展可能带来的加密威胁做准备。这是在美国科技公司呼吁加快密码迁移、比特币近期大幅下跌之后，交易所方面采取的新动作。"
       ],
@@ -314,15 +324,20 @@
         "这是行业资助计划，不是新的安全标准已经部署完毕。"
       ],
       "figures": [
-        "计划规模为 1000 万美元"
+        "初始承诺至少 1000 万美元，后续投入视工作进展决定"
       ],
       "publishedAt": "2026-12-05T17:32:00+08:00",
       "publishedAtNote": "路透社稿标注 12 月 5 日。Investing.com 转载时间为 04:32，按美东时间折合北京时间 17:32；《海峡时报》标注 18:25。",
       "sources": [
         {
+          "name": "币安｜官方公告",
+          "url": "https://www.binance.com/en/square/post/395537984563408",
+          "role": "primary"
+        },
+        {
           "name": "路透社（Investing.com 转载）",
           "url": "https://www.investing.com/news/economy-news/binance-launches-10-million-program-to-help-crypto-prepare-for-aidriven-encryption-threats-5068756",
-          "role": "primary"
+          "role": "secondary"
         },
         {
           "name": "海峡时报｜1000 万美元计划",
@@ -385,8 +400,8 @@
       "tier": "alternate",
       "region": "海外",
       "kickerEn": "OpenAI",
-      "headline": "OpenAI 与加州达成协议，州和地方机构使用 ChatGPT Enterprise 免平台费",
-      "standfirst": "OpenAI 12 月 4 日宣布，符合条件的加州州和地方机构可使用 ChatGPT Enterprise，不收按用户计的月度平台费，用量五折，且没有最低席位要求。",
+      "headline": "OpenAI 公布加州政府 ChatGPT 使用细则，12 月 10 日将开说明会",
+      "standfirst": "加州 12 月 1 日已披露协议。OpenAI 于 12 月 4 日发布面向政府机构的申请说明，并确认将于 12 月 10 日举办说明会。",
       "paragraphs": [
         "OpenAI 称，加州有近 4000 万居民，协议旨在减少行政事务耗时、更好提供公共服务。机构可通过加州采购目录申请，需提交 Form 20A，12 月 10 日将举行说明会。"
       ],
@@ -399,7 +414,7 @@
         "无最低席位数或支出承诺；加州约有 4000 万居民"
       ],
       "publishedAt": null,
-      "publishedAtNote": "OpenAI 公告和加州技术部门新闻稿均标注 12 月 4 日，未见可核实的精确钟点。",
+      "publishedAtNote": "OpenAI 的申请说明为 12 月 4 日发布，未公布钟点；加州技术部门最早于 12 月 1 日已披露协议。",
       "sources": [
         {
           "name": "OpenAI｜加州公务人员协议",
@@ -407,7 +422,7 @@
           "role": "primary"
         },
         {
-          "name": "加州技术部门｜合作公告",
+          "name": "加州技术部门｜12 月 1 日协议公告",
           "url": "https://www.cdt.ca.gov/newsroom/2026/12/california-department-of-technology-advances-responsible-generative-artificiai-intelligence-adoption-across-state-government/",
           "role": "secondary"
         }
