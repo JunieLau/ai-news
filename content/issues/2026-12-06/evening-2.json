@@ -1,0 +1,444 @@
+{
+  "issueDate": "2026-12-06",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-06T20:45:00+08:00",
+  "retrievedThrough": "2026-12-06T20:21:00+08:00",
+  "slot": "20:00",
+  "slotNote": "常规晚报档期是上海时间 20:00。本期按窗口检索至截稿时点 20:21。",
+  "title": "AI电影与视频速报",
+  "sequence": 2,
+  "editorsNote": "同日第一期 evening.json 已于 20:09 上线（5 条，头条：「我的人生电影」8 组晋级，配图均为缺图）。本期作为第二期 evening-2.json（sequence 2）发布，不覆盖第一期，也不使用 --replace。按独立判断收录 10 条：其中 02、04、07 与第一期的海影节晋级名单、EOS 奖单、PixVerse 短片是同一事件，但补上了今晚开幕、官网完整奖项和官方静帧等新事实或合格配图，仍写入本期，不因第一期已发而删除。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-06-2-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Vrushakarma",
+      "headline": "《Vrushakarma》导演承认区间戏用了 AI 生成镜头，称省下 2 至 3 千万卢比",
+      "standfirst": "主演 Naga Chaitanya 说这是根据时间和资源做出的「经过计算的决定」，观众则在网上批评特效「像 AI slop」。",
+      "paragraphs": [
+        "印度泰卢固语电影《Vrushakarma》12 月 4 日上映后，视效质量引发争论。导演 Karthik Varma Dandu 接受 M9 News 采访时说，区间戏里有若干镜头确实用生成式 AI 制作，因为「未来会是 AI」，传统 CG 会再增加 2 至 3 千万卢比预算，也更费时。他并称现在的 CG 公司也会把 AI 做进流程，「没有 AI 就没有 CG」。主演 Naga Chaitanya 说，时间和资源有限，这是「经过计算的决定」，为了把钱和时间投到更重要的场次。Indian Express 援引 Sacnilk 的数据称，影片全球票房约 30.30 亿卢比，印度净票房周五、周六各约 8.85 亿卢比。网上有观众批评这些镜头「一看就是 AI」「低成本 slop」，却按高票价卖票。"
+      ],
+      "whyItMatters": "这是一线商业片把 AI 用来省钱赶工、又被观众当场认出来的例子：省下的预算会不会变成「看着像 AI」的口碑风险，已经不只是技术问题。",
+      "caveats": [
+        "节省金额是导演自己的估算；AI 用在哪些具体镜头、占全片多少，片方没有公布完整清单。"
+      ],
+      "figures": [
+        "导演称省下 2 至 3 千万卢比",
+        "全球票房约 30.30 亿卢比",
+        "印度净票房周五、周六各约 8.85 亿卢比"
+      ],
+      "publishedAt": "2026-12-06T17:29:00+08:00",
+      "publishedAtNote": "The Indian Express 标注 Kochi Dec 6, 2026 02:59 PM IST，合北京时间 17:29；Times of India 15:51 IST（北京时间 18:21）跟进。M9 News 采访相关讨论帖见于 12 月 5 日。",
+      "sources": [
+        {
+          "name": "The Indian Express｜报道",
+          "url": "https://indianexpress.com/article/entertainment/telugu/vrushakarma-vfx-row-ai-saved-rs-3-cr-naga-chaitanya-calls-decision-calculated-10993807/",
+          "role": "primary"
+        },
+        {
+          "name": "The Times of India｜报道",
+          "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/vrushakarma-director-kartik-dandu-confirms-ai-generated-shots-in-interval-sequence-naga-chaitanya-reveals-they-saved-rs-2-3-crore-in-vfx-costs/articleshow/136497748.cms",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-06T20:27:00+08:00",
+        "file": "2026-12-06/evening-2-01.jpg",
+        "alt": "《Vrushakarma》宣传剧照：主演 Naga Chaitanya 手持绳索站在烟尘里，右上有 Indian Express 的 SCREEN 水印。这不是访谈现场照片。",
+        "credit": "The Indian Express 报道配图（影片宣传剧照，来源标注 Facebook/@chay.akkineni，带 SCREEN 水印）；原图 1600×900，未放大。",
+        "sourcePage": "https://indianexpress.com/article/entertainment/telugu/vrushakarma-vfx-row-ai-saved-rs-3-cr-naga-chaitanya-calls-decision-calculated-10993807/",
+        "retrievedFrom": "https://images.indianexpress.com/2026/12/Director-Karthik-Varma-Dandu-and-actor-Naga-Chaitanya-have-defended-the-use-of-AI-generated-visuals-in-Vrushakarma.jpg"
+      }
+    },
+    {
+      "id": "2026-12-06-2-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "HIIFF",
+      "headline": "海南岛国际电影节今晚开幕，「我的人生电影」8 组晋级 36 小时黑客松",
+      "standfirst": "这是对昨晚预告的跟进：晋级名单落地，黑客松明天开赛，并新增一小时离线创作。",
+      "paragraphs": [
+        "第八届海南岛国际电影节今晚在三亚凤凰岛开幕。香港文汇报报道，竞赛单元收到来自 133 个国家和地区的 4632 部报名，创历史新高，28 部进入「金椰奖」竞赛；国际评委会主席是瑞典导演 Ruben Östlund。电影节期间首次举办国际影视科技创新交流，汇聚佳能、大疆、腾龙等 50 余家企业，围绕 AI 影像和虚拟制作展开。与昨晚预告的新事实是：「我的人生电影」今天由单向空间「单读」公布最终 8 组晋级名单，将于 12 月 7 日至 8 日在三亚用 36 小时做出一支产业路演先导预告，12 月 9 日展映。爱范儿称比赛新增一小时离线创作，开幕当天还举行了面向参赛团队的 Workshop。"
+      ],
+      "whyItMatters": "国内最大的 AI 电影节展从预告进入开幕和实做：8 组团队要在两天里交出能路演的先导片，也是观察「编剧加 AI 创作者」这种协作能不能成立的现场。",
+      "caveats": [
+        "4632 部是电影节整体竞赛报名，不是 AI 电影展的征片数；36 小时交付的是先导预告，不是完整长片。单读原帖提到 8 组名单在配图里，转载页没有列出队名。"
+      ],
+      "figures": [
+        "竞赛报名 4632 部",
+        "210 个故事、159 支团队报名，8 组晋级",
+        "黑客松 12 月 7 日至 8 日，先导片 9 日展映"
+      ],
+      "publishedAt": "2026-12-06T19:41:05+08:00",
+      "publishedAtNote": "香港文汇报开幕报道标注 2026-12-06 19:41:05；单读认证账号公布晋级名单为 10:11；爱范儿报道 16:25。",
+      "sources": [
+        {
+          "name": "香港文汇报｜开幕报道",
+          "url": "https://www.wenweipo.com/a/202612/06/AP6b1549d2e4b028ec0197072f.html",
+          "role": "primary"
+        },
+        {
+          "name": "单读｜晋级名单",
+          "url": "https://www.sina.cn/news/detail/5373069550161683.html",
+          "role": "secondary"
+        },
+        {
+          "name": "爱范儿｜黑客松安排",
+          "url": "https://www.ifanr.com/digest/1699029",
+          "role": "secondary"
+        },
+        {
+          "name": "海南日报｜开幕预告",
+          "url": "https://news.hndaily.cn/html/2026-12/06/content_58468_20081114.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-06T20:27:00+08:00",
+        "file": "2026-12-06/evening-2-02.jpg",
+        "alt": "海南岛国际电影节 AI FILM GALA 开幕当天的 Workshop 现场：观众坐在白椅上，演讲者对着写有「专为AI设计的超级芯片」的大屏幕讲话，画面带有电影节和 2026 AI FILM GALA 标识。",
+        "credit": "爱范儿 12 月 6 日报道配图，开幕当天 AI FILM GALA Workshop 现场；原图 1271×847，未放大。",
+        "sourcePage": "https://www.ifanr.com/digest/1699029",
+        "retrievedFrom": "https://s3.ifanr.com/wp-content/uploads/2026/12/LXS-1.jpg"
+      }
+    },
+    {
+      "id": "2026-12-06-2-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "K-Arts",
+      "headline": "《假面》导演 Choo Chang-min 交出 5 分钟全 AI 短片，韩国 43 位创作者集中展映",
+      "standfirst": "KT Studio Genie 负责人说，去年下半年起该公司所有剧集都用过 AI 画面，哪怕只有一小段。",
+      "paragraphs": [
+        "韩国《朝鲜日报》12 月 6 日报道，《假面》（《Gwanghae, the Man Who Became King》）导演 Choo Chang-min 在韩国艺术综合学校与韩国内容振兴院合办的 KKAI Lab 完成六个月课程，做出约 5 分钟、全片由 AI 制作的短片《Iron Man》（铁人），讲 AI 机器人被投入战争。该片 12 月 5 日在首尔大学路 CGV 放映。同场还有《Himalaya》导演 Lee Seok-hoon 的 7 分钟短片《Special Attack Unit》，以及 Hong Eui-jeong 的 5 分钟科幻短片《Better than Tomorrow》。KKAI Lab 共有 43 位来自电影、剧集和广告的一线创作者参与，作品在 12 月 3 日至 6 日的 KAIX 会议上陆续公布。放映前的对谈上，USC Entertainment Technology Center 主席 Eric Weaver 说，电影正在从镜头的集合变成数据的集合；KT Studio Genie 首席执行官 Jung Geun-wook 说，电视广告萎缩、制作成本上升，年产量已从 130 部降到 90 部，公司从去年下半年起所有剧集都加入了 AI 画面，哪怕只有一小段。可灵 AI 全球合作负责人 Clay Chen 也参加了讨论。"
+      ],
+      "whyItMatters": "韩国一线商业片导演开始用 AI 做完整短片，片厂则把 AI 写进常规剧集流程：这不是工具演示，而是制作成本和产量压力下的行业转向。",
+      "caveats": [
+        "《Iron Man》是五分钟短片，与漫威电影同名但不是同一部作品；「所有剧集都包含 AI 画面」是 KT Studio Genie 负责人的陈述，没有公布占比和具体剧目。"
+      ],
+      "figures": [
+        "43 位创作者",
+        "六个月课程",
+        "年产量从 130 部降到 90 部"
+      ],
+      "publishedAt": "2026-12-06T16:02:00+08:00",
+      "publishedAtNote": "朝鲜日报英文版标注 입력 2026.12.06. 17:02（韩国时间），合北京时间 16:02；17:39 有修订。放映为 12 月 5 日。",
+      "sources": [
+        {
+          "name": "The Chosun Daily｜报道",
+          "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/06/DT7O7DVCBZAFNPWOR3I2JG5USI/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-06T20:27:00+08:00",
+        "file": "2026-12-06/evening-2-03.jpg",
+        "alt": "短片《Iron Man》剧照：一名穿迷彩的士兵抬头看着一台胸口写有 002、眼部发光的人形机器人，场景像仓库。",
+        "credit": "朝鲜日报报道配图，注明 Courtesy of Korea National University of Arts AT Lab；站点开图为 1200×630，未再放大。",
+        "sourcePage": "https://www.chosun.com/english/kpop-culture-en/2026/12/06/DT7O7DVCBZAFNPWOR3I2JG5USI/",
+        "retrievedFrom": "https://www.chosun.com/resizer/v2/XLDRGENR3FBXDLYXDUBL3Y6444.png?auth=8aed431a0f58c62c254fdebd5b2a4080cb89b4ecf0caccd0d429fec94a33d070&width=1200&height=630&smart=true"
+      }
+    },
+    {
+      "id": "2026-12-06-2-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "EOS",
+      "headline": "墨尔本 EOS 公布奖单，Tove Liu《Homeward》拿下最佳影片和最佳爱情故事",
+      "standfirst": "线上人气奖按 30 秒预告在官方 YouTube 频道的点赞计算；现场观众奖尚未在官网确认。",
+      "paragraphs": [
+        "墨尔本首届 EOS 创新电影节 12 月 5 日在 Village Cinemas Crown 放映后，官网公布获奖名单。台湾创作者 Tove Liu 的《Homeward》获得最佳影片（奖金 500 澳元）和最佳爱情故事。以色列创作者 Arielko 的《field notes》获最佳故事；法国创作者 IAtwist 的《Dehydrated》获最佳国际影片；波兰创作者 Rafał Kijas 的《SHIKŌ UIRUSU》获最佳视觉。其余奖项还包括最佳技术成就（Hugo Jackson《The Explorer: Cleopatra's Egypt》）、最佳澳大利亚创作者、最佳音乐视频等；「最具创意视野」由两部作品并列。线上社交人气奖（Eurus）授予新加坡创作者 Kenneth Ching 的《The Quest – Chapter 1 (Hide and Seek)》，评选依据是各入围片 30 秒预告在官方 YouTube 频道于 12 月 4 日 23:59（墨尔本时间）前的点赞数。官网写明，现场观众奖（Astraeus）可能在当晚之后确认，截稿时奖单仍未列出该项得主。"
+      ],
+      "whyItMatters": "把评审长项和 30 秒预告的网络点赞分开计奖，可以看出专业评审和短视频传播不是同一把尺子，对做节展和做短片的人都有参考。",
+      "caveats": [
+        "除最佳影片外，其余奖项主要是荣誉和放映推广，没有额外奖金；现场观众奖结果尚未在官网确认。"
+      ],
+      "figures": [
+        "《Homeward》获 2 项奖",
+        "最佳影片奖金 500 澳元",
+        "入围片来自 16 个国家和地区"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "主办方写明 12 月 5 日在墨尔本颁奖并在官网公布名单，页面没有精确发稿钟点。",
+      "sources": [
+        {
+          "name": "EOS Festival｜获奖名单",
+          "url": "https://eosfestival.com.au/",
+          "role": "primary"
+        },
+        {
+          "name": "EOS Festival｜官方预告频道",
+          "url": "https://www.youtube.com/@EOSFestival_Au",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-06T20:27:00+08:00",
+        "file": "2026-12-06/evening-2-04.jpg",
+        "alt": "EOS Festival 官方封面图：深色底上写着 Every story begins at first light，右侧是带翅膀的金色人像和摄影机、手机等图形，标注 AI Film Festival Melbourne。",
+        "credit": "EOS Festival 官网官方封面图（带大字标题的活动主视觉，不是颁奖现场照片）；原图 1200×630，未放大。",
+        "sourcePage": "https://eosfestival.com.au/",
+        "retrievedFrom": "https://eosfestival.com.au/assets/og-image.jpg"
+      }
+    },
+    {
+      "id": "2026-12-06-2-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Tencent Video",
+      "headline": "腾讯视频官方称 AI 短剧《诸神黄昏》站内热度破 18052，创今年 AI 精品短剧最高纪录",
+      "standfirst": "这是平台自己的口径。该剧 16 集，12 月 4 日在腾讯视频上线，主打齐天大圣与北欧神王对决。",
+      "paragraphs": [
+        "腾讯视频微短剧官方账号 12 月 6 日 13:06 发帖称，AI 短剧《诸神黄昏》站内热度突破 18052，并称这是 2026 年度 AI 精品短剧的最高热度纪录。作品共 16 集，12 月 4 日 12 时在腾讯视频上线，制作方为美映，主演名单标注为人工智能演员。故事把齐天大圣等东方神明和北欧神王放进同一战场，凡人少年借神血逆命，最终仙凡联手。这是上线两天后的热度节点，不是新的上线消息。"
+      ],
+      "whyItMatters": "在长片还在算成本的时候，平台已经用热度数字给 AI 短剧做成绩单；普通观众会不会追完，比制作方式本身更能决定后面还有没有同类项目。",
+      "caveats": [
+        "18052 和「年度最高」都来自腾讯视频官方账号，未见独立榜单核验；热度算法和统计口径没有公开。"
+      ],
+      "figures": [
+        "官方称站内热度破 18052",
+        "16 集，12 月 4 日上线"
+      ],
+      "publishedAt": "2026-12-06T13:06:00+08:00",
+      "publishedAtNote": "新浪转载页标注腾讯视频微短剧官方微博 26-12-06 13:06。",
+      "sources": [
+        {
+          "name": "腾讯视频微短剧｜官方通报",
+          "url": "https://www.sina.cn/news/detail/5373113636487286.html",
+          "role": "primary"
+        },
+        {
+          "name": "飞天影业资讯站｜上线报道",
+          "url": "https://www.feitianyingye.com/2026/1204/10819.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "官方微博通报页在转载中未提供可归档海报或剧照；第三方站点封面未能确认为官方发布，未采用。"
+      }
+    },
+    {
+      "id": "2026-12-06-2-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Higgsfield",
+      "headline": "Higgsfield 宣布 50 万美元 RUN:TIME 黑客松：48 小时做出 45 至 90 秒短片",
+      "standfirst": "开赛日期和正式规则仍写「即将公布」。",
+      "paragraphs": [
+        "Higgsfield 12 月 5 日在官方 X 和产品更新页宣布 RUN:TIME Hackathon：总奖金 50 万美元，在 48 小时内完成 45 至 90 秒、横版或方形的短片。奖金结构为 5 个黑客松大奖各 5 万美元，另有 50 个奖项各 5 千美元。作品须在 Cinema Studio 的比赛项目里制作，可使用平台上的任意模型；音乐、人声和对白必须由 AI 生成。只接受个人参赛，每人最多提交 200 条，每条都要在 X 上公开发帖，并带上片名和 “Made in @higgsfield”。题目在开赛时公布，评审由 Higgsfield 创意团队按质量而非点赞决定。官方帖写的是「即将登陆 Higgsfield」，更新页也写日期和正式规则尚未公布。"
+      ],
+      "whyItMatters": "在百万美元短片赛刚颁奖之后，平台又把限期创作和奖金前置：对职业创作者来说，这是新的参赛窗口，但也要等开赛日期和规则落地才能报名。",
+      "caveats": [
+        "开赛时间和正式规则尚未公布；官方 X 帖与更新页对奖项数量的表述以更新页（5 个大奖加 50 个奖项）为准。"
+      ],
+      "figures": [
+        "总奖金 50 万美元",
+        "5 个大奖各 5 万美元，50 个奖项各 5 千美元",
+        "片长 45 至 90 秒，限 48 小时内完成"
+      ],
+      "publishedAt": "2026-12-06T05:00:18+08:00",
+      "publishedAtNote": "Higgsfield 官方 X 帖 2026-12-05T21:00:18Z，合北京时间 12 月 6 日 05:00；产品更新页写明条款截至 2026 年 12 月 5 日。",
+      "sources": [
+        {
+          "name": "Higgsfield｜官方 X 公告",
+          "url": "https://x.com/higgsfield_ai/status/2129319978109374855",
+          "role": "primary"
+        },
+        {
+          "name": "Higgsfield｜产品更新",
+          "url": "https://higgsfield.ai/creator-hub/changelog",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-06T20:27:00+08:00",
+        "file": "2026-12-06/evening-2-06.jpg",
+        "alt": "Higgsfield 官方公告视频的静帧：黑暗背景里几根发着粉紫色光的晶体，没有播放键。",
+        "credit": "Higgsfield 官方 X 公告视频静帧（无播放键）；原图 1200×900，未放大。",
+        "sourcePage": "https://x.com/higgsfield_ai/status/2129319978109374855",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2129318742626811904/img/REf5NfGj9Ke4DG2a.jpg"
+      }
+    },
+    {
+      "id": "2026-12-06-2-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "PixVerse",
+      "headline": "PixVerse 与西班牙团队推出《Urban Pinocchio》，把蓝仙女改成认证蓝勾",
+      "standfirst": "官方称这是 PixVerse Originals 下的首部合作短片，用 Canvas 制作。",
+      "paragraphs": [
+        "PixVerse 官方账号发布与西班牙创作团队 The Blue Horizon 合作的短片《Urban Pinocchio》（在部分页面也写作《Pinocchio #Verified》）。故事里，木偶匹诺曹靠浏览量赚钱，有人付钱看他挨打，父亲卖掉他的木屑；答应让他变成真人的，是手机上的蓝色认证标记。演职员表把导演、编剧、AI 影像、剪辑、调色和作曲分开列出，AI 影像由 Tomás Peña、Ignasi AO、Miguel Peña 署名。片长约 3 分半，完整版本已在 YouTube 公开。"
+      ],
+      "whyItMatters": "工具品牌开始用完整短片而不是功能演示来证明自己，职位分工写得很清楚：模型负责出画面，故事、剪辑和声音仍由团队完成。",
+      "caveats": [
+        "片中 420 万粉丝是剧情设定，不是实际播放或账号数据；未公开预算和逐镜头模型配置。官方原帖发出于 12 月 4 日 22:02，接近 48 小时窗口边缘。"
+      ],
+      "figures": [
+        "约 3 分半",
+        "3 名 AI 影像艺术家列名"
+      ],
+      "publishedAt": "2026-12-04T22:02:03+08:00",
+      "publishedAtNote": "PixVerse 官方 X 帖 2026-12-04T14:02:03Z，合北京时间 22:02。",
+      "sources": [
+        {
+          "name": "PixVerse｜官方发布",
+          "url": "https://x.com/PixVerse/status/2128852335078330811",
+          "role": "primary"
+        },
+        {
+          "name": "The Blue Horizon｜完整正片",
+          "url": "https://www.youtube.com/watch?v=b4OHQS23PiU",
+          "role": "secondary"
+        },
+        {
+          "name": "LBB｜作品与制作名单",
+          "url": "https://lbbonline.com/work/189290",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-06T20:27:00+08:00",
+        "file": "2026-12-06/evening-2-07.jpg",
+        "alt": "短片画面：纽约时代广场一块大屏幕上是木制匹诺曹形象和 Urban Pinocchio 标题，右上有 PixVerse Originals 标识，没有播放键。",
+        "credit": "PixVerse 官方 X 发布视频静帧（无播放键）；原图 1200×675，未放大。",
+        "sourcePage": "https://x.com/PixVerse/status/2128852335078330811",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2128852123521851393/img/4_JLkH0LE7XfJp3a.jpg"
+      }
+    },
+    {
+      "id": "2026-12-06-2-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Google Flow",
+      "headline": "Google Flow 于 12 月 5 日停用 Veo 3.1 Fast、Quality 和 Omni Flash 1.1",
+      "standfirst": "官方建议改用 Omni Flash 1.2 或 Veo 3.1 Lite。",
+      "paragraphs": [
+        "Google Flow 帮助文档写明：2026 年 12 月 5 日起，Veo 3.1 Fast、Veo 3.1 Quality 和 Omni Flash 1.1 停用，建议后续项目改用 Omni Flash 1.2 或 Veo 3.1 Lite。Omni Flash 1.2 支持更长时长和按时长计费，订阅用户还可延长和放大视频；Veo 3.1 Lite 被定位为标准 720p 的低成本基线，不支持视频对视频剪辑和延长。11 月 5 日已经停用的 Veo Extend，现在只能由 Google AI Plus、Pro 或 Ultra 订阅用户在 Omni Flash 1.2 上使用。"
+      ],
+      "whyItMatters": "还在用 Flow 里旧版 Veo 模型做项目的人，生成入口已经换了；质量和积分消耗会跟着模型走，需要重新核对工作流。",
+      "caveats": [
+        "帮助页在 12 月 6 日仍使用「将于 12 月 5 日停用」的将来时表述，没有另发新闻稿；各模型的积分单价以页面实时显示为准。"
+      ],
+      "figures": [
+        "停用 3 个模型：Veo 3.1 Fast、Veo 3.1 Quality、Omni Flash 1.1",
+        "接替模型为 Omni Flash 1.2 与 Veo 3.1 Lite"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Google Flow 官方帮助页写明停用日期为 2026 年 12 月 5 日，没有公布精确钟点或单独新闻稿时间。",
+      "sources": [
+        {
+          "name": "Google Flow 帮助文档",
+          "url": "https://support.google.com/flow/answer/16352836?hl=en",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "官方帮助页没有与这次停用相关的产品或界面照片，未用通用 Google 标识代替。"
+      }
+    },
+    {
+      "id": "2026-12-06-2-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Dreamina",
+      "headline": "即梦（Dreamina）上线 3D Director Console 和 Relight，可先摆机位再生成",
+      "standfirst": "创作者可以在白模里锁定构图和镜头，再生成成片，并用 3D 球体预览补光。",
+      "paragraphs": [
+        "字节跳动旗下 Dreamina 官方账号在北京时间 12 月 6 日凌晨先后宣布 Relight 和 3D Director Console 上线。3D Director Console 可以摆放角色和场景、调整关节和位置，在生成前锁定构图和机位，把白模预演和成片并排对照，也可通过 Agent 指挥，或从视频迁移动作。Relight 提供电影感灯光预设，可用 3D 球体调节光色和亮度，并做智能补光的前后对比。这两项是面向镜头控制的功能更新，不是新的基础生成模型。"
+      ],
+      "whyItMatters": "对做分镜和预演的人，先锁定机位和光线再生成，比反复改提示词更接近传统导演工作方式。",
+      "caveats": [
+        "这是官方功能上线说明，没有公布价格、权限档位或与其他模型的画质对比数据。"
+      ],
+      "figures": [
+        "两项新功能：3D Director Console、Relight"
+      ],
+      "publishedAt": "2026-12-06T01:00:00+08:00",
+      "publishedAtNote": "Dreamina 官方 X：Relight 帖 2026-12-05T16:00:02Z（北京时间 12 月 6 日 00:00），3D Director Console 帖 2026-12-05T17:00:00Z（北京时间 01:00）。",
+      "sources": [
+        {
+          "name": "Dreamina｜3D Director Console 公告",
+          "url": "https://x.com/dreamina_ai/status/2129259504432992442",
+          "role": "primary"
+        },
+        {
+          "name": "Dreamina｜Relight 公告",
+          "url": "https://x.com/dreamina_ai/status/2129244415994851785",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-06T20:27:00+08:00",
+        "file": "2026-12-06/evening-2-09.jpg",
+        "alt": "Dreamina 官方公告视频静帧：蓝发斗篷人物伏在龙背上，左侧大字写着 3D Director Console is LIVE Dreamina，没有播放键。",
+        "credit": "Dreamina 官方 X 公告视频静帧（带大字标题，无播放键）；原图 1200×675，未放大。",
+        "sourcePage": "https://x.com/dreamina_ai/status/2129259504432992442",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2128872504752230400/img/VK4QbS7O2bnA9Nb8.jpg"
+      }
+    },
+    {
+      "id": "2026-12-06-2-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Vidu",
+      "headline": "生数 Vidu 推出 S2-Editing：同一路视频流里实时换服装、场景和风格",
+      "standfirst": "官方说换参考图时不必中断画面，也不用重拍或重新渲染。",
+      "paragraphs": [
+        "生数 Vidu 官方账号 12 月 6 日宣布 Vidu S2-Editing 上线。官方产品和帮助页写明，它可以按风格、服装、主体和背景参考图，对输入视频流做连续实时编辑，包括风格渲染、人物替换、背景替换和虚拟试衣。官方强调换参考、改场景时视频流保持连续，不必重拍、重新渲染或硬切。Vidu S2 还包含实时互动数字人 S2-Avatar，输出可达 720p。这是当天的产品功能发布，社交传播量目前仍然有限。"
+      ],
+      "whyItMatters": "如果实时改服装和背景真能保持同一条镜头不断流，后期里「换一个方案就要重出一版」的成本会下降；实际是否稳、是否只适合演示，还要看上手效果。",
+      "caveats": [
+        "能力边界、帧率、可用地区和收费标准以产品页为准，官方演示不能直接等同于成片品质。"
+      ],
+      "figures": [
+        "支持风格、主体、服装、背景四类参考图实时编辑",
+        "Avatar 输出支持 720p"
+      ],
+      "publishedAt": "2026-12-06T17:26:00+08:00",
+      "publishedAtNote": "Vidu 官方 X 帖 2026-12-06T09:26:00Z，合北京时间 17:26。",
+      "sources": [
+        {
+          "name": "Vidu｜官方 X 公告",
+          "url": "https://x.com/ViduAI_official/status/2129507639872852139",
+          "role": "primary"
+        },
+        {
+          "name": "Vidu｜S2 产品页",
+          "url": "https://www.vidu.com/vidu-stream/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-06T20:27:00+08:00",
+        "file": "2026-12-06/evening-2-10.jpg",
+        "alt": "Vidu 官方公告图：蓝天白云背景前站着一个相机头机器人，大标题写着 What if the shot could change its mind，右上有 Vidu 标识。",
+        "credit": "Vidu 官方 X 公告配图（带大字标题的功能海报）；原图 1200×680，未放大。",
+        "sourcePage": "https://x.com/ViduAI_official/status/2129507639872852139",
+        "retrievedFrom": "https://pbs.twimg.com/media/HYrnHVqaMAA-T84.jpg"
+      }
+    }
+  ]
+}
