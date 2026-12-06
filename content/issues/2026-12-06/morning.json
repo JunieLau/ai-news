@@ -65,8 +65,13 @@
         }
       ],
       "image": {
-        "status": "gap",
-        "gapReason": "官方配图为公告标题字卡，其他报道未找到与这次联合披露直接相关的真实照片。"
+        "status": "archived",
+        "file": "2026-12-06/morning-01.png",
+        "alt": "紫色到蓝色渐变背景上，白色大字写着 Joint statement from OpenAI and Anthropic on recent advances in cryptography。",
+        "credit": "OpenAI 官方声明封面图，带大字标题",
+        "sourcePage": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+        "retrievedFrom": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png",
+        "retrievedAt": "2026-12-06T00:10:00Z"
       }
     },
     {
@@ -428,8 +433,13 @@
         }
       ],
       "image": {
-        "status": "gap",
-        "gapReason": "官方公告配图只有标题文字，未找到此次加州合作的现场或机构相关原照。"
+        "status": "archived",
+        "file": "2026-12-06/morning-09.png",
+        "alt": "蓝色到粉色渐变背景上，白色大字写着 Expanding AI access for California’s public servants。",
+        "credit": "OpenAI 官方公告封面图，带大字标题",
+        "sourcePage": "https://openai.com/index/expanding-ai-access-california-government/",
+        "retrievedFrom": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png",
+        "retrievedAt": "2026-12-06T00:10:00Z"
       }
     },
     {
