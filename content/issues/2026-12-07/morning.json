@@ -1,0 +1,409 @@
+{
+  "issueDate": "2026-12-07",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-07T10:12:44+08:00",
+  "retrievedThrough": "2026-12-07T10:12:44+08:00",
+  "slot": "10:00",
+  "slotNote": "北京时间 10:00 档，出刊前复核最近 48 小时来源。",
+  "title": "AI新闻速报",
+  "editorsNote": "本期 10 条。重点看美国拟议中的人工智能加密研究限制、英国围绕专法的分歧，以及上海启动筹建脑机接口数据中心。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-07-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "NSA",
+      "headline": "路透与 Axios：美国正考虑限制企业用人工智能研究加密弱点",
+      "standfirst": "路透社与 Axios 分别报道，美国政府正在考虑限制部分人工智能加密研究。拟议措施尚未公布为正式规则。",
+      "paragraphs": [
+        "路透社援引两名知情人士称，美国国家安全局讨论的选项包括为敏感研究人员设置安全许可，并要求在公布重大结果之前让政府先行审阅。Axios 则报道，政府曾请相关实验室暂停这一方向的研究，但未能独立确认各家如何执行。昨天本报写的是 OpenAI 与 Anthropic 确认发现了既有数学弱点，今天的新进展是媒体披露了政府可能如何介入。新选项针对敏感研究，并不等于叫停所有模型训练，也不是一项国际协议。"
+      ],
+      "whyItMatters": "这把问题从「要不要尽快更换加密标准」推到了「谁可以做相关研究、结果由谁先看」。",
+      "caveats": [
+        "目前是媒体引述的讨论，未见正式规则；不能由此推断现有互联网加密已被普遍破解。"
+      ],
+      "figures": [
+        "路透援引 2 名知情人士；Axios 独立报道"
+      ],
+      "publishedAt": "2026-12-07T04:02:00+08:00",
+      "publishedAtNote": "Axios 12 月 6 日独立报道；路透原稿经 Investing.com 刊于美东 12 月 6 日 15:02，合北京时间 12 月 7 日 04:02。",
+      "sources": [
+        {
+          "name": "路透社｜独家报道（Investing.com 刊载）",
+          "url": "https://www.investing.com/news/stock-market-news/exclusiveus-nsa-weighing-restrictions-on-aipowered-cryptography-work-5069735",
+          "role": "primary"
+        },
+        {
+          "name": "Axios｜独立报道",
+          "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未采用 Axios 插画或泛用加密示意图，未找到与此次讨论对应的新闻照。"
+      }
+    },
+    {
+      "id": "2026-12-07-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "United Kingdom",
+      "headline": "数百人在伦敦要求加强人工智能监管，英国商务大臣反对单独立法",
+      "standfirst": "12 月 5 日，数百名示威者在伦敦要求加强人工智能监管；次日，英国商务大臣 Jonathan Reynolds 反对英国单独通过新的人工智能专法。",
+      "paragraphs": [
+        "ITV 与《卫报》分别报道，游行由民间团体组织，从英国广播公司总部附近走向唐宁街。现场诉求涉及作品和数据使用、就业，以及新建数据中心对当地环境的影响。周日，Reynolds 在 BBC 节目中解释，单独立法如果导致英国失去接触海外先进模型的机会，可能适得其反。这与昨天早报刊发的 MI6 局长建议建立危机热线不同：这里的新事实是英国国内的公众行动，以及现任商务大臣对国内立法的明确表态。"
+      ],
+      "whyItMatters": "英国的争议不是一句「要不要监管」：公众希望自己也能定规则，政府则把能否接触前沿模型视为现实筹码。",
+      "caveats": [
+        "游行诉求不是法案；大臣表态也不意味着英国放弃既有监管措施。"
+      ],
+      "figures": [
+        "ITV 报道数百人参与游行"
+      ],
+      "publishedAt": "2026-12-06T18:28:00+08:00",
+      "publishedAtNote": "《卫报》12 月 6 日 10:28 英国时间（北京时间 18:28）报道大臣表态；ITV 12 月 5 日 15:01 英国时间报道游行。",
+      "sources": [
+        {
+          "name": "《卫报》｜大臣回应",
+          "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+          "role": "primary"
+        },
+        {
+          "name": "ITV News｜游行现场",
+          "url": "https://www.itv.com/news/2026-12-05/its-not-too-late-protesters-call-for-ai-to-be-regulated-by-everyday-people",
+          "role": "secondary"
+        },
+        {
+          "name": "《卫报》｜游行现场",
+          "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+          "role": "secondary"
+        },
+        {
+          "name": "《金融时报》｜部长表态",
+          "url": "https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-07/morning-02.jpg",
+        "alt": "伦敦游行现场，两位示威者之一手持要求加强人工智能监管的标语。",
+        "credit": "ITV News，12 月 5 日伦敦示威现场",
+        "sourcePage": "https://www.itv.com/news/2026-12-05/its-not-too-late-protesters-call-for-ai-to-be-regulated-by-everyday-people",
+        "retrievedFrom": "https://images.ctfassets.net/pjshm78m9jt4/4D8mOyuHiLbjHs9pEGT8Bd/5f8b197f5ce6bc8b5860c4a31065a625/Untitled_Design__40_.png?fm=jpg",
+        "retrievedAt": "2026-12-07T10:12:44+08:00"
+      }
+    },
+    {
+      "id": "2026-12-07-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Brain Data",
+      "headline": "国家级脑机接口数据中心在沪启动筹建，拟汇聚临床与科研数据",
+      "standfirst": "临港实验室牵头筹建国家级脑机接口数据中心，计划把分散在不同团队的临床和科研资料放进一套可共同使用的体系。",
+      "paragraphs": [
+        "上海市政府门户网站刊载的报道显示，筹建在浦江创新论坛脑机接口大会开幕式上启动。规划包括接纳不同类型的脑信号和相应资料、管理数据从采集到使用的全流程，并让机构在尽量不直接交换原始敏感数据的情况下开展协作分析。数据也拟用来训练脑机接口基础模型。实验室手里的数据如果采法、标法或授权边界不同，往往很难直接放在一起比较；因此这一项目是否有用，取决于数据怎样采集、共享、追溯和保护。"
+      ],
+      "whyItMatters": "对脑机接口来说，能否用不同医院和实验室的数据复验，常常比单场演示的效果更重要。",
+      "caveats": [
+        "目前只启动筹建；未公布统一开放时间，患者数据也不意味着会对公众开放。"
+      ],
+      "figures": [],
+      "publishedAt": null,
+      "publishedAtNote": "筹建于北京时间 12 月 5 日在浦江创新论坛宣布；上海市政府官网于 12 月 6 日刊载。",
+      "sources": [
+        {
+          "name": "上海市政府门户｜启动筹建",
+          "url": "https://www.shanghai.gov.cn/nw4411/20261206/039b6eba08374707bc38cfcdbe8d79bb.html",
+          "role": "primary"
+        },
+        {
+          "name": "中国新闻网｜大会报道",
+          "url": "https://www.chinanews.com/gn/2026/12-05/10743434.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "澎湃新闻｜负责人访谈",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34641572",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-07/morning-03.jpg",
+        "alt": "上海浦江创新论坛脑机接口大会会场，听众面向开幕舞台。",
+        "credit": "上海市科学技术委员会供图，刊于中国新闻网",
+        "sourcePage": "https://www.chinanews.com/gn/2026/12-05/10743434.shtml",
+        "retrievedFrom": "https://i2.chinanews.com.cn/simg/ypt/2026/261205/d7c779da-0848-44f9-a221-95cd12a86281_zsite.jpeg",
+        "retrievedAt": "2026-12-07T10:12:44+08:00"
+      }
+    },
+    {
+      "id": "2026-12-07-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Robotics",
+      "headline": "马鞍山让百余支机器人队伍比试理货叠毛巾，13 个项目测实景作业",
+      "standfirst": "百余支队伍在马鞍山参加人形机器人及具身智能挑战赛，13 个项目覆盖物流、制造、服务等五个领域。",
+      "paragraphs": [
+        "新华社现场图文记录了机器人分拣货物、整理酒店毛巾、给超市货架补货和做精细装配，也拍到机器人参加乒乓球项目。与只拍一段已经练熟的表演不同，这些题目能让读者看到机器在具体任务中要应付哪些细节：毛巾会变形，货架上的物体要抓稳，装配件不能只推到大概位置。人民网报道，这项赛事由马鞍山市政府、中国电子学会等参与主办。竞赛提供的是可以观看和比较的现场动作，不是整条业务已经完全无人化。"
+      ],
+      "whyItMatters": "衡量机器人离上工还有多远，可以先看它能否把一件普通工作可靠做完，而不是只看动作够不够像人。",
+      "caveats": [
+        "竞赛任务不能等同商业部署；公开来源没有统一披露各项目接管方式和长期可靠性。"
+      ],
+      "figures": [
+        "逾 100 支队伍、5 个领域、13 个项目"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "赛事 12 月 5 日在马鞍山开幕；新华社 12 月 6 日刊发独立现场图文。",
+      "sources": [
+        {
+          "name": "新华社｜现场图文",
+          "url": "https://jp.news.cn/20261206/58029d8fbe1a44c1aa8cab8b9bac1c14/c.html",
+          "role": "primary"
+        },
+        {
+          "name": "人民网｜赛事现场",
+          "url": "https://ah.people.com.cn/n2/2026/1205/c227131-41770891.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-07/morning-04.jpg",
+        "alt": "在马鞍山挑战赛现场，一台机器人正在参加物流分拣项目。",
+        "credit": "新华社记者 常能嘉，12 月 5 日马鞍山赛事现场",
+        "sourcePage": "https://jp.news.cn/20261206/58029d8fbe1a44c1aa8cab8b9bac1c14/c.html",
+        "retrievedFrom": "https://jp.news.cn/20261206/58029d8fbe1a44c1aa8cab8b9bac1c14/2026120658029d8fbe1a44c1aa8cab8b9bac1c14_70b32ccfc3f24893b9db3fd6e188ef34.JPG",
+        "retrievedAt": "2026-12-07T10:12:44+08:00"
+      }
+    },
+    {
+      "id": "2026-12-07-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Google DeepMind",
+      "headline": "Google DeepMind 批量公开论文的机器可检验版本，同时提醒翻译会出错",
+      "standfirst": "Google DeepMind 在 GitHub 的 Formal Papers 项目公开了大批由人工智能改写成 Lean 4 代码的数学与计算机科学论文，外部研究者已经可以查看。",
+      "paragraphs": [
+        "Lean 4 能检查一段证明是否从明写的假设推到结论，但没办法自动确认假设和结论与原论文完全一致。DeepMind 因此在项目说明中预先写明：生成版本、配套说明和逐篇注释都可能有错；碰到很难补齐的理论，部分条目会把文献中的结果先列为未证明的前提，供后续推导使用。各篇的依赖可追踪，便于检查，但不能把批量导入数量写成已经由人工智能纠错的论文数量。周末流传的「人工智能审计数万篇论文」不是项目自己的结论。"
+      ],
+      "whyItMatters": "研究者获得了可以逐条查看假设和证明依赖的公开资料，仍要拿原论文对照，才能判断是翻译失真还是原证明真的有问题。",
+      "caveats": [
+        "代码跑通不等于原论文通过独立同行复核；项目也没有声称发现了数万项错误。"
+      ],
+      "figures": [],
+      "publishedAt": null,
+      "publishedAtNote": "公开的批量导入记录落在 12 月 5 日；README 为项目口径，独立检查文章于同日刊出。",
+      "sources": [
+        {
+          "name": "Google DeepMind｜项目及注意事项",
+          "url": "https://github.com/google-deepmind/formal-papers",
+          "role": "primary"
+        },
+        {
+          "name": "Google DeepMind｜公开导入记录",
+          "url": "https://github.com/google-deepmind/formal-papers/commit/642cfe6",
+          "role": "secondary"
+        },
+        {
+          "name": "AI Proved What｜外部核对",
+          "url": "https://aiprovedwhat.com/episodes/go12-deepmind-formal-papers/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "原项目主要提供仓库、论文和代码，没有合格新闻图；不使用屏幕截图。"
+      }
+    },
+    {
+      "id": "2026-12-07-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "AI Audits",
+      "headline": "公安部网安局通报检查：受检企业中超六成训练数据环节有问题",
+      "standfirst": "据 IT之家援引公安部网安局通报，2026 年对已备案登记模型及服务开展检查，受检企业中超过六成在训练数据来源、标注或使用环节存在问题。",
+      "paragraphs": [
+        "通报把问题区分为信息、网络和数据三个方面。报道还转述，检查发现 200 余款人工智能服务未落实网络安全等级保护制度。监管部门提醒，底层模型完成备案，不意味着调用它的应用可以自动免除作为面向公众的服务提供者所应承担的责任。检查也指出，一些机构虽然有书面隐私和安全制度，实际采集范围、用户授权或工作流程却与文件不一致。这样一来，能否证明制度真的被执行，比能否提供一份模板更重要。"
+      ],
+      "whyItMatters": "对套用现成模型开产品的团队，模型供应商已经备案，并不是自己可以跳过应用层合规的理由。",
+      "caveats": [
+        "报道未披露抽查企业总数和抽样方式，超六成不能外推为全行业比例。"
+      ],
+      "figures": [
+        "受检企业中超过六成；另发现 200 余款服务未落实等保"
+      ],
+      "publishedAt": "2026-12-06T15:39:29+08:00",
+      "publishedAtNote": "IT之家于北京时间 12 月 6 日 15:39 刊出，报道归因当天的公安部网安局通报。",
+      "sources": [
+        {
+          "name": "IT之家｜引述公安部网安局通报",
+          "url": "https://www.ithome.com/1/037/692.htm",
+          "role": "primary"
+        },
+        {
+          "name": "公安部｜检查办法原文（背景）",
+          "url": "https://app.mps.gov.cn/gdnps/files/c10576548/10576575.pdf",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "检查通报未附可核对的现场照片，文件截图不作为新闻配图。"
+      }
+    },
+    {
+      "id": "2026-12-07-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Apple",
+      "headline": "彭博称苹果讨论给人工智能代理开商店，未公布产品或上线日期",
+      "standfirst": "据彭博 Mark Gurman 报道，苹果讨论过让开发者通过商店分发人工智能代理，但没有公开确认推出该产品。",
+      "paragraphs": [
+        "这里的代理与单纯回答问题的聊天框不同，它能按授权在应用里执行某些操作。The Verge 转述彭博说，讨论中的设计把代理与应用生态相连。这既给开发者多一种把服务带给用户的可能，也会把权限、上架审核和分成的问题摆到台面上。如果方案推进，用户可能需要判断自己下载的是一个普通应用，还是一个能替自己执行动作的组件。不过，用户能开放哪些权限、苹果会不会建立独立商店，以及 Siri 会怎样参与，目前都没有官方细则。"
+      ],
+      "whyItMatters": "手机人工智能的竞争不只在于谁能回答问题，也在于独立开发者能通过谁的入口让代理帮用户做事。",
+      "caveats": [
+        "仍是媒体报道的内部讨论，不能解读为产品已获批、已开放申请或马上发售。"
+      ],
+      "figures": [],
+      "publishedAt": null,
+      "publishedAtNote": "彭博 Power On 和 The Verge 均标示美国时间 12 月 6 日；仅计原发彭博，不把转述计作独立披露。",
+      "sources": [
+        {
+          "name": "彭博｜Mark Gurman 原报",
+          "url": "https://bloomberg.com/newsletters/power-on/latest",
+          "role": "primary"
+        },
+        {
+          "name": "The Verge｜转述",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "讨论中的产品未公开；不使用通用苹果商店旧图或假想界面。"
+      }
+    },
+    {
+      "id": "2026-12-07-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Space Research",
+      "headline": "4 只小鼠上太空做脑科学实验，其中两只佩戴植入式无线脑机接口",
+      "standfirst": "西北工业大学披露，4 只小鼠已开始在轨脑科学实验，其中 2 只用于采集无线脑电，另 2 只作为未植入对照。",
+      "paragraphs": [
+        "研究团队想观察微重力条件下的睡眠节律和应激反应。两只小鼠搭载的接口可以同时记录 32 路脑电，不必牵着外露线缆，舱内设备也能记录动物行为。分析时，团队计划把在轨脑电、行为影像与地面对照放在一起看，再用人工智能辅助关联动物在做什么和神经活动如何变化。本次公开的是研究设计与进行中的实验。与上面上海的数据中心不同，这条是一个具体的采集场景，目标是获得重力环境改变时的真实数据。"
+      ],
+      "whyItMatters": "它演示了脑机接口的一种现实用途：把神经信号放回真实环境里测量，而不是借它读取记忆或想法。",
+      "caveats": [
+        "四只动物是小规模探索，没有公布科学结论，也不能直接外推到人类。"
+      ],
+      "figures": [
+        "4 只受试小鼠，其中 2 只为未植入对照"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 2 日是发射日；研究团队于 12 月 5 日向媒体披露试验配置，12 月 6 日中新网刊发。",
+      "sources": [
+        {
+          "name": "中国新闻网｜研究团队信息",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743601.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "中国青年网｜独立报道",
+          "url": "https://news.youth.cn/jsxw/202612/t20261205_17000053.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未找到能确认属于本次在轨实验的可用实拍；不使用泛用火箭和实验小鼠照片。"
+      }
+    },
+    {
+      "id": "2026-12-07-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Pangram",
+      "headline": "人工智能文本检测公司负责人称，人机混写仍可能被检测器误判",
+      "standfirst": "Pangram 联合创始人 Max Spero 接受采访时承认，检测器会出错，尤其不能把人机混写的提示当成定论。",
+      "paragraphs": [
+        "TechCrunch 把讨论放在真实使用环境里：一段文章可能由人撰写，却引用措辞像模型输出的产品声明；也可能只用人工智能帮忙校对，最后保留作者自己的判断和文字。检测服务必须给整段内容派一个类别，但类别本身并不能还原写作过程。Spero 也提醒，检测器的结果存在误差。对学生、记者和创作者，现实问题不是让检测器彻底消失，而是解释谁有权据此作出决定，以及被标记的人有没有机会拿版本历史、原始材料或其他证据回应。"
+      ],
+      "whyItMatters": "一份检测分数可以作为复查线索，却不足以单独证明抄袭、冒充原创或违反投稿规则。",
+      "caveats": [
+        "报道引述厂商负责人和记者经验，不是对所有人工智能文本检测器的独立准确率测试。"
+      ],
+      "figures": [],
+      "publishedAt": "2026-12-07T00:32:00+08:00",
+      "publishedAtNote": "TechCrunch 美国太平洋时间 12 月 6 日 08:32 发布，合北京时间 12 月 7 日 00:32。",
+      "sources": [
+        {
+          "name": "TechCrunch｜Max Spero 采访",
+          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "主报道没有与本次采访直接相关、可核对来源的图片；不采用通用办公图。"
+      }
+    },
+    {
+      "id": "2026-12-07-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Connected Cars",
+      "headline": "上汽与紫金山实验室发布量产智能网联车，把抗攻击设计嵌入车载系统",
+      "standfirst": "上汽集团和紫金山实验室在南京发布搭载内生安全系统的智能网联车，将原先在实验室讨论的安全设计放进了面向量产的车辆。",
+      "paragraphs": [
+        "中新网在现场报道中说，发布方希望汽车遇到此前没有见过的攻击时，仍能维持核心功能。这里的「内生安全」指把防护考虑放进系统设计，本意不是用人工智能替车主开车，也不只是出了漏洞再更新。此次发布与大会讨论的人工智能时代网络安全有关，但汽车环节最具体的变化，是从理论转向了车载系统。后续可以看发布方是否拿出车型、交付时间、可查的测试范围和故障条件，以及车辆在部分系统失效时能否保住关键功能。"
+      ],
+      "whyItMatters": "智能车的安全不能只看会不会挡住所有异常，也要看有系统出现故障时，还能保住哪些车辆功能。",
+      "caveats": [
+        "当前是发布方披露；现场报道未提供独立实车测试数据或消费者交付时间。"
+      ],
+      "figures": [],
+      "publishedAt": "2026-12-06T17:31:00+08:00",
+      "publishedAtNote": "中新闻网报道为北京时间 12 月 6 日 17:31；发布发生在南京 12 月 5 至 6 日大会。",
+      "sources": [
+        {
+          "name": "中国新闻网｜南京发布现场",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743757.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "南京广播电视台｜另一路现场报道",
+          "url": "https://www.nbs.cn/tv/21/2/202612/t20261205_802002.html",
+          "role": "secondary"
+        },
+        {
+          "name": "交汇点｜发布现场",
+          "url": "https://www.xhby.net/content/s6b1401e3e4b04dfda968ee6a.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "报道未给可核验对应车型实拍，不使用无关车辆或会议图。"
+      }
+    }
+  ]
+}
