@@ -1,0 +1,478 @@
+{
+  "issueDate": "2026-12-07",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-07T20:12:58+08:00",
+  "retrievedThrough": "2026-12-07T20:00:00+08:00",
+  "slot": "20:00",
+  "slotNote": "按北京时间 20:00 常规晚报窗口。先查 24 小时，补查截至截稿前 48 小时。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "本期 10 条，6 条主推。报道以可核实的放映、作品、奖单、流程和研究为主；《疍家风云》只跟进新加坡邀约放映，不重复国内上线。官方资料图与现场/节目配图区分，未找到可信可用图则注明。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-07-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "NHK",
+      "headline": "NHK 播出生成式 AI 创作纪录片，把好莱坞、短剧和创作者的争议放进同一集",
+      "standfirst": "导演和观众都在重新决定：知道一段内容用过 AI 后，会不会改变对作品的判断？",
+      "paragraphs": [
+        "NHK 综合台 12 月 6 日播出《超 AI 社会》第二集《创造性》，追踪生成式 AI 进入电影、音乐和文学后出现的变化。节目把日本 AI 短片展映和 Runway 的视频生成放在同一条线上，也追了中国微短剧的流程和创作者的版权担忧。出镜的又吉直树与 RADWIMPS 主唱野田洋次郎还在演播室和 AI 对话，讨论创作技能和个人经历在作品里的作用。节目片段记录了一项 NHK 调查：当知道作品里有生成式 AI 参与时，48% 的受访者表示没有好坏印象，28% 表示负面。这里能看见的并不是所有观众都在抵制，而是披露后，人们的反应有明显差别。"
+      ],
+      "whyItMatters": "给作品写 AI 使用说明时，与其只说「用了」或「没用」，不如讲清它改的是背景、表演还是剪辑。",
+      "caveats": [
+        "百分比来自节目转述的调查，不是全球观众数据；NHK 的 YouTube 链接是栏目片段，不是 50 分钟正片。"
+      ],
+      "figures": [
+        "约 50 分钟",
+        "节目所引调查：48% 中性、28% 负面"
+      ],
+      "publishedAt": "2026-12-06T20:00:00+08:00",
+      "publishedAtNote": "NHK 公布的日本时间 12 月 6 日 21:00 播出，对应北京时间 20:00，无需把预告上传日当播出日。",
+      "sources": [
+        {
+          "name": "NHK｜节目片段和播出时间",
+          "url": "https://www.youtube.com/watch?v=VvsqyCe_hDA",
+          "role": "primary"
+        },
+        {
+          "name": "G Guide｜NHK 节目表",
+          "url": "https://bangumi.org/tv_events/AmZVQAZ2kAM?overwrite_area=21",
+          "role": "secondary"
+        },
+        {
+          "name": "TV DataZoo｜播出内容与调查记录",
+          "url": "https://datazoo.jp/tv/NHK%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AB/1910462",
+          "role": "secondary"
+        },
+        {
+          "name": "JOYSOUND｜节目报道",
+          "url": "https://news.joysound.com/article/701448",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-07T20:12:58+08:00",
+        "file": "2026-12-07/evening-01.jpg",
+        "alt": "《超 AI 社会》第二集《创造性》的节目画面，两名出镜人物位于蓝色空间。",
+        "credit": "NHK｜G Guide 刊载的本集节目官方图，原图 512×288。",
+        "sourcePage": "https://bangumi.org/tv_events/AmZVQAZ2kAM?overwrite_area=21",
+        "retrievedFrom": "https://api2.bangumi.org/repix/monomedia/nhk/meta/images/bangumi/51427/51427_1.jpg?copy=%28C%29NHK"
+      }
+    },
+    {
+      "id": "2026-12-07-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "RIFF",
+      "headline": "罗马独立电影节公布 AI 单元奖，17 分钟意大利短片凭布光和长镜头胜出",
+      "standfirst": "评委点名卡拉瓦乔式照明、长镜头和声音设计，而非视觉奇观。",
+      "paragraphs": [
+        "第 25 届罗马独立电影节在 12 月 5 日公布短片单元获奖名单，Stefano P. Testa 的《Misero Soffio, Misera Carne》拿下 (R)evolution AI 竞赛奖。官方手册标注这是一部 17 分钟的意大利彩色短片，12 月 2 日已有放映，因此本期的新增是奖项，不是影片首次亮相。评审解释，影片用低调而有层次的光线、人物视线和长时间不切的镜头维持压迫感，声音也在强化情绪。Sky TG24 同日独立报道完整奖单。把官方入选目录和获奖理由放在一起看，能分清评委到底是在奖励作品的调度、表演感和节奏，还是工具的新鲜感。"
+      ],
+      "whyItMatters": "想投这类节展，不必把每三秒都做成奇观；让一个长镜头有变化，反而能让人看见导演的判断。",
+      "caveats": [
+        "该奖只属于本届 AI 竞赛单元，不是电影节全场最佳影片；未见官方公开正片。"
+      ],
+      "figures": [
+        "第 25 届",
+        "影片 17 分钟"
+      ],
+      "publishedAt": "2026-12-05T23:03:00+08:00",
+      "publishedAtNote": "RIFF 官方奖单标当地 12 月 5 日；Sky TG24 独立报道 16:03 CET，即北京时间 23:03，字段记录后者的可核时间。",
+      "sources": [
+        {
+          "name": "罗马独立电影节｜官方奖单",
+          "url": "https://riff.it/en/annunciati-i-vincitori-della-xxv-edizione-premio-rai-cinema-channel-per-il-cortometraggio-notte-bestia-di-enrico-maria-minto-miglior-corto-internazionale-pick-me-up-di-guro-ekornholmen/",
+          "role": "primary"
+        },
+        {
+          "name": "Sky TG24｜报道",
+          "url": "https://tg24.sky.it/spettacolo/cinema/2026/12/05/riff-2026-premi",
+          "role": "secondary"
+        },
+        {
+          "name": "RIFF｜影片档案",
+          "url": "https://riff.it/misero-soffio-misera-carne/",
+          "role": "secondary"
+        },
+        {
+          "name": "RIFF｜官方手册",
+          "url": "https://riff.it/mediaroom/Catalogo_RIFF2026.pdf#page=33",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "有官方影片海报，未找到可核对来源与使用条件的典礼或导演照片。",
+        "retrievedAt": "2026-12-07T20:12:58+08:00"
+      }
+    },
+    {
+      "id": "2026-12-07-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Artlist",
+      "headline": "《火之通途》导演放映十分钟混合短片，真人表演保留，婚礼外景交给 AI",
+      "standfirst": "《Kesar》没有用数字替身换掉演员，而是把棚拍和生成场景分成两道工序。",
+      "paragraphs": [
+        "Artlist 在孟买的印度市场发布活动放映了 Karan Malhotra 执导、Studio Blo 制作的十分钟超自然短片《Kesar》。导演在 12 月 5 日晚刊出的专访中说，演出用的是真人，剧组先在摄影棚里拍，拉贾斯坦村庄的环境和部分效果再用生成式 AI 加入。故事从一支婚礼队伍经过村庄、被一桩怪事拦住展开。12 月 7 日活动材料进一步确认，演员在蓝幕前拍摄，同时披露珠宝商 Jaipur Gems 还以品牌自己的产品照片为基础做了一支广告。两支作品对应两种问题：剧情短片要保住表演连续性，品牌内容则要保住商品和质感的一致性，不能把两者混成一种「一键拍片」流程。"
+      ],
+      "whyItMatters": "对只有棚拍预算、但故事量级更大的剧组，这个分工比「整部都用 AI」更容易借鉴。",
+      "caveats": [
+        "未核实《Kesar》公开完整版，也没有独立制作成本或工时；不能把活动材料发稿日当作首次放映日。"
+      ],
+      "figures": [
+        "《Kesar》约 10 分钟",
+        "真人棚拍＋生成式外景"
+      ],
+      "publishedAt": "2026-12-05T22:03:55+08:00",
+      "publishedAtNote": "导演专访 12 月 5 日 19:33 IST（北京时间 22:03）；12 月 7 日营销行业发布材料作补证。",
+      "sources": [
+        {
+          "name": "Bollywood Hungama｜导演原访",
+          "url": "https://www.bollywoodhungama.com/amp/news/features/exclusive-agneepath-fame-karan-malhotra-on-making-hybrid-ai-film-kesar-dont-be-scared-of-ai-it-will-be-your-strength-the-film-was-screened-at-the-india-launch-of-artlist/",
+          "role": "primary"
+        },
+        {
+          "name": "Passionate in Marketing｜12 月 7 日活动材料",
+          "url": "https://www.passionateinmarketing.com/artlist-marks-india-launch-with-karan-malhotras-ai-powered-film-kesar-special-guest-varun-dhawan-applauds-the-initiative/",
+          "role": "secondary"
+        },
+        {
+          "name": "Artlist 印度发布活动现场照片，原图 750×499。｜配图来源",
+          "url": "https://www.cityairnews.com/content/agneepath-director-karan-malhotra-unveils-ai-powered-short-film-kesar-varun-dhawan-applauds-the-initiative-at-artlists-india-launch",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-07T20:12:58+08:00",
+        "file": "2026-12-07/evening-03.jpg",
+        "alt": "孟买活动现场，台上嘉宾坐在舞台上，屏幕列出与会者姓名。",
+        "credit": "City Air News｜Artlist 印度发布活动现场照片，原图 750×499。",
+        "sourcePage": "https://www.cityairnews.com/content/agneepath-director-karan-malhotra-unveils-ai-powered-short-film-kesar-varun-dhawan-applauds-the-initiative-at-artlists-india-launch",
+        "retrievedFrom": "https://www.cityairnews.com/uploads/images/image-750x-2026-12-07-02%3A43%3A57pm-6b1678d57d94c.jpg"
+      }
+    },
+    {
+      "id": "2026-12-07-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Whispers",
+      "headline": "悉尼歌剧院互动电影由观众手机改变剧情，首场约满后另加一晚",
+      "standfirst": "Pickford、MiniMax 和 GMI Cloud 把实时生成放进影院，观众不只投票选结尾。",
+      "paragraphs": [
+        "12 月 7 日，Pickford 联合 MiniMax 和 GMI Cloud 把《Whispers》带到悉尼歌剧院，安排了一场以手机参与的互动放映。按主办方说明，观众在观看过程中从手机输入选择，接下来的画面由 MiniMax 视频模型现场生成。主办方说歌剧院一场有逾 1200 人申请座位，因此另加 12 月 10 日的 VMAX 放映。这笔数字是申请，不是上座人数，也不能与报名页的 Going 相加。新颖之处不是做几个可选的结尾，而是把生成和全场的选择放进放映节奏里：当大家等待下一幕，生成延迟也就变成了导演需要处理的一部分。"
+      ],
+      "whyItMatters": "这是「让一整屋观众影响同一个故事」的具体范例，可以与先拍好分支再让观众选的做法对照。",
+      "caveats": [
+        "公开活动页未给生成延迟、现场故障率或最终观众人数；没有公开完整版。"
+      ],
+      "figures": [
+        "主办方称逾 1200 人申请首场",
+        "12 月 10 日另加 VMAX 场"
+      ],
+      "publishedAt": "2026-12-07T15:00:00+08:00",
+      "publishedAtNote": "放映活动当地 12 月 7 日 18:00 AEDT，对应北京时间 15:00；加场数据来自主办方第二场报名页。",
+      "sources": [
+        {
+          "name": "Pickford｜歌剧院活动官方页",
+          "url": "https://luma.com/a1lzm56r",
+          "role": "primary"
+        },
+        {
+          "name": "Pickford｜VMAX 加场和申请数",
+          "url": "https://luma.com/iuqihygt",
+          "role": "secondary"
+        },
+        {
+          "name": "Confs.ai｜日期索引",
+          "url": "https://confs.ai/events/sydney/whispers-an-interactive-screening-at-sydney-opera-house-dec-2026",
+          "role": "secondary"
+        },
+        {
+          "name": "Pickford｜配图来源",
+          "url": "https://luma.com/user/berniesu",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-07T20:12:58+08:00",
+        "file": "2026-12-07/evening-04.png",
+        "alt": "《Whispers》共同主办人 Bernie Su 的肖像；并非悉尼放映现场。",
+        "credit": "资料图｜Pickford · 主创 Bernie Su 的官方活动平台肖像，原图 294×303。",
+        "sourcePage": "https://luma.com/user/berniesu",
+        "retrievedFrom": "https://images.lumacdn.com/uploads/iu/5dd7e1ef-e146-47a4-95f3-44c517ca969e.png"
+      }
+    },
+    {
+      "id": "2026-12-07-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "INVERSE",
+      "headline": "风语筑在上海展示《记忆追缉》，把生成影像和观众交互做进同一个原型",
+      "standfirst": "这次亮相的是可在现场体验的样片，不是已经开放的创作工具。",
+      "paragraphs": [
+        "12 月 7 日风语筑在上海首次对外展示 INVERSE 互动创作平台，同时呈现互动影游作品《记忆追缉》。证券时报此前报道过展示计划，VRAR 星球当天报道了作品和平台出现在现场，这是本次的新增。报道描述了生成影像、影视叙事和游戏机制被放进同一个体验，现场同时邀请影视、游戏和人工智能的从业者交流。它和做完一个视频再加菜单不同，创作团队从原型阶段就需要决定观众什么时候能行动，以及每次行动能对叙事产生多大影响。平台尚未提供公共体验入口，也没有公开制作成本、生成延迟或各类交互实现方式，因此还不能据此判断规模化表现。"
+      ],
+      "whyItMatters": "对独立团队，更有价值的是先验证一个观众动作和一段影像之间的因果关系，再决定要不要扩成整部作品。",
+      "caveats": [
+        "现场展示不等于开放公测；未证实每个分支都实时生成。"
+      ],
+      "figures": [
+        "12 月 7 日在上海首次对外展示"
+      ],
+      "publishedAt": "2026-12-07T15:53:37+08:00",
+      "publishedAtNote": "VRAR 星球当天现场报道标注 15:53:37；12 月 3 日证券时报仅为活动预告。",
+      "sources": [
+        {
+          "name": "VRAR 星球｜当天报道",
+          "url": "https://www.vrarworld.cn/guoneizixun/14391.html",
+          "role": "primary"
+        },
+        {
+          "name": "证券时报｜此前的首展安排",
+          "url": "https://www.stcn.com/article/detail/4364630.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "原报道限制转载，且图片未标明是否为现场及授权；未找到合格官方替代照。",
+        "retrievedAt": "2026-12-07T20:12:58+08:00"
+      }
+    },
+    {
+      "id": "2026-12-07-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Born of the Tide",
+      "headline": "《疍家风云》把岭南海上故事带到新加坡，可灵合作长片排入邀约放映",
+      "standfirst": "国内四平台上线已报过，今天的变化是同一部影片有了新加坡行业放映。",
+      "paragraphs": [
+        "可灵和 FizzDragon 把《疍家风云》以英文片名《Born of the Tide》带到新加坡。主办方活动页安排 12 月 7 日下午举办新加坡首映，面向获邀的行业人士。影片由李炜执导，用传统三维制作与生成式 AI 配合，讲疍家水上生活的故事；周深演唱主题曲。它此前已经在中国上线，这次不是本片全球首映，也不是新加坡院线公映。真正值得观察的是，一部用地方文化做题材的 AI 动画在国内走网络发行，到另一地区则先用一场行业放映介绍作品和制作方法，这两种渠道承担的任务不同。"
+      ],
+      "whyItMatters": "给想做本土文化题材的团队一个可对照的发行路径：先拿完成的作品去谈地区合作，而不是只递生成技术样片。",
+      "caveats": [
+        "活动页不是院线排片或版权成交公告，未核实新加坡公众场次及到场数据。"
+      ],
+      "figures": [
+        "新加坡时间 12 月 7 日 14:00–16:00",
+        "邀约场"
+      ],
+      "publishedAt": "2026-12-07T14:00:00+08:00",
+      "publishedAtNote": "主办方以 12 月 7 日新加坡首映排期为新事实；新加坡与北京同一时区。",
+      "sources": [
+        {
+          "name": "Kling AI 与 FizzDragon｜主办方活动页",
+          "url": "https://luma.com/TideDEC7",
+          "role": "primary"
+        },
+        {
+          "name": "Confs.ai｜新加坡场排期",
+          "url": "https://confs.ai/events/singapore/kling-ai-x-fizzdragon-ai-movie-launchborn-of-the-tidedec7-dec-2026",
+          "role": "secondary"
+        },
+        {
+          "name": "每日经济新闻｜此前国内上线报道",
+          "url": "https://www.nbd.com.cn/articles/2026-12-05/4669862.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "官方活动页仅核实到邀约图和片中画面，未找到获准归档的新加坡放映照片。",
+        "retrievedAt": "2026-12-07T20:12:58+08:00"
+      }
+    },
+    {
+      "id": "2026-12-07-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Vigloo",
+      "headline": "Vigloo AI 短剧赛收件转评审：一集最多三分钟，还要提交五集故事",
+      "standfirst": "赛事从 12 月 7 日进入评审，片段有机会登上平台，续拍另谈合同。",
+      "paragraphs": [
+        "Vigloo Studio 和可灵合作的第二届短剧赛按官方赛程在北京时间 12 月 7 日 14:00 收件结束并转入评审。参赛者交一集 2 分 30 秒至 3 分钟的竖屏短剧和第 1 至 5 集梗概，决选作品会上 Vigloo。规则给评委 60% 权重，观众投票和总观看时长各占 20%，头奖 1 万美元。评委看的是角色、故事、连载潜力和制作，不因为使用更多 AI 工具就额外加分。观众权重则让一次看完和愿意追更都变得重要，这跟只评一支视觉概念片的比赛不是一回事。计划约两周后公布入围，观众评分阶段在明年一月。"
+      ],
+      "whyItMatters": "想把短片延长成系列，不妨同时准备下一集的吸引点；一集完成度高和能撑住五集是两种能力。",
+      "caveats": [
+        "入围与获奖不等于获得续拍合同，主办方会按条款取得赛事与指定发布所需许可。"
+      ],
+      "figures": [
+        "14:00 北京时间收件结束",
+        "60% 评委＋20% 投票＋20% 观看",
+        "头奖 1 万美元"
+      ],
+      "publishedAt": "2026-12-07T14:00:00+08:00",
+      "publishedAtNote": "官方规则 12 月 7 日 15:00 KST 截止并开始评审，折合北京时间 14:00；这是赛程节点，不是奖单。",
+      "sources": [
+        {
+          "name": "Vigloo Studio｜赛事规则",
+          "url": "https://vigloostudio.com/en/contests/2026-short-drama-festival-2/rules",
+          "role": "primary"
+        },
+        {
+          "name": "Vigloo Studio｜赛程",
+          "url": "https://vigloostudio.com/en/contests/2026-short-drama-festival-2?tab=schedule",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "官方赛事图偏宣传设计，未核实可归档的比赛现场或同内容照片。",
+        "retrievedAt": "2026-12-07T20:12:58+08:00"
+      }
+    },
+    {
+      "id": "2026-12-07-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Reallusion",
+      "headline": "西班牙动画师公开骑行广告流程：先排好三维机位，再用 AI 做成绘画感",
+      "standfirst": "同一角色的姿态、镜头和画面质感，不必一次写进同一句提示词。",
+      "paragraphs": [
+        "Reallusion 12 月 7 日公布西班牙动画师 José Andrés García 为 MAKTUK 做品牌广告的制作拆解。García 先确定角色设定和可反复使用的三维角色，在 iClone 里摆动作、走机位，再把布局、镜头路径和表演送给生成工具，包括 Seedance 2.5，用于转换成绘画感的画面。最后仍由创作者逐镜挑选、修整和剪辑。这个方法的价值不在于把广告说成自动生成，而是把同一角色的空间关系和镜头动线先做成可以反复修改的东西。对需要跨几支短片统一人物和产品语言的团队，即便换了生成工具，也可以保留这些前期决定。"
+      ],
+      "whyItMatters": "这是一种能拿去试的分工：先把动作和机位做清楚，再让生成模型负责变化最大的光线、材质和笔触。",
+      "caveats": [
+        "案例来自工具商和合作艺术家，未披露该成片的独立预算、工期和投放表现。"
+      ],
+      "figures": [
+        "先做角色与镜头预演，再生成风格和剪辑"
+      ],
+      "publishedAt": "2026-12-07T09:14:13+08:00",
+      "publishedAtNote": "文章原始发布时间 12 月 7 日 01:14:13 UTC，折合北京时间 09:14:13。",
+      "sources": [
+        {
+          "name": "Reallusion｜项目工作流原文",
+          "url": "https://magazine.reallusion.com/2026/12/07/3d-to-ai-to-3d-the-maktuk-riders-commercial-workflow/",
+          "role": "primary"
+        },
+        {
+          "name": "MAKTUK｜对应骑行产品页",
+          "url": "https://maktuk.com/en/riders/aceite-de-masaje-deportivo-templario",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-07T20:12:58+08:00",
+        "file": "2026-12-07/evening-08.jpg",
+        "alt": "黑白肖像：参与 MAKTUK 广告制作的三维艺术家 José Andrés García。",
+        "credit": "资料图｜Reallusion · 项目创作者 José Andrés García 的肖像，原图 400×400。",
+        "sourcePage": "https://magazine.reallusion.com/2026/12/07/3d-to-ai-to-3d-the-maktuk-riders-commercial-workflow/",
+        "retrievedFrom": "https://magazine.reallusion.com/wp-content/uploads/2026/11/Jose-Andres-Garcia.jpg"
+      }
+    },
+    {
+      "id": "2026-12-07-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "MemCWM",
+      "headline": "研究团队给可探索的生成世界加记忆，玩家回到旧地点不必重抽场景",
+      "standfirst": "代码世界模型把关键状态留给程序，生成画面不必单靠前几帧猜。",
+      "paragraphs": [
+        "12 月 7 日公开列入 arXiv 新刊的《MemCWM》针对互动影像里很容易露馅的一件事：离开场景后再折返，刚才看过的地方可能变了样。团队把可交互世界拆成可运行的代码和先前生成画面的记忆，再利用虚拟机位和深度，把相同表面曾经出现的颜色带回下一次渲染。作者在一组本来就有三维结构的道路场景中报告，画面更连贯，每帧耗时增加约 8%。作者开放了项目展示和代码，方便看清这个方案尝试解决哪一层，而不是把它当作又一个能生成漂亮镜头的视频模型。对于有多条路线或可以反复进出房间的体验，第一次进门能骗过眼睛并不够；观众走第二遍时，空间和之前操作留下的状态也要说得通。"
+      ],
+      "whyItMatters": "做可走动的故事空间时，可以先测试「走开再回来」这一个动作，早点发现角色、道具和剧情状态是否会漂移。",
+      "caveats": [
+        "预印本及作者演示不是可直接部署的电影工作流；未验证大型场景或多人同步稳定性。"
+      ],
+      "figures": [
+        "12 月 7 日公开列入 arXiv",
+        "作者测试称每帧额外用时约 8%"
+      ],
+      "publishedAt": "2026-12-07T09:00:00+08:00",
+      "publishedAtNote": "12 月 3 日提交，列入 arXiv 12 月 7 日新刊；公开批次为周日 20:00 美国东部时间（北京时间周一 09:00）。",
+      "sources": [
+        {
+          "name": "作者｜MemCWM 预印本",
+          "url": "https://arxiv.org/abs/2612.06486",
+          "role": "primary"
+        },
+        {
+          "name": "作者｜项目演示",
+          "url": "https://leduy99.github.io/MemCWM/",
+          "role": "secondary"
+        },
+        {
+          "name": "作者｜项目代码",
+          "url": "https://github.com/leduy99/MemCWM",
+          "role": "secondary"
+        },
+        {
+          "name": "arXiv｜公开批次说明",
+          "url": "https://info.arxiv.org/help/availability.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "可核验来自作者的生成演示及对比图，未找到合格实拍照片。",
+        "retrievedAt": "2026-12-07T20:12:58+08:00"
+      }
+    },
+    {
+      "id": "2026-12-07-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Ani4D",
+      "headline": "Ani4D 从单机位视频还原可绑定的三维资产，动作不再只跟原镜头走",
+      "standfirst": "研究重点是让同一物体能够换机位查看和重新驱动，而不是只生成一段视频。",
+      "paragraphs": [
+        "Ani4D 在 12 月 7 日的 arXiv 新刊公开。团队从单机位视频估计物体的三维形状和骨骼，把每一帧的运动尽量还原为关节变换，而不是任由表面每一帧变形。没有原模型时，方法先从第一帧生成并绑定一个资产，再估计它随视频做出的动作。作者在自己的测试集 AniBench 里用了 50 段动作，每段四个视点，并与既有方法比较。对电影和沉浸影像来说，区别在于一组画面只能从给定机位播放，骨骼化的三维资产则有机会带到另一个镜头再用，还可以比对不同角度下动作有没有穿帮。"
+      ],
+      "whyItMatters": "如果你是从短片转去做可交互世界，这提醒你先选哪些角色或道具值得保留为三维资产，而不是全部只存成片。",
+      "caveats": [
+        "论文仍为预印本。数字来自作者的测试；单机位也看不到所有遮挡处，不能保证还原任意真实道具。"
+      ],
+      "figures": [
+        "AniBench 50 段动作，每段 4 个视点"
+      ],
+      "publishedAt": "2026-12-07T09:00:00+08:00",
+      "publishedAtNote": "12 月 3 日提交，12 月 7 日列入 arXiv 新刊；公开批次时间按 arXiv 官方规则换算。",
+      "sources": [
+        {
+          "name": "作者｜Ani4D 预印本",
+          "url": "https://arxiv.org/abs/2612.06393",
+          "role": "primary"
+        },
+        {
+          "name": "arXiv｜12 月 7 日新刊",
+          "url": "https://arxiv.org/list/cs.CV/new",
+          "role": "secondary"
+        },
+        {
+          "name": "作者｜Ani4D 项目页",
+          "url": "https://7angel4.github.io/ani-4d/",
+          "role": "secondary"
+        },
+        {
+          "name": "arXiv｜公开批次说明",
+          "url": "https://info.arxiv.org/help/availability.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "作者页有研究合成演示；未找到合格来源照片，不用模型输出填图。",
+        "retrievedAt": "2026-12-07T20:12:58+08:00"
+      }
+    }
+  ]
+}
