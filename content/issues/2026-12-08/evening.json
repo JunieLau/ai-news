@@ -1,0 +1,494 @@
+{
+  "issueDate": "2026-12-08",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "slot": "20:00",
+  "slotNote": "按北京时间 20:00 档，优先查前 24 小时并补足前 48 小时。",
+  "title": "AI电影与视频速报",
+  "updatedAt": "2026-12-08T20:05:00+08:00",
+  "retrievedThrough": "2026-12-08T20:00:00+08:00",
+  "editorsNote": "本期 10 条、6 条主推。区分制作披露、实际成片、平台榜单与开发计划；作品配图、样片和机构资料图各自标明。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-08-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "HappyWan",
+      "headline": "阿里上线 HappyWan，单次最多生成四十五秒带声音的场景",
+      "standfirst": "长达 45 秒的生成让短剧团队能测试一整段对话或动作，不必先把场景切成几秒一段。",
+      "paragraphs": [
+        "阿里云百炼公布 HappyWan，Runway、fal 和 Higgsfield 也给出了接入页。平台提供 480p、720p、1080p 三档，单次输出最长 45 秒，可随画面生成对白和声音。fal 公布的参考生视频口径最多接受 50 张图片、10 段视频和 10 段音频；这三类素材可以分别约束主角、环境和声音。对拍短剧或广告的人，实际变化不是只把时长数字做大，而是能先做一个连着表演、反应和转场的段落，再比较同样的故事拆开做和一次生成，哪种更好剪。"
+      ],
+      "whyItMatters": "最值得试的是同一段双人对白：看长段落在换景别时能否守住人物、说话顺序和声音，再决定是否把工作流改成长段生成。",
+      "caveats": [
+        "45 秒是输出上限，不是每次生成可直接交付；参考上限和计价依接入渠道。"
+      ],
+      "figures": [
+        "单次最长 45 秒",
+        "参考素材最多 70 项",
+        "最高 1080p"
+      ],
+      "publishedAt": "2026-12-08T03:47:00+08:00",
+      "publishedAtNote": "fal 发布稿为 12 月 7 日 19:47 UTC；阿里云文档更新与各平台接入时间不同。",
+      "sources": [
+        {
+          "name": "阿里云百炼｜HappyWan 模型信息",
+          "url": "https://help.aliyun.com/zh/model-studio/happywan",
+          "role": "primary"
+        },
+        {
+          "name": "fal｜上线公告",
+          "url": "https://www.prnewswire.com/news-releases/fal-launches-alibabas-happywan-ai-video-model-302959545.html",
+          "role": "secondary"
+        },
+        {
+          "name": "Runway｜官方演示与接入",
+          "url": "https://runway.com/product/happywan",
+          "role": "secondary"
+        },
+        {
+          "name": "Higgsfield｜使用范围与示例",
+          "url": "https://higgsfield.ai/blog/happy-wan-on-higgsfield",
+          "role": "secondary"
+        },
+        {
+          "name": "fal｜参考生视频官方样片",
+          "url": "https://fal.ai/models/alibaba/happy-wan/reference-to-video",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-08T20:05:00+08:00",
+        "file": "2026-12-08/evening-01.webp",
+        "alt": "fal 官方 HappyWan 参考生视频示例静帧，一名穿西装的人沿街跑过。",
+        "credit": "fal｜HappyWan 官方生成样片静帧，非现场照片。",
+        "sourcePage": "https://fal.ai/models/alibaba/happy-wan/reference-to-video",
+        "retrievedFrom": "https://refinery.fal.media/url/https%3A%2F%2Fv3b.fal.media%2Ffiles%2Fb%2F0ab57cfe%2FLloNbSNA7yr051KGngnnW_b7Xk9AuS.mp4/tr:so-0,w-1024,q-80/LloNbSNA7yr051KGngnnW_b7Xk9AuS.webp"
+      }
+    },
+    {
+      "id": "2026-12-08-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Marvel",
+      "headline": "漫威称《复仇者联盟：末日》未用生成式 AI，不打算让它写剧本或表演",
+      "standfirst": "漫威把生成式剧本和表演排除在当前做法之外，但没有把所有辅助工具划为禁区。",
+      "paragraphs": [
+        "在《复仇者联盟：末日》的首尔宣传期间，漫威影业总裁凯文·费奇接受韩国 YTN 采访。他说，漫威电影迄今没有使用生成式 AI；对 AI 生成的剧本、故事和表演，影业目前也没有兴趣。他同时把能改变创作方式的工具与代替创作本身区分开：如果将来有技术真的能拓展电影表达，他并未排除使用。这个说法针对漫威电影，不应扩展到所有漫威剧集，也不能推成对常规电脑特效或所有机器学习技术的禁令。 韩国与美国的上映日期不同，这次发言也不是在宣布新的合约规则。"
+      ],
+      "whyItMatters": "当一部商业大片主动说明 AI 用在哪、不用在哪，观众可以按制作环节判断，不必在「全用」和「完全拒绝」之间二选一。",
+      "caveats": [
+        "这是费奇公开描述的制作立场，并非独立审计或永久承诺。"
+      ],
+      "figures": [
+        "12 月 18 日美国上映"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "YTN 在首尔宣传期间采访费奇。YouTube 显示 12 月 6 日，美西计日；TheWrap 12 月 7 日 07:20 美西报道，即北京时间当晚 23:20。",
+      "sources": [
+        {
+          "name": "YTN｜费奇完整访谈",
+          "url": "https://www.youtube.com/watch?v=1u0YC-_891I",
+          "role": "primary"
+        },
+        {
+          "name": "TheWrap｜首尔采访报道",
+          "url": "https://www.thewrap.com/creative-content/movies/marvel-ai-use-kevin-feige-no-interest-interview/",
+          "role": "secondary"
+        },
+        {
+          "name": "Variety｜采访要点",
+          "url": "https://au.variety.com/2026/film/global/marvel-studios-kevin-feige-comments-ai-43353/",
+          "role": "secondary"
+        },
+        {
+          "name": "Kotaku｜报道与剧集范围",
+          "url": "https://kotaku.com/avengers-doomsday-marvel-studios-ai-genai-kevin-feige-2001005524",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "retrievedAt": "2026-12-08T20:05:00+08:00",
+        "gapReason": "YTN 访谈及授权新闻照可在原出处查看，未找到可另行归档的官方照片。"
+      }
+    },
+    {
+      "id": "2026-12-08-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Netflix",
+      "headline": "Netflix 谈芬奇新片的 AI 后期：剧组仍有约七百名演职人员",
+      "standfirst": "这是 Netflix 对商业电影具体制作环节的新说明，不是《克里夫·布斯》首次披露使用 AI。",
+      "paragraphs": [
+        "Netflix 联席首席执行官泰德·萨兰多斯在 12 月 7 日的瑞银会议上谈到大卫·芬奇新片《克里夫·布斯的进一步冒险》。他把生成式 AI 描述成处理部分技术工作的手段，称有些效果过去难以实现，而不仅是现在能做得更快或更便宜。他举了年轻化效果作为行业例子，并说这部电影约有 700 名演职人员，他另提到约 3,000 名按日受聘的表演人员，没有交代与前一数字是否重叠。该片此前已做 IMAX 限量放映，12 月 23 日上线 Netflix。"
+      ],
+      "whyItMatters": "谈 AI 对剧组的影响，应问具体哪些工作变了，而不是从影片用了 AI 推断它省掉了哪些岗位。",
+      "caveats": [
+        "未公布用 AI 的镜头清单和本片实际节省的预算；其举出的历史成本不是本片成本。"
+      ],
+      "figures": [
+        "约 700 名演职人员",
+        "12 月 23 日上线 Netflix"
+      ],
+      "publishedAt": "2026-12-08T05:05:06+08:00",
+      "publishedAtNote": "会议为美国当地 12 月 7 日；Variety 发布元数据 21:05 UTC。",
+      "sources": [
+        {
+          "name": "Equibles｜会议逐字记录",
+          "url": "https://equibles.com/stocks/nflx/documents/a23c2efe-d93a-4cc0-8f2d-7b1ebb018544",
+          "role": "primary"
+        },
+        {
+          "name": "Variety｜会议采访与数据",
+          "url": "https://au.variety.com/2026/tv/global/why-netflix-ted-sarandos-hired-pamela-abdy-michael-de-luca-value-of-ai-43362/",
+          "role": "secondary"
+        },
+        {
+          "name": "Netflix｜瑞银会议公告与官方回放入口",
+          "url": "https://ir.netflix.net/investor-news-and-events/financial-releases/press-release-details/2026/Netflix-Co-CEO-Ted-Sarandos-to-Participate-in-the-UBS-Global-TMT-Conference/default.aspx",
+          "role": "secondary"
+        },
+        {
+          "name": "TheWrap｜会议报道",
+          "url": "https://malaysia.news.yahoo.com/ted-sarandos-says-ai-made-205226906.html",
+          "role": "secondary"
+        },
+        {
+          "name": "Netflix Tudum｜影片资料",
+          "url": "https://www.netflix.com/tudum/articles/david-fincher-new-film-release-date",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "retrievedAt": "2026-12-08T20:05:00+08:00",
+        "gapReason": "原报道人物照为 Getty 版权图，未找到可归档的同场或官方替代照片。"
+      }
+    },
+    {
+      "id": "2026-12-08-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Tencent Video",
+      "headline": "腾讯视频公布四十八小时 AI 创作赛获奖名单，《听见》获最佳作品",
+      "standfirst": "39 支队伍完成至少 5 分钟的叙事短片，15 部获奖，腾讯视频给部分团队留下后续合作入口。",
+      "paragraphs": [
+        "12 月 7 日，腾讯视频星光周的火龙 AIGC 黑客松在杭州公布奖单。参赛方抽题后有 48 小时，从故事、人物和分镜一路做到剪辑成片；现场最终收到 39 部作品。《听见》获最佳作品，《遗产》获最具潜力 IP，《困兽》获最佳导演，《演绎师》获最佳编剧，《FAVILLA 余烬》获最佳美术。主办方用评委评分加观众投票，并表示除了总计 120 万元现金奖励，还会与部分团队讨论后续合作。 获奖作品不只来自一种题材，参赛团队提交的片子横跨现实、民俗、科幻和动画等方向。"
+      ],
+      "whyItMatters": "横屏剧和短片团队可以把得奖片当成对照：同一制作时限下，故事和人物分怎样区别于美术和技术完成度。",
+      "caveats": [
+        "120 万元是活动总奖金，不是《听见》单片奖金；获得签约资格不等于已签约。"
+      ],
+      "figures": [
+        "48 小时",
+        "39 部提交作品",
+        "15 项荣誉",
+        "总奖金 120 万元"
+      ],
+      "publishedAt": "2026-12-07T22:39:00+08:00",
+      "publishedAtNote": "结果 12 月 7 日宣布；腾讯视频星光大赏账号当晚 22:39 发帖，每经 12 月 8 日刊载完整名单。",
+      "sources": [
+        {
+          "name": "腾讯视频星光大赏｜官方结果",
+          "url": "https://www.sina.cn/news/detail/5373620290327900.html",
+          "role": "primary"
+        },
+        {
+          "name": "每日经济新闻｜获奖片与合作说明",
+          "url": "https://www.nbd.com.cn/articles/2026-12-08/4672755.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-08T20:05:00+08:00",
+        "file": "2026-12-08/evening-04.jpg",
+        "alt": "参赛者在 2026 腾讯视频星光周火龙 AIGC 黑客松的舞台上合影。",
+        "credit": "腾讯视频赛事图｜每日经济新闻刊载。",
+        "sourcePage": "https://www.nbd.com.cn/articles/2026-12-08/4672755.html",
+        "retrievedFrom": "https://image.nbd.com.cn/uploads/articles/thumbnails/1947292/open-uri20261208-17-1dy1dsx.x_large.jpg"
+      }
+    },
+    {
+      "id": "2026-12-08-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Neowow",
+      "headline": "《万物生》前两集破亿播放，Neowow 公布四部 AI 动画长片开发计划",
+      "standfirst": "平台先让原创短片见观众，再用表现筛选长片，创作者可在立项阶段进入合作。",
+      "paragraphs": [
+        "智灵新境 Neowow 公布首批四部 AI 动画电影开发项目：《万物生》《相骨》《燕然》《妖精离婚计划》。据发布材料，《万物生》前两集累计播放过亿，《相骨》的 13 分钟原作全网播放超过 5,000 万。平台表示，创作者带来角色和原始故事，进入开发后再由平台对接制作、发行和衍生合作，并提出共同开发、共同收益。关键不是把现成短片拼成长片，而是用短片先试出哪些人物和世界值得继续投入；四部项目的公开节点是公布开发片单，不是宣布成片。"
+      ],
+      "whyItMatters": "这给新 IP 一个比较清楚的起手式：先把一个角色拍到能让人追下一集，再用真实反馈决定值不值得把世界撑到长片。",
+      "caveats": [
+        "播放量来自发布材料，未独立复算；分成比例、投资与上映日期未披露。"
+      ],
+      "figures": [
+        "首批 4 部",
+        "《万物生》前两集累计过亿播放",
+        "《相骨》原作 13 分钟"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "极客公园 12 月 7 日刊载发布材料；电影界同日下午报道。",
+      "sources": [
+        {
+          "name": "Neowow 发布材料｜极客公园刊载",
+          "url": "https://www.geekpark.net/news/375017",
+          "role": "primary"
+        },
+        {
+          "name": "电影界｜四项目与开发安排",
+          "url": "https://www.dianyingjie.com.cn/2026/1207/415154.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-08T20:05:00+08:00",
+        "file": "2026-12-08/evening-05.webp",
+        "alt": "Neowow 片单发布材料中的《相骨》海报，一名角色站在兽形面孔前。",
+        "credit": "Neowow 片单配图｜极客公园刊载；《相骨》海报，非电影完片公告。",
+        "sourcePage": "https://www.geekpark.net/news/375017",
+        "retrievedFrom": "https://imgslim.geekpark.net/uploads/image/file/a1/86/a186f88c13808f48fed45031123d939d.png?imageMogr2/thumbnail/480x/format/webp"
+      }
+    },
+    {
+      "id": "2026-12-08-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "China Daily",
+      "headline": "西安短剧团队公开算力账：竖屏每成片分钟二百至六百元",
+      "standfirst": "如果比较的是成本，先把模型算力、人力、重做和发行区分开。",
+      "paragraphs": [
+        "《中国日报》12 月 8 日刊发了对国内 AI 短剧制作及出海团队的采访。西安Asende 公司负责人 Wu Feng 说，他们的竖屏制作每分钟成片使用约 200 至 600 元算力，横屏算力高约 30% 到 50%。这个口径是生成支出，不包含编剧、剪辑、配音、发行开销，也不等于最后一条可用视频的模型定价。报道还询问买量与变现，但平台、地区及分成口径并不相同。两边数据一起看，能理解为什么同样能生成画面的团队，仍会在预算和收入上差很远。"
+      ],
+      "whyItMatters": "给 1–3 分钟样片估成本时，可以按项目记录可用镜头率、重抽成本和人工修正，而不只记录模型账单。",
+      "caveats": [
+        "这是一家受访团队的估算，不是全国均价，也不是所有横屏项目必然多出的费用。"
+      ],
+      "figures": [
+        "竖屏算力：¥200–600／成片分钟",
+        "该团队称横屏高约 30%–50%"
+      ],
+      "publishedAt": "2026-12-08T07:25:00+08:00",
+      "publishedAtNote": "China Daily 国内版网站标注北京时间 12 月 8 日 07:25 更新，署名 YU RAN。",
+      "sources": [
+        {
+          "name": "China Daily｜同稿国内入口",
+          "url": "https://www.chinadaily.com.cn/a/202612/08/WS6b174087e4b03ebf851a0cdf.html",
+          "role": "primary"
+        },
+        {
+          "name": "China Daily｜YU RAN 原发采访",
+          "url": "https://global.chinadaily.com.cn/a/202612/08/WS6b174087e4b03ebf851a0cdf.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-08T20:05:00+08:00",
+        "file": "2026-12-08/evening-06.png",
+        "alt": "西安 Asende 的几位工作人员在电脑旁制作 AI 短剧。",
+        "credit": "China Daily｜原报道所配西安 Asende 团队制作照片。",
+        "sourcePage": "https://www.chinadaily.com.cn/a/202612/08/WS6b174087e4b03ebf851a0cdf.html",
+        "retrievedFrom": "https://img2.chinadaily.com.cn/images/202612/08/6b174086e4b03ebf74651ee5.png"
+      }
+    },
+    {
+      "id": "2026-12-08-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "EU-China Film Festival",
+      "headline": "欧中电影节开放 AI 短片报名，提交即授予三年全球放映许可",
+      "standfirst": "已公开的短片也能报，但报名同时授出三年非商业整片放映权，不只是给评委看。",
+      "paragraphs": [
+        "欧中电影节 12 月 8 日开放 AI Cinema & Future Storytelling 征片。AI 短片接受不足 40 分钟的独立作品，20 分钟以内只是建议；已公开、展映或获奖的影片亦可申请。赛事免费，计划在中国展映，并于 2027 年 5 月下旬在布鲁塞尔颁奖和放映。规则更值得细看的是，正式提交就授予主办方三年的全球非独家、非商业整片放映许可，可用于合作巡展、教育交流及限定时段的线上放映。连续线上公开及商业发行则需另行授权。"
+      ],
+      "whyItMatters": "公开过的短片不必为了首映资格或片长先重剪，但权利不是只够投一个私密链接；有联合出品方的项目应先查谁可授权。",
+      "caveats": [
+        "中比放映的具体日期和场地以主办方后续公布为准。"
+      ],
+      "figures": [
+        "AI 短片 <40 分钟",
+        "3 年非商业放映许可",
+        "北京时间 2027-03-16 06:59 截止"
+      ],
+      "publishedAt": "2026-12-08T15:00:00+08:00",
+      "publishedAtNote": "布鲁塞尔 12 月 8 日 08:00 开放报名，合北京时间 15:00。",
+      "sources": [
+        {
+          "name": "欧中电影节｜征片与第 7 条授权",
+          "url": "https://www.eucnff.com/ai-cinema/call-for-entries-en/",
+          "role": "primary"
+        },
+        {
+          "name": "欧中电影节｜往届布鲁塞尔公开放映",
+          "url": "https://www.eucnff.com/films/brussels/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-08T20:05:00+08:00",
+        "file": "2026-12-08/evening-07.png",
+        "alt": "欧中电影节 AI Cinema & Future Storytelling 单元的官方标志及英文名称。",
+        "credit": "资料图｜欧中电影节 · 本次征片单元官方标识，不是放映现场。",
+        "sourcePage": "https://www.eucnff.com/ai-cinema/call-for-entries-en/",
+        "retrievedFrom": "https://www.eucnff.com/wp-content/plugins/eucnff-ai-cinema/assets/ai-cinema-official-logo-en.png"
+      }
+    },
+    {
+      "id": "2026-12-08-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Hongguo",
+      "headline": "年代 AI 短剧续作登顶红果新剧榜，平台显示六千七百二十一万热度",
+      "standfirst": "一个年代家庭故事拿到新剧榜第一，说明这个窗口不只有末世或玄幻靠续作维持观众。",
+      "paragraphs": [
+        "红果 12 月 8 日的 AI 剧新剧榜，把《七零：西水有佳彦》第三季列在首位，页面显示 6,721 万热度；该榜覆盖平台上架 3 天内的剧集。剧中冲突来自一家人的选择，包括卖掉铁饭碗、分家和高考后的离别，而不是主打视觉奇观。《荣耀归来，这个保镖不好惹》第四季与《身世有诈》第三季也出现在同一榜单前列。剧短短在当日更新中还将《七零：西水有佳彦》第三季列在综合热播榜第四。不同榜单和时间点的数字会变动，不应混用。"
+      ],
+      "whyItMatters": "评估角色能不能支撑一个系列，可以看续作有没有能力回到榜首，而不只看开篇的题材或生成画风是否新鲜。",
+      "caveats": [
+        "热度是平台由观看、互动等合成的指标，不是播放人数，也不能据此计算收入。"
+      ],
+      "figures": [
+        "AI 剧新剧榜第 1",
+        "平台快照 6,721 万热度"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "红果公开 AI 剧新剧榜标注 12 月 8 日更新；为抓取时快照。",
+      "sources": [
+        {
+          "name": "红果｜AI 剧新剧榜",
+          "url": "https://hongguoduanju.com/rank/new-ai-drama",
+          "role": "primary"
+        },
+        {
+          "name": "剧短短｜12 月 8 日综合榜观察",
+          "url": "https://www.juduanduan.com/2026/1208/8435.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "红果｜综合热播榜",
+          "url": "https://hongguoduanju.com/rank/hot-drama",
+          "role": "secondary"
+        },
+        {
+          "name": "短剧百科｜该季首播资料",
+          "url": "https://duanjubaike.org/zh-Hans/drama/140148",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-08T20:05:00+08:00",
+        "file": "2026-12-08/evening-08.webp",
+        "alt": "《七零：西水有佳彦》第三季平台剧集封面，两名角色在暖色户外场景中。",
+        "credit": "红果短剧｜该季官方剧集封面。",
+        "sourcePage": "https://hongguoduanju.com/rank/new-ai-drama",
+        "retrievedFrom": "https://p6-novel.byteimg.com/novel-pic/babd33169d51a90a9411beb9b5276ee8~tplv-shrink:640:0.webp"
+      }
+    },
+    {
+      "id": "2026-12-08-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Campaign Brief",
+      "headline": "两位创作者用 AI 画面反讽可口可乐旧圣诞广告，音乐坚持真人录制",
+      "standfirst": "用过去的 AI 圣诞广告当笑点，不等于整条片都用同一套工具。",
+      "paragraphs": [
+        "Adrian Elton 和 Marcus Byrne 做了一支以百事为主角的自发提案片，把可口可乐前两年生成式圣诞广告的视觉语言变成反讽。两人先有故事梗概和分镜，再由 Elton 制作 AI 关键帧，Byrne 把这些帧变成运动镜头，最后一起取舍镜头和剪辑。配乐有意不经 AI：据原报道，Elton 在自己的工作室完成作曲、演唱和录制，把熟悉的节日广告音乐语言变成笑点。Campaign Brief 的报道内嵌了整条短片。 这不是用一条指令自动产出整片的案例。"
+      ],
+      "whyItMatters": "做节日时尚片时，最值得拆的是人先写好反差，再决定哪层画面可以生成，哪层声音必须保留作者自己的节奏。",
+      "caveats": [
+        "两家品牌均没有委托或背书，这不是百事正式投放。"
+      ],
+      "figures": [
+        "两位创作者",
+        "音乐未用生成式 AI"
+      ],
+      "publishedAt": "2026-12-08T08:19:26+08:00",
+      "publishedAtNote": "Campaign Brief 发布元数据为悉尼 12 月 8 日 11:19:26。",
+      "sources": [
+        {
+          "name": "Campaign Brief｜制作分工及完整短片",
+          "url": "https://campaignbrief.com/adrian-elton-and-marcus-byrne-partner-up-to-create-the-christmas-ad-pepsi-should-have-made/",
+          "role": "primary"
+        },
+        {
+          "name": "Vimeo｜报道内嵌影片",
+          "url": "https://vimeo.com/1252221734",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-08T20:05:00+08:00",
+        "file": "2026-12-08/evening-09.jpg",
+        "alt": "自发圣诞广告提案片中，一名蓄胡子的人喝罐装百事。",
+        "credit": "Campaign Brief 刊载的提案片静帧｜Adrian Elton、Marcus Byrne；非品牌委托。",
+        "sourcePage": "https://campaignbrief.com/adrian-elton-and-marcus-byrne-partner-up-to-create-the-christmas-ad-pepsi-should-have-made/",
+        "retrievedFrom": "https://campaignbrief.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-8.18.22-am.jpg"
+      }
+    },
+    {
+      "id": "2026-12-08-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Cars24",
+      "headline": "印度汽车平台首支 AI 品牌片，让生成式动物陪审团审真人司机",
+      "standfirst": "法庭里的动物可以生成，司机的表演保留实拍，这条广告用两个制作环节撑住同一个笑点。",
+      "paragraphs": [
+        "Cars24 集团旗下 Vehicle Info 发布首支采用生成式 AI 的品牌短片，并与印度制作公司 Jouska Films 合作。片子把日常交通违规通知搬进一间由动物主导的法庭，反过来问人类为什么总要靠摄像头和罚单才守规矩。发布材料称，真人画面来自实拍，动物角色、表情和法庭环境则借助 AI 搭建。这里没有把真人表演也交给模型，而是让虚构陪审团承担最不适合常规实拍的部分，把真实情绪和反应留给演员。 据报道，这条片在品牌数字渠道发布。"
+      ],
+      "whyItMatters": "混合制作的实用分工是让 AI 处理世界观和非人角色，把喜剧停顿、人物反应及剪辑节奏当成导演工作。",
+      "caveats": [
+        "发布方没有公开完整镜头拆分、预算或独立的投放数据。"
+      ],
+      "figures": [
+        "Vehicle Info 首支 AI 品牌片"
+      ],
+      "publishedAt": "2026-12-07T20:40:53+08:00",
+      "publishedAtNote": "厂方发布稿刊载元数据为 12 月 7 日 18:10:53 印度标准时间。",
+      "sources": [
+        {
+          "name": "Vehicle Info 发布稿｜Hello Entrepreneurs 刊载",
+          "url": "https://helloentrepreneurs.com/press-release/vehicle-info-a-digital-vehicle-services-platform-by-the-cars24-group-makes-its-brand-film-debut-with-an-ai-generated-brand-film-104501/",
+          "role": "primary"
+        },
+        {
+          "name": "Viral Vault India｜影片与制作说明",
+          "url": "https://viralvaultindia.com/how-did-vehicle-info-turn-the-jungle-into-a-traffic-court/",
+          "role": "secondary"
+        },
+        {
+          "name": "Techno Sports｜成片报道",
+          "url": "https://technosports.co.in/vehicle-info-ai-film/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-08T20:05:00+08:00",
+        "file": "2026-12-08/evening-10.jpg",
+        "alt": "品牌片《The Animal Kingdom Court》的法庭画面，动物聚集在法庭中。",
+        "credit": "Vehicle Info / Jouska Films｜Hello Entrepreneurs 刊载的影片宣传素材。",
+        "sourcePage": "https://helloentrepreneurs.com/press-release/vehicle-info-a-digital-vehicle-services-platform-by-the-cars24-group-makes-its-brand-film-debut-with-an-ai-generated-brand-film-104501/",
+        "retrievedFrom": "https://helloentrepreneurs.com/wp-content/uploads/2026/12/Abizar-HE-designs-December-13-1.jpg"
+      }
+    }
+  ]
+}
