@@ -1,0 +1,457 @@
+{
+  "issueDate": "2026-12-08",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-08T10:09:36+08:00",
+  "retrievedThrough": "2026-12-08T10:00:00+08:00",
+  "slot": "10:00",
+  "slotNote": "北京时间 10:00 早报档。优先取过去 24 小时的新事实，不足补查至 48 小时；分钟不明处已标注。",
+  "title": "AI新闻速报",
+  "editorsNote": "本期 10 条，6 条主推，4 条国内新闻。四维球条目只写两套形式化证明的新核验和第二套代码，不重报早前手稿；MiniMax 条目只写伙伴日披露的训练数据。缺图条目标明原因，照常刊出。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-08-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Context",
+      "headline": "OpenAI 等四家启动工作组，想让 AI 助手换平台也能带走工作资料",
+      "standfirst": "四家公司承诺支持通用格式，让项目资料不必绑在一个助手里。",
+      "paragraphs": [
+        "OpenAI、微软、英伟达和 Notion 在 12 月 7 日发布联名信，成立工作组，承诺支持现有和新的通用格式与协议，让不同 AI 助手能在用户选择下读同一套知识库、使用同一套技能和指令，也能接手别的助手生成的文档。发起方把目标称为「上下文互操作」：这里的上下文不是模型本身，而是助手做事需要知道的背景、文件和规则。比如一个团队用一款助手把采访资料整理成稿，换另一款助手写脚本时，照这个设想，不必重新粘贴所有资料、重教团队写作规范。工作组向其他机构开放。公开信把用户能控制资料放在原则里，没有发布可直接安装的跨平台产品。"
+      ],
+      "whyItMatters": "真正有用的是降低换助手的成本：工具可以换，团队积累的资料和做事方式不用从头搭。",
+      "caveats": [
+        "四方签的是倡议，未公布统一迁移工具、具体上线时间或支持范围。"
+      ],
+      "figures": [
+        "四家发起方",
+        "12 月 7 日联名信"
+      ],
+      "publishedAt": "2026-12-08T01:31:00+08:00",
+      "publishedAtNote": "路透原发时间换算为北京时间；联名信标注 12 月 7 日",
+      "sources": [
+        {
+          "name": "联名公开信",
+          "url": "https://interoperable-context.org/letter",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/",
+          "role": "secondary"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "联名信主要提供标识和文字，未找到四方共同发布现场的可信配图。"
+      }
+    },
+    {
+      "id": "2026-12-08-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "AI policy",
+      "headline": "Anthropic CEO 支持有中国参与的全球可核验暂停，反对美国单独停",
+      "standfirst": "Amodei 给「暂停前沿 AI」划了一条很具体的线。",
+      "paragraphs": [
+        "Anthropic 首席执行官 Dario Amodei 在 X 上回复关于暂停 AI 研发的提问。他表示，不支持 Anthropic 单方面停，也不支持美国行业单方面停；如果能达成真正全球性的、可核验的安排，且中国参与，他支持尝试。他同时说，长期维持这样一项协议的可能性很低，认为各方分别放慢速度、再就部分风险协商，比全面叫停现实。这个说法厘清了他此前谈监管时容易被混在一起的两个主张：在本国给前沿研发设规则，不等于同意本国先停，或认为全球一纸协议就能解决问题。其公开回应之后，路透、彭博等媒体分别跟进。"
+      ],
+      "whyItMatters": "如果有人拿这场讨论证明「中美已谈妥暂停」，关键事实正相反：连如何验证所有人都停下来，还没有协议。",
+      "caveats": [
+        "这是 Amodei 个人公开表态，不是行业承诺、政府谈判结果或已执行的暂停。"
+      ],
+      "figures": [
+        "全球参与",
+        "可核验",
+        "不是美国单边停训"
+      ],
+      "publishedAt": "2026-12-07T11:31:00+08:00",
+      "publishedAtNote": "原帖为北京时间 12 月 7 日；正文由路透及 The Next Web 交叉核对",
+      "sources": [
+        {
+          "name": "Reuters 原发",
+          "url": "https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07/",
+          "role": "primary"
+        },
+        {
+          "name": "The Next Web 引原帖",
+          "url": "https://thenextweb.com/news/amodei-global-ai-pause-only-if-china-joins",
+          "role": "secondary"
+        },
+        {
+          "name": "Dario Amodei 原帖",
+          "url": "https://x.com/DarioAmodei/status/2129780817027379486",
+          "role": "secondary"
+        },
+        {
+          "name": "Anthropic · Dario Amodei 官方肖像。（图片来源）",
+          "url": "https://www.anthropic.com/company/leadership",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-08T10:09:36+08:00",
+        "file": "2026-12-08/morning-02.webp",
+        "alt": "Dario Amodei 的官方肖像",
+        "credit": "资料图｜Anthropic · Dario Amodei 官方肖像。",
+        "sourcePage": "https://www.anthropic.com/company/leadership",
+        "retrievedFrom": "https://assets.claude.com/755f591386038c5c00102aee16ac2f9245ba5d1e.jpg?fit=max&fm=webp&q=70&w=1600"
+      }
+    },
+    {
+      "id": "2026-12-08-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Compute funding",
+      "headline": "Jane Street 拟认购 CoreWeave 30 亿美元发行，为算力交付提供资金",
+      "standfirst": "资金先用来做完已有算力订单，而不是指向一批新订单。",
+      "paragraphs": [
+        "美国算力云公司 CoreWeave 12 月 7 日宣布，已为一笔 30 亿美元的股票和认股权证发行定价，Jane Street 同意认购。发行包括 700 万股普通股和可按约定条件取得 4300 万股的预付认股权证，另附有可在未来按每股 95 美元买入额外股份的权证；后者不是已经到账的现金。CoreWeave 在独立的融资更新里说，连同其他融资安排，公司预期有资金履行既有订单到 2027 年底。对读者来说，这笔交易更值得看的是现金何时进账、对应哪些交付义务，而不是公司在一天内又新增了多少客户。"
+      ],
+      "whyItMatters": "一张算力合同不是已经开机的机房。大型算力商仍要先拿到钱，才能把积压订单变成真正可用的容量。",
+      "caveats": [
+        "公告预计 12 月 9 日完成交割，仍有惯常条件；覆盖至 2027 年底是公司判断。"
+      ],
+      "figures": [
+        "30 亿美元",
+        "预期 12 月 9 日交割"
+      ],
+      "publishedAt": "2026-12-07T22:32:22+08:00",
+      "publishedAtNote": "公司公告 12 月 7 日；时分为 Reuters 首发换算",
+      "sources": [
+        {
+          "name": "CoreWeave 发行公告",
+          "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Announces-the-Pricing-of-a-3-0-Billion-Equity-Offering/default.aspx",
+          "role": "primary"
+        },
+        {
+          "name": "CoreWeave 融资说明",
+          "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Advances-Financing-Strategy-to-Fund-Existing-Backlog-Through-2027/default.aspx",
+          "role": "secondary"
+        },
+        {
+          "name": "Reuters 原发",
+          "url": "https://www.reuters.com/legal/transactional/coreweave-prices-3-billion-equity-offering-fund-backlog-through-2027-2026-12-07/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "证券发行公告仅附品牌识别；未核实可归档的本次交易或对应机房照片。"
+      }
+    },
+    {
+      "id": "2026-12-08-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "GPU delivery",
+      "headline": "摩尔线程披露两万张 GPU 交付，客户称已在同一个算力集群点亮",
+      "standfirst": "这是已交付的设备，不是签约意向；长期训练结果仍待公布。",
+      "paragraphs": [
+        "摩尔线程在交易所公告里披露，面向同一座客户主导建设的算力集群，MTT S5000 已完成两万张交付。公司说，根据终端客户反馈，相关设备已上架并点亮，计划主要用于大模型训练，也可支持推理。订单经过整机厂与经销渠道，公司交的是 GPU 产品，不是说自己承建了整个数据中心。交付、上电和稳定训练是三个不同阶段：这次公告能支持前两步，但没有公开这座集群跑某个大模型时的连续运转成绩。国内过去不少算力消息停在签约或建设规划，这次给了可以追问下一步的交付口径。"
+      ],
+      "whyItMatters": "国产算力比拼从芯片参数走到万卡同时上架后的实际表现；后续更有信息量的是长期训练吞吐和故障率。",
+      "caveats": [
+        "公告未公布终端客户名称及长期训练测评；不能把点亮写成已经稳定满负载运行。"
+      ],
+      "figures": [
+        "20,000 张 MTT S5000",
+        "单一集群"
+      ],
+      "publishedAt": "2026-12-06T22:03:00+08:00",
+      "publishedAtNote": "12 月 6 日晚已有公开报道；交易所文件落款 12 月 7 日。时间栏取中证智能财讯报道发布时间，不作点亮发生时刻。",
+      "sources": [
+        {
+          "name": "摩尔线程交易所公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-07/1225710450.PDF",
+          "role": "primary"
+        },
+        {
+          "name": "中国证券报·中证智能财讯",
+          "url": "https://finance.eastmoney.com/a/202612063948588324.html",
+          "role": "secondary"
+        },
+        {
+          "name": "摩尔线程产品页",
+          "url": "https://mthreads.com/product/S5000",
+          "role": "secondary"
+        },
+        {
+          "name": "摩尔线程 · MTT S5000 官方产品图，不是本次集群。（图片来源）",
+          "url": "https://en.mthreads.com/product/S5000",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-08T10:09:36+08:00",
+        "file": "2026-12-08/morning-04.webp",
+        "alt": "MTT S5000 产品图",
+        "credit": "资料图｜摩尔线程 · MTT S5000 官方产品图，不是本次集群。",
+        "sourcePage": "https://en.mthreads.com/product/S5000",
+        "retrievedFrom": "https://mt-website-prod.mthreads.com/en/image/product/s5000/row-3-1.jpg"
+      }
+    },
+    {
+      "id": "2026-12-08-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Math check",
+      "headline": "MIT 数学家核验两套 AI 形式化证明，均指向光滑四维球猜想的反例",
+      "standfirst": "新进展是两套独立代码均通过检查，不是把 OpenAI 旧论文当日首发。",
+      "paragraphs": [
+        "MIT 数学家 Andrew Sutherland 公布检查记录：OpenAI 和 Anthropic 两套互不共享代码的 Lean 证明均通过编译、证明内核等多种检查，指向同一个结论：存在一种四维形状，从拓扑上看像四维球，却不能在保持光滑结构的意义下把它变成标准四维球。OpenAI 的相关代码此前已经公开；本次新信息是 Anthropic 相关代码在 12 月 7 日公开，以及独立核验者把两套代码放在相同目标下对照。Lean 是一种把假设和推导步骤写成计算机可检查形式的工具。这和只让另一个聊天模型读一遍论文、说它「看起来对」不一样；验证记录明确列出了检查方式和覆盖范围。"
+      ],
+      "whyItMatters": "数学论文里最难核对的是中间大量步骤。这次有两套可检验的代码，也有第三方留下的核验记录。",
+      "caveats": [
+        "核验针对公开形式化目标，不是对所有配套论文的审查或奖项裁决，也不是三维庞加莱猜想。"
+      ],
+      "figures": [
+        "两套 Lean 代码",
+        "12 月 7 日 UTC 独立核验记录"
+      ],
+      "publishedAt": "2026-12-08T06:16:00+08:00",
+      "publishedAtNote": "MIT 页面所列最后核验时间为 UTC 12 月 7 日 22:16",
+      "sources": [
+        {
+          "name": "MIT Andrew Sutherland 核验记录",
+          "url": "https://math.mit.edu/~drew/exotic4sphere/",
+          "role": "primary"
+        },
+        {
+          "name": "OpenAI 数学仓库历史",
+          "url": "https://github.com/openai/math/blob/main/history.md",
+          "role": "secondary"
+        },
+        {
+          "name": "Anthropic 相关独立证明代码",
+          "url": "https://github.com/manolesc/ExoticFourSphere",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "独立验证页主要是代码和记录，未找到与这次核验对应的可归档照片。"
+      }
+    },
+    {
+      "id": "2026-12-08-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Personal agents",
+      "headline": "Meta 将个人助手 Muse 上线欧盟，发邮件和消费前须经用户批准",
+      "standfirst": "欧盟成年人现在可以用 Muse，不只是拿它回答问题。",
+      "paragraphs": [
+        "Meta 12 月 7 日宣布，个人 AI 助手 Muse 在欧盟向 18 岁及以上用户推出，覆盖 iOS、Android 和网页版。它可以在用户授权后连接邮件、日历等工具，处理多步骤任务。比如先整理活动选项，再准备发给同行者的邮件；Meta 称，发送、购买等重要动作会先征求同意。公司还称，每个 Muse 使用独立的云端虚拟电脑，并允许用户决定它记住什么；基础使用免费，也提供额度更多的订阅。与美国早先的推出不同，本次确认的是欧盟覆盖。Meta 提到未来几个月会把 Muse 带到 AI 眼镜，公告没有说眼镜端已经上线。"
+      ],
+      "whyItMatters": "对想用 AI 助手的人来说，最值得比的不是聊天措辞，而是它能接入哪些工作，以及每一步由谁拍板。",
+      "caveats": [
+        "数据边界与审批行为是厂商口径；眼镜上线和各地区实际功能仍需分别确认。"
+      ],
+      "figures": [
+        "欧盟 18 岁及以上",
+        "iOS、Android、网页"
+      ],
+      "publishedAt": "2026-12-07T12:00:00-08:00",
+      "publishedAtNote": "Meta 官网只标 12 月 7 日；时间栏仅为日级编排，不表示官方发布时分。",
+      "sources": [
+        {
+          "name": "Meta 欧盟公告",
+          "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "官方主图是品牌角色海报，未核实可归档的本次上线照片；不拿宣传插图作新闻照片。"
+      }
+    },
+    {
+      "id": "2026-12-08-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Robotics",
+      "headline": "成都推出两米高工业人形机器人，研发方称整机可搬超五十公斤",
+      "standfirst": "鸿鹄贰号把目标定在工厂搬运，而不是展厅跑跳。",
+      "paragraphs": [
+        "成都人形机器人创新中心公开了面向工业和工程场景的「鸿鹄贰号」。据科技日报采访报道，整机身高 2.05 米、自重 100 公斤，配 74 个关节自由度。研发方公布整机负载超过 50 公斤，并把重件上下料、仓储搬运作为目标。它还将环境认知、任务规划、关节控制放进同一套系统。两米高能带来够到更多工作台的可能，也会让转身空间、碰撞防护、工作区域隔离更重要。把这类机型跟轻型展示机器人相比，后面该看的不是谁摆出的姿势更漂亮，而是在负重和狭窄工位里重复完成任务的稳定性。"
+      ],
+      "whyItMatters": "它提供了一个观察点：工厂买的是重复交付的能力，不是发布会演示里的一次成功。",
+      "caveats": [
+        "负载等为研发方数据；未见公开独立长测、量产数量和客户使用报告。"
+      ],
+      "figures": [
+        "2.05 米",
+        "自重 100 公斤",
+        "厂商称负载超 50 公斤"
+      ],
+      "publishedAt": "2026-12-07T10:00:39+08:00",
+      "publishedAtNote": "12 月 7 日公开报道；科技日报原发报道由澎湃号发布",
+      "sources": [
+        {
+          "name": "科技日报记者报道",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34647765",
+          "role": "primary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/853.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "每日经济新闻",
+          "url": "https://www.nbd.com.cn/articles/2026-12-07/4671674.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-08T10:09:36+08:00",
+        "file": "2026-12-08/morning-07.webp",
+        "alt": "鸿鹄贰号整机画面",
+        "credit": "科技日报｜鸿鹄贰号公开报道配图。",
+        "sourcePage": "https://www.thepaper.cn/newsDetail_forward_34647765",
+        "retrievedFrom": "https://imgpai.thepaper.cn/pphimage/20261207/5a46f9fa-eab2-4d16-b399-a67b0d9a5dc3.jpg"
+      }
+    },
+    {
+      "id": "2026-12-08-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Research trial",
+      "headline": "Claude Code 试验发现研究开题多 14%，六个月未见论文产出明显增加",
+      "standfirst": "更快写出分析代码，不意味着写论文也同样提速。",
+      "paragraphs": [
+        "Anthropic 研究团队发表一项随机对照试验。他们把约 400 个短期 Claude Code 账号随机提供给尚未在研究中采用编程智能体的定量社科研究者，并跟踪实验组和对照组六个月。与对照组相比，获得账号的一组启动的实证研究项目多 14%，更常用 AI 清理数据、分析和做稳健性检验，但公开或提交的论文数没有显著增加。由模型辅助打分的论文质量也未出现显著变化。研究者说，受访者提到最常见的问题往往是拿不到数据，或者卡在写作，不完全是编程。团队另跟踪了较早自行采用工具的一组，那组的结果不能当成本次随机干预的因果证据。"
+      ],
+      "whyItMatters": "如果用 AI 做调研，除了记录开了多少题，更应该看哪些结果最后被验证、写完和交付。",
+      "caveats": [
+        "该样本限于定量社科；账号是两个月短期赠送，质量评价含模型打分，不能推广到所有行业。"
+      ],
+      "figures": [
+        "约 400 个随机分配账号",
+        "开题多 14%",
+        "六个月追踪"
+      ],
+      "publishedAt": "2026-12-07T12:00:00-08:00",
+      "publishedAtNote": "官网只标 12 月 7 日；中午仅作日级稿件排序锚点",
+      "sources": [
+        {
+          "name": "Anthropic 试验与结果",
+          "url": "https://www.anthropic.com/research/social-science-rct",
+          "role": "primary"
+        },
+        {
+          "name": "Anthropic 工作论文",
+          "url": "https://www.anthropic.com/research/working-papers/2026-03",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "研究页提供结果图表，并非试验现场；未找到合格的对应资料照片。"
+      }
+    },
+    {
+      "id": "2026-12-08-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Model training",
+      "headline": "MiniMax 复盘 M4 训练，称两个月内强化学习系统吞吐提升五倍",
+      "standfirst": "这次的新信息是训练系统怎么改，不是 M4 再发布一次。",
+      "paragraphs": [
+        "MiniMax 创始人闫俊杰在上海伙伴日复盘了 M4 的训练，称过去两个月里，强化学习系统的吞吐提升到了原来的五倍。他说，公司围绕约 2.7 万亿参数的底座做多方向实验，再把二十多个专家模型整合进 M4。团队重新做了集群、沙盒和存储等基础设施，原因之一是并行跑这些实验时，模型不光要算，还要频繁读、写和传输大量数据。演讲中新披露的流程，比一张跑分表更能解释大模型公司为什么既花钱买算力，也花力气重做训练系统。五倍说明同一家公司报告了工程提效，不是说 M4 的回答质量或外部用户的生成速度涨了五倍。"
+      ],
+      "whyItMatters": "这能看出模型团队的另一场竞争：不只是谁买得到芯片，也是谁能把有限的算力更快地变成有效实验。",
+      "caveats": [
+        "五倍是厂商对自己系统的比较，未公布可独立核实的同口径测评。"
+      ],
+      "figures": [
+        "五倍系统吞吐",
+        "二十多个专家模型"
+      ],
+      "publishedAt": "2026-12-06T15:04:00+08:00",
+      "publishedAtNote": "12 月 6 日伙伴日；时间来自演讲文字来源标注",
+      "sources": [
+        {
+          "name": "伙伴日演讲实录（演讲原话摘录）",
+          "url": "https://www.waytoagi.com/kb/columns/m3-m4-minimax",
+          "role": "primary"
+        },
+        {
+          "name": "科创板日报现场报道",
+          "url": "https://m.cls.cn/detail/2554170",
+          "role": "secondary"
+        },
+        {
+          "name": "投资界整理",
+          "url": "https://news.pedaily.cn/202612/572866.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "21 世纪经济报道｜现场采访",
+          "url": "https://m.sfccn.com/2026/12-6/wNMDE0MDdfMjMyOTQwNg.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-08T10:09:36+08:00",
+        "file": "2026-12-08/morning-09.webp",
+        "alt": "MiniMax 伙伴日现场，闫俊杰演讲",
+        "credit": "21 世纪经济报道｜MiniMax 伙伴日现场配图。",
+        "sourcePage": "https://m.sfccn.com/2026/12-6/wNMDE0MDdfMjMyOTQwNg.html",
+        "retrievedFrom": "https://ocmsmedia.sfccn.com/vod-4310da/image/default/7F628AE84B87469B894DCC26E3799D88-6-2.png"
+      }
+    },
+    {
+      "id": "2026-12-08-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Industry standards",
+      "headline": "工信部公开 213 项行业标准清单，含 AI 模型管理平台技术要求",
+      "standfirst": "这次是技术标准的正式公布，不是面向个人用户的新监管禁令。",
+      "paragraphs": [
+        "工业和信息化部在 12 月 7 日公开第 33 号公告，批准的 213 项行业标准中，通信行业占 185 项，清单列有《人工智能 产品服务 模型管理平台技术要求》。对同时使用多个模型的机构，模型需要上线、切换、维护，不能只靠一个聊天窗口管理；有了专门面向管理平台的标准，就可以用同一套公开文本对照平台，不必只看供应商各自的宣传词。公告还同期刊出 151 项行业计量技术规范，属于另一个清单。公告成文日为 11 月 27 日，官网到 12 月 7 日对外公布，因此今天的变化是读者可见正式清单，而不是过去两周已有标准重发。"
+      ],
+      "whyItMatters": "对搭建企业模型平台的团队，值得存的是具体标准和适用范围，不是把公告里的 213 写成「213 条 AI 新规」。",
+      "caveats": [
+        "213 是跨行业总数；具体要求与适用日期以附件的对应条目为准。"
+      ],
+      "figures": [
+        "213 项跨行业标准",
+        "通信行业 185 项"
+      ],
+      "publishedAt": "2026-12-07T11:29:00+08:00",
+      "publishedAtNote": "工信部网页显示的正式发布时间",
+      "sources": [
+        {
+          "name": "工信部第 33 号公告及附件",
+          "url": "https://wap.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_f3f361a601554e13be796be52955460a.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "工信部公布了文件和附件，未找到相关现场图；不以文件截图替代。"
+      }
+    }
+  ]
+}
