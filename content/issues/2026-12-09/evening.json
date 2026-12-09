@@ -1,0 +1,501 @@
+{
+  "issueDate": "2026-12-09",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "slot": "20:00",
+  "slotNote": "北京时间 20:00 档；查完整 48 小时，区分实际首发与本期制作披露。",
+  "title": "AI电影与视频速报",
+  "updatedAt": "2026-12-09T20:13:45+08:00",
+  "retrievedThrough": "2026-12-09T20:00:00+08:00",
+  "editorsNote": "10 条、6 条主推。真人表演和生成特效怎么分工，独立创作者又如何把短集剪成长片，是这期最值得拆的两条线。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-09-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Goodwatch",
+      "headline": "TrueShort 把 AI 动画做成儿童订阅服务，首批推出九部剧约百集",
+      "standfirst": "这次不是卖生成工具，而是把一批动画直送家庭客厅，测试家长愿不愿订阅。",
+      "paragraphs": [
+        "TrueShort 宣布面向 2 至 12 岁儿童及家庭推出无广告动画服务 Goodwatch。在 Variety 同日采访中，公司称首批有九部原创节目、合计约 100 集，并给出每月 14.99 美元的价格。该公司在洛杉矶组织小型制作组，由编剧、导演、剪辑和技术人员协作，称能在约十天内把一个节目从构思推进到完成。对比以情绪钩子推广单部短剧的打法，这个项目押的是孩子会不会回来看同一组角色，家长又会不会为整个片库持续付费。"
+      ],
+      "whyItMatters": "看的是能不能维持一个值得续费的片库，而不是某部 AI 动画能不能一次吸引点击。",
+      "caveats": [
+        "节目数量、制作周期和增长计划为公司向媒体披露，不能当作独立审计的产能；尚无留存数据。"
+      ],
+      "figures": [
+        "首批约 100 集",
+        "9 部节目",
+        "14.99 美元/月"
+      ],
+      "publishedAt": "2026-12-08T23:00:00+08:00",
+      "publishedAtNote": "Variety 首发时间为 12 月 8 日 15:00 UTC。",
+      "sources": [
+        {
+          "name": "Variety｜首发专访",
+          "url": "https://variety.com/2026/digital/news/trueshort-ai-childrens-platform-goodwatch-1236968163/",
+          "role": "primary"
+        },
+        {
+          "name": "Goodwatch｜官方 App Store 页面",
+          "url": "https://apps.apple.com/us/app/goodwatch-original-shows/id6761436542",
+          "role": "secondary"
+        },
+        {
+          "name": "Advanced Television｜产品上线报道",
+          "url": "https://www.advanced-television.com/2026/12/08/trueshort-launches-goodwatch-platform/",
+          "role": "secondary"
+        },
+        {
+          "name": "BroadwayWorld｜TrueShort 发布信息",
+          "url": "https://www.broadwayworld.com/bwwtv/article/TrueShort-Launches-GOODWATCH-Animation-Streaming-Platform-for-Kids-and-Families-20261208",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-09T20:13:45+08:00",
+        "file": "2026-12-09/evening-01.webp",
+        "alt": "Goodwatch 团队合影，一群人围在显示动画节目标识的屏幕旁。",
+        "credit": "TrueShort／Goodwatch 团队宣传图，经 Variety 发布。",
+        "sourcePage": "https://variety.com/2026/digital/news/trueshort-ai-childrens-platform-goodwatch-1236968163/",
+        "retrievedFrom": "https://variety.com/wp-content/uploads/2026/12/image001-1.jpg"
+      }
+    },
+    {
+      "id": "2026-12-09-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "HBO",
+      "headline": "HBO 放出《哈利·波特》正式预告，导演称剧集没有用 AI 生成画面",
+      "standfirst": "同样是大量后期的奇幻剧，HBO 选择先把这版剧集的制作边界讲清楚。",
+      "paragraphs": [
+        "HBO 于 12 月 8 日公开《哈利·波特与魔法石》剧版的正式预告，第一季共八集，圣诞节将先播两集。执行制片人兼导演 Mark Mylod 同日接受 Deadline 采访，说剧集没有使用 AI 来生成或创作内容。这个表态不是说没有电脑特效；正式预告里的魔法、奇兽和空间仍然是视效呈现。值得注意的是，这次制作团队在上线前就区分了两件容易被混在一起的事：画面是不是数字做的，以及表演和画面是不是由生成模型做出来的。"
+      ],
+      "whyItMatters": "如果在给奇幻项目写制作说明，可以像这次一样把实拍、传统视效和生成部分分开写，让观众知道具体争论的是什么。",
+      "caveats": [
+        "没有用 AI 是导演对本剧的表述，并非对供应商工作流的独立审计。"
+      ],
+      "figures": [
+        "第一季 8 集",
+        "圣诞节先播 2 集"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 8 日（美国东部时间）公开预告与采访。",
+      "sources": [
+        {
+          "name": "HBO｜正式预告与播出安排",
+          "url": "https://press.wbd.com/us/media-release/hbo-unveils-official-trailer-harry-potter-and-philosophers-stone",
+          "role": "primary"
+        },
+        {
+          "name": "Deadline｜Mylod 原采访",
+          "url": "https://deadline.com/2026/12/harry-potter-mark-mylod-no-ai-hbo-1237233995",
+          "role": "secondary"
+        },
+        {
+          "name": "TVLine｜追踪报道",
+          "url": "https://www.tvline.com/2339602/harry-potter-director-no-ai-hbo-series/",
+          "role": "secondary"
+        },
+        {
+          "name": "HBO Max｜官方正式预告",
+          "url": "https://www.youtube.com/watch?v=5wUzpKCAD6k",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-09T20:13:45+08:00",
+        "file": "2026-12-09/evening-02.webp",
+        "alt": "《哈利·波特与魔法石》正式预告封面，哈利和罗恩在圣诞树旁交谈。",
+        "credit": "HBO Max｜官方正式预告封面",
+        "sourcePage": "https://www.youtube.com/watch?v=5wUzpKCAD6k",
+        "retrievedFrom": "https://i.ytimg.com/vi/5wUzpKCAD6k/maxresdefault.jpg"
+      }
+    },
+    {
+      "id": "2026-12-09-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Holywater",
+      "headline": "与 Fox 合作一年做出四十部竖屏剧，Holywater 新开 AI 片厂接外单",
+      "standfirst": "有一家平台开始对外卖自己的制片能力，但签下的剧集数量和实际交付不能混为一谈。",
+      "paragraphs": [
+        "Holywater 联合创始人 Bogdan Nesvit 12 月 8 日告诉 Deadline，Fox 入股一年多以来，双方已完成计划中 200 部竖屏剧的 40 部。公司同时开设 Holywater Tech Pictures，要用生成技术给自有服务与外部客户做竖屏、横屏和品牌内容，并称已经与年初收购的视效团队 Jeynix 分开。把短剧制作变成对外服务，意味着第三方有机会把自己的 IP 交给既能制作又有发行入口的伙伴；但 Fox 的数字也提醒制片方，签下一张片单与把每部拍完、推到观众面前差得很远。"
+      ],
+      "whyItMatters": "值得看它未来给外部创作者的是制作报价、发行合作，还是以权利换资源的混合条件。",
+      "caveats": [
+        "40 部来自联合创始人披露，不代表全部使用 AI；新工作室未公开报价、版权及分账条款。"
+      ],
+      "figures": [
+        "已完成 40 部",
+        "原计划 200 部",
+        "开放三类内容制作"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 8 日美国时间刊出的原采访；未核实具体时刻。",
+      "sources": [
+        {
+          "name": "Deadline｜Nesvit 原采访",
+          "url": "https://deadline.com/2026/12/fox-holwater-deal-analyzed-farmer-wants-wife-secret-society-1237242429/",
+          "role": "primary"
+        },
+        {
+          "name": "The Generated｜核对 Jeynix 当前对外制作服务",
+          "url": "https://thegenerated.com/stories/holywater-ai-studio-exits-jeynix-20261209",
+          "role": "secondary"
+        },
+        {
+          "name": "Jeynix｜工作室官网",
+          "url": "https://jeynix.com/",
+          "role": "secondary"
+        },
+        {
+          "name": "ShorStory｜采访数字摘要与口径",
+          "url": "https://news.shorstory.com/en/articles/daily-2026-12-09/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-09T20:13:45+08:00",
+        "file": "2026-12-09/evening-03.webp",
+        "alt": "Holywater Tech 联合创始人 Bogdan Nesvit 的肖像。",
+        "credit": "资料图｜Holywater Tech 联合创始人肖像，经 The Generated 刊登；非此次访谈现场。",
+        "sourcePage": "https://thegenerated.com/stories/holywater-ai-studio-exits-jeynix-20261209",
+        "retrievedFrom": "https://media.thegenerated.com/c96308ba-79c4-479f-9123-3800fcbe1443.jpg"
+      }
+    },
+    {
+      "id": "2026-12-09-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Vidu",
+      "headline": "生数开放两套实时视频模型，让数字角色边说话边换装换景",
+      "standfirst": "这次有权重和代码可供核验，不只是一段展示视频；可交互场景仍要区分在线试玩与本地部署。",
+      "paragraphs": [
+        "生数科技和清华团队开放 Vidu S3 的数字人和实时编辑两套模型。数字人模型能在视频已经开始之后接收文字、语音与新的图像参考；编辑模型则在连续画面里替换衣服、道具或背景，力求让身体动作接得上。团队将 1080p 实时效果放在多卡加速条件下讨论，仓库还区分命令行和交互制作界面的硬件要求。对做互动影片的人，最可检验的不是让角色说一句话，而是让她先拿起一件道具，再走到另一处，接到新命令后依然记得上一秒手里有什么。"
+      ],
+      "whyItMatters": "可以用已有在线入口做直播间或互动角色原型，先测道具、人物和动作能不能跨指令接续。",
+      "caveats": [
+        "开放权重不等于不限地区使用；遵照官方许可，1080p 实时不是单卡承诺。"
+      ],
+      "figures": [
+        "两套权重",
+        "最高 1080p 实时输出（官方条件）",
+        "代码与试玩入口"
+      ],
+      "publishedAt": "2026-12-07T22:05:00+08:00",
+      "publishedAtNote": "官方 X 于 12 月 7 日 14:05 UTC 宣告开放，12 月 9 日有国内报道；不同于此前的 S2。",
+      "sources": [
+        {
+          "name": "生数科技｜模型演示和体验",
+          "url": "https://www.genspi.com/zh/vidu-s3/",
+          "role": "primary"
+        },
+        {
+          "name": "Vidu AI｜开放公告",
+          "url": "https://x.com/ViduAI_official/status/2129940341440786600",
+          "role": "secondary"
+        },
+        {
+          "name": "生数科技｜代码和许可",
+          "url": "https://github.com/shengshu-ai/Vidu-S3",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家｜国内发布报道",
+          "url": "https://www.ithome.com/1/038/998.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-09T20:13:45+08:00",
+        "file": "2026-12-09/evening-04.webp",
+        "alt": "Vidu S3 官方实时数字人演示，一位穿白裙的角色站在灰色空间里。",
+        "credit": "生数科技｜官方模型演示静帧，不是实拍或独立测试。",
+        "sourcePage": "https://www.genspi.com/zh/vidu-s3/",
+        "retrievedFrom": "https://www.genspi.com/assets/avatar-live-DU_JRmu3.mp4"
+      }
+    },
+    {
+      "id": "2026-12-09-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "REAnime",
+      "headline": "真人版《鬼灭之刃》公开视效预算，AI 做火焰，演员仍在现场打",
+      "standfirst": "《鬼灭之刃》同人短片把动作、补光和火焰分给不同的人和工具，不让模型重做整场表演。",
+      "paragraphs": [
+        "12 月 8 日，英国行业媒体 Broadcast 披露，RE:Anime 的《炼狱杏寿郎对猗窝座》视效开支约 1.5 万美元，报道列出的参照预算为 5 万至 6 万美元。原片已于 12 月 3 日上线，这次新增的是成本比较与流程细节。导演 Nik Shaw 在片页说明，演员的打斗由真人现场完成；团队把实拍底片交给视效艺术家，再用 Beeble 改夜景光线，用生成视频做火焰与火龙，另借助生成静帧做调色参考。这样处理可以保住接触时机、受力和表演，同时把原本难以负担的效果放进画面。"
+      ],
+      "whyItMatters": "最值得拆的是：先拿到可剪的身体动作，再让火光为原来的重击服务。",
+      "caveats": [
+        "金额是制作方估算的视效开支，不是短片总预算，也不是普遍可复现的节省率。"
+      ],
+      "figures": [
+        "约 11 分钟",
+        "视效约 1.5 万美元",
+        "对照估算 5 万至 6 万美元"
+      ],
+      "publishedAt": "2026-12-09T00:08:00+08:00",
+      "publishedAtNote": "Broadcast 于 12 月 8 日 16:08 UTC 新披露；正片 12 月 3 日首发。",
+      "sources": [
+        {
+          "name": "Broadcast｜预算与流程新披露",
+          "url": "https://www.broadcastnow.co.uk/production-and-post/reanime-films-merges-human-performance-genai-and-traditional-vfx/5223188.article",
+          "role": "primary"
+        },
+        {
+          "name": "RE:Anime｜全片与导演制作说明",
+          "url": "https://www.youtube.com/watch?v=GNnltK3lreM",
+          "role": "secondary"
+        },
+        {
+          "name": "Animation World Network｜视效制作流程",
+          "url": "https://www.awn.com/news/live-action-demon-slayer-fan-film-pairs-practical-fights-ai-vfx",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-09T20:13:45+08:00",
+        "file": "2026-12-09/evening-05.webp",
+        "alt": "《炼狱杏寿郎对猗窝座》官方封面，蓝紫光中的猗窝座。",
+        "credit": "RE:Anime｜创作者发布的影片封面。",
+        "sourcePage": "https://www.youtube.com/watch?v=GNnltK3lreM",
+        "retrievedFrom": "https://i.ytimg.com/vi/GNnltK3lreM/maxresdefault.jpg"
+      }
+    },
+    {
+      "id": "2026-12-09-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "LucXee",
+      "headline": "露曦影科复盘《诅咒之潮》：四名实习生参与十天主制作，累计近两亿播放",
+      "standfirst": "这家公司公开把输出规模和质检数据放在一起：生成得快，不等于有多少镜头能用。",
+      "paragraphs": [
+        "露曦影科创始人李建男在 12 月 9 日刊出的采访里说，黑暗奇幻短剧《诅咒之潮》由四名实习生参与主要制作，主要周期约十天，TikTok 首周播放过亿，累计接近两亿。她也披露了公司另外一组数据：7 月 9 日至 11 月 16 日，导演组共打回 37,271 个 AI 镜头，因画质被打回的仅占极小部分，更多涉及走位、连戏、物理动作和情绪。两组数据不是同一个分母：前者是单剧案例，后者是公司四个多月的质检记录。"
+      ],
+      "whyItMatters": "训练助理时，可以把「走位、前后镜头接不接得上、演员的反应对不对」列为三项独立返工原因，而不是只说不够清晰。",
+      "caveats": [
+        "播放和制作周期为公司经采访披露，未拿到 TikTok 后台，不等同于独立观众；十天不等于全流程。"
+      ],
+      "figures": [
+        "4 名实习生",
+        "主要制作约 10 天",
+        "累计接近 2 亿播放（公司口径）"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 9 日原发采访；未核实具体时刻。",
+      "sources": [
+        {
+          "name": "短剧自习室｜李建男原访谈",
+          "url": "https://duanju007.com/post/30296",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-09T20:13:45+08:00",
+        "file": "2026-12-09/evening-06.webp",
+        "alt": "新加坡 ATF 的露曦影科展位和显示器。",
+        "credit": "资料图｜露曦影科在新加坡 ATF 2026 的展位，来源：短剧自习室。并非《诅咒之潮》剧照。",
+        "sourcePage": "https://duanju007.com/post/30296",
+        "retrievedFrom": "https://duanju007.com/wp-content/uploads/2026/12/9628bdf6414456879d893bec8c6c9700.jpeg"
+      }
+    },
+    {
+      "id": "2026-12-09-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "NetShort",
+      "headline": "新加坡团队制作韩语 AI 短剧，五十多集恋爱奇幻剧定档 NetShort",
+      "standfirst": "创意、配音和发行可以在三个市场完成，电视剧的语言不再等于制作公司的母语。",
+      "paragraphs": [
+        "Variety 12 月 9 日报道，新加坡公司 August Pictures 拥有原创点子，MO2 Media 负责 AI 制作，短剧《My Boyfriend Is a Black Cat》预计明年 1 月在 NetShort 全球推出。故事里，一位住在首尔半地下室的漫画作者发现，她捡到的脾气不好的黑猫，竟是一位失踪的演员。全剧五十多集，每集约 90 秒至两分钟；制作方说韩语声音、角色和场景有生成技术参与，写作、导演和剪辑仍由人做。同一场行业披露还出现面向印度尼西亚的千部产量计划，但不是这部剧的集数或交付成果。"
+      ],
+      "whyItMatters": "如果要给自己的 IP 做跨境试播，可以先定受众语言和当地编剧，再决定配音和制作放在哪儿。",
+      "caveats": [
+        "1 月为计划上线；没有公开确切日、观看数据或对大规模生产的验证。"
+      ],
+      "figures": [
+        "50 多集",
+        "单集 90–120 秒",
+        "计划 2027 年 1 月上线"
+      ],
+      "publishedAt": "2026-12-09T16:53:00+08:00",
+      "publishedAtNote": "Variety 首发时间为 12 月 9 日 08:53 UTC。",
+      "sources": [
+        {
+          "name": "Variety｜首发采访与定档",
+          "url": "https://variety.com/2026/tv/news/ai-microdrama-my-boyfriend-is-a-black-cat-netshort-1236969817/",
+          "role": "primary"
+        },
+        {
+          "name": "ALFA TV｜项目信息交叉核对",
+          "url": "https://alfatv.ba/vijest/ai-serija-my-boyfriend-is-a-black-cat-stize-na-netshort-uz-plan-za-hiljadu-ai-drama-za-indoneziju",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-09T20:13:45+08:00",
+        "file": "2026-12-09/evening-07.webp",
+        "alt": "韩语短剧的宣传画面，穿外套的黑猫被手写箭头标出。",
+        "credit": "《My Boyfriend Is a Black Cat》项目宣传图，经 Variety 刊登。",
+        "sourcePage": "https://variety.com/2026/tv/news/ai-microdrama-my-boyfriend-is-a-black-cat-netshort-1236969817/",
+        "retrievedFrom": "https://variety.com/wp-content/uploads/2026/12/My-Boyfriend-Is-a-Black-Cat.jpg"
+      }
+    },
+    {
+      "id": "2026-12-09-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Gui Fu Lai Sheng",
+      "headline": "千七拆解一人做出百六十六分钟机甲片：估算花费不到千元",
+      "standfirst": "这次能学的是如何把 57 集重剪成长片，以及所谓千元成本没有算进哪些东西。",
+      "paragraphs": [
+        "AI 微果酱 12 月 8 日刊出创作者千七的访谈。做工程质检的他用业余时间把自己的网络小说改成漫画和 57 集漫剧，11 月又花二十多天补镜头、加章节之间的过渡、换配乐并重做部分声音，剪成 166 分钟的《归复来生》。现金开支不到 1000 元是他对会员与充值的估算，大量素材来自免费额度与自己的素材库；近半年的个人劳动不在这笔账里。电影版另加了七八分钟序章：对打算把短集剪成长片的人，这个新增部分比简单把所有集数拼起来更值得看。"
+      ],
+      "whyItMatters": "想用短集孵化长片，先为章节之间设计过渡，再决定哪些镜头值得重生成。",
+      "caveats": [
+        "现金为创作者自估，非商业长片全成本；原片已先上线，新闻点是这次披露制作细账的访谈。"
+      ],
+      "figures": [
+        "166 分钟",
+        "源自 57 集",
+        "现金支出估算低于 1000 元"
+      ],
+      "publishedAt": "2026-12-08T12:15:00+08:00",
+      "publishedAtNote": "12 月 8 日刊发制作访谈，不是电影首映日。",
+      "sources": [
+        {
+          "name": "AI 微果酱｜千七原访谈",
+          "url": "https://www.woshipm.com/ai/6507058.html",
+          "role": "primary"
+        },
+        {
+          "name": "AcFun｜作者主页含完整影片",
+          "url": "https://m.aixifan.com/upPage/12294300",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-09T20:13:45+08:00",
+        "file": "2026-12-09/evening-08.webp",
+        "alt": "《归复来生》访谈配图，红色机甲正面发出紫光。",
+        "credit": "千七作品画面，经 AI 微果酱访谈刊登。",
+        "sourcePage": "https://www.woshipm.com/ai/6507058.html",
+        "retrievedFrom": "https://image.woshipm.com/wp-files/sha256/d6/91/d6914514ef0125a1753e4566cc242623f97221a32ebd51284e738a93bc0ee560.png"
+      }
+    },
+    {
+      "id": "2026-12-09-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "GoodShort",
+      "headline": "GoodShort 联创谈编剧授权：允许用 AI 制作，不等于同意训练",
+      "standfirst": "平台如何获得制作权与模型训练权，可以在合同里被写成两件独立的事。",
+      "paragraphs": [
+        "GoodShort 联合创始人 Brenda Cheong 在 12 月 7 日美国时间刊出的访谈中说，平台用作者原创材料训练模型须有授权和合同。对应的 Good Script 官方条款更具体：征稿本身不用于训练或微调；后续即使达成选购、开发、收购或制作协议，训练权也不自动包含，要另外书面约定。项目一旦进入制作，条文仍允许把生成工具用在可视化、制作、本地化和营销里。因此，一家平台可以被授权拍你的剧，却不能仅凭这项权利就用剧本改进自己的模型。"
+      ],
+      "whyItMatters": "给 AI 原生平台发项目时，训练权、制作权、署名和最终版审批应分开谈。",
+      "caveats": [
+        "赛事已结束；具体条款不应外推到每个 GoodShort 项目，也没有公开后续签约范本。"
+      ],
+      "figures": [
+        "书面另签训练授权",
+        "覆盖选购、开发、收购及制作协议的默认例外"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "美国时间 12 月 7 日下午刊发原访谈，对应北京时间 12 月 8 日；竞赛条款并非本周新生效。",
+      "sources": [
+        {
+          "name": "Pulse 2.0｜Brenda Cheong 原访谈",
+          "url": "https://pulse2.com/goodshort-profile-brenda-cheong-interview/",
+          "role": "primary"
+        },
+        {
+          "name": "GoodShort｜FilmFreeway 正式参赛条款",
+          "url": "https://filmfreeway.com/GoodShort",
+          "role": "secondary"
+        },
+        {
+          "name": "The Generated｜对照条款与访谈",
+          "url": "https://thegenerated.com/stories/goodshort-ai-training-writer-scripts-20261208",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-09T20:13:45+08:00",
+        "file": "2026-12-09/evening-09.webp",
+        "alt": "GoodShort 联合创始人 Brenda Cheong 肖像。",
+        "credit": "资料图｜GoodShort 联合创始人肖像，来源：Pulse 2.0 原访谈。",
+        "sourcePage": "https://pulse2.com/goodshort-profile-brenda-cheong-interview/",
+        "retrievedFrom": "https://cdn.pulse2.com/cdn/2026/12/Brenda-Cheong-400x600.jpeg"
+      }
+    },
+    {
+      "id": "2026-12-09-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Dreamina",
+      "headline": "即梦放出向佐首部 AI 短剧《大官人》片段，十二月十日先播五集",
+      "standfirst": "明星形象不是只出现在一分钟广告里，这次要在连续短剧里撑住角色。",
+      "paragraphs": [
+        "即梦短剧官方账号 12 月 8 日发布《大官人》的抢先片段，并明确 12 月 10 日首播五集；向佐也在抖音账号说明这是自己的第一部 AI 短剧。宣传把现代博士与古代举人的身份错位放在同一个角色身上，用雪夜戏让观众先看角色怎样说话、怎样反应，而不是先解释整个设定。对制作团队，首批五集提供了比单支预告更具体的检验：人物面貌、口音、服装和行为是否能跨镜头保持一致，观众能不能在认出明星之后依然相信这是故事里的人。"
+      ],
+      "whyItMatters": "对比官方片段和上线后的五集，重点不用只看面部细节，可以观察同一角色遇到不同人物时，表演有没有变化。",
+      "caveats": [
+        "截稿时仅发布片段和首播安排，五集尚未上线；不推断使用工具的范围或肖像合同。"
+      ],
+      "figures": [
+        "12 月 10 日首播",
+        "先播 5 集"
+      ],
+      "publishedAt": "2026-12-08T14:31:00+08:00",
+      "publishedAtNote": "微博认证账号 12 月 8 日 14:31 发布首批安排。",
+      "sources": [
+        {
+          "name": "即梦短剧｜官方抢先片段与首播公告",
+          "url": "https://www.sina.cn/news/detail/5373859891251312.html",
+          "role": "primary"
+        },
+        {
+          "name": "向佐｜抖音原帖",
+          "url": "https://www.douyin.com/video/7716391736393665801",
+          "role": "secondary"
+        },
+        {
+          "name": "即梦短剧｜官方海报",
+          "url": "https://www.sina.cn/news/detail/5373927523095475.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedAt": "2026-12-09T20:13:45+08:00",
+        "file": "2026-12-09/evening-10.webp",
+        "alt": "《大官人》宣传物料，向佐的角色站在雪中。",
+        "credit": "即梦短剧官方微博｜《大官人》宣传图。",
+        "sourcePage": "https://www.sina.cn/news/detail/5373927523095475.html",
+        "retrievedFrom": "https://wx4.sinaimg.cn/middle/006HIlRlly1ijtf0nze57j32303lonpf.jpg"
+      }
+    }
+  ]
+}
