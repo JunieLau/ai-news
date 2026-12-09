@@ -1,0 +1,466 @@
+{
+  "issueDate": "2026-12-09",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-09T10:08:58+08:00",
+  "retrievedThrough": "2026-12-09T10:08:58+08:00",
+  "slot": "10:00",
+  "slotNote": "北京时间 10:00 档；实际截稿见 retrievedThrough。优先最近 24 小时，并补查完整 48 小时。",
+  "title": "AI新闻速报",
+  "editorsNote": "10 条，6 条主推，国内 4 条。新限制是 Claude 平台使用规则，非美国立法；Atlas 开放的是报告，权重仍待发布。缺图如实标明。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-09-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Anthropic",
+      "headline": "Anthropic 收紧 Claude 使用规则，连认证安全人员也不能用它开发新解密方法",
+      "standfirst": "这次是 Claude 平台规则真的变了，不是美国已经立法叫停研究。",
+      "paragraphs": [
+        "Anthropic 在 12 月 8 日更新使用规则，禁止用户用 Claude 开发新的、或改进已有的、用于破解广泛采用的加密技术的方法。限制也适用于通过身份审核的安全研究人员。此前报道的是美国国家安全局讨论的方案，以及两家模型公司披露的研究发现；这一次能确认的变化，是一家模型厂商把边界写进自己的产品规则。Anthropic 说，修补过时加密配置、升级依赖等日常防御工作仍应可以进行。对安全团队而言，要分清工具还能帮忙修什么，哪些研究可能被平台拦下。"
+      ],
+      "whyItMatters": "模型能做什么与平台允许客户做什么，开始明确分开。",
+      "caveats": [
+        "这是 Anthropic 的平台政策，不是全行业禁令，也不意味着日常互联网加密已被攻破。"
+      ],
+      "figures": [
+        "12 月 8 日更新",
+        "覆盖已认证用户"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 8 日（源当地日期）；主来源不提供可核对的精确钟点。",
+      "sources": [
+        {
+          "name": "Claude 更新日志",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/anthropic-bars-claude-use-new-methods-break-encryption-2026-12-08/",
+          "role": "secondary"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/d5b36b40e9086d99e62387ff016e37dc",
+          "role": "secondary"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "role": "secondary"
+        },
+        {
+          "name": "Anthropic 官方团队页",
+          "url": "https://www.anthropic.com/company/leadership",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-09/morning-01.jpg",
+        "alt": "资料图｜Anthropic · 联合创始人 Sam McCandlish 官方肖像",
+        "credit": "资料图｜Anthropic · 联合创始人 Sam McCandlish 官方肖像（Anthropic 官方团队页）",
+        "sourcePage": "https://www.anthropic.com/company/leadership",
+        "retrievedFrom": "https://assets.claude.com/99e69f466595bb64dc2704017695c5d9614ec957.jpg?fit=max&fm=webp&q=70&w=1200",
+        "retrievedAt": "2026-12-09T02:08:58.191Z"
+      }
+    },
+    {
+      "id": "2026-12-09-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "ByteDance",
+      "headline": "字节跳动调整组织架构，梁汝波兼管大模型，五个平台整合部分团队",
+      "standfirst": "大模型负责人由 CEO 兼任，内容平台的算法与研发也一起调整。",
+      "paragraphs": [
+        "12 月 8 日，字节跳动启动一轮组织架构调整。科创板日报从公司方面获悉，CEO 梁汝波兼任大模型部门负责人，创造力服务平台负责人谭待向其汇报。抖音、TikTok、今日头条、番茄小说和红果短剧涉及的产品战略、研发、算法团队按职能整合，分别由不同负责人负责。对创作者来说，这不是新的流量政策，也不是几个 App 合成一个，而是研发资源和汇报关系改变。接下来值得看的是，模型与创作工具是否会更快进入这些内容平台，以及哪些产品会率先试用。"
+      ],
+      "whyItMatters": "创作工具、推荐系统与大模型都在这轮组织调整里；目前真正变动的是团队分工。",
+      "caveats": [
+        "尚未公布对创作者的分发、变现或产品权限改动。"
+      ],
+      "figures": [
+        "五个信息平台",
+        "12 月 8 日"
+      ],
+      "publishedAt": "2026-12-08T20:03:00+08:00",
+      "publishedAtNote": "科创板日报原发，北京时间。",
+      "sources": [
+        {
+          "name": "科创板日报",
+          "url": "https://api3.cls.cn/share/article/2556542",
+          "role": "primary"
+        },
+        {
+          "name": "证券时报·人民财讯",
+          "url": "https://www.stcn.com/article/detail/4372201.html",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/038/841.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "字节跳动官网",
+          "url": "https://www.bytedance.com/commitments",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-09/morning-02.jpg",
+        "alt": "资料图｜字节跳动 · 官方办公园区照片",
+        "credit": "资料图｜字节跳动 · 官方办公园区照片（字节跳动官网）",
+        "sourcePage": "https://www.bytedance.com/commitments",
+        "retrievedFrom": "https://lf-package-sg.feishucdn.com/obj/atsx-throne-sg/hire-fe-prod/bytedance_official_website/static/image/c8bbbb86c6cd9c1aed6e0b41bcea7dacc0dc3638.243d46903c.png",
+        "retrievedAt": "2026-12-09T02:08:58.191Z"
+      }
+    },
+    {
+      "id": "2026-12-09-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Spirit AI",
+      "headline": "千寻智能开放机器人模型权重，500 小时数据在公司评测中胜过上一代",
+      "standfirst": "新变化是权重、推理代码与微调工具对外开放。",
+      "paragraphs": [
+        "千寻智能于 12 月 8 日宣布开放具身基础模型 Spirit v1.8。公司比较了相近模型规模与统一评测条件：新版用 500 小时数据预训练，动作预测误差已低于用 5000 小时训练的上一代。团队还将模型适配到自研机器人 Moz 1，用真实设备测试此前没有见过的场景。公开材料给开发者一套可复跑的起点，不必只根据一段机器人做沙拉的视频判断效果。在真实部署中，能否处理陌生物体和失误，仍要按目标设备与实际环境另外验证。"
+      ],
+      "whyItMatters": "机器人学习数据不只是越多越好，数据配比和质量也会影响后续工作量。",
+      "caveats": [
+        "500 小时与 5000 小时是动作预测误差对比，不是家务成功率翻十倍；真机测试为厂商口径。"
+      ],
+      "figures": [
+        "500 小时对比 5000 小时",
+        "970 次真机测试",
+        "公司报成功率 40.4%"
+      ],
+      "publishedAt": "2026-12-08T15:47:00+08:00",
+      "publishedAtNote": "澎湃新闻报道时间，北京时间；研究页署名日期较早，本条只写 12 月 8 日对外公开发布。",
+      "sources": [
+        {
+          "name": "千寻智能 GitHub",
+          "url": "https://github.com/Spirit-AI-Tech/spirit-v1.8",
+          "role": "primary"
+        },
+        {
+          "name": "千寻智能研究页",
+          "url": "https://www.spirit-ai.com/research/spirit-v1-8",
+          "role": "secondary"
+        },
+        {
+          "name": "北京日报（北京市科委转载）",
+          "url": "https://www.ncsti.gov.cn/kjdt/xwjj/202612/t20261208_268128.html",
+          "role": "secondary"
+        },
+        {
+          "name": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34651781",
+          "role": "secondary"
+        },
+        {
+          "name": "广州日报报道",
+          "url": "https://huacheng.gz-cmc.com/pages/2026/12/08/81a197c3495d43079b05e84b1a6500f9.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-09/morning-03.jpg",
+        "alt": "千寻智能机器人在厨房台面前演示家务操作",
+        "credit": "广州日报报道",
+        "sourcePage": "https://huacheng.gz-cmc.com/pages/2026/12/08/81a197c3495d43079b05e84b1a6500f9.html",
+        "retrievedFrom": "https://oss.gz-cmc.com/pgcr/root/huacheng/upload/news/image/2026/12/08/1796712316346031641.jpg",
+        "retrievedAt": "2026-12-09T02:08:58.191Z"
+      }
+    },
+    {
+      "id": "2026-12-09-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "World Labs",
+      "headline": "World Labs 公布 Atlas 完整报告，计划明年初开放 140 亿参数模型权重",
+      "standfirst": "这次公开的是建造三维世界的方法，不是权重已经下载。",
+      "paragraphs": [
+        "World Labs 在 12 月 8 日发布 Atlas 的完整技术报告，说明同一个模型如何用图像或视频推测新视角，既能重建已有空间，也能把没有拍到的部分生成出来。报告披露的最终模型为 140 亿参数；团队同时表示计划于 2027 年初发布代码和权重。对需要做美术预演、空间勘景或互动原型的团队，值得留意的是它如何把真实素材与虚构空间接在一起，不必先把所有角度都拍齐。但走到新视角时，看起来连贯的部分未必就是现场本来的样子。"
+      ],
+      "whyItMatters": "对沉浸式制作，关键是区分哪些地方是重建，哪些地方是模型补出来的。",
+      "caveats": [
+        "报告不等于开源交付；精确发布日期、许可证及本地运行成本仍待确认。"
+      ],
+      "figures": [
+        "140 亿参数",
+        "代码与权重计划 2027 年初公开"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 8 日（源当地日期）；主来源不提供可核对的精确钟点。",
+      "sources": [
+        {
+          "name": "World Labs",
+          "url": "https://worldlabs.ai/blog/atlas-paper",
+          "role": "primary"
+        },
+        {
+          "name": "Unite.AI",
+          "url": "https://www.unite.ai/world-labs-details-atlas-architecture-and-plans-open-model-release/",
+          "role": "secondary"
+        },
+        {
+          "name": "World Labs 官方制作幕后",
+          "url": "https://worldlabs.ai/case-studies/bringing-marble-to-life",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-09/morning-04.jpg",
+        "alt": "资料图｜World Labs · Marble 宣传片片场团队合照，非 Atlas 发布现场",
+        "credit": "资料图｜World Labs · Marble 宣传片片场团队合照，非 Atlas 发布现场（World Labs 官方制作幕后）",
+        "sourcePage": "https://worldlabs.ai/case-studies/bringing-marble-to-life",
+        "retrievedFrom": "https://worldlabs.ai/images/marble-labs/visualize/marketing/group.jpg",
+        "retrievedAt": "2026-12-09T02:08:58.191Z"
+      }
+    },
+    {
+      "id": "2026-12-09-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Concept",
+      "headline": "Concept 获 1800 万美元种子融资，推出按工作岗位配置的 AI 助手",
+      "standfirst": "客户给的是岗位目标，而不是每次重新发一条指令。",
+      "paragraphs": [
+        "12 月 8 日，Concept 公开推出 Operator，并宣布获得 a16z 领投的 1800 万美元种子融资。它的做法是像招新同事一样配置助手：先给岗位目标和所需的工作资料，再决定它可以接触哪些系统、什么时候必须请人批准。公司展示的客户例子里，助手找出闲置的 GPU 服务，关停前由人批准。这样的系统和一次性提示的区别是，它在一段时间内围绕同一个目标找下一步，而不仅是把一条请求答完。案例来自早期参与者，还不足以说明多数公司能据此少招一个人。"
+      ],
+      "whyItMatters": "判断一款岗位型助手是否有用，可以先看它何时主动停下来找人，而不是只看它自动做了多少事。",
+      "caveats": [
+        "试点案例为公司披露，不是独立验证的就业影响或普遍效率数据。"
+      ],
+      "figures": [
+        "种子轮 1800 万美元",
+        "a16z 领投"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 8 日（源当地日期）；主来源不提供可核对的精确钟点。",
+      "sources": [
+        {
+          "name": "Concept",
+          "url": "https://concept.dev/blog/introducing-operator",
+          "role": "primary"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-09/morning-05.jpg",
+        "alt": "Concept 发布 Operator 的官方封面",
+        "credit": "Concept 官方公告",
+        "sourcePage": "https://concept.dev/blog/introducing-operator",
+        "retrievedFrom": "https://concept.dev/landing/og/introducing-operator.png?v=2026-12-08-seed",
+        "retrievedAt": "2026-12-09T02:08:58.191Z"
+      }
+    },
+    {
+      "id": "2026-12-09-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "DeepSeek",
+      "headline": "DeepSeek 运营主体入股上海温宇瓦力，三个月内第三次布局具身智能",
+      "standfirst": "这次能核实的是工商股东变更，不是 DeepSeek 发布了机器人。",
+      "paragraphs": [
+        "科创板日报 12 月 8 日援引工商资料报道，上海温宇瓦力新增杭州深度求索人工智能基础技术研究有限公司为股东，后者是 DeepSeek 的运营主体。温宇瓦力于 2026 年 8 月成立，登记业务包括智能机器人研发。这是继参与宇树科技战略配售、联合机构投资理格万物之后，该媒体统计的第三次具身智能布局。三笔投资的对象不同：有机器人本体企业，也有做控制模型的团队。眼下只能确认投资关系，不能据此判断 DeepSeek 会自己做硬件、向对方提供自家模型，或推出一款能购买的产品。"
+      ],
+      "whyItMatters": "观察大模型厂商如何进入现实空间，股东名单比招聘传闻更具体。",
+      "caveats": [
+        "投资金额、持股比例和实际产品合作未在所引报道披露。"
+      ],
+      "figures": [
+        "三个月内第三次（科创板日报统计）"
+      ],
+      "publishedAt": "2026-12-08T12:42:00+08:00",
+      "publishedAtNote": "科创板日报记者报道时间，北京时间；工商变更的精确钟点未见披露。",
+      "sources": [
+        {
+          "name": "科创板日报",
+          "url": "https://api3.cls.cn/share/article/2555847",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "原文未给本次投资或相关公司的可归档官方照片。"
+      }
+    },
+    {
+      "id": "2026-12-09-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Pew",
+      "headline": "美国偶尔从 AI 聊天机器人看新闻的人升至 15%，仅 1% 把它当首选",
+      "standfirst": "用的人多了，但离取代新闻网站或社交平台还很远。",
+      "paragraphs": [
+        "Pew Research Center 发布一项对 5166 名美国成年人的调查。15% 表示至少有时会用 AI 聊天机器人获取新闻，高于 2025 年的 9%；65% 表示从不，只有 1% 把聊天机器人列为首选的新闻获取渠道。在曾经通过这类工具看新闻的人中，57% 说至少有时会看到自己认为不准确的内容。数字反映的是受访者自述，不是平台的真实阅读量。对创作者和编辑来说，聊天机器人正在成为入口，但读者点不点原始报道，以及工具如何归因给各家媒体，是另一回事。"
+      ],
+      "whyItMatters": "入口变多不等于信任同步增长；原始出处依然决定读者能否核实信息。",
+      "caveats": [
+        "调研于 8 月开展，12 月发布；样本是美国成年人，不代表全球。"
+      ],
+      "figures": [
+        "5166 名受访者",
+        "9% 升至 15%",
+        "仅 1% 首选"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 7 日（源当地日期）；主来源不提供可核对的精确钟点。",
+      "sources": [
+        {
+          "name": "Pew Research Center",
+          "url": "https://www.pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "原报告主图含 Getty 素材，未确认转载授权；不把调查图表当作现场照片。"
+      }
+    },
+    {
+      "id": "2026-12-09-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Meta",
+      "headline": "Meta 推出 Muse Ember 1.1，长提示词不再加价，缓存读取降价一半",
+      "standfirst": "Meta 降的不是单一榜单分数，而是开发者反复提交同一份资料的账单。",
+      "paragraphs": [
+        "Meta 于 12 月 8 日上线轻量模型 Muse Ember 1.1，供 Muse Code 和模型 API 使用。官方公布的常规定价为每百万输入词元 0.07 美元、输出 0.35 美元，比 1.0 低 30%；复用已缓存的输入，读取价格下调 50%，长提示词不再额外收取溢价。词元是模型处理文本和计费的单位。变化对反复读同一套代码、资料或项目手册的助手最有意义，因为这些任务不必每轮都按原来的长输入费用计费。至于能省多少，还要看输入能否命中缓存，以及模型需要重试几次。"
+      ],
+      "whyItMatters": "比较 AI 工作流成本，除了单价，还应看一项任务要跑多少轮。",
+      "caveats": [
+        "成本和速度测量有测试条件，不代表所有开发工具都会等比例降价或提速。"
+      ],
+      "figures": [
+        "输入、输出单价降 30%",
+        "缓存读取单价降 50%",
+        "每百万输出词元 0.35 美元"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 8 日（源当地日期）；主来源不提供可核对的精确钟点。",
+      "sources": [
+        {
+          "name": "Meta AI Research",
+          "url": "https://research.meta.ai/blog/muse-ember-1-1",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-09/morning-08.jpg",
+        "alt": "Meta 为 Muse Ember 1.1 发布绘制的官方封面，浅蓝色线框图",
+        "credit": "Meta 官方研究博客",
+        "sourcePage": "https://research.meta.ai/blog/muse-ember-1-1",
+        "retrievedFrom": "https://research.meta.ai/articles/muse-ember-1-1/social/muse-ember-1-1-social-v1.jpg",
+        "retrievedAt": "2026-12-09T02:08:58.191Z"
+      }
+    },
+    {
+      "id": "2026-12-09-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "HPC-AI Tech",
+      "headline": "潞晨科技完成新融资，投后估值 71 亿元，下一步瞄准国产芯片算力",
+      "standfirst": "71 亿元是投后估值，既不是融资额，也不是算力采购额。",
+      "paragraphs": [
+        "潞晨科技 12 月 8 日宣布完成新一轮融资。投资界报道，OPPO、光环新网和中文在线等 11 家机构参加，投后估值为 71 亿元人民币。潞晨做的是训练和运行模型的基础软件，公司表示接下来将围绕国产芯片提高训练和推理效率，并向企业供给私有模型和调用额度。对开发团队来说，换芯片并非只换一台机器，还要看软件能否跑得稳、同一任务跑完要花多少钱。此次融资说明有投资人愿意为这一层投入，但并不等于某个部署已经达到特定规模。"
+      ],
+      "whyItMatters": "国产芯片能否成为可用的替代品，也取决于上面跑的软件。",
+      "caveats": [
+        "未披露本轮融资金额、领投方或新客户订单。"
+      ],
+      "figures": [
+        "投后估值 71 亿元",
+        "11 家参投机构"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 8 日（源当地日期）；主来源不提供可核对的精确钟点。",
+      "sources": [
+        {
+          "name": "投资界",
+          "url": "https://m.pedaily.cn/news/572950",
+          "role": "primary"
+        },
+        {
+          "name": "界面新闻",
+          "url": "https://www.jiemian.com/article/15423324.html",
+          "role": "secondary"
+        },
+        {
+          "name": "大河财立方",
+          "url": "https://www.dahecube.com/live/905803.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "报道未附可核验的本轮现场照；未取得清晰、有出处的公司资料图。"
+      }
+    },
+    {
+      "id": "2026-12-09-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "DatologyAI",
+      "headline": "DatologyAI 融资 1 亿美元，把企业自己的资料变成可用的模型训练数据",
+      "standfirst": "投资人押注的是训练之前的数据整理，而不是再买一个通用聊天机器人。",
+      "paragraphs": [
+        "DatologyAI 宣布获得 1 亿美元 B 轮融资，估值 10 亿美元，由 Bain Capital Ventures 和 NEA 共同领投。它做的是从企业已有资料、授权内容和公开数据里筛选、配比数据，供模型继续训练，而不是只把原始文本接进搜索框。团队展示了自己实验中的基线对比，但市场上哪些团队真能积累足量的自有资料，以及训练、更新的长期成本如何，目前不能从融资数字推出来。对掌握大量专业档案的机构，这至少给出了一条区别于购买通用模型订阅的选择。"
+      ],
+      "whyItMatters": "同样一批资料，用来查找和用来训练是两件事；对拥有专业数据的团队，后者开始成为一门独立生意。",
+      "caveats": [
+        "性能结果为公司自测，不能推及其他数据集；融资额不代表收入。"
+      ],
+      "figures": [
+        "B 轮 1 亿美元",
+        "估值 10 亿美元"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 7 日（源当地日期）；主来源不提供可核对的精确钟点。",
+      "sources": [
+        {
+          "name": "DatologyAI",
+          "url": "https://www.datologyai.com/blog/announcing-our-series-b-to-enable-every-enterprise-to-build-frontier-level-ai-from-its-own-data",
+          "role": "primary"
+        },
+        {
+          "name": "公司新闻稿",
+          "url": "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-09/morning-10.jpg",
+        "alt": "DatologyAI B 轮融资官方发布配图",
+        "credit": "DatologyAI 官方公告",
+        "sourcePage": "https://www.datologyai.com/blog/announcing-our-series-b-to-enable-every-enterprise-to-build-frontier-level-ai-from-its-own-data",
+        "retrievedFrom": "https://www.datologyai.com/api/media/file/DatologyAI%20Series%20B%20_LinkedIn%20post%20Rectangle-1200x630-uPk8ZH5dEE2IR1uuBJaGssGKLLxOvt.jpg",
+        "retrievedAt": "2026-12-09T02:08:58.191Z"
+      }
+    }
+  ]
+}
