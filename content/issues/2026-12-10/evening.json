@@ -1,0 +1,444 @@
+{
+  "issueDate": "2026-12-10",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-10T20:06:00+08:00",
+  "retrievedThrough": "2026-12-10T20:06:00+08:00",
+  "slot": "20:00",
+  "slotNote": "北京时间 20:00 档，按实际取材时间截稿；优先 24 小时，复核 48 小时内新动作与新披露。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "今晚十条。看 AI 怎样进入短片制作、平台发片、影展评选，以及能让观众动手的互动内容。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-10-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Publicis",
+      "headline": "Publicis 用一周多拍节日动作短片：保留真人表演，用 AI 做飞天戏",
+      "standfirst": "广告集团让两位高管演自己，把生成式特效用在笑点上。",
+      "paragraphs": [
+        "12 月 9 日，法国广告集团 Publicis 发布年末短片《The Cozy Wishes》。片中，想安心过节的 Arthur Sadoun 遇上偏要搞大场面的 Maurice Lévy；喷气背包和飞天桥段是两种性格的冲突，也是这条片子的笑点。制作团队受访称，从构想到完成花了一周多。官方片尾名单保留了摄影、服装、美术、虚拟制作、剪辑、调色、作曲和声音，也列出了专门的 AI 与合成岗位。速度来自把真人表演与生成镜头分工，而不是把整条片交给一个模型。"
+      ],
+      "whyItMatters": "想借 AI 做喜剧，先把表演和反应镜头拍准，再决定哪些夸张镜头值得生成。",
+      "caveats": [
+        "一周多是团队披露的制作周期，不是净工时；预算没有公开。"
+      ],
+      "figures": [
+        "从构想到成片：一周多"
+      ],
+      "publishedAt": "2026-12-09T21:00:00+08:00",
+      "publishedAtNote": "官方通讯稿 12 月 9 日 08:00 美东。",
+      "sources": [
+        {
+          "name": "Publicis｜发布与完整制作名单",
+          "url": "https://www.publicisgroupe.com/en/news/press-releases/publicis-presents-the-cozy-wishes",
+          "role": "primary"
+        },
+        {
+          "name": "The Stable｜制作周期与流程",
+          "url": "https://www.thestable.com.au/publicis-groupe-maurice-levy-in-a-jetpack-arthur-sadoun-in-pyjamas-this-years-annual-wish-is/",
+          "role": "secondary"
+        },
+        {
+          "name": "Publicis｜完整短片",
+          "url": "https://youtu.be/eiZim27vyF8",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-10/evening-01.jpg",
+        "alt": "《The Cozy Wishes》官方成片缩略图",
+        "credit": "Publicis 官方成片缩略图，画面是标题 The Wishes。",
+        "sourcePage": "https://youtu.be/eiZim27vyF8",
+        "retrievedFrom": "https://i.ytimg.com/vi/eiZim27vyF8/maxresdefault.jpg",
+        "retrievedAt": "2026-12-10T20:06:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "AI FILM GALA",
+      "headline": "海南 AI 电影展公布年度之选，《什么是苹果？》获长片之选",
+      "standfirst": "AI 电影专项奖已公布，不是 12 月 12 日揭晓的金椰奖。",
+      "paragraphs": [
+        "12 月 9 日，海南岛国际电影节 AI 电影展公布年度之选。LibTV 的颁奖页可查到七项年度获选作品：长片《什么是苹果？》、剧集《伴生人》，另有《齿》获导演之选、《爱！爱！爱！》获编剧之选、《贝蒂》获数字表演之选、《最后的答案》获影像之选、《韦某某》获实验影像之选。同页另列 36 小时黑客松的三个名次，由《流俗之地》居首。两组不能合算作十个年度正赛奖；也不能把现场展映片单当成得奖名单。报道获奖结果时，最好把作品、团队与所获类别一起列出，读者才知道应该看哪一种创作能力。"
+      ],
+      "whyItMatters": "单设编剧与数字表演奖，让观众能按叙事、表演和影像分别找参考，而不必只比较生成质量。",
+      "caveats": [
+        "公开颁奖页可核到七项年度之选与三个黑客松名次，不据此推断其他奖项归属。"
+      ],
+      "figures": [
+        "7 项可核年度之选；3 个黑客松名次"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "现场结果于 12 月 9 日揭晓；官方结果页面无精确发布时间。",
+      "sources": [
+        {
+          "name": "LibTV｜官方结果及作品图",
+          "url": "https://www.liblib.tv/activity/68",
+          "role": "primary"
+        },
+        {
+          "name": "海南岛国际电影节｜奖项所属板块",
+          "url": "https://www.hiiff.net/industry/ai/",
+          "role": "secondary"
+        },
+        {
+          "name": "Animation World｜现场结果报道",
+          "url": "https://awnchina.cn/from-generation-to-cinema-ai-film-gala-closes-in-sanya-with-a-cinema-grade-yardstick/?english=English",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-10/evening-02.webp",
+        "alt": "导演之选《齿》的官方作品图",
+        "credit": "LibTV 颁奖页作品图，非颁奖现场。",
+        "sourcePage": "https://www.liblib.tv/activity/68",
+        "retrievedFrom": "https://libtv-res.liblib.art/upload-images/d17295323f2e4f5aa46f6e8b6c6cf330/db50ef7e9bfe968b4364169bb084d20a272fcc9e.png?x-oss-process=image%2Fresize%2Cw_900%2Cm_lfit%2Fformat%2Cwebp",
+        "retrievedAt": "2026-12-10T20:06:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Astrocade",
+      "headline": "Astrocade 新融 6000 万美元，要用玩家的选择推荐可玩作品",
+      "standfirst": "平台披露 10 月有超 1500 万月玩家，试图用玩法行为而不只靠点进来的次数分发。",
+      "paragraphs": [
+        "美国可玩内容平台 Astrocade 12 月 9 日宣布获得 6000 万美元 B-1 轮融资，由 Sequoia 和 Peak XV 共同领投，GV 参投。公司称累计融资为 1.25 亿美元；10 月月度玩家超过 1500 万，总游玩次数达 3.5 亿。平台允许创作者生成并发布小游戏，而这轮公告把重点放在发行：两个用户在同一作品里停留十分钟，一个解谜、另一个竞速，平台希望借这些行为推荐不同作品。用户量、游玩次数以及创作者收入是三件不同的事。"
+      ],
+      "whyItMatters": "互动短内容如果用行动而非点击做分发信号，开场就应该让观众做一件值得做的事。",
+      "caveats": [
+        "玩家与游玩数据来自公司，未审计；不把融资额解读为创作者收入。"
+      ],
+      "figures": [
+        "本轮 6000 万美元；累计 1.25 亿美元；10 月超 1500 万月玩家"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Astrocade 官博标 12 月 9 日，未给钟点。",
+      "sources": [
+        {
+          "name": "Astrocade｜融资及平台指标",
+          "url": "https://www.astrocade.com/blog/astrocade-125-million-funding",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-10/evening-03.png",
+        "alt": "Astrocade 公告展示平台上的多款游戏",
+        "credit": "Astrocade 官方融资公告视觉。",
+        "sourcePage": "https://www.astrocade.com/blog/astrocade-125-million-funding",
+        "retrievedFrom": "https://www.astrocade.com/_next/image?q=75&url=https%3A%2F%2Fdstpt0i8yrnxz.cloudfront.net%2Fastrocade-internal%2Fastrocade-125-million-funding-announcement.png&w=750",
+        "retrievedAt": "2026-12-10T20:06:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Artefact",
+      "headline": "法国 Artefact AI 影展进入观众投票期，最高奖附院线预告放映",
+      "standfirst": "已有入选作品页；观众奖与评审选出的 1 万欧元大奖是两条线。",
+      "paragraphs": [
+        "Artefact 与法国院线 mk2 合办的第三届 AI 电影节，按赛程于 12 月 9 日进入观众投票期，至 2027 年 1 月 13 日。Anton Ariki 的动画短片《KAIROS》已有独立作品页和投票入口，主创称作品约三分钟，以两段时代的相似处境串起人物的选择。本届主题是连接及断连，章程要求前期、制作和后期均用到生成工具。1 万欧元大奖由赛事另行评定，同时带来在 mk2 院线正片前放映获奖作品预告的机会；并不是投一次票就决定头奖。"
+      ],
+      "whyItMatters": "这给短片两种触达路径：让观众先在线碰到作品，再把获奖片的预告带进线下院线。",
+      "caveats": [
+        "已核到作品页和投票入口；未代投，也不把入选写成获奖。"
+      ],
+      "figures": [
+        "投票至 1 月 13 日；大奖 1 万欧元"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "官方规则给出投票开始日 12 月 9 日，没有精确时刻。",
+      "sources": [
+        {
+          "name": "Artefact AI Film Festival｜《KAIROS》作品及投票页",
+          "url": "https://artefact-ai-film-festival.com/gallery/6abab730851d2",
+          "role": "primary"
+        },
+        {
+          "name": "Artefact × mk2｜本届赛程与奖项",
+          "url": "https://www.artefact-ai-film-festival.com/",
+          "role": "secondary"
+        },
+        {
+          "name": "EuGFA｜本轮观众投票报道",
+          "url": "https://eugfa.org/briefing/artefact-ai-film-festival-vote",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-10/evening-04.png",
+        "alt": "动画《KAIROS》官方入选作品封面",
+        "credit": "Artefact AI Film Festival 作品页。",
+        "sourcePage": "https://artefact-ai-film-festival.com/gallery/6abab730851d2",
+        "retrievedFrom": "https://artefact-ai-film-festival.com/_next/image?q=75&url=https%3A%2F%2Fstorage.googleapis.com%2Faiff-v3-prod%2F6abab730851d2%2Fthumbnail-TN_KAIROS.png&w=750",
+        "retrievedAt": "2026-12-10T20:06:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "ATF",
+      "headline": "新加坡四小时 AI 拍片挑战公布名单，中国团队获冠军和最佳故事",
+      "standfirst": "主办方发布的榜单里，真人表演素材的使用也有单独一奖。",
+      "paragraphs": [
+        "新加坡 ATF 联合主办方 YoyWow Space 于 12 月 9 日发布四小时 AI 拍片挑战的正式结果。12 月 3 日在滨海湾金沙举行的决赛有五国二十多队参加：中国组 CMXNeverSleep 的《CAPTURED》获第一及最佳故事，马来西亚《LOVEBUG》第二，韩国《FOLLOW》第三。评审另外认可了叙事、制作、视觉、AI 使用及真人素材应用；马来西亚团队 SAKA 的《API》获真人素材奖。这是新发布的结果明细，不是本周才举行的活动。"
+      ],
+      "whyItMatters": "如果自己做限时赛，奖项把「怎样用真人素材」与「会不会用模型」拆开，给分工和评审提供了一个现成的参考。",
+      "caveats": [
+        "四小时是比赛时限，不是所有团队从零筹备的总时间；未找到公开的完整获奖片播放页。"
+      ],
+      "figures": [
+        "5 国；20 多队；赛时 4 小时"
+      ],
+      "publishedAt": "2026-12-09T23:35:00+08:00",
+      "publishedAtNote": "主办方新闻稿 12 月 9 日 10:35 美东，比赛实际为 12 月 3 日。",
+      "sources": [
+        {
+          "name": "YoyWow Space｜正式奖单（Bernama 发布）",
+          "url": "https://mrem.bernama.com/viewsm.php?idm=56187",
+          "role": "primary"
+        },
+        {
+          "name": "Bernama｜获奖报道",
+          "url": "https://www.bernama.com/en/news.php?id=2646303",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-10/evening-05.jpg",
+        "alt": "四小时 AI 拍片赛颁奖现场，参赛者与评审同框",
+        "credit": "YoyWow Space 经 GlobeNewswire 发布的 12 月 3 日现场照。",
+        "sourcePage": "https://mrem.bernama.com/viewsm.php?idm=56187",
+        "retrievedFrom": "https://ml.globenewswire.com/Resource/Download/83764896-465a-4410-bc9a-230d64312fac/finalists-judges-and-partners-at-the-aigcxchange-hackathon-awards-ceremony-3-december-2026.jpg",
+        "retrievedAt": "2026-12-10T20:06:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Roblox",
+      "headline": "Roblox 把可玩生成推向美国，五地试用已发布超 30 万款游戏",
+      "standfirst": "描述玩法后可在原平台试玩、修改及发布，不只是生成视频预览。",
+      "paragraphs": [
+        "Roblox 12 月 8 日开始面向符合条件的美国玩家推出 Build。玩家用文字描述想做的游戏，系统可以搭建场景、声音、动画和玩法，之后仍能试玩、继续改，再发布到 Roblox。公司称，7 月开始公测以来，加拿大、新西兰、新加坡、塞尔维亚和泰国共有超 130 万名玩家使用，发布超 30 万款游戏。美国是此次新增市场，并不意味着全球已开放。新游戏面向低年龄玩家传播前仍要经过相应审核。对互动叙事来说，测试玩家会做什么，可以比录展示视频更早。官方支持页也把试玩和发布分开列出，创作者可以先让朋友试一轮，再决定是否公开。"
+      ],
+      "whyItMatters": "可玩原型和发布现在能在一个应用里完成。",
+      "caveats": [
+        "是平台披露的累计发布量，不代表活跃游戏数量，也不代表作品可以脱离 Roblox 运行。"
+      ],
+      "figures": [
+        "超 130 万用户；超 30 万款游戏"
+      ],
+      "publishedAt": "2026-12-08T22:00:00+08:00",
+      "publishedAtNote": "公司公告标 12 月 8 日；此处采用 The Verge 当天 09:00 美东的交叉报道时间。",
+      "sources": [
+        {
+          "name": "Roblox｜美国推出与五地试用数据",
+          "url": "https://about.roblox.com/newsroom/2026/12/scaling-build-for-the-us-and-beyond",
+          "role": "primary"
+        },
+        {
+          "name": "The Verge｜原发报道",
+          "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-10/evening-06.webp",
+        "alt": "Roblox 展示用 Build 制作的 Space Shooters 游戏",
+        "credit": "Roblox 官方产品示例，并非新闻实拍。",
+        "sourcePage": "https://about.roblox.com/newsroom/2026/12/scaling-build-for-the-us-and-beyond",
+        "retrievedFrom": "https://cms-media.roblox.com/assets/1c53d9ef-879c-432b-9b6c-87fcec76936e.webp",
+        "retrievedAt": "2026-12-10T20:06:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Red Fruit",
+      "headline": "骨朵查看红果恐怖分类：53 部 AI 剧中 47 部标注规则怪谈",
+      "standfirst": "同一天的 60 部真人恐怖短剧里，只有两部卡片使用该标签。",
+      "paragraphs": [
+        "骨朵 12 月 10 日刊出的片单调查显示，12 月 4 日查看红果网页版恐怖分类时，53 部 AI 剧中有 47 部的卡片标了「规则怪谈」，同页 60 部真人恐怖短剧只有两部使用该标签。文章还拆了一个具体叙事办法：《深夜查寝禁令》先立下不能下床的规矩，再用门外的脚步声让观众紧张。这个数字反映的是一个平台、一个分类、一天的陈列，而不是用户到底爱看哪种故事。尤其不能用 47 部的数量推导点击率或商业回报。这个口径也解释了，为什么同页真人剧与 AI 剧虽然同归一类，实际给观众看到的题材却不同。"
+      ],
+      "whyItMatters": "对短剧创作者来说，可借鉴的是用先立规则再逼人选择的写法，不是再批量复制同一套怪谈。",
+      "caveats": [
+        "数据是记者的单日页面观察，并非红果发布的全站统计。"
+      ],
+      "figures": [
+        "AI 样本 47/53；真人样本 2/60"
+      ],
+      "publishedAt": "2026-12-10T06:25:00+08:00",
+      "publishedAtNote": "骨朵署名稿在澎湃号页面显示北京时间 12 月 10 日 06:25；采样为 12 月 4 日。",
+      "sources": [
+        {
+          "name": "骨朵网络影视｜原创调查（澎湃号）",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34661841",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-10/evening-07.png",
+        "alt": "骨朵报道采用的规则怪谈短剧画面",
+        "credit": "骨朵报道配图，非红果全站统计图。",
+        "sourcePage": "https://www.thepaper.cn/newsDetail_forward_34661841",
+        "retrievedFrom": "https://imgpai.thepaper.cn/pphimage/20261209/8fb77616-d1e2-4012-82c9-b9fdea8f1b96.jpg",
+        "retrievedAt": "2026-12-10T20:06:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Stanislavsky",
+      "headline": "《网络谜踪》制片人开放 Stanislavsky 登记，把分镜和剪辑交接放到一起",
+      "standfirst": "已结束封闭测试，但面向专业团队的邀请及预登记并非全民开放。",
+      "paragraphs": [
+        "12 月 9 日，媒体报道导演兼制片人 Timur Bekmambetov 的 Stanislavsky 从封闭测试转入受控开放。平台让团队从已有剧本出发，生成可讨论的分镜与剪辑建议，并让摄影、美术、剪辑等岗位在同一项目里交换意见。报道还提到可把项目交给 Premiere Pro、DaVinci Resolve 和 Final Cut Pro 继续做。这不是又一款只输出孤立片段的模型；试图解决的问题是一次修改能否传递到其他工种，以及生成素材能否进入团队已有的后期流程。"
+      ],
+      "whyItMatters": "对剧组来说，可逐镜讨论、把分镜交给剪辑，比单独跑出一段漂亮样片更接近真正的制作流程。",
+      "caveats": [
+        "目前是邀请或预登记，暂无公开的项目完成效率数据，未亲测全部导出。"
+      ],
+      "figures": [
+        "报道提及约 9 个月封闭测试"
+      ],
+      "publishedAt": "2026-12-09T23:00:00+08:00",
+      "publishedAtNote": "Deadline 报道 12 月 9 日 07:00 美西时间；产品官网仅为交叉核验。",
+      "sources": [
+        {
+          "name": "Deadline｜主创采访与受控开放",
+          "url": "https://deadline.com/2026/12/timur-bekmambetov-stanislavsky-ai-1237245376/",
+          "role": "primary"
+        },
+        {
+          "name": "Stanislavsky｜产品变更与制作环节",
+          "url": "https://stanislavsky.ai/changelog",
+          "role": "secondary"
+        },
+        {
+          "name": "Fontanka｜流程及测试信息交叉核对",
+          "url": "https://www.fontanka.ru/2026/12/09/76822004/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-10/evening-08.png",
+        "alt": "Stanislavsky 的四色品牌图形",
+        "credit": "资料图｜Stanislavsky 官方品牌图，经 Deadline 刊登，非上线现场。",
+        "sourcePage": "https://deadline.com/2026/12/timur-bekmambetov-stanislavsky-ai-1237245376/",
+        "retrievedFrom": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
+        "retrievedAt": "2026-12-10T20:06:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "iQIYI",
+      "headline": "爱奇艺上线 20 集 AI 武侠《幽冥十三骑》，把悬疑和爱情放进短剧",
+      "standfirst": "平台把这套剧明确标为 AI，并开放独立分集页。",
+      "paragraphs": [
+        "爱奇艺新片页把《幽冥十三骑》列为 12 月 10 日上线，国际站已有第一集和 20 集目录。官方页面列赵仲秋为导演，把「AI云萝」列入演员栏，并标注武侠、悬疑、爱情和 AI。正片从冰河玄冥被擒入戏，随后用沉船事件把药王谷传人云萝和秋棠拉到同一条调查线上。片单不只把它当作一个角色生成示范，而是摆到可按集观看的发行位置。现在可以直接看首集如何处理人物、动作和信息量，而不必只凭预热视频判断。官方列表另提供字幕与分集简介，方便把第一集和后续集数放在一起看，区分首集钩子和长线叙事。"
+      ],
+      "whyItMatters": "AI 角色开始像真人演员那样被放进平台的演职员栏，但观众衡量的仍然是人物能否把一条戏撑住。",
+      "caveats": [
+        "分集可见不意味着各地区都免订阅；没有官方收视数据或制作成本。"
+      ],
+      "figures": [
+        "平台标 20 集全；12 月 10 日上线"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "爱奇艺新片速递明确写 12 月 10 日，未见上线时点。",
+      "sources": [
+        {
+          "name": "爱奇艺国际站｜第一集、类型和集数",
+          "url": "https://www.iq.com/play/%E5%B9%BD%E5%86%A5%E5%8D%81%E4%B8%89%E9%AA%91-%E7%AC%AC1%E9%9B%86-2fnyvlp5g20?lang=zh_cn",
+          "role": "primary"
+        },
+        {
+          "name": "爱奇艺｜当日新片档期",
+          "url": "https://www.iqiyi.com/newOnlinePCW?deviceId=9abd3d88d08f1d65da7036e973c139bd&v=12.114.20730",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-10/evening-09.jpg",
+        "alt": "《幽冥十三骑》爱奇艺国际站英文横版封面，两名古装人物并列。",
+        "credit": "爱奇艺官方播放页。",
+        "sourcePage": "https://www.iq.com/play/%E5%B9%BD%E5%86%A5%E5%8D%81%E4%B8%89%E9%AA%91-%E7%AC%AC1%E9%9B%86-2fnyvlp5g20?lang=zh_cn",
+        "retrievedFrom": "https://pic5.iqiyipic.com/image/20261207/9f/ae/a_101827297_m_601_en_480_270.jpg",
+        "retrievedAt": "2026-12-10T20:06:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Open Scenes",
+      "headline": "Open Scenes 把单张画面做成可改灯光的网页场景，开放三组演示",
+      "standfirst": "演示不靠一段预渲染视频：可以进洗衣店场景改变光源的位置。",
+      "paragraphs": [
+        "开发者 Ege Öz 发布可运行的 Open Scenes 网页演示，包含高地小屋、雨夜洗衣店和黄昏街角三组场景。项目保留图中静态部分的原像素，再加上估计的深度、匹配的三维代理和分层灯光。雨夜洗衣店可调灯的位置，因此同一构图能测试招牌亮灭以及巷口的明暗关系。作者公开代码与两分多钟演示，网页不要求注册。这不是随便丢一张照片就当场生成完整世界；样例把相机、遮罩、材质和灯光在准备阶段搭好了。它展示的是美术和开发团队可以预先搭好的原型，而不是消费级的一键相册功能。"
+      ],
+      "whyItMatters": "做沉浸片的空间预演，可以先锁构图，只把观众能改变的那盏灯或那扇门做活，不必重建整个房间。",
+      "caveats": [
+        "60 帧每秒是作者对样例的描述，不保证所有设备；自带图像要经过独立处理。"
+      ],
+      "figures": [
+        "3 组样例；官方演示 2:13"
+      ],
+      "publishedAt": "2026-12-09T07:37:31+08:00",
+      "publishedAtNote": "作者原帖（x.com/egeozin/status/2130446706093543452）状态号时间为 12 月 8 日 23:37:31 UTC，换算为北京时间。",
+      "sources": [
+        {
+          "name": "开发者｜Open Scenes 源码与演示",
+          "url": "https://github.com/egeozin/open-scenes",
+          "role": "primary"
+        },
+        {
+          "name": "开发者｜可交互样例",
+          "url": "https://open-scenes.ege-017.workers.dev/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-10/evening-10.jpg",
+        "alt": "开发者公开的高地、雨夜洗衣店和雪夜街角预览，画面中部是洗衣店",
+        "credit": "Open Scenes 官方演示页面预览，非新闻实拍。",
+        "sourcePage": "https://open-scenes.ege-017.workers.dev/",
+        "retrievedFrom": "https://open-scenes.ege-017.workers.dev/og.jpg",
+        "retrievedAt": "2026-12-10T20:06:00+08:00"
+      }
+    }
+  ]
+}
