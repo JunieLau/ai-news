@@ -1,0 +1,483 @@
+{
+  "issueDate": "2026-12-10",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-10T08:00:00+08:00",
+  "retrievedThrough": "2026-12-10T08:00:00+08:00",
+  "slot": "10:00",
+  "slotNote": "北京时间 12 月 10 日早报（网站早报档位记为 10:00，实际约 08:00 截稿）。覆盖约 12 月 8 日 08:00 至 12 月 10 日 08:00 的 48 小时窗口，优先过去 24 小时内的硬新闻。",
+  "title": "AI新闻速报",
+  "editorsNote": "北京时间 12 月 10 日 08:00 截稿。本期聊天稿 10 条全部刊出。按 12 月 5 日起的规则，找不到合格配图的条目注明原因，仍在本期刊出，页面显示「无存档图片」。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-10-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Google",
+      "headline": "Google 向全球企业开放 Gemini agent，预览协作智能体 minis，管理员当天可选用 Claude",
+      "standfirst": "Sundar Pichai 12 月 9 日宣布，面向企业的 Gemini agent 即日起在网页和移动端向全球开放，并进入 Google Workspace。",
+      "paragraphs": [
+        "用户给出目标后，它可以跨应用完成多步骤工作，并连接 Jira、Microsoft 365、Salesforce、ServiceNow 和 Slack。官方同时以预览形式推出专用协作智能体 minis：个人 minis 延伸个人工作流，团队 minis 拥有自己的 Workspace 账户。",
+        "除 Gemini 4 系列外，管理员当天就可以另外启用 Anthropic 的 Claude Opus 5.5 和 Claude Sonnet 5.5；OpenAI 模型将于下周以预览形式进入该智能体。"
+      ],
+      "whyItMatters": "办公入口上的智能体开始同时接入竞争对手的模型，企业以后选的不只是哪一家助手，还有同一入口里用哪家模型。",
+      "caveats": [
+        "minis 仍是预览；“唯一同时提供三家闭源前沿模型”是 Google 自己的说法，OpenAI 模型尚未上线。"
+      ],
+      "figures": [
+        "全球开放起始日 12 月 9 日",
+        "官方称近 90% 的财富 100 强使用 Gemini，知识工作席位超过 1 亿"
+      ],
+      "publishedAt": "2026-12-09T22:30:00+08:00",
+      "publishedAtNote": "Google 官方博客标注 2026-12-09T14:30:00+00:00，即北京时间 12 月 9 日 22:30。",
+      "sources": [
+        {
+          "name": "Google 官方博客",
+          "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+          "role": "primary"
+        },
+        {
+          "name": "Google Workspace 博客",
+          "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+          "role": "secondary"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+          "role": "secondary"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-10/morning-01.png",
+        "alt": "Google 官方博客配图：Gemini agent 的提示框和模型选择菜单，可见 Gemini 4 Neon 与 Claude 选项。",
+        "credit": "Google 官方博客企业版 Gemini agent 配图",
+        "sourcePage": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+        "retrievedFrom": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-agent-hero-enterprise-thumbnail.width-1300.png",
+        "retrievedAt": "2026-12-10T00:12:00Z"
+      }
+    },
+    {
+      "id": "2026-12-10-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Nvidia",
+      "headline": "英伟达补交延迟的 10-Q：首次披露 2025 年 12 月大陪审团传票，并审查部分台湾交付；黄仁勋年薪降至 1 美元",
+      "standfirst": "英伟达补交延迟季报，披露大陪审团传票和部分台湾交付的出口合规审查；同日薪酬文件显示黄仁勋年基本工资降至 1 美元。",
+      "paragraphs": [
+        "10-Q 首次披露，2025 年 12 月加州北区联邦检察官办公室向公司送达大陪审团传票，要求提供与 Megaspeed 及相关实体、个人有关的信息。文件还写明，美国证券交易委员会、司法部、商务部及多个州级机构正在调查相关事项。",
+        "英伟达表示正在审查涉及一名客户的部分台湾受管制产品交付；若违规将自行报告，相关罚款“合理可能发生且可能重大”。薪酬 8-K 显示，黄仁勋复任后同意把年基本工资降至 1 美元，到 2028 财年结束前不参加现金激励，也不获新股权；他在 11 月 11 日辞职时已放弃约 1.89 亿美元未归属股权。"
+      ],
+      "whyItMatters": "延迟季报把出口管制调查、大陪审团传票和创始人薪酬惩罚写进公开文件，市场和监管都会据此重新判断英伟达的治理风险。",
+      "caveats": [
+        "传票和调查不等于已经认定英伟达犯罪；台湾交付仍在审查，罚款金额未估出。此前早晚报写过国会问询和司法部长表态，本期只补这份延迟季报和薪酬文件中的新事实。"
+      ],
+      "figures": [
+        "黄仁勋年基本工资降至 1 美元",
+        "辞职时放弃约 1.89 亿美元未归属股权",
+        "四名高管各获目标价值 1500 万美元的留任限制性股票"
+      ],
+      "publishedAt": "2026-12-10T05:41:00+08:00",
+      "publishedAtNote": "美国证券交易委员会接受 10-Q 的时间为 2026-12-09T21:41:29Z，即北京时间 12 月 10 日 05:41；薪酬 8-K 为 21:39 UTC，即北京时间 05:39。",
+      "sources": [
+        {
+          "name": "美国证券交易委员会 10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+          "role": "primary"
+        },
+        {
+          "name": "美国证券交易委员会 8-K（薪酬）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
+          "role": "secondary"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+          "role": "secondary"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-10/morning-02.jpg",
+        "alt": "英伟达首席执行官黄仁勋出席公开场合的新闻照片，画面带 BBC News 标识。",
+        "credit": "Reuters 照片，刊于 BBC News",
+        "sourcePage": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
+        "retrievedFrom": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/45e8/live/76fd2e60-f424-11f1-a177-cdd300155b36.jpg",
+        "retrievedAt": "2026-12-10T00:14:00Z"
+      }
+    },
+    {
+      "id": "2026-12-10-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Alibaba",
+      "headline": "阿里巴巴在 ATH 下成立企业 AI 事业部，陈宇森统筹千问办公、钉钉、Qoder 和瓴羊",
+      "standfirst": "阿里巴巴集团 CEO 吴泳铭 12 月 9 日发全员信，在 ATH 事业群下成立企业 AI 事业部，由陈宇森整体统筹。",
+      "paragraphs": [
+        "全员信宣布整合千问办公、钉钉、Qoder、瓴羊团队及其负责的企业级软件产品。丁宇和朋新宇向陈宇森汇报。丁宇负责千问办公和 Qoder 的产研，同时在技术线上汇报给集团 CTO 吴泽明；朋新宇在原职责基础上负责组建新的技术服务团队。",
+        "吴泳铭在信中说，大模型在编程和智能体能力上的突破，正在消融传统独立软件之间的边界，企业级工作流正被多智能体协同重构。"
+      ],
+      "whyItMatters": "阿里把办公智能体、企业协同、AI 编程和数据智能收到同一个事业部，接下来要看这些产品会不会合成一套面向企业的交付。",
+      "caveats": [
+        "全员信没有公布产品合并时间表，也没有说明对钉钉用户权限或收费的改动。12 月 9 日早报写过字节跳动由梁汝波兼管大模型，那是另一家公司的组织调整。"
+      ],
+      "figures": [
+        "四个团队：千问办公、钉钉、Qoder、瓴羊",
+        "12 月 9 日全员信"
+      ],
+      "publishedAt": "2026-12-09T12:30:00+08:00",
+      "publishedAtNote": "财经网稿件经新浪科技转载，标注 2026 年 12 月 09 日 12:30；新浪财经刊全员信标注 15:51；财新标注 16:14。",
+      "sources": [
+        {
+          "name": "新浪财经｜吴泳铭全员信",
+          "url": "https://cj.sina.com.cn/articles/view/1654203637/629924f5020018ld8",
+          "role": "primary"
+        },
+        {
+          "name": "新浪科技｜财经网",
+          "url": "https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcpaup2807005.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "财新网",
+          "url": "https://companies.caixin.com/2026-12-09/102513567.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "财新配图注明“图：视觉中国”，为园区资料照片，不是本次全员信或官方发布现场；未找到可归档的官方照片，未采用。"
+      }
+    },
+    {
+      "id": "2026-12-10-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Broadcom",
+      "headline": "Broadcom 第四财季 AI 芯片收入 223 亿美元，同比增长 245%；下季指引 AI 芯片约 260 亿美元",
+      "standfirst": "Broadcom 第四财季营收 354 亿美元，同比增长 97%；AI 半导体收入 223 亿美元，同比增长 245%。",
+      "paragraphs": [
+        "首席执行官 Hock Tan 说，第四财季 AI 半导体收入 223 亿美元，同比增长 245%。公司预计 2027 财年第一季度营收约 387 亿美元，其中 AI 半导体收入约 260 亿美元。",
+        "董事会将季度股息上调 11% 至每股 0.72 美元，并授权在 2027 年 12 月 31 日前回购最多 200 亿美元普通股。"
+      ],
+      "whyItMatters": "定制 AI 芯片的季度收入和下一季指引，是观察超大规模客户还在不在加码算力的一组可核对数字。",
+      "caveats": [
+        "这是公司业绩和指引，不是已完成的下季收入；AI 半导体收入不等于全部数据中心支出。"
+      ],
+      "figures": [
+        "第四财季营收 354 亿美元，同比增长 97%",
+        "AI 半导体收入 223 亿美元，同比增长 245%",
+        "下季 AI 半导体收入指引约 260 亿美元"
+      ],
+      "publishedAt": "2026-12-10T05:15:00+08:00",
+      "publishedAtNote": "公司新闻稿标注 2026-12-09T21:15:00Z，即北京时间 12 月 10 日 05:15。",
+      "sources": [
+        {
+          "name": "Broadcom 新闻稿",
+          "url": "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html",
+          "role": "primary"
+        },
+        {
+          "name": "StockAnalysis｜Broadcom 总部照片",
+          "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-10/morning-04.jpg",
+        "alt": "Broadcom 总部入口处的公司标识牌。",
+        "credit": "Broadcom 总部标识照片，刊于 StockAnalysis",
+        "sourcePage": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/",
+        "retrievedFrom": "https://api.stockanalysis.com/api/assets/photo/social/2bede48f-5f46-4c20-8d7e-e05373f7fdd3.jpg",
+        "retrievedAt": "2026-12-10T00:10:00Z"
+      }
+    },
+    {
+      "id": "2026-12-10-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "CIA",
+      "headline": "《华盛顿邮报》：CIA 新安排向 OpenAI、Anthropic 等分享中国 AI 情报；外交部表示严重关切",
+      "standfirst": "《华盛顿邮报》援引官员报道，美国中央情报局正在向美国主要大模型公司分享有关中国人工智能进展的绝密经济情报。12 月 9 日，外交部表示严重关切。",
+      "paragraphs": [
+        "Fox News 转述称，官员告诉邮报，OpenAI、Anthropic、Google、Meta 和 xAI 在接收这些情报。邮报未能确认参与公司的完整名单，以及材料细到什么程度。报道称，这偏离了美国数十年来不向私营企业分享外国商业情报的做法。",
+        "12 月 9 日，外交部发言人毛宁在例行记者会上说：“中方注意到有关报道，对此表示严重关切。”她说，美方情报机构混淆安全与竞争的边界，窃取别国商业机密是对市场经济和公平竞争的破坏。"
+      ],
+      "whyItMatters": "美国情报机构被报道直接给本国模型公司提供关于中国 AI 的情报，北京当天公开回应，把产业竞争和情报活动放到了同一场争论里。",
+      "caveats": [
+        "这是知情官员对媒体的说法，不是 CIA 公开确认的项目说明；外交部回应的是“有关报道”。"
+      ],
+      "figures": [
+        "外交部回应时间：12 月 9 日 15:22",
+        "Fox News 转述时间：北京时间 12 月 9 日 10:53"
+      ],
+      "publishedAt": "2026-12-09T15:22:00+08:00",
+      "publishedAtNote": "《华盛顿邮报》报道日期为 12 月 8 日，未核到具体时刻。Fox News 标注 2026-12-08T21:53:09-05:00，即北京时间 12 月 9 日 10:53。澎湃新闻所刊外交部回应标注 2026-12-09 15:22。",
+      "sources": [
+        {
+          "name": "《华盛顿邮报》",
+          "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
+          "role": "primary"
+        },
+        {
+          "name": "Fox News",
+          "url": "https://www.foxnews.com/politics/cia-sharing-top-secret-china-intel-american-ai-giants-major-policy-shift",
+          "role": "secondary"
+        },
+        {
+          "name": "澎湃新闻｜外交部回应",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34660328",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-10/morning-05.jpg",
+        "alt": "中央情报局总部大厅地面上的 CIA 徽章。",
+        "credit": "Fox News 报道配图，中央情报局徽章",
+        "sourcePage": "https://www.foxnews.com/politics/cia-sharing-top-secret-china-intel-american-ai-giants-major-policy-shift",
+        "retrievedFrom": "https://static.foxnews.com/foxnews.com/content/uploads/2026/05/cia-headquarters-langleys-fox-news-001-scaled.jpeg",
+        "retrievedAt": "2026-12-10T00:09:00Z"
+      }
+    },
+    {
+      "id": "2026-12-10-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Samsung",
+      "headline": "三星电子同意以约 145 亿美元收购美国数据中心散热公司 Modexus",
+      "standfirst": "三星电子宣布签署最终协议，以约 145 亿美元股权价值收购 Modexus Solutions，交易预计 2027 年年中完成。",
+      "paragraphs": [
+        "三星称，加上此前的 FläktGroup，将形成以欧洲 FläktGroup 和北美 Modexus 为支点的全球 AI 数据中心散热业务。双方董事会一致批准这项收购。",
+        "交易须经 Modexus 有投票权股份至少三分之二持有人批准，并取得监管批准。"
+      ],
+      "whyItMatters": "存储和芯片巨头用百亿美元级收购进入 AI 数据中心散热，说明算力扩张的瓶颈已经延伸到冷却配套。",
+      "caveats": [
+        "这是已签署的收购协议，不是已经交割；交割仍取决于股东和监管批准。"
+      ],
+      "figures": [
+        "股权价值约 145 亿美元",
+        "预计 2027 年年中完成"
+      ],
+      "publishedAt": "2026-12-09T07:10:00+08:00",
+      "publishedAtNote": "三星全球新闻室标注 2026-12-09T08:10:00+09:00，即北京时间 12 月 9 日 07:10。路透社链接日期为 12 月 8 日。仍在约 48 小时窗口内。",
+      "sources": [
+        {
+          "name": "三星全球新闻室",
+          "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+          "role": "primary"
+        },
+        {
+          "name": "路透社",
+          "url": "https://www.reuters.com/legal/transactional/samsung-electronics-buy-modexus-solutions-145-billion-2026-12-08/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-10/morning-06.jpg",
+        "alt": "三星园区建筑与印有 SAMSUNG 字样的入口顶棚。",
+        "credit": "三星全球新闻室配图",
+        "sourcePage": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+        "retrievedFrom": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/12/09080644/Samsung-Corporate-More-Stories-Modexus-Solutions-Acquisition_Thumb932.jpg",
+        "retrievedAt": "2026-12-10T00:10:00Z"
+      }
+    },
+    {
+      "id": "2026-12-10-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "CMA",
+      "headline": "英国 CMA 调查 Meta 是否限制 WhatsApp 上的竞争对手 AI 智能体，并拟采取临时措施",
+      "standfirst": "英国竞争与市场管理局 12 月 9 日立案，调查 Meta 是否限制竞争对手的 AI 智能体通过 WhatsApp 使用。",
+      "paragraphs": [
+        "CMA 说，Meta 于 2026 年 11 月 23 日在英国推出自己的智能体 Muse，让 WhatsApp 用户可以直接接触，同时采取措施取消并禁止若干竞争智能体接入 WhatsApp。",
+        "CMA 已告知 Meta，倾向于在调查期间采取临时措施，防止其继续限制竞争对手接入。目前没有认定违法。"
+      ],
+      "whyItMatters": "监管机构开始处理即时通讯平台上谁能分发 AI 智能体，这会影响普通用户能在 WhatsApp 里用到哪些助手。",
+      "caveats": [
+        "这是立案和“倾向于”采取临时措施，不是最终处罚决定。"
+      ],
+      "figures": [
+        "立案日期 12 月 9 日",
+        "Muse 于 11 月 23 日在英国推出"
+      ],
+      "publishedAt": "2026-12-09T23:13:00+08:00",
+      "publishedAtNote": "GOV.UK 标注 2026-12-09T15:13:07+00:00，即北京时间 12 月 9 日 23:13。",
+      "sources": [
+        {
+          "name": "英国政府官网 CMA",
+          "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+          "role": "primary"
+        },
+        {
+          "name": "路透社",
+          "url": "https://www.reuters.com/world/uk-investigates-meta-over-alleged-curbs-rival-ai-assistants-whatsapp-2026-12-09/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-10/morning-07.jpg",
+        "alt": "手机屏幕上的 WhatsApp、Messenger 和 Instagram 应用图标。",
+        "credit": "GOV.UK 报道配图",
+        "sourcePage": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+        "retrievedFrom": "https://assets.publishing.service.gov.uk/media/6b195bfa25203e1d16fc447d/s960_WhatsApp_high_res.jpg",
+        "retrievedAt": "2026-12-10T00:09:00Z"
+      }
+    },
+    {
+      "id": "2026-12-10-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "CAICT",
+      "headline": "中国信通院 12 月「方升」评测：Claude Fable 5.2 居首，MiniMax M4 是综合前十唯一国产模型",
+      "standfirst": "中国信通院 12 月 9 日公布「方升」大模型基准测试。综合榜第一是 Claude Fable 5.2，MiniMax M4 位列第十，是前十中唯一的国产模型。",
+      "paragraphs": [
+        "本轮覆盖国内外 30 余个大模型或智能体，共执行 132 次系统评估。MiniMax M4 综合得分 61.5 分。代码能力专项中，M4 同样是唯一进入前十的国产模型。",
+        "智能体评测发现，同一模型搭配不同执行框架时，任务得分差距可达 14.5 分。Kimi K3.1 Pro 与 Qwen4-Max 被列为国内表现较好的模型，但未进入综合榜前十。"
+      ],
+      "whyItMatters": "国内权威测试机构的月度榜，把国产模型有没有进入前十变成一个可以逐月对照的公开结果。",
+      "caveats": [
+        "这是信通院基准测试，不是市场份额；榜单名次会随版本和评测框架变化。"
+      ],
+      "figures": [
+        "MiniMax M4 综合得分 61.5，位列第十",
+        "覆盖 30 余个大模型或智能体，132 次系统评估"
+      ],
+      "publishedAt": "2026-12-09T18:58:00+08:00",
+      "publishedAtNote": "IT之家标注 2026/12/9 18:58:57。",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/039/458.htm",
+          "role": "primary"
+        },
+        {
+          "name": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34660975",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-10/morning-08.jpg",
+        "alt": "中国信通院 12 月「方升」综合能力榜单图，Claude Fable 5.2 居首，MiniMax M4 位列第十。",
+        "credit": "中国信通院评测图表，刊于 IT之家",
+        "sourcePage": "https://www.ithome.com/1/039/458.htm",
+        "retrievedFrom": "https://img.ithome.com/newsuploadfiles/2026/12/34cf7380-511d-4b7a-8cfa-ae6c730dad58.jpg",
+        "retrievedAt": "2026-12-10T00:26:00Z"
+      }
+    },
+    {
+      "id": "2026-12-10-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "OpenAI",
+      "headline": "OpenAI 与 Moonshot 合作，让 ChatGPT 对持续关注暴力的对话提前警告、结束对话，必要时暂停账号 24 小时",
+      "standfirst": "OpenAI 12 月 9 日公布 ChatGPT 新干预措施：对话内警告、结束对话，跨对话持续出现令人担忧的使用时，可暂停账号 24 小时。",
+      "paragraphs": [
+        "这些措施与在线安全机构 Moonshot 合作设计，针对持续、令人担忧的暴力兴趣，而不是讨论新闻中的暴力。被结束的对话随后对用户不可访问。",
+        "OpenAI 回顾称，在后来交由安全专家复核的账号中，估计约 60% 本可以更早收到警告、被结束对话或被临时暂停。上线对照中，开启这些防护的账号，发出的表明可能伤害他人的消息平均少 43%。"
+      ],
+      "whyItMatters": "聊天机器人的安全处理从拦住单条请求，扩展到根据跨对话的行为模式提前介入，普通用户会直接看到警告或账号暂停。",
+      "caveats": [
+        "60% 和 43% 是 OpenAI 自己的初步估计和上线对照，不是独立审计；措施仍在逐步推出。"
+      ],
+      "figures": [
+        "账号可暂停 24 小时",
+        "公司估计约 60% 可更早介入",
+        "开启防护的账号相关消息平均少 43%"
+      ],
+      "publishedAt": "2026-12-10T04:03:00+08:00",
+      "publishedAtNote": "OpenAI 官方页面标注 12 月 9 日，未显示时刻。CNBC 标注 2026-12-09T20:03:32Z，即北京时间 12 月 10 日 04:03。",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+          "role": "primary"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+          "role": "secondary"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-10/morning-09.png",
+        "alt": "ChatGPT 界面截图：一侧写着 Let’s stop here，另一侧写着账号已被暂停 24 小时。",
+        "credit": "The Verge 报道配图，OpenAI 产品界面截图",
+        "sourcePage": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+        "retrievedFrom": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp",
+        "retrievedAt": "2026-12-10T00:09:00Z"
+      }
+    },
+    {
+      "id": "2026-12-10-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "China Telecom",
+      "headline": "中国电信 253 亿元智算超节点集采完成评审，六家厂商进入中标候选人",
+      "standfirst": "证券时报 12 月 9 日报道，中国电信 2026 年智算超节点（N 系列）集群设备完成评审，六家厂商进入中标候选人，项目平均报价约 253 亿元。",
+      "paragraphs": [
+        "宝德计算机、河南昆仑技术、四川华鲲振宇、百信信息、武汉长江计算和软通计算机共六家进入中标候选人。按招标文件，最终中标人为 5 家，份额分别为 30%、25%、20%、15% 和 10%，公示期截至 12 月 11 日。",
+        "采购预估包括 5248 台智算服务器，并配套高性能存储 110 台、RoCE 交换机 374 台。最高投标限价为 257.88 亿元（含增值税）。"
+      ],
+      "whyItMatters": "运营商把服务器、网络、存储和集群交付放进同一次超节点采购，约 253 亿元的报价说明国产智算集群正在按系统级方案下单。",
+      "caveats": [
+        "目前是中标候选人，不是最终中标结果；“平均报价约 253 亿元”不是已经签约的成交额。"
+      ],
+      "figures": [
+        "项目平均报价约 253 亿元",
+        "六家中标候选人，最终中标 5 家",
+        "预估智算服务器 5248 台"
+      ],
+      "publishedAt": "2026-12-09T20:20:00+08:00",
+      "publishedAtNote": "证券时报标注 2026-12-09 20:20。",
+      "sources": [
+        {
+          "name": "证券时报",
+          "url": "https://stcn.com/article/detail/4374223.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "证券时报配图为库存示意图，不是本次集采现场或官方文件封面，未采用。"
+      }
+    }
+  ]
+}
