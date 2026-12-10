@@ -1,0 +1,430 @@
+{
+  "issueDate": "2026-12-10",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-10T20:35:00+08:00",
+  "retrievedThrough": "2026-12-10T20:27:00+08:00",
+  "slot": "20:00",
+  "slotNote": "北京时间 20:00 档，按实际取材时间截稿；优先 24 小时，复核 48 小时内新动作与新披露。",
+  "title": "AI电影与视频速报",
+  "sequence": 2,
+  "editorsNote": "同日第一期晚报已于 20:07 上线。本期为第二期 10-2，按独立判断编排 10 条，其中肖战被 AI 盗脸、火山引擎否认「二选一」、FLUX 3.1 Video、Variety 观众调查是第一期没有的新闻；Publicis、海南 AI 电影展、新加坡黑客松、Stanislavsky、骨朵规则怪谈与第一期重合，仍按本期判断写入，不覆盖第一期。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-10-2-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Xiao Zhan",
+      "headline": "「肖战被 AI 盗脸」上热搜：多部 AI 短剧复刻其面容，真人切片反被当成 AI",
+      "standfirst": "博主实测称，不输入指向性关键词，AI 生成的男性角色仍有约七成概率长得像肖战。",
+      "paragraphs": [
+        "近日「肖战被 AI 盗脸」登上热搜。中国新闻网 12 月 9 日报道，多部 AI 短剧未经授权，用 AI 复刻肖战的面部特征牟利；有博主实测，即便不输入任何指向性关键词，AI 生成的男性角色仍有约 70% 的概率呈现肖战的样貌，连唇下痣都被复刻。扬子晚报同日的快评写到一个乌龙：一段《斗罗大陆》真人切片在评论区被网友当成「AI 融脸肖战」，直到有人指出那是原剧。报道还提到，部分被质疑的短剧没有下架，而是局部打码、把角色改名「霄战」。广东金炬律师事务所律师王明伟对中新网说，判断 AI「撞脸」是否侵权，核心在于一般公众能否识别出形象指向肖战；制作方、未尽审核义务的平台和违规抓取肖像的模型服务商都可能按过错担责。"
+      ],
+      "whyItMatters": "明星的脸被反复盗用后，观众开始先怀疑画面真假，连真人出镜都要解释「这不是 AI」。对做 AI 短剧的团队，可识别的明星特征不是可以绕开的素材。",
+      "figures": [
+        "博主实测：约 70% 概率生成肖战样貌"
+      ],
+      "caveats": [
+        "70% 来自博主实测，并非平台或官方统计；报道未提到肖战方面已起诉。"
+      ],
+      "publishedAt": "2026-12-09T19:33:00+08:00",
+      "publishedAtNote": "中国新闻网稿在新浪财经页面显示 12 月 9 日 19:33；扬子晚报快评 12 月 9 日 19:14。",
+      "sources": [
+        {
+          "name": "中国新闻网｜律师解读 AI 复刻肖战面容",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcpttk6922334.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "扬子晚报｜真人切片被误认成 AI 的快评",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcpttk6918464.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "世界新闻网｜本尊反被疑是 AI 生成",
+          "url": "https://www.worldjournal.com/wj/story/121233/9929563",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-10/evening-2-01.jpg",
+        "alt": "上下两格对比画面：上格是穿西装的男子，下格是两名男子的侧脸，字幕为「他说要我来找陆栋学」，画面带有网站水印。",
+        "credit": "中国新闻网报道中标注「图为网友质疑截图」的对比图，新浪财经刊载；原图 332×332，未放大。",
+        "sourcePage": "https://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcpttk6922334.shtml",
+        "retrievedFrom": "https://n.sinaimg.cn/sinakd20261209s/664/w332h332/20261209/06fc-5ec7d1fafe51ed6417f22e322088c267.jpg",
+        "retrievedAt": "2026-12-10T20:30:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-2-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Volcano Engine",
+      "headline": "火山引擎否认要求客户在 HappyWan 和 Seedance 3.0 之间「二选一」",
+      "standfirst": "公司称没有发过相关通知，Seedance 3.0 的 API 将统一时间开放，没有首发权。",
+      "paragraphs": [
+        "12 月 10 日下午，火山引擎相关负责人回应近日传闻：公司没有向客户发布要求「二选一」的通知；Seedance 3.0 面向客户的 API 服务将在统一时间上线开放，没有首发权，该版本也没有优惠折扣计划。传闻源于 12 月 8 日阿里发布视频生成模型 HappyWan 当天，X 平台认证博主「岚叔」发帖称火山引擎要求国内外 20 多家平台客户不得首发、不得主动宣发 HappyWan，否则无法获得 Seedance 3.0 首发权；CNMO 称该帖当天中午已被博主自行删除。CNMO 还称，即梦 AI、LibTV、TapNow、OiiOii 等平台已第一时间接入 HappyWan。"
+      ],
+      "whyItMatters": "阿里和字节在视频模型上的竞争已经延伸到平台渠道。对同时接入多家模型的创作平台，目前没有被证实的排他要求，选模型仍可以按效果和价格来定。",
+      "figures": [
+        "传闻涉及 20 多家平台客户；HappyWan 12 月 8 日上线"
+      ],
+      "caveats": [
+        "这是火山引擎对传闻的否认；传闻原帖已删除，爆料未被独立证实。HappyWan 上线本身 12 月 8 日晚报已报。"
+      ],
+      "publishedAt": "2026-12-10T15:48:00+08:00",
+      "publishedAtNote": "CNMO 15:48，新浪科技 16:17，澎湃新闻 17:15，均为 12 月 10 日北京时间。",
+      "sources": [
+        {
+          "name": "澎湃新闻｜火山引擎回应：没有发布通知",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34668908",
+          "role": "primary"
+        },
+        {
+          "name": "新浪科技｜否认要求客户「二选一」",
+          "url": "https://finance.sina.com.cn/tob/2026-12-10/doc-inkcrwsk6366933.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "CNMO｜爆料来源与平台接入情况",
+          "url": "https://internet.cnmo.com/event/824333.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-10/evening-2-02.jpg",
+        "alt": "楼体上的火山引擎标志。",
+        "credit": "澎湃新闻该报道配图；原图 180×180，未放大。",
+        "sourcePage": "https://www.thepaper.cn/newsDetail_forward_34668908",
+        "retrievedFrom": "https://imgpai.thepaper.cn/newpai/image/media/1796890402221_P8zCPa_1796890402221.jpg",
+        "retrievedAt": "2026-12-10T20:30:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-2-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "FLUX 3.1 Video",
+      "headline": "Black Forest Labs 发布 FLUX 3.1 Video：一次请求混合图片、视频和音频参考",
+      "standfirst": "官方称 Quality 与 Fast 两档在 Design Arena 参考生视频榜单上分列第一、第二。",
+      "paragraphs": [
+        "Black Forest Labs 官方账号 12 月 10 日 00:52 发布 FLUX 3.1 Video。它可以用一次请求组合图片、视频片段和音频，生成 5 至 20 秒、带同步声音的视频，也可从文字生成、让起始画面动起来或编辑已有片段；参考素材合计最多 8 个，输出 24 帧每秒 MP4，分辨率从 hd 到 uhd。官方称 Quality 和 Fast 两档在 Design Arena 的多图生视频、多模态生视频榜单上分列第一、第二，生成速度比榜单平均模型快 2.4 倍以上。首发通过 BFL API 提供。官方也列出局限：很长的视频、参考很多的提示词，以及部分电影感或动作场面仍较难，建议一次做一个短镜头、用一到三个参考。"
+      ],
+      "whyItMatters": "对做角色一致的短片和广告，可以把人物图、场景图和动作参考视频一起交给模型，减少逐镜头重做。",
+      "figures": [
+        "时长 5–20 秒；参考素材最多 8 个；官方称比平均模型快 2.4 倍以上"
+      ],
+      "caveats": [
+        "榜单名次和速度来自官方与 Design Arena，12 月 9 日；Higgsfield 自家榜单把它排在第 6。"
+      ],
+      "publishedAt": "2026-12-10T00:52:49+08:00",
+      "publishedAtNote": "官方 X 发布帖 12 月 9 日 16:52:49 UTC，换算为北京时间 12 月 10 日 00:52。",
+      "sources": [
+        {
+          "name": "Black Forest Labs｜FLUX 3.1 Video 官方博客",
+          "url": "https://bfl.ai/blog/flux-3-1-video",
+          "role": "primary"
+        },
+        {
+          "name": "Black Forest Labs 官方 X｜发布帖",
+          "url": "https://x.com/bfl_ai/status/2130707248989307321",
+          "role": "secondary"
+        },
+        {
+          "name": "BFL 文档｜时长与参考数量限制",
+          "url": "https://docs.bfl.ml/flux_3_1/flux31_video_overview",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-10/evening-2-03.jpg",
+        "alt": "FLUX 3.1 Video 官方博客封面：多格拼贴，中间是写着 FLUX 3 的网球，周围是人物、动物和场景画面。",
+        "credit": "Black Forest Labs 官方博客封面图。",
+        "sourcePage": "https://bfl.ai/blog/flux-3-1-video",
+        "retrievedFrom": "https://cdn.sanity.io/images/2gpum2i6/production/e1fb7931efc1f69f0ba35a076a65dfbf2c37075f-2400x1260.webp",
+        "retrievedAt": "2026-12-10T20:30:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-2-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Publicis",
+      "headline": "Publicis 用一周做出三分钟节日动作短片，两位高管真人出镜、动作戏交给 AI",
+      "standfirst": "ADWEEK 称，Arthur Sadoun 和 Maurice Lévy 在巴黎的 XR 影棚实拍，后期、视效和 AI 由 Prodigious Paris 负责。",
+      "paragraphs": [
+        "法国广告集团 Publicis 12 月 9 日发布年度节日短片《The Cozy Wishes》。ADWEEK 称，这条三分钟短片由创意代理 Le Truc 在一周内完成；CEO Arthur Sadoun 和集团董事长 Maurice Lévy 在巴黎的 XR 影棚实拍，Prodigious Paris 负责后期、视效和 AI，AI 工作分在法国和美国两地。片中 Lévy 背着喷气背包劝 Sadoun 把年末短片做大，穿睡衣的 Sadoun 婉拒。官方演职员表同时列出摄影、美术、虚拟制作、剪辑、调色，以及 AI 负责人、AI 团队和合成团队。"
+      ],
+      "whyItMatters": "大广告集团把 AI 用在自家年末短片的动作戏上，同时保留真人表演和完整剧组岗位，给品牌片的分工提供了一个公开样本。",
+      "figures": [
+        "片长三分钟；制作周期一周"
+      ],
+      "caveats": [
+        "一周是 ADWEEK 报道的制作周期，不是净工时；预算没有公开。"
+      ],
+      "publishedAt": "2026-12-09T21:00:00+08:00",
+      "publishedAtNote": "官方新闻稿标注 12 月 9 日，巴黎；ADWEEK 同日刊出。",
+      "sources": [
+        {
+          "name": "Publicis｜发布与完整制作名单",
+          "url": "https://www.publicisgroupe.com/en/news/press-releases/publicis-presents-the-cozy-wishes",
+          "role": "primary"
+        },
+        {
+          "name": "ADWEEK｜一周完成三分钟短片",
+          "url": "https://www.adweek.com/agencies/publicis-made-an-ai-holiday-action-movie-in-a-week-with-a-wink-at-wpp/",
+          "role": "secondary"
+        },
+        {
+          "name": "Publicis｜完整短片",
+          "url": "https://youtu.be/eiZim27vyF8",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-10/evening-2-04.png",
+        "alt": "《The Cozy Wishes》画面：Arthur Sadoun 和 Maurice Lévy 穿宇航服坐在飞船驾驶舱，周围有漂浮的动物。",
+        "credit": "ADWEEK 报道配图，Publicis Groupe 提供的短片画面。",
+        "sourcePage": "https://www.adweek.com/agencies/publicis-made-an-ai-holiday-action-movie-in-a-week-with-a-wink-at-wpp/",
+        "retrievedFrom": "https://static-www.adweek.com/wp-content/uploads/2026/12/publicis-wishes-2026-arthur-sadoun-ai.png",
+        "retrievedAt": "2026-12-10T20:30:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-2-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "AI Film Gala",
+      "headline": "海南岛国际电影节 AI 电影展公布年度之选，《什么是苹果？》获长片之选",
+      "standfirst": "全球 80 个国家和地区 3901 部投稿，47 部入选年度展映片单。",
+      "paragraphs": [
+        "12 月 9 日下午，第八届海南岛国际电影节 AI 电影展在三亚举行年度盛典，公布 2026 AI 电影年度之选。Animation World 报道，本届征片收到来自 80 个国家和地区的 3901 部作品，47 部入选年度展映片单，入选率低于 1.2%；组委会取消了面向非专业内容的类别，只保留 AI 长片、精品 AI 剧集、AI 短片和 AI 实验影像四个赛道。据合作平台 LibTV 公布的名单，《什么是苹果？》获长片之选，《伴生人》获剧集之选，《齿》获导演之选，《爱！爱！爱！》获编剧之选，风语筑的《贝蒂》获数字表演之选，《最后的答案》获影像之选，《韦某某》获实验影像之选。36 小时黑客松由《流俗之地》获得第一名。"
+      ],
+      "whyItMatters": "奖项按导演、编剧、表演、影像等电影工种分开，评审重心从生成效果转向叙事和完整作品，做 AI 长片的团队可以按这些工种找参照。",
+      "figures": [
+        "3901 部投稿；47 部入选；入选率低于 1.2%"
+      ],
+      "caveats": [
+        "年度之选与 36 小时黑客松名次是两组结果，不能合并计算；金椰奖 12 月 12 日揭晓，与本次无关。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "现场结果 12 月 9 日下午揭晓；证券时报网 12 月 9 日 17:29 报道《贝蒂》获奖。",
+      "sources": [
+        {
+          "name": "Animation World｜AI 电影展收官与年度之选",
+          "url": "https://awnchina.cn/from-generation-to-cinema-ai-film-gala-closes-in-sanya-with-a-cinema-grade-yardstick/?english=English",
+          "role": "primary"
+        },
+        {
+          "name": "LibTV｜官方结果及作品图",
+          "url": "https://www.liblib.tv/activity/68",
+          "role": "secondary"
+        },
+        {
+          "name": "证券时报网｜《贝蒂》获数字表演年度之选",
+          "url": "http://finance.sina.com.cn/stock/relnews/cn/2026-12-09/doc-inkcpttc6299178.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-10/evening-2-05.webp",
+        "alt": "导演之选《齿》的作品图，绿色画面上手写片名「齿 Clench」。",
+        "credit": "LibTV 颁奖页作品图，非颁奖现场。",
+        "sourcePage": "https://www.liblib.tv/activity/68",
+        "retrievedFrom": "https://libtv-res.liblib.art/upload-images/d17295323f2e4f5aa46f6e8b6c6cf330/db50ef7e9bfe968b4364169bb084d20a272fcc9e.png?x-oss-process=image%2Fresize%2Cw_900%2Cm_lfit%2Fformat%2Cwebp",
+        "retrievedAt": "2026-12-10T20:30:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-2-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "NRG Survey",
+      "headline": "Variety：调查显示 Z 世代最不接受好莱坞编剧用 AI，全 AI 剧本是唯一多数反对的用途",
+      "standfirst": "NRG 11 月调查 1009 名美国成年人，列出影视制作中 14 种 AI 用途。",
+      "paragraphs": [
+        "Variety 12 月 10 日报道 National Research Group（NRG）AI Observatory 11 月的调查：在影视制作的 14 种 AI 用途里，完全由 AI 生成的剧本是唯一一种反对者（49%）多于支持者（38%）的用途。受访的 1009 名 18 至 64 岁美国人中，47% 接受用 AI 生成有台词的角色，41% 不接受；47% 接受在遗产方许可下用 AI 复原已故演员的声音或表演，42% 不接受；60% 至 67% 接受把 AI 用于特效、动画、剪辑、音效、背景角色和营销物料。最年轻的 18 至 24 岁受访者对编剧用 AI 最不放心，只有 44% 至 45% 接受用 AI 辅助头脑风暴或开发剧本。"
+      ],
+      "whyItMatters": "观众对 AI 的接受度按环节分开：后期和特效比较被接受，写剧本最被抵触。片方对外说明 AI 用在哪里时，这一点值得考虑。",
+      "figures": [
+        "全 AI 剧本：49% 反对、38% 接受；样本 1009 人"
+      ],
+      "caveats": [
+        "调查只覆盖美国成年人，是态度调查，不代表票房表现。"
+      ],
+      "publishedAt": "2026-12-10T04:07:00+08:00",
+      "publishedAtNote": "Variety 标注 12 月 9 日 12:07 PT，换算为北京时间 12 月 10 日 04:07。",
+      "sources": [
+        {
+          "name": "Variety｜Gen Z 最不接受编剧用 AI",
+          "url": "https://variety.com/2026/film/news/gen-z-least-comfortable-ai-scripts-hollywood-1236969359/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "Variety 报道配图是电影《Her》的剧照，与这项观众调查本身无关；未找到 NRG 官方调查图表或相关活动照片。"
+      }
+    },
+    {
+      "id": "2026-12-10-2-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "ATF Hackathon",
+      "headline": "新加坡四小时 AI 拍片挑战公布奖单，中国团队 CMXNeverSleep 获第一和最佳故事",
+      "standfirst": "五国二十多队在 12 月 3 日于滨海湾金沙参赛，结果在 12 月 10 日发布。",
+      "paragraphs": [
+        "ATF 与 YoyWow Space 主办的首届国际 AIGC 黑客松决赛结果，由 Bernama 于 12 月 10 日发布。12 月 3 日在新加坡滨海湾金沙，来自中国、韩国、新加坡、印度尼西亚和马来西亚的二十多支队伍各用四小时做一部 AI 影片。中国团队 CMXNeverSleep 的《CAPTURED》获第一名和最佳故事；马来西亚 Two in A Million Studio 的《LOVEBUG》第二，韩国 WILD KIIWII 的《FOLLOW》第三。专项奖中，马来西亚 SAKA 的《API》获最佳真人素材运用，新加坡 SPAYNE 的《The Companion》获最佳制作工艺，韩国 LUREN 的《FOXWINDOW》获最佳视觉创意，中国 Never Wakeup 的《Soul Calling》获最佳 AI 运用。"
+      ],
+      "whyItMatters": "评审把真人素材运用和 AI 运用分成两个奖，限时赛开始单独评价团队怎样结合实拍素材。",
+      "figures": [
+        "5 国；20 多队；赛时 4 小时"
+      ],
+      "caveats": [
+        "比赛在 12 月 3 日举行，本期报道的是新发布的结果；四小时是比赛时限。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Bernama 发布页标注 Thursday 10/12/2026，未给钟点。",
+      "sources": [
+        {
+          "name": "Bernama｜主办方正式奖单",
+          "url": "https://mrem.bernama.com/viewsm.php?idm=56187",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-10/evening-2-07.jpg",
+        "alt": "AIGCXCHANGE 黑客松颁奖现场，参赛者与评审在舞台前合影。",
+        "credit": "YoyWow Space 经 GlobeNewswire 发布的 12 月 3 日现场照。",
+        "sourcePage": "https://mrem.bernama.com/viewsm.php?idm=56187",
+        "retrievedFrom": "https://ml.globenewswire.com/Resource/Download/83764896-465a-4410-bc9a-230d64312fac/finalists-judges-and-partners-at-the-aigcxchange-hackathon-awards-ceremony-3-december-2026.jpg",
+        "retrievedAt": "2026-12-10T20:30:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-2-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Stanislavsky",
+      "headline": "《网络谜踪》导演 Timur Bekmambetov 的 AI 制片平台 Stanislavsky 结束九个月封闭测试，向影视专业人士邀请开放",
+      "standfirst": "上传剧本后拆成场景、角色和地点，生成各部门制作说明，可导出到主流剪辑软件。",
+      "paragraphs": [
+        "Deadline 12 月 9 日报道，导演 Timur Bekmambetov 的 AI 制片平台 Stanislavsky 经过九个月封闭测试，开始向影视行业专业人士以邀请制开放，成员可以邀请同行，也可以在官网申请。平台接收上传的剧本，拆分为场景、角色和地点，为各制作部门生成说明，并让各岗位在平台里把各自的工作可视化；项目可导出到 Adobe Premiere Pro、DaVinci Resolve 和 Final Cut Pro。公司称已有多家好莱坞制片厂和专业人士使用，包括美术指导 John Myhre。"
+      ],
+      "whyItMatters": "它瞄准的是剧组协作和后期交接，而不是单段生成，适合关注 AI 怎样进入传统制片流程的团队。",
+      "figures": [
+        "封闭测试约 9 个月"
+      ],
+      "caveats": [
+        "邀请制开放，不是全民可用；没有公开效率数据。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Deadline 标注 December 9, 2026 7:00am，未注明时区。",
+      "sources": [
+        {
+          "name": "Deadline｜Stanislavsky 向专业人士开放",
+          "url": "https://deadline.com/2026/12/timur-bekmambetov-stanislavsky-ai-1237245376/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-10/evening-2-08.png",
+        "alt": "Stanislavsky 的四色品牌图形。",
+        "credit": "资料图｜Stanislavsky 官方品牌图，经 Deadline 刊登，非上线现场。",
+        "sourcePage": "https://deadline.com/2026/12/timur-bekmambetov-stanislavsky-ai-1237245376/",
+        "retrievedFrom": "https://deadline.com/wp-content/uploads/2026/12/stanislavsky-logo-colour-2000.png?w=1024",
+        "retrievedAt": "2026-12-10T20:30:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-2-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Guduo",
+      "headline": "骨朵查看红果恐怖分类：53 部 AI 剧中 47 部标注「规则怪谈」",
+      "standfirst": "同一天的 60 部真人恐怖短剧里，只有 2 部卡片使用这个标签。",
+      "paragraphs": [
+        "骨朵 12 月 10 日在澎湃号刊出调查：12 月 4 日查看红果网页版「恐怖」分类时，53 部 AI 剧中有 47 部的剧目卡片标着「规则怪谈」，占近九成；同页 60 部真人恐怖短剧里只有 2 部使用该标签。文章分析，AI 小团队偏爱这类题材，一是有现成网文可改编、同题材漫剧上过榜，二是场景突变这类看点可以由小团队用 AI 完成。《反相之地》由三人做出，主创此前接受采访称常规一集成本四五千元。"
+      ],
+      "whyItMatters": "对短剧团队，这是一个题材扎堆的信号：规则怪谈容易立项，但同质化也会影响平台推荐和审核。",
+      "figures": [
+        "AI 剧 47/53；真人剧 2/60"
+      ],
+      "caveats": [
+        "数据是记者单日页面观察，并非红果官方统计。"
+      ],
+      "publishedAt": "2026-12-10T06:25:00+08:00",
+      "publishedAtNote": "骨朵署名稿在澎湃号显示 12 月 10 日 06:25；采样为 12 月 4 日。",
+      "sources": [
+        {
+          "name": "骨朵网络影视｜原创调查（澎湃号）",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34661841",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-10/evening-2-09.png",
+        "alt": "骨朵报道配图：宿舍里几名学生，画面字幕「不在床上的人」。",
+        "credit": "骨朵报道配图，非红果全站统计图。",
+        "sourcePage": "https://www.thepaper.cn/newsDetail_forward_34661841",
+        "retrievedFrom": "https://imgpai.thepaper.cn/pphimage/20261209/8fb77616-d1e2-4012-82c9-b9fdea8f1b96.jpg",
+        "retrievedAt": "2026-12-10T20:30:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-2-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Dreamina Originals",
+      "headline": "Dreamina Originals 与 OST AIGC 合作剧集《Besties Off Script》定档 12 月 11 日在 iQIYI 首播",
+      "standfirst": "官方海报写明首播平台为 iQIYI。",
+      "paragraphs": [
+        "Dreamina 官方账号 12 月 10 日 19:00 发帖，宣布 Dreamina Originals 与 OST AIGC 合作的剧集《Besties Off Script》12 月 11 日首播。官方海报写明首播平台为 iQIYI。帖子的故事介绍是：和闺蜜一起穿越进小说，却要女扮男装混进男校。"
+      ],
+      "whyItMatters": "工具品牌 Dreamina 继续用 Originals 名义推出自制剧集，并放到主流长视频平台首播。",
+      "figures": [
+        "12 月 11 日首播"
+      ],
+      "caveats": [
+        "只公布了首播日期和平台，没有公布集数和时长。"
+      ],
+      "publishedAt": "2026-12-10T19:00:02+08:00",
+      "publishedAtNote": "Dreamina 官方 X 帖 12 月 10 日 11:00:02 UTC，换算为北京时间 19:00。",
+      "sources": [
+        {
+          "name": "Dreamina 官方 X｜首播日期海报",
+          "url": "https://x.com/dreamina_ai/status/2130980855589868014",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-10/evening-2-10.jpg",
+        "alt": "《Besties Off Script》官方海报：四名穿校服的年轻人在书架前，下方写着 Premiere December 11 on iQIYI，底部为 Dreamina Originals × OST.AIGC。",
+        "credit": "Dreamina 官方 X 发布的首播海报。",
+        "sourcePage": "https://x.com/dreamina_ai/status/2130980855589868014",
+        "retrievedFrom": "https://pbs.twimg.com/media/HZK8TmfagAAgbfE.jpg",
+        "retrievedAt": "2026-12-10T20:30:00+08:00"
+      }
+    }
+  ]
+}
