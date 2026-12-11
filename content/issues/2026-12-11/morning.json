@@ -1,0 +1,480 @@
+{
+  "issueDate": "2026-12-11",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-11T08:00:00+08:00",
+  "retrievedThrough": "2026-12-11T08:00:00+08:00",
+  "slot": "10:00",
+  "slotNote": "北京时间 12 月 11 日早报（网站早报档位记为 10:00，实际约 08:00 截稿）。覆盖约 12 月 9 日 08:00 至 12 月 11 日 08:00 的 48 小时窗口，优先过去 24 小时内的硬新闻。",
+  "title": "AI新闻速报",
+  "editorsNote": "北京时间 12 月 11 日 08:00 截稿。本期聊天稿 10 条全部刊出。按 12 月 5 日起的规则，找不到合格配图的条目注明原因，仍在本期刊出，页面显示「无存档图片」。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-11-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "TIME",
+      "headline": "TIME 评选 Anthropic 首席执行官 Dario Amodei 为 2026 年度人物",
+      "standfirst": "美国《时代》周刊（TIME）12 月 10 日公布 2026 年度人物，Anthropic 联合创始人兼首席执行官 Dario Amodei 当选。",
+      "paragraphs": [
+        "TIME 总编辑 Sam Jacobs 写道，2026 年 AI 颠覆了多个行业，这一年最大的新闻一再回到 AI 能力的爆发，而且常常回到 Amodei 本人；Claude 已被超过一半的财富 500 强企业使用。",
+        "TIME 称，年度人物是对当年“无论好坏、最能塑造世界的人或群体”的认定，不是奖项；2025 年的年度人物是“AI 的架构师们”。"
+      ],
+      "whyItMatters": "全球最知名的年度人物评选把一位 AI 公司创始人单独放在封面，说明 AI 已被视为主导这一年的力量。",
+      "caveats": [
+        "这是媒体的评选，不是行业奖项。"
+      ],
+      "figures": [
+        "Anthropic 首席执行官 Dario Amodei 当选",
+        "Claude 被超过一半的财富 500 强企业使用"
+      ],
+      "publishedAt": "2026-12-10T20:38:00+08:00",
+      "publishedAtNote": "TIME 官网标注 Dec 10, 2026 12:38 PM UTC，即北京时间 12 月 10 日 20:38；IT之家标注 21:31。",
+      "sources": [
+        {
+          "name": "TIME",
+          "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/",
+          "role": "primary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/040/150.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-11/morning-01.jpg",
+        "alt": "TIME 2026 年度人物文章主图：Dario Amodei 戴蓝色圆框眼镜的肖像。",
+        "credit": "Martin Schoeller for TIME，TIME 官方文章主图",
+        "sourcePage": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/",
+        "retrievedFrom": "https://static.time.com/v3/assets/bltea6093859af6183b/blt1681ab6fcb0f1097/6b1a9b49caa84479ffa7e7b2/01193-time-main.jpg",
+        "retrievedAt": "2026-12-11T00:11:00Z"
+      }
+    },
+    {
+      "id": "2026-12-11-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Central Economic Work Conference",
+      "headline": "中央经济工作会议三提“人工智能”：首次提出监测评估 AI 对就业的影响",
+      "standfirst": "中央经济工作会议 12 月 9 日至 10 日在北京举行，新华社通稿共有三处提到人工智能。",
+      "paragraphs": [
+        "三处分别是：在“强化就业优先政策”中提出“加强对人工智能就业影响的监测评估和有效应对”；在“推动经济转型发展”中提出“深入推进‘人工智能+’行动”；在“统筹发展和安全”中提出“建立完善人工智能治理和风险防范处置体系，确保网络和数据安全”。",
+        "北京日报对比指出，去年会议的表述是“深化拓展‘人工智能+’，完善人工智能治理”，今年“人工智能就业影响”是首次写进中央经济工作会议。"
+      ],
+      "whyItMatters": "这是定调明年经济政策的最高级别会议，首次把 AI 对就业的影响放进“就业优先”板块，后续配套政策值得关注。",
+      "caveats": [
+        "通稿只给出方向性表述，没有公布具体措施和时间表。"
+      ],
+      "figures": [
+        "通稿 3 次提及“人工智能”",
+        "会议时间 12 月 9 日至 10 日"
+      ],
+      "publishedAt": "2026-12-10T18:09:00+08:00",
+      "publishedAtNote": "中国政府网刊新华社通稿标注 2026-12-10 18:09；北京日报标注 20:07。",
+      "sources": [
+        {
+          "name": "中国政府网｜新华社",
+          "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088335.htm",
+          "role": "primary"
+        },
+        {
+          "name": "北京日报｜京报网",
+          "url": "https://news.bjd.com.cn/2026/12/10/12062675.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-11/morning-02.jpg",
+        "alt": "中央经济工作会议会场：主席台就座，台下代表面向主席台。",
+        "credit": "新华社记者 谢环驰 摄，中国政府网刊新华社通稿配图",
+        "sourcePage": "https://www.gov.cn/yaowen/liebiao/202612/content_7088335.htm",
+        "retrievedFrom": "https://www.gov.cn/yaowen/liebiao/202612/W020261210684629911863_ORIGIN.JPG",
+        "retrievedAt": "2026-12-11T00:11:00Z"
+      }
+    },
+    {
+      "id": "2026-12-11-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Nvidia",
+      "headline": "黄仁勋在众议院情报委员会闭门听证：Nvidia 将保留区域云服务商所用系统的所有权，新一代 Vera Rubin 只按新框架提供",
+      "standfirst": "英伟达首席执行官黄仁勋 12 月 10 日（美国时间）出席美国众议院情报委员会闭门听证，这是他十多天内第三次到国会接受问询。",
+      "paragraphs": [
+        "他在准备好的发言稿中说，Nvidia 将向区域云服务商提供完整的集成计算机系统，并在整个使用寿命内保留所有权，定期实地检查，用 Fleet Intelligence 核验 GPU 的身份和位置；云服务商须披露最终用户并取得所需的美国商务部许可。",
+        "他说，已量产的新一代 Vera Rubin 从即日起、在与美国政府协调下，只按这一框架向区域云服务商提供。他还为与 Alice Huang 的婚外情和自己对电子设备的处理方式道歉。"
+      ],
+      "whyItMatters": "英伟达把出口合规从“卖出后由客户负责”改成“保留所有权并持续监控”，并直接约束新一代芯片对区域云服务商的供应方式。",
+      "caveats": [
+        "这是发言稿中的计划，发言稿称将与委员会、商务部和情报界协商完善；闭门听证内容未公开。",
+        "新事实：12 月 10 日早报写的是英伟达补交延迟 10-Q 和黄仁勋年薪降至 1 美元，本期是他在国会提出的销售模式调整。"
+      ],
+      "figures": [
+        "十多天内第三次到国会接受问询",
+        "Vera Rubin 从即日起只按新框架向区域云服务商提供"
+      ],
+      "publishedAt": "2026-12-11T04:34:00+08:00",
+      "publishedAtNote": "BBC 标注 2026-12-10T20:34:54Z，即北京时间 12 月 11 日 04:34；The Verge 标注 21:28 UTC，即北京时间 05:28。",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
+          "role": "primary"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-11/morning-03.jpg",
+        "alt": "黄仁勋 12 月 10 日在美国国会山，身边有警察和随行人员。",
+        "credit": "Tom Williams/CQ-Roll Call, Inc via Getty Images，刊于 The Verge",
+        "sourcePage": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+        "retrievedFrom": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg",
+        "retrievedAt": "2026-12-11T00:11:00Z"
+      }
+    },
+    {
+      "id": "2026-12-11-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Nscale",
+      "headline": "Nscale 暂停为 Anthropic 建设的西弗吉尼亚 Monarch 数据中心园区，美股周四因 AI 融资担忧大跌，道指跌 1586.70 点",
+      "standfirst": "英国数据中心公司 Nscale 12 月 9 日宣布，开始“有管理地逐步减少”西弗吉尼亚 Monarch Compute Campus 的工程，因项目融资尚未落实，预计工程将暂时暂停。",
+      "paragraphs": [
+        "Nscale 希望在 2027 年第一季度完成新融资，但称“当前市场状况使这一过程需要更长时间”。TechCrunch 报道，Anthropic 曾表示将花费最多 450 亿美元使用 Monarch 托管的 Nvidia 芯片。",
+        "美东时间 12 月 10 日，道琼斯工业平均指数收于 49,148.47 点，下跌 1,586.70 点，跌幅 3.13%；标普 500 指数下跌 2.91%，纳斯达克 100 指数下跌 3.25%。Business Insider 称 Nebius 跌 9%、CoreWeave 跌 5%，并把下跌归因于 AI 融资担忧和美联储加息后的利率担忧。"
+      ],
+      "whyItMatters": "一个大型 AI 数据中心因融资停工，叠加美联储转向加息，让市场重新审视支撑 AI 基建的融资链条。",
+      "caveats": [
+        "Nscale 称这是暂时暂停，不是取消；股价下跌同时受利率等因素影响，不能全部归因于 Nscale。"
+      ],
+      "figures": [
+        "道指下跌 1,586.70 点，跌幅 3.13%",
+        "Anthropic 最多 450 亿美元",
+        "融资目标 2027 年第一季度"
+      ],
+      "publishedAt": "2026-12-09T00:00:00+08:00",
+      "publishedAtNote": "暂停声明于 12 月 9 日（美国时间）发布在园区 Facebook 页面，未标小时，publishedAt 只记日期；TechCrunch 标注 2026-12-10 14:58 UTC，即北京时间 12 月 10 日 22:58；Business Insider 收盘报道标注 21:05 UTC，即北京时间 12 月 11 日 05:05。",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+          "role": "primary"
+        },
+        {
+          "name": "路透社",
+          "url": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/",
+          "role": "secondary"
+        },
+        {
+          "name": "Business Insider",
+          "url": "https://www.businessinsider.com/ai-stock-sell-off-data-centers-higher-rates-nscale-fed-2026-12",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-11/morning-04.webp",
+        "alt": "民居前方是一片大型建设工地，可见挖掘机、厂房和冒烟的冷却塔。",
+        "credit": "Jim WATSON / AFP / Getty Images，刊于 TechCrunch；图片说明未写明是 Monarch 园区",
+        "sourcePage": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+        "retrievedFrom": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308533876.jpeg?resize=1200,800",
+        "retrievedAt": "2026-12-11T00:11:00Z"
+      }
+    },
+    {
+      "id": "2026-12-11-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "DeepSeek",
+      "headline": "路透社：DeepSeek 考虑在上海 IPO 中寻求约 2500 亿美元估值，计划 2027 年 2 月 6 日前提交申请",
+      "standfirst": "路透社 12 月 10 日援引知情人士独家报道，DeepSeek 寻求在首次公开招股中获得约 2500 亿美元估值。",
+      "paragraphs": [
+        "报道称，DeepSeek 计划在 2027 年 2 月 6 日春节开始前提交上市申请；若监管审核较快，有望在 2027 年年中左右登陆上海科创板。",
+        "知情人士称，DeepSeek 10 月结束的一轮融资筹集了逾 1000 亿元人民币，投后估值超过 6000 亿元人民币（约 900 亿美元），此次目标估值接近此前的三倍。"
+      ],
+      "whyItMatters": "这是国产大模型公司迄今最受关注的上市计划之一，目标估值接近上一轮的三倍，将影响国内 AI 公司的估值参照。",
+      "caveats": [
+        "估值和时间表尚未最终确定，可能随市场状况变化；DeepSeek 未回应路透社置评请求。"
+      ],
+      "figures": [
+        "目标估值约 2500 亿美元",
+        "10 月一轮投后估值超过 6000 亿元人民币",
+        "计划 2027 年 2 月 6 日前提交申请"
+      ],
+      "publishedAt": "2026-12-10T17:33:00+08:00",
+      "publishedAtNote": "凤凰网科技转述路透社，标注 2026-12-10T17:33:19+08:00；StockAnalysis 标注 5:07 AM ET，即北京时间 18:07。",
+      "sources": [
+        {
+          "name": "路透社",
+          "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+          "role": "primary"
+        },
+        {
+          "name": "凤凰网科技",
+          "url": "https://tech.ifeng.com/c/8ykGgsro4pV",
+          "role": "secondary"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/deepseek-weighs-250b-ipo-valuation/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "凤凰网科技、StockAnalysis 配图为 DeepSeek 标志叠在键盘上的示意图（StockAnalysis 注明 depositphotos 库存），不是本次报道的事件照片或官方发布，未采用。"
+      }
+    },
+    {
+      "id": "2026-12-11-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Anthropic",
+      "headline": "Anthropic 的主动式工作智能体 Claude Duet 结束研究预览，取消等候名单，在 150 多个国家和地区开放",
+      "standfirst": "Anthropic 宣布，主动式工作智能体 Claude Duet 结束研究预览，不再需要等候名单，面向 150 多个国家和地区的 Pro、Max、Ultra 和 Team 订阅用户开放。",
+      "paragraphs": [
+        "Duet 提供 iOS、Android、Mac 和网页端；欧洲经济区、英国和瑞士暂不支持。它是独立应用，会全天检查用户连接的邮箱、日历等工具，不等用户开口就接手任务，并在相关应用里准备草稿，由用户决定是否发送。",
+        "Duet 默认运行 Claude Opus 5.5。官方称，相比研究预览阶段，它在开始邮件、日历和文档相关工作前征求确认的次数减少约三分之一。企业版可申请私测。"
+      ],
+      "whyItMatters": "AI 助手从“被提问才回答”转向主动接手工作，并取消等候名单向付费个人用户全面开放。",
+      "caveats": [
+        "欧洲经济区、英国和瑞士暂不可用；“减少约三分之一”是 Anthropic 自己的说法。"
+      ],
+      "figures": [
+        "150 多个国家和地区",
+        "征求确认次数减少约三分之一"
+      ],
+      "publishedAt": "2026-12-10T00:00:00+08:00",
+      "publishedAtNote": "Anthropic 官方文章只标注 December 10, 2026，未标小时，publishedAt 只记日期；9to5Mac 标注 2026-12-10 18:39 UTC，即北京时间 12 月 11 日 02:39；IT之家标注 12 月 11 日 06:42。",
+      "sources": [
+        {
+          "name": "Anthropic｜Claude 官方",
+          "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+          "role": "primary"
+        },
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/040/203.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-11/morning-06.png",
+        "alt": "Claude Duet 应用图标：浅色圆角方块中有橙色圆形和黑色手绘曲线。",
+        "credit": "Anthropic 官方文章分享图（Claude Duet 应用图标）",
+        "sourcePage": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+        "retrievedFrom": "https://claude.com/resources/articles/claude-duet-waitlist-lifted/opengraph-image/og",
+        "retrievedAt": "2026-12-11T00:11:00Z"
+      }
+    },
+    {
+      "id": "2026-12-11-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Getty Images v Stability AI",
+      "headline": "英国上诉法院一致驳回 Getty Images 对 Stability AI 的上诉：模型权重不属于“物品”，本身不存储作品就不算侵权复制品",
+      "standfirst": "英国上诉法院 12 月 10 日一致驳回 Getty Images 在诉 Stability AI 案中的上诉（[2026] EWCA Civ 1599）。",
+      "paragraphs": [
+        "法院认定，《1988 年版权、外观设计和专利法》第 22、23 条中的“物品”指有形物体，以电子方式传输给英国用户的模型权重属于无形信息，因此 Getty 的间接侵权主张不能成立。",
+        "法院同时维持认定：只有包含作品全部或实质部分复制内容的物品才是侵权复制品，而 Stability AI 的模型并不存储训练图片的复制内容。Getty 表示对结果“感到失望”，将继续通过在美国进行的诉讼保护知识产权。"
+      ],
+      "whyItMatters": "这是英国上诉层级对“在海外用版权作品训练的 AI 模型进入英国是否构成侵权”的重要判例。",
+      "caveats": [
+        "判决针对间接侵权和本案事实；如果模型被证明存储了受保护作品，结论可能不同。"
+      ],
+      "figures": [
+        "三位上诉法官一致驳回",
+        "判决作出时间英国时间 10:30"
+      ],
+      "publishedAt": "2026-12-10T18:30:00+08:00",
+      "publishedAtNote": "判决书载明 2026 年 12 月 10 日英国时间 10:30 作出，即北京时间 18:30；City AM 标注 12:14 UTC，即北京时间 20:14。",
+      "sources": [
+        {
+          "name": "英国国家档案馆｜判决书",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599",
+          "role": "primary"
+        },
+        {
+          "name": "City AM",
+          "url": "https://www.cityam.com/uk-courts-set-defining-boundary-on-ai-and-copyright-as-getty-images-loses-appeal/",
+          "role": "secondary"
+        },
+        {
+          "name": "路透社",
+          "url": "https://www.reuters.com/world/getty-images-loses-appeal-uk-lawsuit-over-ai-image-generator-2026-12-10/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-11/morning-07.png",
+        "alt": "英国上诉法院判决书首页：Getty Images 等诉 Stability AI，编号 [2026] EWCA Civ 1599，日期 10 December 2026。",
+        "credit": "英国国家档案馆 Find Case Law 发布的判决书首页（官方文件封面）",
+        "sourcePage": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599",
+        "retrievedFrom": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599/data.pdf",
+        "retrievedAt": "2026-12-11T00:11:00Z"
+      }
+    },
+    {
+      "id": "2026-12-11-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Black Forest Labs",
+      "headline": "Black Forest Labs 收购苏黎世机器人公司 mimic robotics，组建机器人部门，团队超过 175 人",
+      "standfirst": "图像和视频生成公司 Black Forest Labs 12 月 10 日宣布收购苏黎世的全栈机器人学习公司 mimic robotics。",
+      "paragraphs": [
+        "mimic 由 ETH Zurich 研究人员于 2024 年创立，加入的 60 多人将作为独立的机器人部门 Black Forest Labs Robotics 运营，为制造商部署端到端机器人系统。双方 7 月推出的 FLUX-mimic 已在奥迪测试和部署。",
+        "苏黎世成为公司继弗赖堡、旧金山之后的第三个中心，团队超过 175 人。SiliconANGLE 报道，双方只称是“九位数交易”，并称这是欧洲最大的机器人初创公司收购案。"
+      ],
+      "whyItMatters": "以 FLUX 图像和视频模型闻名的公司整体收购机器人公司，把生成模型延伸到实体机器人和工业部署。",
+      "caveats": [
+        "交易金额未披露。"
+      ],
+      "figures": [
+        "加入 60 多人",
+        "团队超过 175 人",
+        "九位数交易（未披露具体金额）"
+      ],
+      "publishedAt": "2026-12-10T16:00:00+08:00",
+      "publishedAtNote": "Black Forest Labs 官方博客标注 December 10, 2026，页面元数据 2026-12-10T08:00:00Z，即北京时间 16:00；SiliconANGLE 标注 16:20 UTC，即北京时间 12 月 11 日 00:20。",
+      "sources": [
+        {
+          "name": "Black Forest Labs 官方博客",
+          "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+          "role": "primary"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
+          "role": "secondary"
+        },
+        {
+          "name": "Dealroom",
+          "url": "https://dealroom.co/news/180651-black-forest-labs-buys-mimic-in-europe-s-largest-robotics-startup-deal/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-11/morning-08.png",
+        "alt": "官方博客配图：一名男子与两只机器人手臂，画面文字 “mimic robotics joins Black Forest Labs”。",
+        "credit": "Black Forest Labs 官方博客正文图",
+        "sourcePage": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+        "retrievedFrom": "https://cdn.sanity.io/images/2gpum2i6/production/b8a70870eacfbf7dd3c89794440631ff0f215697-1522x1014.png",
+        "retrievedAt": "2026-12-11T00:11:00Z"
+      }
+    },
+    {
+      "id": "2026-12-11-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Google",
+      "headline": "Google 发布语音转写模型 Gemini Transcribe Live 1 和 Gemini Transcribe 1",
+      "standfirst": "Google 发布两款语音转写模型：Gemini Transcribe Live 1 面向实时流式转写，Gemini Transcribe 1 面向批量转写。",
+      "paragraphs": [
+        "Gemini Transcribe Live 1 支持 88 种语言，用于语音智能体和嘈杂的电话通话；Gemini Transcribe 1 可处理最长 8 小时的音频，提供逐词时间戳，并能在 15 分钟以内的录音中区分最多 8 位说话人。",
+        "两款模型都允许添加最多 1,000 个自定义词汇，开发者和企业可通过 Google AI Studio 和 Gemini API 使用。"
+      ],
+      "whyItMatters": "转写是会议记录、字幕和语音客服的基础能力，更长音频、多人区分和自定义词汇直接影响这些场景的可用性。",
+      "caveats": [
+        "准确率和速度提升是 Google 自己公布的评测结果。"
+      ],
+      "figures": [
+        "Live 1 支持 88 种语言",
+        "批量转写最长 8 小时",
+        "最多 1,000 个自定义词汇"
+      ],
+      "publishedAt": "2026-12-11T01:00:00+08:00",
+      "publishedAtNote": "Google 官方博客标注 Dec 10, 2026，页面元数据 17:00 UTC，即北京时间 12 月 11 日 01:00；The Verge 标注 19:29 UTC，即北京时间 03:29。",
+      "sources": [
+        {
+          "name": "Google 官方博客",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "role": "primary"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/040/207.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-11/morning-09.jpg",
+        "alt": "Google 官方博客头图，文字 “Introducing Gemini Transcribe Live 1 & Gemini Transcribe 1”。",
+        "credit": "Google 官方博客头图（带标题文字的官方封面）",
+        "sourcePage": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "retrievedFrom": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
+        "retrievedAt": "2026-12-11T00:11:00Z"
+      }
+    },
+    {
+      "id": "2026-12-11-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Douyin",
+      "headline": "抖音发布 AI 仿冒侵权公众人物治理公告：2026 年以来处置违规内容超 277 万条，受理第三方举报 12.5 万条",
+      "standfirst": "抖音发布《关于AI仿冒侵权公众人物的治理公告》，公布针对利用 AI 伪造、冒用公众人物肖像进行带货营销等侵权行为的专项治理情况。",
+      "paragraphs": [
+        "公告称，2026 年以来，平台全年累计处置各类 AI 侵权违规短视频、图集超 277 万条，全年受理第三方举报 12.5 万条，并开设 AI 内容举报入口。",
+        "重点案例包括：某知名音乐人逝世后，累计处置相关 AI 冒充类视频超 1 万条，对 418 个违规账号的电商权限予以永久关闭。"
+      ],
+      "whyItMatters": "平台集中公布 AI 仿冒公众人物的年度治理数据，和近期艺人被 AI 盗脸的讨论直接相关。",
+      "caveats": [
+        "公告发布于 12 月 9 日 17:44，在 48 小时窗口内、但不在优先的 24 小时内；数据为平台自行统计。"
+      ],
+      "figures": [
+        "处置超 277 万条",
+        "受理第三方举报 12.5 万条",
+        "永久关闭 418 个违规账号的电商权限"
+      ],
+      "publishedAt": "2026-12-09T17:44:00+08:00",
+      "publishedAtNote": "京报网转载抖音黑板报，标注 2026-12-09 17:44。",
+      "sources": [
+        {
+          "name": "京报网｜抖音黑板报",
+          "url": "https://news.bjd.com.cn/2026/12/09/12061033.shtml",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-11/morning-10.png",
+        "alt": "抖音图集举报页面截图：「AI生成内容问题」一项被选中，说明涉及未添加 AI 标识、传播违规信息或不实信息。",
+        "credit": "抖音治理公告所附官方截图，京报网转载",
+        "sourcePage": "https://news.bjd.com.cn/2026/12/09/12061033.shtml",
+        "retrievedFrom": "https://fwfile-1257474221.cos.ap-shanghai.myqcloud.com/weixinimg_temp/2026/20261209/4018df8e2371bbe38bbf130304828ba8.png",
+        "retrievedAt": "2026-12-11T00:11:00Z"
+      }
+    }
+  ]
+}
