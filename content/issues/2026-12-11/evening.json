@@ -1,0 +1,449 @@
+{
+  "issueDate": "2026-12-11",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-11T20:45:00+08:00",
+  "retrievedThrough": "2026-12-11T20:45:00+08:00",
+  "slot": "20:00",
+  "slotNote": "北京时间 20:00 档，按实际取材时间截稿；优先 24 小时，复核 48 小时内新动作与新披露。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "今晚十条。James Cameron 把 AI 工具写进片厂合约，红果一个月清理 8.5 万部短剧，可灵 4.5 进入内测。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-11-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "James Cameron x Skydance",
+      "headline": "James Cameron 签约 Skydance：再导两部大片，开发 AI 制作工具",
+      "standfirst": "《Avatar》导演把下一阶段电影和剧集都放进 David Ellison 的公司。",
+      "paragraphs": [
+        "北京时间 12 月 11 日凌晨，Skydance 宣布与 James Cameron 的 Lightstorm 达成独家电影和电视合作：Cameron 将为 Skydance 执导两部「事件级」院线大片，并开发、制作电影和剧集。官方通稿写明，Lightstorm 旗下技术公司正在打造一套用于制作和视效的新 AI 工具。Cameron 表示，要把新工作流程和传统真人拍摄结合，让技术服务演员和艺术家。《Avatar》三部曲全球票房约 67 亿美元。"
+      ],
+      "whyItMatters": "票房最高的导演之一公开把 AI 工具写进合作，大制片厂谈 AI 的方式会从「要不要用」变成「谁来做工具」。",
+      "figures": [
+        "两部院线大片",
+        "《Avatar》三部曲全球票房约 67 亿美元"
+      ],
+      "caveats": [
+        "片名、档期和 AI 工具的具体用途都没有公布。"
+      ],
+      "publishedAt": "2026-12-11T02:22:00+08:00",
+      "publishedAtNote": "Variety 12 月 10 日 18:22 UTC 首发报道；Skydance 官方通稿同日发布。",
+      "sources": [
+        {
+          "name": "Skydance｜官方通稿",
+          "url": "https://www.skydance.com/news/press/skydance-and-james-camerons-lightstorm-announce-landmark-film-and-television-partnership",
+          "role": "primary"
+        },
+        {
+          "name": "The Hollywood Reporter｜合约细节",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/james-cameron-inks-film-tv-deal-with-skydance-1236774070/",
+          "role": "secondary"
+        },
+        {
+          "name": "Variety｜首发报道",
+          "url": "https://variety.com/2026/film/news/james-cameron-skydance-deal-film-1236971532/",
+          "role": "secondary"
+        },
+        {
+          "name": "The New York Times｜报道",
+          "url": "https://www.nytimes.com/2026/12/10/business/media/james-cameron-skydance-david-ellison.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-11/evening-01.jpg",
+        "alt": "James Cameron 与 David Ellison 合影",
+        "credit": "The Hollywood Reporter 报道配图，Courtesy of Skydance。",
+        "sourcePage": "https://www.hollywoodreporter.com/movies/movie-news/james-cameron-inks-film-tv-deal-with-skydance-1236774070/",
+        "retrievedFrom": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_7633-H-2026.jpg?w=1296&h=730&crop=1",
+        "retrievedAt": "2026-12-11T20:45:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-11-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Hongguo",
+      "headline": "红果短剧通报：一个月处理 8.5 万部违规短剧，肖像侵权 1.46 万部",
+      "standfirst": "平台按广电总局和北京市广电局要求清理，侵权投诉以「脸」为主。",
+      "paragraphs": [
+        "12 月 10 日，红果短剧发布治理公告：11 月以来，平台拦截未上线短剧 2.7 万部，回扫下架 5.8 万部，合计 8.5 万部；处理违规剧名 11534 个，涉儿童不良内容 300 多部。侵权方面处理 16044 部，其中肖像侵权 14602 部、声音侵权 139 部、抄袭盗版等 1303 部。公告称依据国家广电总局和北京市广电局要求开展治理。"
+      ],
+      "whyItMatters": "肖像侵权占侵权处理量九成以上，用 AI 换脸、借明星脸做短剧的成本正在快速上升。",
+      "figures": [
+        "处理违规短剧 8.5 万部",
+        "肖像侵权 14602 部",
+        "声音侵权 139 部"
+      ],
+      "caveats": [
+        "公告没有拆分其中有多少是 AI 生成内容。"
+      ],
+      "publishedAt": "2026-12-10T17:18:00+08:00",
+      "publishedAtNote": "公告 12 月 10 日发布；最早见于媒体转载的时间为 17:18 北京时间。",
+      "sources": [
+        {
+          "name": "网易科技｜公告报道",
+          "url": "https://www.163.com/tech/article/LDQA3QDE00098IEO.html",
+          "role": "primary"
+        },
+        {
+          "name": "IT之家（网易号）｜公告截图",
+          "url": "https://www.163.com/dy/article/LDQA4UT00511B8LM.html",
+          "role": "secondary"
+        },
+        {
+          "name": "澎湃新闻｜报道",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34669784",
+          "role": "secondary"
+        },
+        {
+          "name": "上观新闻｜报道",
+          "url": "https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1228738",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-11/evening-02.jpg",
+        "alt": "红果短剧官方账号治理公告截图",
+        "credit": "IT之家报道中的红果短剧官方公告截图。",
+        "sourcePage": "https://www.163.com/dy/article/LDQA4UT00511B8LM.html",
+        "retrievedFrom": "https://dingyue.ws.126.net/2026/1210/9fd2036cj00tptpei000zd000ej00jng.jpg",
+        "retrievedAt": "2026-12-11T20:45:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-11-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Jason Dainter",
+      "headline": "AI 歌手 NOVA 的 MV 两天 480 万次浏览：20 天、5000 美元 AI 成本",
+      "standfirst": "创作者公开了整套工具链和工时，展示一个人能把 MV 做到什么程度。",
+      "paragraphs": [
+        "北京时间 12 月 9 日 23:04，创作者 Jason Dainter 在 X 发布 AI 歌手 NOVA 的 MV《The Unknown》，截至 12 月 11 日浏览约 483 万次、点赞 7000 多。他列出的工具包括 Midjourney、Nano Banana Pro、经 Magnific 调用的 Seedance、Suno 和 DaVinci Resolve。日本 ASCII.jp 12 月 11 日报道，这条 MV 用了 20 天、约 200 小时人工，AI 费用约 5000 美元，音乐生成了 1046 次。"
+      ],
+      "whyItMatters": "200 小时人工加 5000 美元，给独立 MV 和品牌短片报价提供了一个公开参照。",
+      "figures": [
+        "X 浏览约 483 万次",
+        "约 200 小时人工",
+        "AI 费用约 5000 美元",
+        "音乐生成 1046 次"
+      ],
+      "caveats": [
+        "浏览量是 X 平台展示次数；工时和费用均为创作者自述。"
+      ],
+      "publishedAt": "2026-12-09T23:04:00+08:00",
+      "publishedAtNote": "X 帖文 12 月 9 日 15:04 UTC。",
+      "sources": [
+        {
+          "name": "Jason Dainter｜X 原帖与 MV",
+          "url": "https://x.com/jasondainter/status/2130679957672415591",
+          "role": "primary"
+        },
+        {
+          "name": "ASCII.jp｜制作工时与成本",
+          "url": "https://ascii.jp/en/elem/000/004/460/4460223/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-11/evening-03.jpg",
+        "alt": "《The Unknown》MV 画面：歌手站在麦克风前",
+        "credit": "Jason Dainter 在 X 发布的 MV 视频封面画面。",
+        "sourcePage": "https://x.com/jasondainter/status/2130679957672415591",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2130420122909130752/img/2uGjceK5xRpgX9Dk.jpg",
+        "retrievedAt": "2026-12-11T20:45:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-11-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Arcos Labs",
+      "headline": "AI 公司主动给 Pixar、A24、吉卜力寄钱，买「画风」引发质疑",
+      "standfirst": "Arcos Labs 按用户生成的风格每月付款，A24 方面称没收到。",
+      "paragraphs": [
+        "Variety 北京时间 12 月 9 日 22:00 独家报道，AI 视频平台 VN 的母公司 Arcos Labs 开始按每月用户生成内容的风格，向 Pixar、A24 和 Studio Ghibli 寄出「四位数」美元的未经请求付款。CEO Nelson Chu 称「风格本身不受版权保护」，希望以此打开授权谈判。知情人士称 A24 没有收到款项，也从未与该公司接触；Pixar 和 A24 拒绝置评。Inc. 12 月 10 日跟进称专家对此持怀疑态度。"
+      ],
+      "whyItMatters": "「付钱用画风」是想绕开授权许可的新路，片厂是否接受，会影响 AI 平台能否继续提供风格模仿。",
+      "figures": [
+        "每家每月「四位数」美元"
+      ],
+      "caveats": [
+        "具体金额没有公开，A24 方面否认收款；Studio Ghibli 北美发行方没有回应。"
+      ],
+      "publishedAt": "2026-12-09T22:00:00+08:00",
+      "publishedAtNote": "Variety 独家 12 月 9 日 14:00 UTC。",
+      "sources": [
+        {
+          "name": "Variety｜独家报道",
+          "url": "https://variety.com/2026/film/news/arcos-labs-ai-pixar-a24-studio-ghibli-payments-1236969613/",
+          "role": "primary"
+        },
+        {
+          "name": "Inc.｜专家质疑",
+          "url": "https://www.inc.com/liyana-illyas/ai-startup-arcos-labs-unsolicited-checks-pixar-studio-ghibli/914494",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-11/evening-04.jpg",
+        "alt": "Arcos Labs CEO Nelson Chu 肖像",
+        "credit": "Variety 报道配图，Arcos Labs CEO Nelson Chu。",
+        "sourcePage": "https://variety.com/2026/film/news/arcos-labs-ai-pixar-a24-studio-ghibli-payments-1236969613/",
+        "retrievedFrom": "https://variety.com/wp-content/uploads/2026/12/Nelson-Chu-2.jpg?w=1000&h=563&crop=1",
+        "retrievedAt": "2026-12-11T20:45:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-11-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Magnific",
+      "headline": "Magnific 报告：影视从业者用 AI 额度是他人 2.8 倍，Seedance 占四成",
+      "standfirst": "平台数据显示，好莱坞专业用户更偏爱中国视频模型。",
+      "paragraphs": [
+        "北京时间 12 月 10 日 22:30，AI 创作平台 Magnific 发布首份《Hollywood and AI in 2026》报告，数据覆盖 2025 年 10 月至 2026 年 10 月。自报为影视从业者的用户每月消耗的 AI 额度是其他职业的 2.8 倍；他们的视频生成中 42% 用 Seedance，其他用户为 27%。娱乐公司只占企业客户的七分之一，却用掉 56% 的企业额度；平台上 92.8% 的视频生成来自亚洲开发的模型。"
+      ],
+      "whyItMatters": "专业影视团队已经在用中国模型做大量生成，选工具时要同时考虑画质和版权合规。",
+      "figures": [
+        "影视从业者额度消耗 2.8 倍",
+        "Seedance 占影视从业者视频生成 42%",
+        "娱乐公司用掉企业额度 56%"
+      ],
+      "caveats": [
+        "只统计 Magnific 一个平台，职业为用户自报，数据未经审计。"
+      ],
+      "publishedAt": "2026-12-10T22:30:00+08:00",
+      "publishedAtNote": "PR Newswire 12 月 10 日 09:30 美东。",
+      "sources": [
+        {
+          "name": "Magnific｜报告新闻稿",
+          "url": "https://www.prnewswire.com/news-releases/magnific-releases-inaugural-hollywood-and-ai-in-2026-report-revealing-how-film-professionals-are-driving-the-next-wave-of-ai-video-creation-302963260.html",
+          "role": "primary"
+        },
+        {
+          "name": "Magnific｜报告全文",
+          "url": "https://www.magnific.com/hollywood-and-ai",
+          "role": "secondary"
+        },
+        {
+          "name": "TheStreet｜解读",
+          "url": "https://www.thestreet.com/entertainment/hollywood-is-quietly-betting-big-on-chinese-ai-video-models",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "新闻稿和报告页只提供 Magnific 通用标识，没有报告封面或数据图。"
+      }
+    },
+    {
+      "id": "2026-12-11-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Kling AI",
+      "headline": "可灵 AI 4.5 preview 启动超前内测：一次直出 45 秒画面",
+      "standfirst": "视频模型单次时长竞赛继续，国内头部产品跟进到 45 秒。",
+      "paragraphs": [
+        "《科创板日报》12 月 11 日独家报道，可灵 AI 全新 4.5 preview 模型已启动超前内测，或将于近期正式上线。多位参与内测的 AI 内容创作者反馈，新模型在大动作表现、角色及空间理解上表现突出，并可直出 45 秒画面。本周已有其他视频模型把单次生成推到 45 秒，单条时长正在成为新的竞争点。"
+      ],
+      "whyItMatters": "45 秒一次生成，意味着一场完整对话或动作戏可以少拼接、少跳戏，短剧和 MV 的分镜方法会跟着变。",
+      "figures": [
+        "单次直出 45 秒"
+      ],
+      "caveats": [
+        "可灵官方尚未正式发布，具体上线时间和收费未知。"
+      ],
+      "publishedAt": "2026-12-11T18:58:00+08:00",
+      "publishedAtNote": "财联社转发《科创板日报》独家，新浪财经 12 月 11 日 18:58。",
+      "sources": [
+        {
+          "name": "财联社（新浪财经）｜科创板日报独家",
+          "url": "https://finance.sina.com.cn/roll/2026-12-11/doc-inkcufxm4958552.shtml",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "报道为快讯，没有配图；可灵官方暂未发布 4.5 preview 素材。"
+      }
+    },
+    {
+      "id": "2026-12-11-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Legend",
+      "headline": "AI 粉丝洞察工具 Legend 获 250 万美元，Lucasfilm 老将参投",
+      "standfirst": "27 岁创始人想用 AI 预测观众会爱上哪个角色。",
+      "paragraphs": [
+        "The Hollywood Reporter 12 月 10 日报道，纽约初创公司 Lore 推出的 AI 工具 Legend 获得 250 万美元投资，投资人包括 Lucasfilm、Range Media Partners 和 Christopher Nolan 电影团队的老将，以及 Reid Hoffman 的 Village Global。Legend 计划抓取 Reddit、同人平台 AO3、Etsy 等处的粉丝内容，帮片厂判断角色戏份、选角和剧情取舍，面向片厂的产品明年上线。"
+      ],
+      "whyItMatters": "AI 进入的不只是制作，也开始参与「拍什么、给谁戏份」的决策。",
+      "figures": [
+        "融资 250 万美元",
+        "创始人 27 岁"
+      ],
+      "caveats": [
+        "产品尚未上线，效果未经验证。"
+      ],
+      "publishedAt": "2026-12-10T04:29:00+08:00",
+      "publishedAtNote": "THR 12 月 9 日 20:29 UTC。",
+      "sources": [
+        {
+          "name": "The Hollywood Reporter｜报道",
+          "url": "https://www.hollywoodreporter.com/business/digital/legend-ai-startup-lore-hollywood-marvel-doomsday-1236772765/",
+          "role": "primary"
+        },
+        {
+          "name": "Lore｜X 官方帖",
+          "url": "https://x.com/loreobsessed/status/2131063851898826934",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-11/evening-07.jpg",
+        "alt": "Legend 创始人 Zehra Naqvi",
+        "credit": "The Hollywood Reporter 报道配图，Legend 创始人 Zehra Naqvi。",
+        "sourcePage": "https://www.hollywoodreporter.com/business/digital/legend-ai-startup-lore-hollywood-marvel-doomsday-1236772765/",
+        "retrievedFrom": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ZehraLegend.jpg?crop=0px%2C487px%2C2637px%2C1479px&resize=1440%2C810",
+        "retrievedAt": "2026-12-11T20:45:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-11-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "AI Microdrama Data",
+      "headline": "抖音原生 AI 短剧周播放增量 1237 亿，新剧上线量骤降 41%",
+      "standfirst": "播放还在千亿级，供给端已经受到政策收紧影响。",
+      "paragraphs": [
+        "流媒体网 12 月 10 日发布的 AI 短剧周报显示，11 月 30 日至 12 月 6 日，抖音集团端原生 AI 短剧播放增量 1237 亿，连续第四周超过千亿。同期新上线 5392 部，环比下降 41%，报告认为受政策面影响；12 月 5 日单日新增仅 367 部。播放榜 TOP50 中 AI 真人剧占 42 席。"
+      ],
+      "whyItMatters": "观众需求还在，上新却明显收紧，审核合规会成为 AI 短剧团队的核心门槛。",
+      "figures": [
+        "周播放增量 1237 亿",
+        "新上线 5392 部，环比降 41%",
+        "TOP50 中 AI 真人剧 42 部"
+      ],
+      "caveats": [
+        "数据来自第三方监测，统计口径为抖音集团端原生 AI 短剧。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "流媒体网 12 月 10 日发布，原文未标注具体时刻。",
+      "sources": [
+        {
+          "name": "流媒体网｜AI 短剧周报",
+          "url": "https://lmtw.com/mzw/content/detail/id/260926",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-11/evening-08.jpg",
+        "alt": "AI 短剧周度新上线数量柱状图",
+        "credit": "流媒体网周报数据图：近四周新上线 AI 短剧数量。",
+        "sourcePage": "https://lmtw.com/mzw/content/detail/id/260926",
+        "retrievedFrom": "https://img.lmtw.com/m/d/file/home/微短剧/data1/20261210/fa0549aa4475f604d119b68c9a8e382e.jpg",
+        "retrievedAt": "2026-12-11T20:45:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-11-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Huanxi Media",
+      "headline": "欢喜传媒完成配股募资约 7813 万港元，全部投向 AI 业务",
+      "standfirst": "港股影视公司把新募资金押在 AI 上。",
+      "paragraphs": [
+        "欢喜传媒 12 月 10 日在港交所公告，已按一般授权完成配售 3.164 亿股新股，每股 0.248 港元，约占扩大后股本 6.73%，所得款项净额约 7813 万港元。公告称资金将全部用于发展 AI 业务，包括投资 AI 相关公司，预计在 2027 年 12 月底前用完。"
+      ],
+      "whyItMatters": "影视公司开始拿真金白银押注 AI，后续投资对象值得跟踪。",
+      "figures": [
+        "配售 3.164 亿股，每股 0.248 港元",
+        "净募资约 7813 万港元"
+      ],
+      "caveats": [
+        "具体投向哪些 AI 公司或项目尚未披露。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "港交所公告 12 月 10 日刊发；财中社 12 月 10 日 20:30 报道。",
+      "sources": [
+        {
+          "name": "港交所｜欢喜传媒配售完成公告",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1210/2026121001052_c.pdf",
+          "role": "primary"
+        },
+        {
+          "name": "财中社（新浪财经）｜报道",
+          "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-10/doc-inkcsaym5426790.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-11/evening-09.png",
+        "alt": "欢喜传媒港交所公告首页",
+        "credit": "港交所公告 PDF 首页，标题为「完成根據一般授權配售新股份」。",
+        "sourcePage": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1210/2026121001052_c.pdf",
+        "retrievedFrom": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1210/2026121001052_c.pdf",
+        "retrievedAt": "2026-12-11T20:45:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-11-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Google Ads",
+      "headline": "Google Ads Asset Studio 放开人脸：真人照片可直接生成视频广告",
+      "standfirst": "此前带人物的图片会被拒绝，现在可用作视频素材。",
+      "paragraphs": [
+        "Search Engine Roundtable 和 Search Engine Land 12 月 10 日报道，Google Ads 的 Asset Studio 已开始支持用含人脸的图片生成 AI 视频，此前这类图片会被拒绝。变化由广告专家 Thomas Eccel 在后台弹窗中发现。广告主可以把员工、客户照片做成视频广告，但需要取得肖像授权。"
+      ],
+      "whyItMatters": "真人脸进入自动化视频广告，品牌素材产量会上升，肖像授权会更重要。",
+      "figures": [],
+      "caveats": [
+        "Google 尚未正式公布覆盖范围和限制条件。"
+      ],
+      "publishedAt": "2026-12-10T20:11:00+08:00",
+      "publishedAtNote": "Search Engine Roundtable 12 月 10 日 07:11 美东。",
+      "sources": [
+        {
+          "name": "Search Engine Roundtable｜报道与截图",
+          "url": "https://www.seroundtable.com/google-ads-asset-studio-human-faces-42729.html",
+          "role": "primary"
+        },
+        {
+          "name": "Search Engine Land｜报道",
+          "url": "https://searchengineland.com/google-ads-asset-studio-now-supports-human-faces-in-ai-generated-videos-504156",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-11/evening-10.jpg",
+        "alt": "Asset Studio 「Human faces are now supported」后台截图",
+        "credit": "Search Engine Roundtable 报道配图，含 Thomas Eccel 分享的后台截图。",
+        "sourcePage": "https://www.seroundtable.com/google-ads-asset-studio-human-faces-42729.html",
+        "retrievedFrom": "https://images.seroundtable.com/google-ads-asset-studio-faces-h33QTJ9U.jpg",
+        "retrievedAt": "2026-12-11T20:45:00+08:00"
+      }
+    }
+  ]
+}
