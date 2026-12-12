@@ -1,0 +1,431 @@
+{
+  "issueDate": "2026-12-12",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-12T12:08:23Z",
+  "retrievedThrough": "2026-12-12T20:00:00+08:00",
+  "slot": "20:00",
+  "slotNote": "北京时间 20:00 档。选题窗口截至 12 月 12 日 20:00，优先过去 24 小时，最长向前查 48 小时。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "今晚十条。两部大片的 AI 视效合作、影展的拒绝表态、老片修复的真假边界，以及从游戏城市到短剧角色的实际制作案例。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-12-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Cameron x Skydance",
+      "headline": "James Cameron 签下两部院线大片，Lightstorm 同步开发 AI 视效工具",
+      "standfirst": "这份独家合作把院线电影、剧集和制作研发放进同一份协议。",
+      "paragraphs": [
+        "Skydance 于美国时间 12 月 10 日宣布，与 James Cameron 的 Lightstorm 达成独家影视合作。Cameron 将执导两部面向院线的大制作，也会开发及制作电影和电视项目。官方公告另提到，Lightstorm 的技术团队正在开发一套用于影视制作与视觉特效的 AI 工具。Cameron 强调的是把新工作流程与传统真人拍摄结合，而不是用模型替掉演员。对电影团队来说，更实际的看点在于：技术开发与项目开发同时启动，试验不必等到片子拍完再找地方落地。"
+      ],
+      "whyItMatters": "这是头部导演与制片厂把 AI 视效工具纳入长期创作合作的具体动作。",
+      "caveats": [
+        "未公布片名、档期、工具规格，也未承诺两部片都会使用同一套工具。"
+      ],
+      "figures": [
+        "两部院线大片"
+      ],
+      "publishedAt": "2026-12-11T02:22:00+08:00",
+      "publishedAtNote": "美国 12 月 10 日官宣；时间为 Variety 首发报道换算。",
+      "sources": [
+        {
+          "name": "Skydance｜官宣",
+          "url": "https://www.skydance.com/news/press/skydance-and-james-camerons-lightstorm-announce-landmark-film-and-television-partnership",
+          "role": "primary"
+        },
+        {
+          "name": "Variety｜原发报道",
+          "url": "https://variety.com/2026/film/news/james-cameron-skydance-deal-film-1236971532/",
+          "role": "secondary"
+        },
+        {
+          "name": "THR｜独立报道",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/james-cameron-inks-film-tv-deal-with-skydance-1236774070/",
+          "role": "secondary"
+        },
+        {
+          "name": "纽约时报｜独立报道",
+          "url": "https://www.nytimes.com/2026/12/10/business/media/james-cameron-skydance-david-ellison.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-11/evening-01.jpg",
+        "alt": "James Cameron 与 David Ellison 合影",
+        "credit": "The Hollywood Reporter 报道配图，Courtesy of Skydance。",
+        "sourcePage": "https://www.hollywoodreporter.com/movies/movie-news/james-cameron-inks-film-tv-deal-with-skydance-1236774070/",
+        "retrievedFrom": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_7633-H-2026.jpg?w=1296&h=730&crop=1",
+        "retrievedAt": "2026-12-11T20:45:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-12-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Beyond Fest",
+      "headline": "洛杉矶 Beyond Fest 明确反对展映 AI 生成电影，征片边界仍待厘清",
+      "standfirst": "节展在回应一则生成电影帖子时，公开表明了明确的策展立场。",
+      "paragraphs": [
+        "Deadline 报道，洛杉矶类型片影展 Beyond Fest 在 X 上回应一则 AI 电影帖子，表示宁愿不办，也不会为其所批评的生成式电影提供展映空间。它将问题指向创作者作品被挪用以及由谁从中获利，而不只是影像看上去像不像真人拍摄。影视圈里，技术团队谈的是如何让制作流程可控，策展方问的则是作品和素材的权利如何被尊重。对正在做投递计划的作者，这不是能靠换个宣传口径解决的分歧。"
+      ],
+      "whyItMatters": "投递 AI 混合制作作品前，要核对具体节展的资格要求，而不是只看是否有实验电影单元。",
+      "caveats": [
+        "这是节展在原帖中的表态，不等于已经公布逐项定义；不能据此断言一切 AI 辅助后期都不合资格。"
+      ],
+      "figures": [],
+      "publishedAt": null,
+      "publishedAtNote": "节展于美国当地周五发帖，Deadline 随后报道。",
+      "sources": [
+        {
+          "name": "Deadline｜原发报道",
+          "url": "https://deadline.com/2026/12/beyond-fest-rather-fold-than-spotlight-ai-generated-films-1237248885/",
+          "role": "primary"
+        },
+        {
+          "name": "Beyond Fest｜征片页",
+          "url": "https://beyondfest.com/submit/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "节展公开表态未附现场图；可找到的较早活动照片未确认当前使用条件。"
+      }
+    },
+    {
+      "id": "2026-12-12-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "China Film Archive",
+      "headline": "中国电影资料馆在海南展示 AI 修复，泰国同行警惕补出不存在的细节",
+      "standfirst": "同一个技术动作，修掉画面缺陷和改写史料之间只隔着一次审核。",
+      "paragraphs": [
+        "据 Variety 在海南电影节的采访，中国电影资料馆展示自研的 AI 辅助修复软件。馆方修复人员介绍，目前的流程由自动修复、人工调整和最终复核组成，技术用于扩大可处理的工作量，不等于作品交给机器以后不再人工过目。泰国电影资料馆代表提出相反方向的风险：模型为了让画面更完整，可能补出原片根本没有的细节。旧片修复要区分两种任务：移除确凿的损伤，和重建无法从原素材确认的信息。"
+      ],
+      "whyItMatters": "做档案修复时，最好能回看原帧并说明改过什么，而不是只拿更清晰的对照图证明效果。",
+      "caveats": [
+        "报道没有公布本次软件已修复多少影片，也没有独立的误补测试。"
+      ],
+      "figures": [
+        "自动修复、人工调整、最终复核三步"
+      ],
+      "publishedAt": "2026-12-12T15:32:00+08:00",
+      "publishedAtNote": "Variety 页面标注 12 月 11 日 23:32 PT，即北京时间 12 月 12 日。",
+      "sources": [
+        {
+          "name": "Variety｜现场采访",
+          "url": "https://variety.com/2026/global/news/china-film-archive-ai-restoration-thai-caution-1236973071/",
+          "role": "primary"
+        },
+        {
+          "name": "海南电影节｜官方影视科技板块",
+          "url": "https://www.hiiff.net/industry/ai/",
+          "role": "secondary"
+        },
+        {
+          "name": "Variety 转载阅读入口",
+          "url": "https://www.citrixnews.cz/article/china-film-archive-bets-on-ai-restoration-as-thai-counterpart-warns-of-fabricated-detail",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-12/evening-03.jpg",
+        "alt": "海南电影节修复技术分享现场，屏幕并列展示两张老片画面",
+        "credit": "海南岛国际电影节现场图，Variety 报道配图。",
+        "sourcePage": "https://variety.com/2026/global/news/china-film-archive-ai-restoration-thai-caution-1236973071/",
+        "retrievedFrom": "https://variety.com/wp-content/uploads/2026/12/China-restoration.jpg?crop=1&h=667&w=1000",
+        "retrievedAt": "2026-12-12T12:08:23Z"
+      }
+    },
+    {
+      "id": "2026-12-12-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Magnific",
+      "headline": "Magnific 平台数据：影视从业者用掉 2.8 倍额度，更多从已有镜头开工",
+      "standfirst": "平台使用记录显示，职业用户用 AI 的方式不只是输入一句话然后等成片。",
+      "paragraphs": [
+        "Magnific 的《Hollywood and AI in 2026》依据平台内匿名使用记录。公司披露，影视从业者每月消耗的 AI 额度约为其他专业用户的 2.8 倍，在公司给出的既有素材起步比较中，影视用户一侧是 23%，对照组为 11%。Seedance 占影视从业者在该平台使用的视频生成量约 42%。对于导演和剪辑师，已有镜头是很具体的控制条件：构图、演员动作和原素材的节奏都在那里，团队可以要求只改一部分，也能用原片和多次生成的结果逐格比较。"
+      ],
+      "whyItMatters": "预算应为同一镜头的试拍、变体和返工留空间，不只算一版视频的标价。",
+      "caveats": [
+        "这是 Magnific 平台内部样本；额度不等于美元支出，模型份额也不等于全球市场份额。"
+      ],
+      "figures": [
+        "影视用户月额度约为其他专业用户 2.8 倍",
+        "已有视频起步指标：23% 对 11%",
+        "Seedance 占平台影视组视频生成约 42%"
+      ],
+      "publishedAt": "2026-12-10T22:30:00+08:00",
+      "publishedAtNote": "Magnific 通稿标注 12 月 10 日 09:30 ET。",
+      "sources": [
+        {
+          "name": "Magnific｜官方通稿",
+          "url": "https://www.prnewswire.com/news-releases/magnific-releases-inaugural-hollywood-and-ai-in-2026-report-revealing-how-film-professionals-are-driving-the-next-wave-of-ai-video-creation-302963276.html",
+          "role": "primary"
+        },
+        {
+          "name": "Magnific｜报告页",
+          "url": "https://magnific.com/hollywood-and-ai",
+          "role": "secondary"
+        },
+        {
+          "name": "The Generated｜独立解读",
+          "url": "https://thegenerated.com/stories/magnific-film-users-existing-clips-20261211",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "官方通稿与报告页未取得合适可归档的现场图片。"
+      }
+    },
+    {
+      "id": "2026-12-12-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Unreal Engine",
+      "headline": "Epic 把 AI 资产画布和姿态生成放进虚幻引擎，镜头构图可随迭代保留",
+      "standfirst": "这是一次影响影视预演与动画制作的编辑器级变化，不只是接入另一个视频模型。",
+      "paragraphs": [
+        "Epic 发布 Unreal Engine 5.9。实验功能 Unreal Canvas 可以在编辑器内用文字、参考图或已有场景生成图像、三维网格及视频，并保留已有构图和机位视角。新的引导动画功能可以在 Sequencer 时间轴内按动作描述、路径或指定关键姿态生成动画，再由动画师手动改。5.9 同时加进实验性的浏览器构建支持。比起先在外部生一段视频，再设法还原摄影机和空间关系，这让预演有机会留在同一个可编辑的三维项目里。"
+      ],
+      "whyItMatters": "同一个镜头方案能复用到可编辑场景和互动样片，不必把每次生成结果都当作不可拆解的一段素材。",
+      "caveats": [
+        "Canvas 和浏览器构建为实验功能；浏览器构建目前要求源码构建与 C++ 项目。"
+      ],
+      "figures": [
+        "Unreal Engine 5.9"
+      ],
+      "publishedAt": "2026-12-11T01:31:58+08:00",
+      "publishedAtNote": "Epic 官方 RSS 标注 12 月 10 日 17:31:58 UTC。",
+      "sources": [
+        {
+          "name": "Epic Games｜官方公告",
+          "url": "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available",
+          "role": "primary"
+        },
+        {
+          "name": "Epic｜官方发布帖",
+          "url": "https://forums.unrealengine.com/t/unreal-engine-5-9-released/2880274",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "官方素材源未能下载验证，未用不相关引擎截图代替。"
+      }
+    },
+    {
+      "id": "2026-12-12-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Aftershock",
+      "headline": "《Aftershock》把 AI 写的三维城市做成多人试玩，公开接受玩家反馈",
+      "standfirst": "Matt Shumer 把原型放到网页，观众能进同一个可变化的空间，而不是只看演示视频。",
+      "paragraphs": [
+        "Matt Shumer 在 Spawn 发布浏览器作品《Aftershock》。玩家可以在城市沙盒里协作，不同玩家的操作能够改变环境。作者把初版归功于 GPT-6.3 Astra；正式页面还列出了发布后的多人加入和重进房间等调整，并展示了真实玩家反馈。这里最值得看的并不是模型能不能画出电影感的楼，而是场面一旦不再按时间轴播放，城市就要同时回应多人操作、保持连续并让新玩家看懂发生过什么。"
+      ],
+      "whyItMatters": "对做沉浸式短片的人，这是把一个动作场面做成共享空间的现成参考。",
+      "caveats": [
+        "初版制作过程为作者自述；上线后经过更新，不等于当前成品一次生成。平台计数为游玩次数，不是独立玩家。"
+      ],
+      "figures": [
+        "Spawn 页面采样：114,655 次游玩"
+      ],
+      "publishedAt": "2026-12-12T03:40:00+08:00",
+      "publishedAtNote": "原帖时间据 aigame.news 换算；Spawn 作品有 12 月 11–12 日评论及更新。",
+      "sources": [
+        {
+          "name": "Spawn｜作品及更新记录",
+          "url": "https://www.spawn.co/@mattshumer/aftershock",
+          "role": "primary"
+        },
+        {
+          "name": "aigame.news｜原帖时间和作品记录",
+          "url": "https://aigame.news/en/games/aftershock",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-12/evening-06.jpg",
+        "alt": "《Aftershock》作品页面的游戏菜单及受损街区",
+        "credit": "Spawn 作品页发布的实机菜单画面。",
+        "sourcePage": "https://www.spawn.co/@mattshumer/aftershock",
+        "retrievedFrom": "https://spawnfile.io/dev/spawn-clips/v1/59e98665-b6a5-4cfd-aff9-7622d4ad136e/seo-preview/seo-thumbnail/value.84a5b6452ffc4e932b611f42aadb29f957815bcc3793d0e0560bd6915cda5326.jpg",
+        "retrievedAt": "2026-12-12T12:08:23Z"
+      }
+    },
+    {
+      "id": "2026-12-12-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Buming Culture",
+      "headline": "AI 短剧给角色开独立账号，不鸣文化称周边收益接近剧集的五分之一",
+      "standfirst": "《予你深情侵入余生》制作方披露了角色离开正片后还能如何经营。",
+      "paragraphs": [
+        "钛媒体 12 月 11 日的报道写到，《予你深情侵入余生》制作方不鸣文化把真人偶像经纪的部分做法用到了 AI 角色上，为段宴和容寄侨分别运营角色账号，也经营两人的关系账号，在正片之外继续发布角色内容。制作方表示，现有 IP 周边收益已接近剧集本身收益的五分之一，并将这部分再投入角色经营。这里可借鉴的不是把任何角色都做成吉祥物，而是先让人物关系能在一集结束以后继续发展，再判断观众愿不愿意回来。"
+      ],
+      "whyItMatters": "短剧之外的更新和交易发生在角色层面，值得把角色资产的长期运营成本提前写进项目预算。",
+      "caveats": [
+        "收益比例来自制作方，未公开绝对收入、周边利润率或审计数据，不能外推成行业均值。"
+      ],
+      "figures": [
+        "制作方口径：周边收益接近剧集收益的 1/5"
+      ],
+      "publishedAt": "2026-12-11T17:34:00+08:00",
+      "publishedAtNote": "钛媒体原文发布时间。",
+      "sources": [
+        {
+          "name": "钛媒体｜原发报道",
+          "url": "https://www.tmtpost.com/8237203.html",
+          "role": "primary"
+        },
+        {
+          "name": "DataEye｜较早的角色经营个案，仅作背景",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34484100",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-12/evening-07.jpg",
+        "alt": "商场大屏展示《予你深情侵入余生》两位角色",
+        "credit": "资料图｜钛媒体转载玩世代报道所配的线下应援画面。",
+        "sourcePage": "https://www.tmtpost.com/8237203.html",
+        "retrievedFrom": "https://images.tmtpost.com/uploads/images/wx/2026/12/20261211161858475204.jpg?imageMogr2/auto-orient/strip/interlace/1/quality/85/thumbnail/1440x1921/gravity/center/crop/!1440x1921&ext=.jpg",
+        "retrievedAt": "2026-12-12T12:08:23Z"
+      }
+    },
+    {
+      "id": "2026-12-12-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "SenseNova Realita",
+      "headline": "商汤公开实时数字人方案，单张 5090 可跑指定模式，高清实时报另有条件",
+      "standfirst": "长镜头和互动角色需要连续画面，这次亮点是可查的演示和实际运行条件。",
+      "paragraphs": [
+        "商汤公开 SenseNova Realita 的推理代码、权重与演示。它不是预先做完一段口播再播，而是把音画分段连续生成，让数字角色能随着输入变化继续作出反应。官方项目页在 12 月 11 日补记，借助 LightX2V 的低精度预设，指定参考图驱动模式可在一张具备 32GB 显存的 RTX 5090 上运行。团队同时公开更高清的多卡基准和一次长时间连续生成演示。几个数字代表不同条件，不能放在一起理解成单卡即可直播一整天。量子位的 API 实测另外展示了同一会话中更改动作和物件颜色。"
+      ],
+      "whyItMatters": "适合对照评估交互预演：角色能否连贯接话、镜头能否不中断，都是比单帧画质更有用的问题。",
+      "caveats": [
+        "768p 约 24 帧/秒是 8 张 RTX 5090 的测试口径；24 小时是团队演示，不是单卡稳定性保证。"
+      ],
+      "figures": [
+        "单卡支持指定模式：RTX 5090（32 GB）",
+        "768p 实时基准：8 张 RTX 5090"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "项目页日志：12 月 10 日公开推理代码；12 月 11 日新增单卡预设说明，未标钟点。",
+      "sources": [
+        {
+          "name": "商汤｜官方项目、权重及演示",
+          "url": "https://github.com/OpenSenseNova/SenseNova-Realita",
+          "role": "primary"
+        },
+        {
+          "name": "量子位｜报道",
+          "url": "https://www.qbitai.com/2026/12/516571.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-12/evening-08.jpg",
+        "alt": "量子位实测商汤数字人界面，显示咖啡馆演示角色与输入界面",
+        "credit": "量子位实际测试的产品界面；画面人物为数字人，不是现场人像。",
+        "sourcePage": "https://www.qbitai.com/2026/12/516571.html",
+        "retrievedFrom": "https://i.qbitai.com/wp-content/uploads/2026/12/c43c90d67fbc39556380b97c116b8a3e.png",
+        "retrievedAt": "2026-12-12T12:08:23Z"
+      }
+    },
+    {
+      "id": "2026-12-12-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Astra Launch Film",
+      "headline": "OpenAI 让 Astra 参与制作自己的发布短片，用成片展示代码动画工作流",
+      "standfirst": "新闻点是官方把模型做出的影片直接拿去发布，不是模型能力表又多一栏。",
+      "paragraphs": [
+        "OpenAI 在 12 月 11 日公开了一支由 GPT-6.3 Astra 制作的发布片，并在官方发布材料中把它作为实际产出展示。对做片的人，这类示范有个容易被长参数表掩盖的区别：模型写出的是一套能执行的制作步骤，成片里的画面和节奏可以通过修改项目再渲染，而不必把生成片段当作唯一可交付物。官方也明确把 Daniel Kundel 的协作写进发布信息；它不是声称完全没有创意说明、选择或人工介入。"
+      ],
+      "whyItMatters": "可把代码动画当作标题、转场、解释动画或片头的一个制作选项，评价标准仍然是能不能看懂及能不能改。",
+      "caveats": [
+        "这是发布方选择的展示案例，未披露人工工时、失败轮次和普遍成功率。"
+      ],
+      "figures": [],
+      "publishedAt": null,
+      "publishedAtNote": "OpenAI 官方成片标注美国 12 月 11 日；同次发布由 Reuters 于 19:00 UTC 报道，未把该时刻写成视频精确上传时间。",
+      "sources": [
+        {
+          "name": "OpenAI｜官方成片",
+          "url": "https://www.youtube.com/watch?v=i-dwTuumiPA",
+          "role": "primary"
+        },
+        {
+          "name": "OpenAI｜官方发布说明",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "role": "secondary"
+        },
+        {
+          "name": "Reuters｜发布时点",
+          "url": "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-12/morning-01.jpg",
+        "alt": "GPT-6.3 Astra 发布页的蓝色官方主视觉",
+        "credit": "资料图｜OpenAI · Astra 官方发布页主视觉，不是短片画面。",
+        "sourcePage": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "retrievedFrom": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+        "retrievedAt": "2026-12-12T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-12-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Google Ads",
+      "headline": "Google Ads 开始接纳含人脸的照片制作视频，素材授权仍是品牌责任",
+      "standfirst": "制作入口放宽的是素材格式，不是演员或模特的使用授权。",
+      "paragraphs": [
+        "Search Engine Roundtable 报道，Google Ads 的 Asset Studio 在产品界面提示，含人脸的图片现在也可以用来生成视频。广告从业者 Thomas Eccel 公开记录了这项变化。以往给同一产品搭建广告变体时，已有真人照片可能被拦下；现在，品牌有机会从一张已拍的素材出发尝试视频版，减少为不同尺寸和版位重新制作的次数。但是否能提交素材和是否能公开使用演员的头像或衍生动作，是两件需要分别核对的事。"
+      ],
+      "whyItMatters": "值得优先清点已有照片的投放和 AI 改编权限，再决定哪些素材可以用来做视频变体。",
+      "caveats": [
+        "报道核实的是界面通知，不能推定所有地区、账号和素材类型同时开放。"
+      ],
+      "figures": [],
+      "publishedAt": "2026-12-10T20:11:00+08:00",
+      "publishedAtNote": "Search Engine Roundtable 标注 12 月 10 日 07:11 美东，即北京时间 20:11，在 20:00 档 48 小时窗内。",
+      "sources": [
+        {
+          "name": "Search Engine Roundtable｜原发及界面证据",
+          "url": "https://www.seroundtable.com/google-ads-asset-studio-human-faces-42729.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "原报道主要用带提示文字的后台截图说明改动，没有核实可用的广告成片或官方产品照。"
+      }
+    }
+  ]
+}
