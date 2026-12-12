@@ -1,0 +1,385 @@
+{
+  "issueDate": "2026-12-12",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-12T20:45:00+08:00",
+  "retrievedThrough": "2026-12-12T20:40:00+08:00",
+  "slot": "20:00",
+  "slotNote": "北京时间 20:00 档。选题窗口截至 12 月 12 日 20:40，优先过去 24 小时，最长向前查 48 小时。",
+  "title": "AI电影与视频速报",
+  "sequence": 2,
+  "editorsNote": "同日第一期电影晚报已上线。本期为第二期 12-2，按独立判断编排 9 条：Beyond Fest 抵制 AI 电影、中国电影资料馆 AI 修复、不鸣文化 AI 角色账号、商汤 SenseNova Realita、Unreal Engine 5.9 与第一期重合，仍按本期判断写入；Cameron 一条为签约之后的新回应。不覆盖第一期。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-12-2-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Beyond Fest",
+      "headline": "洛杉矶 Beyond Fest 放话：宁可停办，也不为包装成「AI 电影」的创意盗窃站台",
+      "standfirst": "节展引用一条称赞 Gossip Goblin AI 长片的推广帖，公开表明抵制立场。",
+      "paragraphs": [
+        "Beyond Fest 北京时间 12 月 12 日 09:11 在 X 发帖，引用一条由 Dreamina 合作推广、称赞《Gods Don't Give Gifts》的帖子，写道：「We'd rather fold and never screen another movie than support creative theft repackaged as 'AI filmmaking'」，并劝观众改看《Werwulf》《Behemoth!》等片。Deadline 随后报道，节展之后又在回复中自称「We're anti-AI」。"
+      ],
+      "whyItMatters": "美国类型片节展少见地公开抵制 AI 生成电影，AI 长片进入电影节的通道正在分化。",
+      "figures": [
+        "原帖浏览约 1.6 万次"
+      ],
+      "caveats": [
+        "这是节展在 X 上的表态，没有公布具体的征片规则变化。"
+      ],
+      "publishedAt": "2026-12-12T09:11:06+08:00",
+      "publishedAtNote": "Beyond Fest 官方 X 发帖 12 月 12 日 01:11 UTC；Deadline 12 月 11 日 19:58 PT，即北京时间 12 日 11:58。",
+      "sources": [
+        {
+          "name": "Beyond Fest｜官方 X 声明",
+          "url": "https://x.com/BeyondFest/status/2131557422494106030",
+          "role": "primary"
+        },
+        {
+          "name": "Deadline｜报道",
+          "url": "https://deadline.com/2026/12/beyond-fest-rather-fold-than-spotlight-ai-generated-films-1237248885/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "节展声明为纯文字帖；Deadline 配图是 2022 年 Beyond Fest 现场照，转载站配图为影院库存图，均不能代表本次表态。"
+      }
+    },
+    {
+      "id": "2026-12-12-2-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Cameron Rebuttal",
+      "headline": "跟进：Cameron 斥 TheWrap 报道为「没有事实的檄文」，称 Avatar 续集会「在合适的时候」继续",
+      "standfirst": "12 月 11 日已报 Cameron 签约 Skydance；本条是他本人对新报道的回应。",
+      "paragraphs": [
+        "TheWrap 12 月 11 日发表《How Disney Lost James Cameron》，援引内部人士称 Cameron 与 20th Century 负责人 Steve Asbell 关系生变，是他转向 Skydance 的原因之一。北京时间 12 月 12 日 12:18，Cameron 在 X 上称这是「fact-free screed」，说他和 Asbell 是「老 Fox 时代的朋友」，合作一直很好，最近还一起推动《Painter》剧本大改。他说没人就这篇报道联系过他，否则他会澄清自己与 Disney 在 Avatar 续集上「只有最尊重、最协作的关系」，「包括在合适的时候延续这个故事」。"
+      ],
+      "whyItMatters": "Cameron 本人否认与 Disney 决裂，Avatar 4、5 的去向仍是外界关注焦点。",
+      "figures": [
+        "Cameron 帖文浏览约 96.8 万次"
+      ],
+      "caveats": [
+        "Disney 是否会继续由 Cameron 执导 Avatar 4、5，双方都没有正式确认。"
+      ],
+      "publishedAt": "2026-12-12T12:18:19+08:00",
+      "publishedAtNote": "Cameron 本人 X 帖 12 月 12 日 04:18 UTC；TheWrap 原文 12 月 11 日 14:00 UTC。",
+      "sources": [
+        {
+          "name": "James Cameron｜本人 X 回应",
+          "url": "https://x.com/JimCameron/status/2131604535181500878",
+          "role": "primary"
+        },
+        {
+          "name": "TheWrap｜被反驳的报道",
+          "url": "https://www.thewrap.com/creative-content/movies/james-cameron-lightstorm-skydance-disney-explained/",
+          "role": "secondary"
+        },
+        {
+          "name": "The Playlist｜跟进",
+          "url": "https://theplaylist.net/james-cameron-disney-avatar-budget-cuts-marketing-skydance-20261211/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-12/evening-2-02.jpg",
+        "alt": "TheWrap 报道配图：左侧为 Skydance 的 David Ellison，右侧为 James Cameron，背景是《Avatar》角色",
+        "credit": "TheWrap《How Disney Lost James Cameron》报道配图。",
+        "sourcePage": "https://www.thewrap.com/creative-content/movies/james-cameron-lightstorm-skydance-disney-explained/",
+        "retrievedFrom": "https://www.thewrap.com/wp-content/uploads/2026/12/121026-Cameron-Skydance.jpg",
+        "retrievedAt": "2026-12-12T20:45:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-12-2-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "China Film Archive",
+      "headline": "中国电影资料馆在海南电影节展示自研 AI 辅助修复软件，泰国同行提醒 AI 可能补出不存在的细节",
+      "standfirst": "AI 修复能放大产能，「修」和「改」的边界仍靠人工复核。",
+      "paragraphs": [
+        "Variety 报道，中国电影资料馆在第八届海南岛国际电影节介绍了自研的 AI 辅助修复软件，流程分为自动修复、人工修补和最终复核三步。修复专家左莹说，明年为纪念建军 100 周年将修复 1952 年黑白战争片《南征北战》，目标是 90% 的工作由这套软件完成。泰国电影资料馆副馆长 Sanchai Chotirosseranee 提醒，AI 可能生成与影片历史记录不符的细节。"
+      ],
+      "whyItMatters": "国产档案机构把 AI 修复推向规模化，同时引出修复结果是否忠于原片的讨论。",
+      "figures": [
+        "目标：《南征北战》90% 的修复工作由自研软件完成"
+      ],
+      "caveats": [
+        "软件仍处于 AI 辅助阶段；报道没有公布已修复影片数量。"
+      ],
+      "publishedAt": "2026-12-12T15:32:00+08:00",
+      "publishedAtNote": "Variety 页面标注 12 月 11 日 23:32 PT，即北京时间 12 月 12 日 15:32。",
+      "sources": [
+        {
+          "name": "Variety｜现场报道",
+          "url": "https://variety.com/2026/film/festivals/china-film-archive-ai-restoration-thai-caution-1236973071/",
+          "role": "primary"
+        },
+        {
+          "name": "海南岛国际电影节｜影视科技板块",
+          "url": "https://www.hiiff.net/industry/ai/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-12/evening-2-03.jpg",
+        "alt": "第八届海南岛国际电影节会场，大屏并列展示同一老片画面的「原始素材」与「自研软件」修复效果",
+        "credit": "海南岛国际电影节现场图，Variety 报道配图。",
+        "sourcePage": "https://variety.com/2026/film/festivals/china-film-archive-ai-restoration-thai-caution-1236973071/",
+        "retrievedFrom": "https://variety.com/wp-content/uploads/2026/12/China-restoration.jpg",
+        "retrievedAt": "2026-12-12T20:45:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-12-2-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "AI Short Drama Courses",
+      "headline": "央视曝光「AI 短剧课程骗局」：「零基础、月入过万」，缴费后课程听不懂、退款找不到人",
+      "standfirst": "AI 短剧热度被拿来包装副业培训，老人和大学生是主要目标。",
+      "paragraphs": [
+        "央视中国之声调查发现，短视频平台上「零基础学 AI 短剧」「包接单」的培训广告，主要针对老人、大学生和副业求职者。有学员交了报名费后，又被要求付工具费、授权费；想退出的人还面临分期催收。佛山禅城区法院法官介绍，一起在校大学生案件中法院认定培训机构构成欺诈，同一被告在该院共有 7 起相关案件。业内人士称，新人阶段平均工资只有 2000 到 3000 元。"
+      ],
+      "whyItMatters": "AI 短剧的赚钱想象正在被培训骗局利用，普通求职者是直接受害者。",
+      "figures": [
+        "新人阶段平均工资 2000–3000 元",
+        "同一被告在佛山禅城区法院有 7 起相关案件"
+      ],
+      "caveats": [
+        "报道为个案调查，没有给出全国受骗人数或涉案金额。"
+      ],
+      "publishedAt": "2026-12-11T14:12:27+08:00",
+      "publishedAtNote": "凤凰网大风号转载页标注 2026-12-11 14:12；原始来源为央视中国之声。",
+      "sources": [
+        {
+          "name": "央视中国之声｜凤凰网转载",
+          "url": "https://feng.ifeng.com/c/8ylmSN75MCs",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "报道配图是一只手操作手机的通用照片，与事件本身无关，未找到可用的节目画面或官方图片。"
+      }
+    },
+    {
+      "id": "2026-12-12-2-evening-05",
+      "rank": 5,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Game Awards",
+      "headline": "GTA VI 的 Lucia 扮演者在 The Game Awards 获奖感言中感谢「真实的人……不只是 AI」",
+      "standfirst": "一段即兴感言成为表演者回应 AI 替代焦虑的高关注时刻。",
+      "paragraphs": [
+        "The Game Awards 美国当地 12 月 10 日晚举行，GTA VI 中 Lucia 的扮演者 Manni L. Perez 获得「最佳表演」。她说自己扔掉了准备好的讲稿，感谢「actual artists, real people, real creatives」，并说 GTA 的成功证明了真正的艺术家、真正的创作者聚在一起合作能做到什么，「Not just systems, not just AI, but people」。"
+      ],
+      "whyItMatters": "表演者在领奖台上公开强调真人创作，与影视演员面对 AI 的议题相通。",
+      "figures": [],
+      "caveats": [
+        "属游戏表演范畴；报道没有说明她具体指向哪些 AI 使用。"
+      ],
+      "publishedAt": "2026-12-11T12:03:08+08:00",
+      "publishedAtNote": "颁奖礼为美国当地 12 月 10 日晚；The Big Lead 报道 12 月 11 日 04:03 UTC。",
+      "sources": [
+        {
+          "name": "The Big Lead｜报道",
+          "url": "https://www.thebiglead.com/manni-l-perez-lucia-gta-6-game-awards-acceptance-speech-video/",
+          "role": "primary"
+        },
+        {
+          "name": "Voice Over Herald｜报道",
+          "url": "https://www.voiceoverherald.com/manni-l-perez-wins-best-performance-gta-vi-lucia-real-people-not-just-ai/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-12/evening-2-05.jpg",
+        "alt": "Manni L. Perez 在 The Game Awards 舞台上持奖杯发言，画面右上角有 #THEGAMEAWARDS 标识",
+        "credit": "The Game Awards 颁奖现场画面，Voice Over Herald 报道配图。",
+        "sourcePage": "https://www.voiceoverherald.com/manni-l-perez-wins-best-performance-gta-vi-lucia-real-people-not-just-ai/",
+        "retrievedFrom": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/manni-l-perez-game-awards-2026.jpg",
+        "retrievedAt": "2026-12-12T20:45:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-12-2-evening-06",
+      "rank": 6,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Buming Culture",
+      "headline": "AI 短剧给角色开独立账号运营：不鸣文化称周边收益接近剧集收益的五分之一",
+      "standfirst": "AI 短剧开始复制偶像和二次元的粉丝经济。",
+      "paragraphs": [
+        "钛媒体报道，AI 漫剧《予你深情侵入余生》全网累计播放量突破 100 亿。制作方不鸣文化给角色段宴、容寄侨分别开设个人账号和 CP 账号，段宴被粉丝捧为「第一 AI 男友」；近期深圳还办了一场数百人的线下粉丝见面会。公司称 IP 周边收益已接近剧集本身收益的五分之一，并已重新投入 IP 打造。"
+      ],
+      "whyItMatters": "AI 短剧的收入开始从播放延伸到角色运营和周边。",
+      "figures": [
+        "《予你深情侵入余生》累计播放量突破 100 亿",
+        "制作方口径：周边收益接近剧集收益的 1/5"
+      ],
+      "caveats": [
+        "收益比例来自制作方，未公开绝对收入；角色账号粉丝多在数万到数十万。"
+      ],
+      "publishedAt": "2026-12-11T17:34:00+08:00",
+      "publishedAtNote": "钛媒体原文标注 2026.12.11 17:34。",
+      "sources": [
+        {
+          "name": "钛媒体｜玩世代报道",
+          "url": "https://www.tmtpost.com/8237203.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-12/evening-2-06.jpg",
+        "alt": "商场大屏播放《予你深情侵入余生》两位 AI 角色的画面，下方有粉丝驻足观看",
+        "credit": "钛媒体报道所配的线下应援画面。",
+        "sourcePage": "https://www.tmtpost.com/8237203.html",
+        "retrievedFrom": "https://images.tmtpost.com/uploads/images/wx/2026/12/20261211161858475204.jpg",
+        "retrievedAt": "2026-12-12T20:45:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-12-2-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Gossip Goblin",
+      "headline": "Gossip Goblin 宣布《Gods Don't Give Gifts》将在伦敦、上海、首尔放映，1 月 22 日扩大上映",
+      "standfirst": "首部美国院线 AI 长片在口碑两极之下继续走向国际市场。",
+      "paragraphs": [
+        "导演 Zack London（Gossip Goblin）北京时间 12 月 12 日 00:35 在 X 发长帖，回顾两周的放映经历，并宣布接下来还有伦敦、上海、首尔的国际放映，之后 1 月 22 日扩大上映。他写道，这部片「永远赢不了讨厌我们所用工具的人」。纽约场外出现排队。Futurism 12 月 12 日汇总影评称「共识是：糟」，引用了 IndieWire 的严厉批评。此前报道集中在洛杉矶上映和差评，国际放映计划是新信息。"
+      ],
+      "whyItMatters": "AI 长片在争议中继续扩大放映范围，上海也在名单里，值得国内创作者关注。",
+      "figures": [
+        "扩大上映日期：1 月 22 日"
+      ],
+      "caveats": [
+        "伦敦、上海、首尔的具体场次和日期尚未公布。"
+      ],
+      "publishedAt": "2026-12-12T00:35:15+08:00",
+      "publishedAtNote": "Gossip Goblin X 长帖 12 月 11 日 16:35 UTC；Futurism 12 月 12 日 05:47 美东。",
+      "sources": [
+        {
+          "name": "Gossip Goblin｜本人 X 长帖",
+          "url": "https://x.com/Gossip_Goblin/status/2131427603592409284",
+          "role": "primary"
+        },
+        {
+          "name": "Gossip Goblin｜纽约场排队帖",
+          "url": "https://x.com/Gossip_Goblin/status/2131550469889687922",
+          "role": "secondary"
+        },
+        {
+          "name": "Futurism｜影评综述",
+          "url": "https://futurism.com/future-society/review-fully-ai-movie-theaters",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-12/evening-2-07.jpg",
+        "alt": "影院内坐满观众，观众手持饮料面向银幕方向",
+        "credit": "Gossip Goblin 本人 X 帖所附放映现场视频的封面帧。",
+        "sourcePage": "https://x.com/Gossip_Goblin/status/2131427603592409284",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2131427582503530496/img/SJYn8WrgQeFzX5lH.jpg?name=orig",
+        "retrievedAt": "2026-12-12T20:45:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-12-2-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "SenseNova Realita",
+      "headline": "商汤开源实时交互数字人 SenseNova Realita：24fps 实时生成，可连续生成超过 24 小时",
+      "standfirst": "视频生成从「等成片」走向「边播边改」。",
+      "paragraphs": [
+        "商汤开源实时交互数字人生成模型 SenseNova Realita，并同步上线 API。量子位实测：只给一张照片，就能实时生成会说话、会做动作的数字人，播放中途还能随时发出新的动作指令。官方称可做到 24fps 实时生成，动作指令最快每 0.7 秒更新一次；长时测试中只在开头初始化一次，就能连续稳定生成超过 24 小时。"
+      ],
+      "whyItMatters": "实时、可中途改指令的生成，对直播、互动内容和虚拟角色运营有直接意义。",
+      "figures": [
+        "24fps 实时生成",
+        "动作指令最快每 0.7 秒更新一次",
+        "连续生成超过 24 小时"
+      ],
+      "caveats": [
+        "24 小时为团队测试口径；单卡运行只支持指定模式。"
+      ],
+      "publishedAt": "2026-12-11T21:53:48+08:00",
+      "publishedAtNote": "量子位页面标注 2026-12-11 21:53:48；GitHub 项目日志：12 月 10 日公开推理代码，12 月 11 日新增预设说明。",
+      "sources": [
+        {
+          "name": "商汤｜GitHub 官方项目页",
+          "url": "https://github.com/OpenSenseNova/SenseNova-Realita",
+          "role": "primary"
+        },
+        {
+          "name": "量子位｜实测报道",
+          "url": "https://www.qbitai.com/2026/12/516571.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-12/evening-2-08.webp",
+        "alt": "量子位报道封面：SenseNova-Realita「实时视频交互AI」字样与数字人形象，标注「开源」",
+        "credit": "量子位报道封面图，带大字标题。",
+        "sourcePage": "https://www.qbitai.com/2026/12/516571.html",
+        "retrievedFrom": "https://i.qbitai.com/wp-content/uploads/2026/12/e8888d07c7da0c4a4c5992c99886fb4d.webp",
+        "retrievedAt": "2026-12-12T20:45:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-12-2-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Unreal Engine",
+      "headline": "Unreal Engine 5.9 发布：编辑器内 Unreal Canvas 可生成概念图、3D 网格和视频",
+      "standfirst": "虚拟制片和预演可以直接在引擎里调用生成式 AI。",
+      "paragraphs": [
+        "Epic 发布 Unreal Engine 5.9。实验功能 Unreal Canvas 可在编辑器里根据文字、参考图或已有场景生成概念图、图像、3D 网格和视频，并在迭代时保留构图和机位。实验性 Guided Animation 插件把 AI 辅助动画生成带进 Sequencer，首个姿态生成器是 NVIDIA Kimodo；MetaHuman Animator 也可用 AI agent 或 Python 批量处理拍摄素材。"
+      ],
+      "whyItMatters": "生成结果可以留在可编辑的三维项目里，方便预演和动画制作。",
+      "figures": [
+        "Unreal Engine 5.9"
+      ],
+      "caveats": [
+        "Canvas 和 Guided Animation 均为实验功能。"
+      ],
+      "publishedAt": "2026-12-11T01:31:00+08:00",
+      "publishedAtNote": "Epic 官方论坛发布帖 12 月 10 日 17:31 UTC。",
+      "sources": [
+        {
+          "name": "Epic Games｜官方公告",
+          "url": "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available",
+          "role": "primary"
+        },
+        {
+          "name": "Epic｜官方论坛发布帖",
+          "url": "https://forums.unrealengine.com/t/unreal-engine-5-9-released/2880274",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-12/evening-2-09.jpg",
+        "alt": "紫色背景上的「5.9」字样与「UNREAL ENGINE」标志",
+        "credit": "Unreal Engine 5.9 官方发布页主视觉。",
+        "sourcePage": "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available",
+        "retrievedFrom": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1200/cmx7o9c969ubh08ohha90vvem",
+        "retrievedAt": "2026-12-12T20:45:00+08:00"
+      }
+    }
+  ]
+}
