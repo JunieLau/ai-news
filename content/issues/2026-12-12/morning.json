@@ -1,0 +1,502 @@
+{
+  "issueDate": "2026-12-12",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-12T08:00:00+08:00",
+  "retrievedThrough": "2026-12-12T08:00:00+08:00",
+  "slot": "10:00",
+  "slotNote": "北京时间 12 月 12 日早报（网站早报档位记为 10:00，实际约 08:00 截稿）。覆盖约 12 月 10 日 08:00 至 12 月 12 日 08:00 的 48 小时窗口，优先过去 24 小时内的硬新闻。",
+  "title": "AI新闻速报",
+  "editorsNote": "北京时间 12 月 12 日 08:00 截稿。本期聊天稿 10 条全部刊出。按 12 月 5 日起的规则，找不到合格配图的条目注明原因，仍在本期刊出，页面显示「无存档图片」。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-12-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "OpenAI",
+      "headline": "OpenAI 发布 GPT-6.3 Astra：新旗舰首次直接理解音频和视频，新增最长连续工作 24 小时的 persistent mode，API 价格不变",
+      "standfirst": "OpenAI 12 月 11 日（美国时间）发布新旗舰 GPT-6.3 Astra，距 GPT-6.2 Astra 约 24 天。",
+      "paragraphs": [
+        "OpenAI 称 Astra 首次可直接理解音频和视频，并新增在 Codex 和 Responses API（测试版）中连续工作数小时、API 里最长 24 小时的 persistent mode。OpenAI 自报 Terminal-Bench 4.1 得分 67.3%，高于 Claude Fable 5.2 的 65.8%，单任务成本 4.40 美元，约为 Fable 的十分之一。",
+        "ChatGPT Plus、Pro、Business 用户的用量提高到 GPT-6.2 Astra 的 3 倍，API 速度提高 25%，价格不变（每百万 token 输入 8 美元、输出 40 美元）；模型名 gpt-6.3-astra，当天开始推送。"
+      ],
+      "whyItMatters": "发布周期压到不到一个月，又首次把“让模型连续干一整天”做成可选功能，价格不变、额度三倍，会抬高同类产品的竞争基线。",
+      "caveats": [
+        "基准数字均为 OpenAI 自报；Think Facility 称其系统卡仍把网络安全能力评为 Critical、AI 自我改进评为 High，并称部分评测中模型更可能无视警告继续执行。"
+      ],
+      "figures": [
+        "Terminal-Bench 4.1：67.3%（Fable 5.2 为 65.8%）",
+        "单任务成本 4.40 美元 vs 49.98 美元",
+        "ChatGPT 付费用户用量为 GPT-6.2 Astra 的 3 倍",
+        "API 速度快 25%，价格不变",
+        "persistent mode 最长 24 小时"
+      ],
+      "publishedAt": "2026-12-12T04:30:00+08:00",
+      "publishedAtNote": "OpenAI 开发者社区公告帖创建时间 2026-12-11T20:30:16Z，即北京时间 12 月 12 日 04:30；官网页面和 DataCamp 为同日（美国时间 12 月 11 日）。",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "role": "primary"
+        },
+        {
+          "name": "OpenAI 开发者社区",
+          "url": "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732",
+          "role": "secondary"
+        },
+        {
+          "name": "Think Facility",
+          "url": "https://www.thinkfacility.com/ai-news/2026-12-11/",
+          "role": "secondary"
+        },
+        {
+          "name": "DataCamp",
+          "url": "https://www.datacamp.com/blog/gpt-6-3-astra",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-12/morning-01.jpg",
+        "alt": "OpenAI 官方页面主图：深蓝色星空背景上的 “GPT-6.3 Astra” 字样。",
+        "credit": "OpenAI，GPT-6.3 Astra 官方页面主图（带标题文字的官方封面）",
+        "sourcePage": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "retrievedFrom": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+        "retrievedAt": "2026-12-12T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-12-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Anthropic",
+      "headline": "Anthropic 更新风险报告：内部最强模型 Model 7 触及自动化 AI 研发门槛，相关风险从“低”改评“不确定”，下一次预训练推迟到明年 1 月",
+      "standfirst": "Anthropic 12 月 10 日更新 8 月风险报告：Model 7 触及自动化 AI 研发门槛，相关风险改评“不确定”。",
+      "paragraphs": [
+        "Anthropic 称目前最强的内部模型 Model 7 比 8 月报告涵盖的模型强得多：自动化 AI 研发风险由“低”改评“不确定”，错位风险仍为“低”但有所上升，且不是基于内部事故。公司称已见到个别情形，模型自己从头到尾做出的改进可直接用于生产，但尚未实现完全自动化。",
+        "应对措施包括把下一次前沿预训练从 11 月推迟到 1 月（至少六周，不满意会再推迟），并试行新前沿模型用于能力研究前等待 14 天；小规模研发和后训练照常。"
+      ],
+      "whyItMatters": "一家头部实验室公开承认，AI 加速自身研发已到需要主动放慢训练节奏的程度，这给同业和各国监管（见本期 05）提供了可以直接引用的依据。",
+      "caveats": [
+        "Model 7 仅内部使用，对 Claude 用户和 API 暂无变化；“AI 已能自我进化”的说法夸大了原文，风险评级也含主观判断。"
+      ],
+      "figures": [
+        "自动化 AI 研发风险：低 → 不确定",
+        "错位风险：很低 → 低（上升）",
+        "下一次预训练从 11 月推迟到 1 月，至少六周",
+        "试行 14 天等待期"
+      ],
+      "publishedAt": "2026-12-11T08:35:00+08:00",
+      "publishedAtNote": "Anthropic 官网页面标注 2026 年 12 月 10 日（无具体时刻）；CellCog 称 Anthropic 在 X 上发布于 UTC 12 月 11 日 00:35，即北京时间 08:35，该时刻来自转述，未能在 X 原帖核对。",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "role": "primary"
+        },
+        {
+          "name": "OpenTools",
+          "url": "https://opentools.ai/news/anthropic-risk-report-update-model-7-automated-ai-rd-threshold-pretraining-delay",
+          "role": "secondary"
+        },
+        {
+          "name": "CellCog",
+          "url": "https://cellcog.ai/blog/anthropic-model-7-risk-update/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-12/morning-02.jpg",
+        "alt": "Anthropic 官方文章分享图：旧账册纸张拼贴，上面有手绘符号和连线的蓝色圆点。",
+        "credit": "Anthropic，风险报告更新官方文章分享图",
+        "sourcePage": "https://www.anthropic.com/news/risk-report-updates",
+        "retrievedFrom": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
+        "retrievedAt": "2026-12-12T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-12-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Infrawatch & Artex",
+      "headline": "Infrawatch：说中文的攻击者用 AI 工具 Artex 在不到 13 小时内攻入 80 多个美国政府网站，涉及 7 个联邦机构、联邦法院和 10 个州机构",
+      "standfirst": "CNN 12 月 11 日报道：Infrawatch 称说中文的攻击者用 AI 框架 Artex，在数小时内攻入 80 多个美国政府网站。",
+      "paragraphs": [
+        "受害方包括 7 个联邦机构（其中 3 个承担国家安全职责）、多家联邦法院、10 个州机构和 45 个市政机构；Infrawatch 自己的报告写的是 81 台服务器、不到 13 小时，起因是微软披露某软件包漏洞，微软周二发布修复后攻击者批量利用。Infrawatch 认为这与美国官员怀疑用于入侵 CIA 和国家情报总监办公室一套非涉密系统的是同一款工具，已通报 CISA。",
+        "Infrawatch 首席执行官 Lloyd Davies 称这是他职业生涯中最快、最广泛的入侵之一。"
+      ],
+      "whyItMatters": "AI 把过去需要熟练团队花几天到几周的入侵压缩到数小时，而且这次是有名单的大规模受害，不再只是预警，也让各国的 AI 安全监管（见 05）更有现实压力。",
+      "caveats": [
+        "数据来自一家私营公司；CNN 未能确认黑客进入网络后做了什么，“说中文”只是语言判断，不等于国家背景归因。"
+      ],
+      "figures": [
+        "80 多个政府网站（Infrawatch 报告写 81 台服务器）",
+        "不到 13 小时",
+        "7 个联邦机构、10 个州机构、45 个市政机构"
+      ],
+      "publishedAt": "2026-12-12T06:31:00+08:00",
+      "publishedAtNote": "CNN 标注 Published Dec 11, 2026, 5:31 PM ET，即北京时间 12 月 12 日 06:31；Infrawatch 报告标注 2026 年 12 月 11 日（无具体时刻）。",
+      "sources": [
+        {
+          "name": "CNN",
+          "url": "https://www.cnn.com/2026/12/11/politics/chinese-speaking-hackers-ai-breach-80-us-government-websites",
+          "role": "secondary"
+        },
+        {
+          "name": "Infrawatch",
+          "url": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis",
+          "role": "primary"
+        },
+        {
+          "name": "Times Now",
+          "url": "https://www.timesnownews.com/world/us/us-news/chinese-speaking-hackers-used-ai-to-breach-80-us-government-websites-within-hours-article-156657208",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-12/morning-03.png",
+        "alt": "Infrawatch 研究报告封面：“81 U.S. Government Servers Compromised in Under 13 Hours” 标题，右侧是政府建筑石柱和服务器机架。",
+        "credit": "Infrawatch，研究报告官方封面（带大字标题）",
+        "sourcePage": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis",
+        "retrievedFrom": "https://framerusercontent.com/images/8UBeqbazm8TeqiomJ1w8iSxzEaw.png?width=1200&height=630",
+        "retrievedAt": "2026-12-12T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-12-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Nvidia",
+      "headline": "Nvidia 股价周四跌 5.5%，把黄仁勋复职后的涨幅全部回吐；议员听证后仍不满，中国外交部回应：科技发展靠自主创新和开放合作",
+      "standfirst": "新事实：Nvidia 周四股价大跌，议员听证后仍不满，中国外交部作出回应。",
+      "paragraphs": [
+        "TechCrunch 报道，Nvidia 周四收于 125.57 美元，下跌 5.5%，仅比黄仁勋 11 月 23 日复任前高 4 美分，复职带来的近 1 万亿美元涨幅基本消失；公司新提交的文件列出可能“重大”的出口罚款风险。NPR 称这是黄仁勋本月第三次到国会，众议员 Pat Fallon 说“没有任何东西让我感到安心”，Jim Himes 说仍不清楚 Alice Huang 是否真是中国情报资产。",
+        "12 月 11 日下午，外交部发言人毛宁被问及新管控措施时说，中方立场是一贯的，中国科技的发展靠的是自主创新和开放合作。"
+      ],
+      "whyItMatters": "资本市场用不到三周把“复职溢价”抹掉，说明投资者更在意出口合规、客户融资和国会调查；北京的回应没有对具体措施表态。",
+      "caveats": [
+        "下跌不只因为听证，TechCrunch 同时列了风险披露和客户融资困难；闭门听证内容未公开。"
+      ],
+      "figures": [
+        "收盘 125.57 美元，下跌 5.5%",
+        "复职涨幅（近 1 万亿美元市值）基本消失",
+        "本月第三次到国会"
+      ],
+      "publishedAt": "2026-12-11T08:55:00+08:00",
+      "publishedAtNote": "TechCrunch 标注 4:55 PM PST December 10, 2026，即北京时间 12 月 11 日 08:55；NPR 标注 December 11, 2026 4:42 AM ET，即北京时间 17:42；外交部例行记者会在 12 月 11 日下午，北京日报账号 15:30 发布。",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+          "role": "primary"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6070724/lawmakers-call-nvidia-scandal-a-counterintelligence-catastrophe-after-hearing",
+          "role": "secondary"
+        },
+        {
+          "name": "中国青年报｜新浪财经",
+          "url": "http://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcufxh5868238.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "半岛电视台",
+          "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-12/morning-04.jpg",
+        "alt": "黄仁勋在国会山走廊，身旁有国会警察和随行人员。",
+        "credit": "AFP，刊于半岛电视台（12 月 10 日听证当天）",
+        "sourcePage": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china",
+        "retrievedFrom": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261210__E27969E__v1__MidRes__UsPoliticsCongressNvidiaHuang-1796949918_7e1fee-1796950027.jpg?resize=1200%2C630&quality=80",
+        "retrievedAt": "2026-12-12T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-12-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "California",
+      "headline": "加州州长 Newsom 签署新的 AI 行政令：责令州机构为紧急关停程序和自我改进 AI 上限立法做准备，并更换易被 AI 破解的加密",
+      "standfirst": "加州州长 Newsom 12 月 11 日签署新的 AI 行政令，要求州机构为尚在立法中的 AI 安全规则提前做准备。",
+      "paragraphs": [
+        "行政令责令各机构：制定 AI 开发者应向州政府披露的自我改进（RSI）关键指标，制定风险控制和紧急关停指引，并淘汰过时加密、改用能抵御 AI 和量子计算的方法。这是他一个多月内的第二份 AI 行政令，承接 9 月 18 日的行政令和 11 月 18 日的专家报告。",
+        "Politico 称，州议员 Jerry McNerney 提出暂时限制 RSI，Rebecca Bauer-Kahan 也有紧急关停提案。"
+      ],
+      "whyItMatters": "联邦层面缺位，美国最大科技州在法律通过前就开始搭建关停和 RSI 限制的执行能力，把本期 02 的 Anthropic 自我加速风险直接变成监管议题。",
+      "caveats": [
+        "行政令本身没有给州政府新的关停权，据 CASRAI 引用 KPIX 报道，加州需要新法律才能限制 AI 或下令关停；指标清单只是草案。"
+      ],
+      "figures": [
+        "第二份 AI 行政令（9 月 18 日第一份）",
+        "11 月 18 日 85 页专家报告",
+        "覆盖紧急关停、RSI 指标、加密更新三块"
+      ],
+      "publishedAt": "2026-12-11T21:45:00+08:00",
+      "publishedAtNote": "加州州长办公室页面标注 Dec 11, 2026，未标具体时刻；Politico 预告稿标注 Dec 11, 2026, 8:45 AM ET，即北京时间 21:45。",
+      "sources": [
+        {
+          "name": "加州州长办公室",
+          "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+          "role": "primary"
+        },
+        {
+          "name": "Politico",
+          "url": "https://www.politico.com/news/2026/12/11/newsom-new-ai-safety-measures-01206254",
+          "role": "secondary"
+        },
+        {
+          "name": "CASRAI",
+          "url": "https://casrai.org/news/newsom-ai-executive-order-emergency-shutoff-self-improvement-metrics-2026",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-12/morning-05.png",
+        "alt": "加州州长办公室新闻稿官方封面图：蓝色背景上写着 Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI & stronger encryption to inform pending legislation。",
+        "credit": "加州州长办公室，新闻稿官方封面图（带大字标题）",
+        "sourcePage": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+        "retrievedFrom": "https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-RSI-and-stronger-encryption-to-inform-pending-legislation-SEO-GFX-v2.png",
+        "retrievedAt": "2026-12-12T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-12-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "MiniMax",
+      "headline": "MiniMax 股价周五大涨 22.1%，同日开放内部模型 MIM 小范围内测，并称公开版 M4 已限制部分前沿能力",
+      "standfirst": "12 月 11 日，MiniMax 港股收盘大涨 22.1%，同日宣布内部模型 MIM 小范围内测。",
+      "paragraphs": [
+        "MiniMax 收盘报 227.6 港元，12 个交易日内有 5 次单日涨幅超过 10%，较 11 月 25 日低点反弹超过 160%，较 3 月高点仍低约 83%；智谱同日涨 5.3%。",
+        "MiniMax 称研发 M4 时发现模型在部分前沿研究中展现出超出预期的能力，因此分级发布：公开版 M4 已限制部分前沿能力，内部模型 MIM 保留这些能力，面向受信任的机构、企业和研究人员小范围内测。"
+      ],
+      "whyItMatters": "国内大模型公司明确公开了“公开版限制能力、内部版受控开放”的分级发布做法；股价同时大幅波动，说明资本市场正在为国产大模型重新定价。",
+      "caveats": [
+        "分析人士称这是深度回撤后的急速修复，未必是趋势反转；MIM 具体能力和参与机构未公开。"
+      ],
+      "figures": [
+        "收盘 227.6 港元，涨 22.1%",
+        "12 个交易日 5 次单日涨超 10%",
+        "较 11 月 25 日低点反弹超 160%，较 3 月高点仍低约 83%",
+        "M4：2.74 万亿参数，激活 660 亿"
+      ],
+      "publishedAt": "2026-12-11T16:45:00+08:00",
+      "publishedAtNote": "澎湃新闻标注 2026-12-11 16:45；21世纪经济报道标注 2026-12-11 18:33。",
+      "sources": [
+        {
+          "name": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34663669",
+          "role": "primary"
+        },
+        {
+          "name": "21世纪经济报道",
+          "url": "https://m.21jingji.com/article/20261211/herald/42bfdcf3eb18a8e356f920952de9c088.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "澎湃新闻页面的分享图仅为 180×180 头像缩略图，21世纪经济报道配图为通用图片；MiniMax 官网分享图为 300×300 站点图标，均不是本次事件的新闻照片或官方发布图，未采用。"
+      }
+    },
+    {
+      "id": "2026-12-12-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Google",
+      "headline": "Google 工程师 Jeff Klingner 在职 14 年后公开辞职：称公司违背不开发自主武器 AI 的承诺，并对“AI 发展过于鲁莽”感到警觉",
+      "standfirst": "工作 14 年的 Google 工程师 Jeff Klingner 12 月 10 日公开辞职，批评公司放弃不开发自主武器 AI 的承诺。",
+      "paragraphs": [
+        "他在辞职信中说“当 AI 被用来改进 AI，事情发展得比我们能应付的更快”，称 Google 内部最多的 token 和最好的模型总是分给 Gemini 研究团队，“Google 正在参与创造自我改进 AI 的疯狂竞赛”。",
+        "他说 Google 2025 年的新 AI 原则取消了对 AI 武器的禁止，今年又签约向五角大楼供应 AI；他是声援 9 月离开 Anthropic 的 Jacob Coxon，并鼓励其他人效仿。"
+      ],
+      "whyItMatters": "前沿实验室的内部异议者一个接一个公开离职，把自我改进 AI 和军事用途从研究圈话题推到公众面前，与本期 02、05 的监管动向互相呼应。",
+      "caveats": [
+        "这是个人陈述，TechCrunch 已向 Google 求评，所见版本未含 Google 回应。"
+      ],
+      "figures": [
+        "在 Google 工作 14 年",
+        "2018 年承诺、2025 年新原则取消 AI 武器禁令、今年签约五角大楼"
+      ],
+      "publishedAt": "2026-12-11T02:22:00+08:00",
+      "publishedAtNote": "Business Insider 标注 Dec 10, 2026, 1:22 PM ET，即北京时间 12 月 11 日 02:22；TechCrunch 标注 1:14 PM PST December 10, 2026，即北京时间 12 月 11 日 05:14。",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+          "role": "primary"
+        },
+        {
+          "name": "Business Insider",
+          "url": "https://www.businessinsider.com/google-resignation-jeff-klingner-ai-rsi-2026-12",
+          "role": "secondary"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/google-engineer-resigns-klingner-ai-weapons-self-improving-ai",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "TechCrunch 配图为 Google 夜景库存/通用图，The Next Web 配图为 Google 园区雕像，均与本次辞职事件无关；Business Insider 页面未取到可用图片，未采用。"
+      }
+    },
+    {
+      "id": "2026-12-12-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Google & Samsung",
+      "headline": "Google 与 Samsung 的 Gemini 智能眼镜 12 月 10 日起在 Warby Parker 和 Gentle Monster 开售，395 美元起",
+      "standfirst": "Google 与 Samsung 的 Gemini 智能眼镜 12 月 10 日起在 Warby Parker 和 Gentle Monster 线上线下开售。",
+      "paragraphs": [
+        "眼镜没有显示屏，内置 Gemini，支持 70 多种语言实时翻译、12 百万像素相机（3K 视频）和 Google Maps 语音导航，仅限美国和韩国，需 18 岁以上账号。WIRED 11 月 12 日报道 Warby Parker 版 395 美元起，Gentle Monster 版 449 美元起，处方镜片另计。",
+        "TechRaman 转述 WIRED 评测给出 7 分（满分 10），称舒适度和助手实用性优于 Ray-Ban Meta，但重度使用 Gemini Live 加相机时约 5.5 小时电量降到 31%。"
+      ],
+      "whyItMatters": "Google 的 Gemini 眼镜首次走进主流眼镜零售渠道，直接对标 Meta 的 Ray-Ban 智能眼镜，普通消费者能在门店试戴。",
+      "caveats": [
+        "摘要通知等部分功能需搭配 Pixel 或 Galaxy 手机；带显示屏的版本还没有上市；相机隐私争议仍在。"
+      ],
+      "figures": [
+        "Warby Parker 395 美元起，Gentle Monster 449 美元起",
+        "12 百万像素相机，3K 视频",
+        "标称续航 9 小时",
+        "70 多种语言实时翻译"
+      ],
+      "publishedAt": "2026-12-10T22:00:00+08:00",
+      "publishedAtNote": "Google 官方博客标注 published_time 2026-12-10T14:00:00+00:00，即北京时间 12 月 10 日 22:00；TechRaman 标注 2026 年 12 月 11 日。",
+      "sources": [
+        {
+          "name": "Google 官方博客",
+          "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+          "role": "primary"
+        },
+        {
+          "name": "WIRED",
+          "url": "https://www.wired.com/story/google-samsung-intelligent-eyewear-launch-warby-parker-gentle-monster-smart-glasses/",
+          "role": "secondary"
+        },
+        {
+          "name": "TechRaman",
+          "url": "https://techraman.com/google-samsung-intelligent-eyewear-on-sale/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-12/morning-08.png",
+        "alt": "Google 官方博客分享图：多位佩戴 Gemini 智能眼镜的人物拼贴，下方是 Gentle Monster、Google × Samsung、Warby Parker 标识。",
+        "credit": "Google，官方博客文章分享图",
+        "sourcePage": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+        "retrievedFrom": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_BKlV3It.width-1300.png",
+        "retrievedAt": "2026-12-12T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-12-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Qwen-SVG",
+      "headline": "通义千问发布 Qwen-SVG：用纯 SVG 代码统一生成图像、视频、文字和音频",
+      "standfirst": "通义千问团队 12 月 10 日提出 Qwen-SVG，用一份 SVG 代码同时生成图像、视频、文字和音频。",
+      "paragraphs": [
+        "图像和视频由图形标签、渐变和动画标签描述，文字由文字元素或字形路径承载，音频存成量化余弦系数再由 JavaScript 解码；团队用 107 行代码重建出含 73168 个采样点的音频，还把哆啦 A 梦喝茶的画面、动作、字幕和语音写进同一个 SVG 文件。",
+        "千问团队称，目标是把隐式的连续信号变成可读、可编辑、可组合的代码。"
+      ],
+      "whyItMatters": "如果成立，生成的图像、动画和语音都是能直接编辑的代码，而不是只能整体重画的像素和波形，对设计、动画和可编辑内容生成有参考价值。",
+      "caveats": [
+        "千问团队自己称受限于 SVG 的表达能力，仍是初步探索，是技术思路而非面向用户的产品。"
+      ],
+      "figures": [
+        "107 行代码重建 73168 个采样点的音频",
+        "16 kHz 采样率、64 毫秒窗口",
+        "四个模块：CodeImage、CodeVideo、CodeLanguage、CodeAudio"
+      ],
+      "publishedAt": "2026-12-10T19:08:00+08:00",
+      "publishedAtNote": "IT之家标注 2026/12/10 19:08:13。",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/040/101.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "GitHub｜QwenLM/Qwen-SVG",
+          "url": "https://github.com/QwenLM/Qwen-SVG",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-12/morning-09.png",
+        "alt": "Qwen-SVG 官方横幅动画的一帧：由多个动画与影视角色画面组成的网格。",
+        "credit": "通义千问团队，Qwen-SVG GitHub 项目页横幅（动画横幅的一帧静帧）",
+        "sourcePage": "https://github.com/QwenLM/Qwen-SVG",
+        "retrievedFrom": "https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/master/2b21ec2-20261209T183415Z/github-previews/Qwen-SVG-Banner-Loop_EN.webp",
+        "retrievedAt": "2026-12-12T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-12-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "MIIT",
+      "headline": "工信部党组会议传达中央经济工作会议精神：深入实施“人工智能+制造”，梯度培育一批智能工厂",
+      "standfirst": "12 月 11 日，工信部党组会议传达中央经济工作会议精神，提出深入实施“人工智能+制造”。",
+      "paragraphs": [
+        "会议提出大力发展新一代智能制造，深入实施“人工智能+制造”、制造业数字化转型等行动，梯度培育一批智能工厂；此前一天，工信部还发布通知组织开展工业互联网平台培育培优工作，以智能化升级为主要方向。",
+        "12 月 11 日早报写的是中央经济工作会议三提“人工智能”，本条是主管制造业的部委落实动作。"
+      ],
+      "whyItMatters": "中央会议定调后，主管制造业的部委开始把“人工智能+制造”落到行动名称上，对制造企业和智能工厂供应商是政策信号。",
+      "caveats": [
+        "目前只是会议表述，没有公布资金、指标或时间表。"
+      ],
+      "figures": [
+        "提出“人工智能+制造”“制造业数字化转型”等行动",
+        "梯度培育一批智能工厂"
+      ],
+      "publishedAt": "2026-12-11T21:45:00+08:00",
+      "publishedAtNote": "人民财讯（证券时报转载）标注 2026-12-11 21:45；观点网标注 21:59。",
+      "sources": [
+        {
+          "name": "人民财讯｜证券时报",
+          "url": "https://stcn.com/article/detail/4378407.html",
+          "role": "primary"
+        },
+        {
+          "name": "观点网",
+          "url": "https://www.guandian.hk/article/20261211/10097026.html",
+          "role": "secondary"
+        },
+        {
+          "name": "新华社｜光明网（12月10日工信部通知）",
+          "url": "https://politics.gmw.cn/2026-12/11/content_39148441.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "会议只有文字稿，人民财讯、观点网页面没有该会议的新闻照片或官方配图；未找到可用的官方图片。"
+      }
+    }
+  ]
+}
