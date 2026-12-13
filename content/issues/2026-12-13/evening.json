@@ -1,0 +1,491 @@
+{
+  "issueDate": "2026-12-13",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-13T20:08:32+08:00",
+  "retrievedThrough": "2026-12-13T20:08:32+08:00",
+  "slot": "20:00",
+  "slotNote": "北京时间 20:00 档开编。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "这一期同时看影展的评选口径和已经跑过的制作流程：镜头能生成，表演、动作、剪辑与出处仍要一项项核对。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "kickerEn": "HIIFF",
+      "region": "国内",
+      "headline": "海南岛电影节十项金椰奖揭晓，AI 电影展另有一套名单",
+      "standfirst": "12 月 12 日晚，主竞赛和 AI 电影展走到两个不同的终点。",
+      "paragraphs": [
+        "第八届海南岛国际电影节在三亚闭幕，《向往的冒险》获金椰奖最佳影片，《语言的尽头》获最佳短片。三亚市政府网公布，主竞赛有 4,632 部报名、28 部入围。这里的数字和奖项属于主竞赛，不是 AI 电影展的统计。",
+        "同一电影节的 AI 电影展此前于 12 月 9 日发布年度结果。南海网报道，该展收到来自 80 个国家和地区的 3,901 部作品，另设长片、剧集、短片和实验影像等类别。现场限时创作从 159 支报名团队选出 8 组，交付的是 36 小时完成的先导片，并非八部长片。"
+      ],
+      "whyItMatters": "查作品入选和获奖记录时，先核对板块名。为一部长片、互动原型和限时先导片准备的材料，不能拿同一张奖项表来判断。",
+      "caveats": [
+        "AI 电影展的名单不是 12 月 12 日金椰奖颁奖环节新公布的。"
+      ],
+      "figures": [
+        "金椰奖：4,632 部报名，28 部入围，10 项奖。",
+        "AI 电影展：3,901 部投稿，另行评选。"
+      ],
+      "publishedAt": "2026-12-13T09:08:38+08:00",
+      "publishedAtNote": "三亚日报转载于三亚市政府网；闭幕式发生于 12 月 12 日晚。",
+      "sources": [
+        {
+          "name": "三亚市政府网｜闭幕名单",
+          "url": "https://www.sanya.gov.cn/sanyasite/jrtt/202612/e3da757131654800876e16ce291e6ac1.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "三亚市政府网｜闭幕侧记与现场图",
+          "url": "https://www.sanya.gov.cn/sanyasite/syyw/202612/5795e38f23294807973e39b892733334.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "南海网｜AI 电影展获选作品",
+          "url": "https://m.hinews.cn/page?m=1&n=2851067&s=1044",
+          "role": "secondary"
+        },
+        {
+          "name": "LibTV｜电影展类别与资格",
+          "url": "https://www.libtv.com/hiiff-aifilmseason",
+          "role": "secondary"
+        },
+        {
+          "name": "央视新闻｜AI 电影展现场报道",
+          "url": "https://finance.eastmoney.com/a/202612123954226229.html",
+          "role": "secondary"
+        }
+      ],
+      "id": "2026-12-13-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "image": {
+        "status": "archived",
+        "file": "2026-12-13/evening-01.jpg",
+        "alt": "第八届海南岛国际电影节闭幕式暨颁奖典礼的舞台。",
+        "credit": "三亚市政府网 / 三亚日报｜闭幕式现场，非 AI 电影展单独颁奖。",
+        "sourcePage": "https://www.sanya.gov.cn/sanyasite/syyw/202612/5795e38f23294807973e39b892733334.shtml",
+        "retrievedFrom": "https://www.sanya.gov.cn/sanyasite/syyw/202612/5795e38f23294807973e39b892733334/images/b52ba67c99fd4e5bae0b084095c33474.jpg",
+        "retrievedAt": "2026-12-13T12:08:32Z"
+      }
+    },
+    {
+      "kickerEn": "IMPOSSIBLE",
+      "region": "海外",
+      "headline": "九部作品获八项奖，I’Mpossible 把记忆与纪录重建分开评",
+      "standfirst": "从一分半的微电影，到半小时的纪录重建，奖项不是按模型分组。",
+      "paragraphs": [
+        "主办方 12 月 12 日公布首届 I’Mpossible 电影节的获奖名单。Robert Gaudette 的《A Face Only a Mother Could Love》拿到 AI 短片奖，Jas Black 的《Dimination》拿到“难以拍摄的故事”奖。微电影、音乐视频和实验概念作品另设类别。",
+        "片单里还有约 30 分钟的纪录重建得主《Labalab》，以及 33 分钟的流亡与记忆奖得主《My Father’s Forest》。两部作品共获同一项特别提及，所以是八项奖、九部片。主办方说明，创作者必须保有创作与剪辑控制，并交代为何以及如何使用 AI。"
+      ],
+      "whyItMatters": "想拍没有原始影像的记忆或历史，先明确哪些场景是重建、由谁决定表现方式；不是把画面做得像档案就够了。",
+      "caveats": [
+        "获奖页不等于九部正片都已免费公开。"
+      ],
+      "figures": [
+        "43 部入选；8 项奖覆盖 9 部作品。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "官方奖项页只标 12 月 12 日，没有可核钟点。",
+      "sources": [
+        {
+          "name": "I’Mpossible｜八项奖完整名单",
+          "url": "https://impossiblefilmfest.com/2026/",
+          "role": "primary"
+        },
+        {
+          "name": "I’Mpossible｜获奖短片资料",
+          "url": "https://impossiblefilmfest.com/2026/showcase/a-face-only-a-mother-could-love/",
+          "role": "secondary"
+        },
+        {
+          "name": "I’Mpossible｜策展与透明度要求",
+          "url": "https://impossiblefilmfest.com/",
+          "role": "secondary"
+        },
+        {
+          "name": "云开 Take｜名单交叉索引",
+          "url": "https://take.hk/news/",
+          "role": "secondary"
+        }
+      ],
+      "id": "2026-12-13-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "image": {
+        "status": "archived",
+        "file": "2026-12-13/evening-02.jpg",
+        "alt": "短片 A Face Only a Mother Could Love 的电影节海报。",
+        "credit": "I’Mpossible 电影节｜获奖作品官方展示海报。",
+        "sourcePage": "https://impossiblefilmfest.com/2026/showcase/a-face-only-a-mother-could-love/",
+        "retrievedFrom": "https://impossiblefilmfest.com/assets/2026/posters/a-face-only-a-mother-could-love-poster.webp",
+        "retrievedAt": "2026-12-13T12:08:32Z"
+      }
+    },
+    {
+      "kickerEn": "FAN FILM",
+      "region": "海外",
+      "headline": "印度乡村版蝙蝠侠走红，影评追问同人片到底靠什么打动人",
+      "standfirst": "一头水牛代替蝙蝠车，比又一次复制哥谭夜景更容易让人记住。",
+      "paragraphs": [
+        "12 月 12 日，The Verge 的 Charles Pulliam-Moore 用 Sujal Jaiswar 的《Desi Batman》讨论 AI 同人片。这个系列让蒙面英雄住在印度村子，骑水牛、用旧手机接到求助。创作者的 YouTube 频道仍可看到《Desi Batman Part 2》，它是 11 月发布的旧片。",
+        "评论者承认这组影片摸到了早期低预算同人片的外观，却认为外观相似不等于那些作品的手工创意和团队协作也被保留下来。也可以反过来读：本地化让稍有违和的道具成立，但片子能否看下去，仍要靠人物、表演和镜头安排。"
+      ],
+      "whyItMatters": "做地方风格短片，可先决定哪一个道具只有这座村子、这条街才会出现。这个选择比先决定电影感滤镜更能改变故事。",
+      "caveats": [
+        "这是影评人的判断，不是观众调查；不据此断定作品所有镜头如何制作，也不把同人作品当官方授权。"
+      ],
+      "figures": [
+        "讨论刊于 12 月 12 日；第二集原片早在 11 月上线。"
+      ],
+      "publishedAt": "2026-12-12T20:00:00+08:00",
+      "publishedAtNote": "The Verge 刊于 12 月 12 日 12:00 UTC。",
+      "sources": [
+        {
+          "name": "The Verge｜影评原文",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+          "role": "primary"
+        },
+        {
+          "name": "Sujal Jaiswar｜第二集",
+          "url": "https://www.youtube.com/watch?v=fKB-6vfYmUo",
+          "role": "secondary"
+        },
+        {
+          "name": "媒角抵加｜核对发布来源",
+          "url": "https://n.yam.com/Article/20261213472544",
+          "role": "secondary"
+        }
+      ],
+      "id": "2026-12-13-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "image": {
+        "status": "archived",
+        "file": "2026-12-13/evening-03.jpg",
+        "alt": "印度乡村背景里蒙面的蝙蝠侠角色。",
+        "credit": "Sujal Jaiswar / The Verge｜旧作剧照，非 12 月新片。",
+        "sourcePage": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+        "retrievedFrom": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?w=1200",
+        "retrievedAt": "2026-12-13T12:08:32Z"
+      }
+    },
+    {
+      "kickerEn": "BLACKOUT",
+      "region": "海外",
+      "headline": "印尼团队用代码做太空短片，六个镜头把难题落在一只手上",
+      "standfirst": "《BLACKOUT》的尺度是太空，最难说服观众的却是手套有没有抓住扶杆。",
+      "paragraphs": [
+        "印尼团队 Karya Bang Jumawa 的《BLACKOUT》本周末公开。创作者在制作复盘中说，他们让 GPT‑6.3 Astra 参与从代码搭出场景，使用 Blender 和 Python 建模，自写 Metal 渲染器。正片约两分半，剧情围绕两名飞行员，以及一根可能抓不住的扶杆。",
+        "主创 M. Aldo Prianandi 指出，早期片中，手指会直接穿过扶杆。他们改成逐个指节弯曲，并在六个镜头里检查 17,885 个姿势，包括相邻帧之间的运动。但量出指尖和扶杆相距多少之后，仍要看成片，确认动作有快要失手的感觉。"
+      ],
+      "whyItMatters": "要把动态镜头做可信，先找一个真正决定动作成败的接触点。技术验收可以量距离，表演验收仍要按正常速度看。",
+      "caveats": [
+        "姿势数为主创自述，不是独立性能测试，也不是总帧数。"
+      ],
+      "figures": [
+        "片长约 2 分 25 秒；主创称检查六个镜头的 17,885 个姿势。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 12 日有独立刊载与正片链接；创作者复盘未见可靠绝对钟点。",
+      "sources": [
+        {
+          "name": "Bola Kok Gitu｜主创复盘",
+          "url": "https://id.linkedin.com/company/bolakokgitu",
+          "role": "primary"
+        },
+        {
+          "name": "Karya Bang Jumawa｜正片",
+          "url": "https://www.youtube.com/watch?v=xSuCNoMPLIs",
+          "role": "secondary"
+        },
+        {
+          "name": "Latent Matinee｜短片规格与首发链接",
+          "url": "https://latentmatinee.com/films/blackout-karya-bang-jumawa/",
+          "role": "secondary"
+        }
+      ],
+      "id": "2026-12-13-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "image": {
+        "status": "archived",
+        "file": "2026-12-13/evening-04.jpg",
+        "alt": "太空舱外，两只戴手套的手在地球上方抓在一起。",
+        "credit": "Karya Bang Jumawa｜原片画面，由 Latent Matinee 引用。",
+        "sourcePage": "https://latentmatinee.com/films/blackout-karya-bang-jumawa/",
+        "retrievedFrom": "https://latentmatinee.com/media/blackout-karya-bang-jumawa.jpg",
+        "retrievedAt": "2026-12-13T12:08:32Z"
+      }
+    },
+    {
+      "kickerEn": "AAIFF ASIA",
+      "region": "海外",
+      "headline": "金边独立影展排映中国 AI 短片，河南村庄故事占了二十一分钟",
+      "standfirst": "中国片《Where All Begins》与土耳其 AI 片《The Last Dodo》相邻排映。",
+      "paragraphs": [
+        "AAIFF Asia 官方节目把《Where All Begins》排在 12 月 12 日金边场的 18:28，紧接着排映《The Last Dodo》。两部作品都被标为 AI 电影，但同一天的节目也包含剧情长片、学生片、音乐视频和环境纪录，并非只给生成式作品单独一场。",
+        "影片资料页给出的片长是 20 分 55 秒，导演署名为 Xiang zhou Hua。故事以河南村庄为背景，由唢呐传承、村落拆迁和一条等待主人的老狗三个段落组成。主办方发布了海报和梗概，没有在同页提供可核验的正片观看链接。"
+      ],
+      "whyItMatters": "想拿地方人物和生活细节做 AI 影像，先选能组织三段故事的共同事物，例如土地、迁徙或一种声音。标签不会替作品建立视角。",
+      "caveats": [
+        "依据是影院排片和作品页，不把入选写成获奖，也未确认现场回看。"
+      ],
+      "figures": [
+        "节目表：当地 12 月 12 日 18:28；作品片长 20:55。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "以官方节目表上的放映节点入刊，不把该节点写作首发。",
+      "sources": [
+        {
+          "name": "AAIFF Asia｜金边影院节目表",
+          "url": "https://aaiffasia.com/interactive-programme-2026/",
+          "role": "primary"
+        },
+        {
+          "name": "AAIFF Asia｜Where All Begins 作品页",
+          "url": "https://aaiffasia.com/official-selection-2026/where-all-begins/",
+          "role": "secondary"
+        },
+        {
+          "name": "AAIFF Asia｜下一场作品",
+          "url": "https://aaiffasia.com/official-selection-2026/the-last-dodo/",
+          "role": "secondary"
+        }
+      ],
+      "id": "2026-12-13-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "image": {
+        "status": "gap",
+        "gapReason": "未取得可核对的原片、获奖海报或官方现场图；不作替代。"
+      }
+    },
+    {
+      "kickerEn": "SEEDANCE",
+      "region": "海外",
+      "headline": "一支五十四秒动画广告先剪草稿，Higgsfield 公开制作账",
+      "standfirst": "官方拿同一支广告解释为何不用每次都按 1080p 抽卡。",
+      "paragraphs": [
+        "12 月 12 日，Higgsfield 在 Seedance 2.5 制作指南和配套案例里给出一支 54 秒动画广告的账：先做 12 个 30 秒草稿，凑够可比较的镜头，最后把选中的两次生成做成 1080p。官方口径下，草稿阶段是 1,080 点；12 次都出 1080p 的对照是 5,760 点。",
+        "该案例的价值不在一个通用折扣比例，而是把试镜头和出母版当成两件事。指南还提供六套流程、30 条提示词和 28 种常见失败的修正办法。对角色和场景有要求的团队，可先写清每张参考分管脸、服装还是空间，再用草稿决定剪辑；只对会留在时间线上的版本花精修成本。"
+      ],
+      "whyItMatters": "真正可迁移的是把失败预算写进分镜，而不是直接套供应商的节省百分比。",
+      "caveats": [
+        "是品牌自测及站内点数口径，不是现金成本或普遍节省保证。"
+      ],
+      "figures": [
+        "54 秒广告；12 次草稿用 1,080 点；对照 5,760 点，不含前者的两次最终生成。",
+        "指南 51 页，含 30 条提示词。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "官号于 12 月 12 日发布；只陈述厂商示例及公开指南。",
+      "sources": [
+        {
+          "name": "Higgsfield｜51 页制作指南",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3HTcCo0RcKm5x9CBUVXE2gojNZi/a2685739-010e-4209-8d2d-90995da1be1c.pdf",
+          "role": "primary"
+        },
+        {
+          "name": "Higgsfield｜动画广告试拍对照",
+          "url": "https://x.com/higgsfield_ai/status/2131608070983954734",
+          "role": "secondary"
+        },
+        {
+          "name": "Higgsfield｜草稿与成片流程说明",
+          "url": "https://higgsfield.ai/creator-hub/changelog/2026-12",
+          "role": "secondary"
+        }
+      ],
+      "id": "2026-12-13-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "image": {
+        "status": "gap",
+        "gapReason": "指南及文字案例可查，未取得适合归档的广告原片静帧；不用 PDF 封面替代。"
+      }
+    },
+    {
+      "kickerEn": "SANTA ZOMBIE",
+      "region": "海外",
+      "headline": "韩国团队上线六分钟僵尸圣诞短片，公开二百九十二次生成",
+      "standfirst": "《Santa Zombie》把一个平安夜的愿望拍成了医院里的恐怖喜剧。",
+      "paragraphs": [
+        "韩国 Production Pi 的《Santa Zombie》12 月 12 日上线，片长接近六分钟。小孩在医院等圣诞老人，猫擅自用咒语帮他兑现愿望，意外换来一个不该复活的来客。作品发行图走刮擦墨线和紫色的纸面质感，没有试图把怪诞情节做成普通写实片。",
+        "项目页提供了模型分布：292 次生成里，Happy Wan 占 44.9%，Nano Banana 2.1 占 25.3%，其余还包括其他图像和视频模型。值得留意的是模型分工发生在同一支片里，但发布资料没有把每个模型对应到每一个镜头。"
+      ],
+      "whyItMatters": "看完片再看分布，比看模型列表有用：先找画风最容易漂移的场景，再问画面统一是靠参考、构图还是后期。",
+      "caveats": [
+        "工作室为平台合作创作者；生成次数不是最终镜头数，配音和音乐的完整名单未公开。"
+      ],
+      "figures": [
+        "约六分钟；平台项目页记录 292 次生成。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "发行与 12 月 12 日独立记录一致，未填不可核的钟点。",
+      "sources": [
+        {
+          "name": "Production Pi｜正片",
+          "url": "https://www.youtube.com/watch?v=rrusjA5Tq8I",
+          "role": "primary"
+        },
+        {
+          "name": "Production Pi｜Higgsfield 项目",
+          "url": "https://higgsfield.ai/@production_pi/projects/santa-zombi",
+          "role": "secondary"
+        },
+        {
+          "name": "Latent Matinee｜片方链接与制作说明",
+          "url": "https://latentmatinee.com/films/santa-zombie/",
+          "role": "secondary"
+        }
+      ],
+      "id": "2026-12-13-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "image": {
+        "status": "archived",
+        "file": "2026-12-13/evening-07.jpg",
+        "alt": "片名 Santa Zombie 下，孩子和猫在有僵尸的街道上奔跑。",
+        "credit": "Production Pi｜正片发布海报，由 Latent Matinee 引用。",
+        "sourcePage": "https://latentmatinee.com/films/santa-zombie/",
+        "retrievedFrom": "https://latentmatinee.com/media/santa-zombie.jpg",
+        "retrievedAt": "2026-12-13T12:08:32Z"
+      }
+    },
+    {
+      "kickerEn": "POST PRODUCTION",
+      "region": "海外",
+      "headline": "保留初剪再改一版，创作者用两条片验证 AI 能否看出掉帧",
+      "standfirst": "只截关键帧看不出的卡顿，能不能让模型帮后期提早发现？",
+      "paragraphs": [
+        "JP Caparas 12 月 12 日公布了一次复现：先用 Codex 和 HyperFrames 做出 20 秒发布片，再让 Astra 看第一版成片并提出三处声音与节奏调整，最后保留 V1、另导出 V2。作者报告初剪跑了 24 分钟，第二版用了 14 分钟。两版并列，读者能自己判断改动。",
+        "他另外做了两条六秒测试素材：一条是真正每秒 60 帧的运动，另一条让每秒 24 帧的动作塞在 60 帧文件里。每条独立跑三次，模型三次都在较卡的一条提示规律性停顿，没有把顺滑对照认成同一问题。六次都看到了循环结尾实际存在的跳变。"
+      ],
+      "whyItMatters": "做多工具混合后期时，可以把运动连续性和声画交接单列为复核任务，但最终还是要回放原导出。",
+      "caveats": [
+        "这是一个作者对两条合成片的六次小样本检查；作者披露与 OpenAI 的大使身份，不是正式评测。"
+      ],
+      "figures": [
+        "初剪 24 分钟、改版 14 分钟；两条测试片，各跑三次。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "作者文章日期 12 月 12 日，未确认时分。",
+      "sources": [
+        {
+          "name": "Sulat｜两版成片及测试原文",
+          "url": "https://news.sulat.com/2026/12/12/astra-launch-video/",
+          "role": "primary"
+        },
+        {
+          "name": "Dominik Kundel｜OpenAI Developers 发布片制作手记",
+          "url": "https://x.com/dkundel/status/2131522632688291959",
+          "role": "secondary"
+        }
+      ],
+      "id": "2026-12-13-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "image": {
+        "status": "archived",
+        "file": "2026-12-13/evening-08.jpg",
+        "alt": "Caparas 首版测试片的十二个连续关键画面。",
+        "credit": "JP Caparas / Sulat｜作者自己的测试片静帧，不是 OpenAI 官方发布片。",
+        "sourcePage": "https://news.sulat.com/2026/12/12/astra-launch-video/",
+        "retrievedFrom": "https://news.sulat.com/wp-content/uploads/2026/12/astra-launch-film-frames-contact-sheet.jpg",
+        "retrievedAt": "2026-12-13T12:08:32Z"
+      }
+    },
+    {
+      "kickerEn": "VPS",
+      "region": "国内",
+      "headline": "上海影像制作专场对照世界模型与 LED，重点是场景能否重拍",
+      "standfirst": "“好看的一帧”和“一个可反复进入的拍摄空间”，不是同一份交付。",
+      "paragraphs": [
+        "上海浦东 VPS 创作者现场 12 月 13 日的公开议程，把虚拟制作、沉浸式体验与互动内容列在同一天。上午的专场讨论生成三维场景与道具、真实地点重建、虚拟导览和游戏关卡；下午另设互动影游叙事及沉浸式内容的案例。",
+        "活动材料举的制作分岔很实用：演员眼神光、金属和玻璃要和机位一起变时，不能只看场景图；项目若需要日后从另一个角度回到同一间屋，则空间的一致性和可复用性变得更重要。预算较小的项目尤其值得分开决定哪一镜搭实景、哪一镜依赖数字环境。"
+      ],
+      "whyItMatters": "给供应商的验收别只写画质。让同一空间跑两次相反运镜，再让一个演员或道具遮挡前景，看几何和光是否还连得上。",
+      "caveats": [
+        "来源是公开编排与制片讨论，不是现场独立实测；没有核到公开回放。"
+      ],
+      "figures": [
+        "12 月 12–13 日；12 月 13 日设世界模型与影视制作专场。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "以 12 月 13 日议程节点入刊，筹备文章早于活动。",
+      "sources": [
+        {
+          "name": "影视工业网｜主办方日程与案例说明",
+          "url": "https://cinehello.com/stream/156534",
+          "role": "primary"
+        },
+        {
+          "name": "VPS｜活动行原页",
+          "url": "https://www.huodongxing.com/event/1884387239400",
+          "role": "secondary"
+        },
+        {
+          "name": "AIEventNow｜分时议程",
+          "url": "https://aieventnow.com/e/7cf0620a29/",
+          "role": "secondary"
+        }
+      ],
+      "id": "2026-12-13-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "image": {
+        "status": "gap",
+        "gapReason": "公开活动议程可查，未核到可用现场照片。"
+      }
+    },
+    {
+      "kickerEn": "FILM SUPERINTELLIGENCE",
+      "region": "海外",
+      "headline": "好莱坞新设超级智能主题展映，电影节把 AI 题材和手法分开",
+      "standfirst": "围绕超级智能的故事，未必一定要用生成影像拍成。",
+      "paragraphs": [
+        "AI International Film Festival 把 Film Superintelligence 列入 12 月 12 日的好莱坞场次，这是主办方为这一放映系列公布的首场。与通用短片节不同，这里的节目组织围绕超级智能进入日常生活：脑机、依赖、代理和人与机器的关系可以是主题，而不是制作软件的分类。",
+        "节目页面列有《All Dogs Go To Heaven》和《KLiKFaRM》等作品，并用神经芯片、AI 成瘾之类的具体冲突给观众入口。报名与节目说明是公开的，主办方还有点播渠道；但在晚报截稿时，不能据此认定每部作品都已开放免费观看。"
+      ],
+      "whyItMatters": "同一个近未来世界观可以拆成不同的短片，先让每一部各自讲清楚一个生活机制，再让观众拼出社会全貌。",
+      "caveats": [
+        "节目页包含展映系列介绍和作品资料，不把所有列出的作品当成首场逐分钟节目或免费片单。"
+      ],
+      "figures": [
+        "好莱坞首场日期：12 月 12 日（当地时间）。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "主办方列示 12 月 12 日首场；来源页未给正文发表时分。",
+      "sources": [
+        {
+          "name": "Film Superintelligence｜展映与片单",
+          "url": "https://filmsuperintelligence.org/",
+          "role": "primary"
+        },
+        {
+          "name": "AI International Film Festival｜档期与线上入口",
+          "url": "https://aifilmfest.org/",
+          "role": "secondary"
+        },
+        {
+          "name": "主办方活动列表｜Hollywood",
+          "url": "https://filmfreeway.com/aiinternationalfilmfestival",
+          "role": "secondary"
+        }
+      ],
+      "id": "2026-12-13-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "image": {
+        "status": "archived",
+        "file": "2026-12-13/evening-10.jpg",
+        "alt": "Film Superintelligence 选片资料中的 All Dogs Go To Heaven 剧照。",
+        "credit": "Film Superintelligence / Sebastián C. Santisteban｜项目剧照，非活动现场。",
+        "sourcePage": "https://filmsuperintelligence.org/",
+        "retrievedFrom": "https://filmsuperintelligence.org/media/img/fs-all-dogs.jpg",
+        "retrievedAt": "2026-12-13T12:08:32Z"
+      }
+    }
+  ]
+}
