@@ -1,0 +1,498 @@
+{
+  "issueDate": "2026-12-13",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-13T08:00:00+08:00",
+  "retrievedThrough": "2026-12-13T08:00:00+08:00",
+  "slot": "10:00",
+  "slotNote": "北京时间 12 月 13 日早报（网站早报档位记为 10:00，实际约 08:00 截稿）。覆盖约 12 月 11 日 08:00 至 12 月 13 日 08:00 的 48 小时窗口，优先过去 24 小时内的硬新闻。",
+  "title": "AI新闻速报",
+  "editorsNote": "北京时间 12 月 13 日 08:00 截稿。本期聊天稿 10 条全部刊出。找不到合格配图的条目（10）注明原因，仍在本期刊出，页面显示「无存档图片」。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-13-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "OpenAI Math",
+      "headline": "OpenAI 在公开数学仓库新增 12 篇手稿：内部模型宣称证明扩展黎曼猜想（包含黎曼猜想）、abc 猜想和 Schanuel 猜想，结果尚未经外部核验",
+      "standfirst": "OpenAI 12 月 13 日凌晨在公开数学仓库 openai/math 新增 12 篇手稿，宣称证明多个长期未决的数论问题。",
+      "paragraphs": [
+        "手稿由一个未公开的内部模型产出，文件名标注 12 月 11 日。宣称的结果包括扩展黎曼猜想（有理数情形就是黎曼猜想）、abc 猜想（给出显式界限）和 Schanuel 猜想（若成立，可推出 e 和 π 代数无关）。OpenAI 科学家在 X 上称这是对数学仓库的“突破性的更新”，Altman 转发并配文“enjoy!”。",
+        "OpenAI 在更新记录中注明，Anthropic 数学家 Levent Alpöge 12 月 7 日已宣布和同事用 Claude 得到其中部分问题的结果；OpenAI 说自己的工作是独立完成的，不主张优先权。"
+      ],
+      "whyItMatters": "如果这些证明经得起检验，AI 就触及了数学界最著名的未解难题之一（黎曼猜想是七大千禧年难题之一），而且两家头部实验室在同一个月里拿出了各自的证明。",
+      "caveats": [
+        "目前没有公开报道显示外部专家已独立检查这些新结果；仓库说明称稿件应被视为“原始研究数据”，整体约 42% 的主要结果已做 Lean 形式化，部分未形式化的结果可能有问题，OpenAI 此前也撤回过稿件。"
+      ],
+      "figures": [
+        "新增 12 篇手稿",
+        "扩展黎曼猜想、abc 猜想、Schanuel 猜想",
+        "仓库共 748 篇手稿、379 个结果家族",
+        "约 42% 的主要结果已做 Lean 形式化"
+      ],
+      "publishedAt": "2026-12-13T00:59:00+08:00",
+      "publishedAtNote": "GitHub openai/math 提交“Add December 12 mathematics manuscripts and Lean formalizations”时间为 2026-12-12T16:59:06Z，即北京时间 12 月 13 日 00:59；合并时间 17:28:30Z（01:28）。CellCog 称 OpenAI 科学家 17:29 UTC（01:29）在 X 上发帖。IT之家 12 月 13 日 07:08。",
+      "sources": [
+        {
+          "name": "GitHub openai/math",
+          "url": "https://github.com/openai/math",
+          "role": "primary"
+        },
+        {
+          "name": "OfficeChai",
+          "url": "https://officechai.com/ai/openai-releases-its-own-proofs-of-the-riemann-hypothesis-and-abc-conjecture-days-after-claude-assisted-claims/",
+          "role": "secondary"
+        },
+        {
+          "name": "CellCog",
+          "url": "https://cellcog.ai/blog/openai-abc-riemann-proofs/",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/041/063.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-13/morning-01.png",
+        "alt": "IT之家刊出的 X 截图：Altman 转发 OpenAI 研究负责人关于数学仓库更新的帖子，并配文“enjoy!”。",
+        "credit": "IT之家刊用的 X 帖子截图（官方帖子截图）",
+        "sourcePage": "https://www.ithome.com/1/041/063.htm",
+        "retrievedFrom": "https://img.ithome.com/newsuploadfiles/2026/12/2182188f-cb7c-4109-b893-60eb7ccb7c31.png",
+        "retrievedAt": "2026-12-13T00:25:00Z"
+      }
+    },
+    {
+      "id": "2026-12-13-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "OpenAI",
+      "headline": "《华尔街日报》：OpenAI 11 月几乎所有业务的季度营收目标都未达成，企业产品比内部目标低 42%，GPT-6.2 Astra 反响平平",
+      "standfirst": "《华尔街日报》援引内部数据报道，OpenAI 11 月在几乎所有业务上都没有达到第四季度目标，企业产品差距最大。",
+      "paragraphs": [
+        "企业产品比内部季度目标低 42%，消费者订阅和对公司的销售也未达标，广告业务比季度目标落后近 20%。总营收从 10 月到 11 月只增长 3%，其中企业业务增长 1%、消费者业务增长 6%。",
+        "报道把主要原因之一归于 11 月中旬推出的 GPT-6.2 Astra 开局不佳：上线约两周后，GitHub、Jane Street 和 OpenRouter 在该模型上的支出比前一代刚推出时低 95%。OpenAI 发言人回应称，企业营收年化 run rate 在第三季度翻了一番。"
+      ],
+      "whyItMatters": "OpenAI 已签约约 7500 亿美元的算力合同，上市最早可能在 2027 年上半年，收入增长放缓会直接影响其融资和估值；公司正指望 12 月 11 日发布的 GPT-6.3 Astra 重新拉回增长。",
+      "caveats": [
+        "数据来自 WSJ 看到的内部文件，OpenAI 未公布这些目标；上周 WSJ 报道 OpenAI 年化营收在 10–11 月停滞在约 500 亿美元。"
+      ],
+      "figures": [
+        "企业产品比内部季度目标低 42%",
+        "广告比季度目标落后近 20%",
+        "总营收 10 月到 11 月增长 3%（企业 1%，消费者 6%）",
+        "约 7500 亿美元算力合同"
+      ],
+      "publishedAt": "2026-12-12T08:49:00+08:00",
+      "publishedAtNote": "WSJ 文章标注 2026-12-11（美国时间）；IT之家 12 月 12 日 08:49 称《华尔街日报》北京时间 12 日上午报道，故 publishedAt 取 08:49 作为可核实的转述时间。Stock Analysis 标注美东 12 月 12 日 03:52（北京时间 16:52）；TechCrunch 为 2026-12-12T17:27:55Z（北京时间 12 月 13 日 01:27）。",
+      "sources": [
+        {
+          "name": "The Wall Street Journal",
+          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+          "role": "primary"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+          "role": "secondary"
+        },
+        {
+          "name": "Stock Analysis",
+          "url": "https://stockanalysis.com/news/openai-misses-business-revenue-goal-42-percent/",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/040/813.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-13/morning-02.jpg",
+        "alt": "手机屏幕上的 OpenAI 标志，背景是绿色的走势曲线。",
+        "credit": "TechCrunch 配图（OpenAI 标志与走势曲线）",
+        "sourcePage": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+        "retrievedFrom": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024",
+        "retrievedAt": "2026-12-13T00:25:00Z"
+      }
+    },
+    {
+      "id": "2026-12-13-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Huawei Ascend",
+      "headline": "徐直军：2026 年华为昇腾发货量突破百万、超出年初预期，未来 5 年有望增长 10 倍；华为今年营收有望首次突破万亿元",
+      "standfirst": "华为官方“心声社区”12 月 11 日发布徐直军在“2026 全球核心供应伙伴大会”上的致辞，披露昇腾发货量和全年营收预期。",
+      "paragraphs": [
+        "徐直军说，2026 年昇腾发货量突破百万，发货大幅增长、超出年初预期，未来 5 年昇腾有望取得 10 倍增长；昇腾芯片将以几乎一年一代、算力翻倍的速度演进。他也表示，未来几年的主要短板仍是供应不足，“有供应才有格局”。",
+        "致辞还说，华为今年经营稳健，规模有望突破历史最高值、超过万亿元人民币，整体好于预期；2025 年华为全球销售收入为 8809 亿元。"
+      ],
+      "whyItMatters": "昇腾是国产 AI 算力的主力，发货“破百万”和“未来五年 10 倍”给出了国产算力扩张的量化预期；同时“供应不足”说明先进制程和关键物料仍是瓶颈。",
+      "caveats": [
+        "发货量是华为自述，未公布具体颗数口径；“突破百万”指 2026 年全年，致辞未说明是否含全年预测。"
+      ],
+      "figures": [
+        "2026 年昇腾发货量突破百万",
+        "未来 5 年昇腾有望增长 10 倍",
+        "今年营收有望超过万亿元人民币",
+        "2025 年全球销售收入 8809 亿元"
+      ],
+      "publishedAt": "2026-12-12T10:19:00+08:00",
+      "publishedAtNote": "华为官方“心声社区”12 月 11 日发布致辞，总裁办电子邮件落款 2026 年 12 月 11 日，具体钟点未公布。IT之家 2026-12-12 10:19；科创板日报 10:36；每日经济新闻 11:37。",
+      "sources": [
+        {
+          "name": "IT之家（附致辞全文）",
+          "url": "https://www.ithome.com/1/040/831.htm",
+          "role": "primary"
+        },
+        {
+          "name": "科创板日报",
+          "url": "https://www.cls.cn/detail/2560412",
+          "role": "secondary"
+        },
+        {
+          "name": "每日经济新闻",
+          "url": "https://www.mrjjxw.com/articles/2026-12-12/4676899.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-13/morning-03.jpg",
+        "alt": "华为总裁办电子邮件刊出的徐直军致辞《同心聚力，智创未来》首页，其中写到 2026 年昇腾发货量突破百万。",
+        "credit": "华为总裁办电子邮件刊出的致辞全文截图，刊于 IT之家",
+        "sourcePage": "https://www.ithome.com/1/040/831.htm",
+        "retrievedFrom": "https://img.ithome.com/newsuploadfiles/2026/12/bcb1f0e7-91ad-4c66-aeae-3daee09de794.jpg",
+        "retrievedAt": "2026-12-13T00:25:00Z"
+      }
+    },
+    {
+      "id": "2026-12-13-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Maryland",
+      "headline": "马里兰州因“AI 驱动”的网络攻击宣布进入紧急状态：失业保险系统 BEACON 暂时下线，州国民警卫队网络力量参与应对",
+      "standfirst": "马里兰州州长 Wes Moore 12 月 11 日（美国时间）宣布该州进入紧急状态，以应对近期一波“AI 驱动”的网络安全事件。",
+      "paragraphs": [
+        "事件包括影响该州失业保险系统 BEACON 的攻击，BEACON 仍暂时下线，马里兰人暂时无法提交申请或每周认证。紧急状态可让州政府快速调整规则、动员资源，并借助马里兰州国民警卫队的网络力量。",
+        "据 IT之家转述 Business Insider，本周共有 17 个州成为攻击目标，新泽西、得克萨斯和堪萨斯的失业救济在线门户也处于关闭状态，美国劳工部已展开刑事调查。"
+      ],
+      "whyItMatters": "这是美国首个因 AI 驱动网络攻击宣布紧急状态的州（Politico），把 AI 攻击从安全公司的报告变成了州政府的应急响应，也直接影响普通民众领取失业救济。",
+      "caveats": [
+        "攻击者身份和数据泄露规模尚未公布；“AI 驱动”是州政府的说法，尚无公开的技术细节。12 月 12 日早报提到过几个州失业救济系统下线，但当时只是未确认的背景；本条是马里兰州随后的官方紧急状态声明。"
+      ],
+      "figures": [
+        "BEACON 暂时下线",
+        "本周 17 个州成为攻击目标",
+        "新泽西州通知 112 人个人信息泄露"
+      ],
+      "publishedAt": "2026-12-12T03:53:00+08:00",
+      "publishedAtNote": "州长办公室新闻稿页面时间 2026-12-11T14:53:24-05:00，即北京时间 12 月 12 日 03:53；CBS Baltimore 标注美东 14:04（北京时间 03:04）；IT之家 12 月 12 日 07:06。",
+      "sources": [
+        {
+          "name": "马里兰州州长办公室",
+          "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc",
+          "role": "primary"
+        },
+        {
+          "name": "CBS News Baltimore",
+          "url": "https://www.cbsnews.com/baltimore/news/governor-wes-moore-marylands-response-unemployment-system-cyberattack/",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/040/790.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-13/morning-04.png",
+        "alt": "马里兰州州长 Wes Moore 在讲台后，身旁一名手语翻译正在翻译，背景是美国国旗。",
+        "credit": "CBS News Baltimore 新闻画面截图（州长新闻发布会）",
+        "sourcePage": "https://www.cbsnews.com/baltimore/news/governor-wes-moore-marylands-response-unemployment-system-cyberattack/",
+        "retrievedFrom": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/11/a27e5a56-a02c-4e1b-9b0e-d30c677a18e7/thumbnail/1200x630/135b15fc92ef807f6d321f5c008210e4/wjz-thumbnail-1.png",
+        "retrievedAt": "2026-12-13T00:25:00Z"
+      }
+    },
+    {
+      "id": "2026-12-13-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Nvidia",
+      "headline": "CBS 调查：商务部官员称，黄仁勋与特朗普的关系让涉及 Nvidia 的出口管制调查放缓，一个跨部门打击小组解散后至少 40 起案件悬而未决",
+      "standfirst": "新事实：CBS News 援引多名熟悉商务部调查的消息人士报道，涉及 Nvidia 的出口管制案件实际上陷入停滞。",
+      "paragraphs": [
+        "报道称，商务部从未明确要求执法人员放过 Nvidia，但因为外界认为黄仁勋可以向白宫寻求帮助，相关案件陷入停滞。一名前政府官员说：“任何站在总统旁边的人，你都不会去查他。”",
+        "跨部门“Disruptive Technology Strike Force”解散后，留下至少 40 起悬而未决的案件，全部涉及非法交易 Nvidia 芯片的公司；2025 年 5 月商务部又撤销了“AI Diffusion Rule”。商务部否认给予 Nvidia 特殊待遇，称其出口管制部门 BIS 协助司法部对 6 起走私 Nvidia 芯片案中的 18 人提出指控。"
+      ],
+      "whyItMatters": "出口管制执行是否因政治关系放松，关系到美国对华芯片管制的实际效果，也关系到国会调查和 Nvidia 的监管风险。",
+      "caveats": [
+        "报道主要依据匿名的现任和前任官员；商务部予以否认，部分消息人士也认为案件积压并非蓄意阻挠。"
+      ],
+      "figures": [
+        "至少 40 起案件悬而未决",
+        "BIS 协助司法部对 6 起调查中的 18 人提出指控"
+      ],
+      "publishedAt": "2026-12-12T08:54:00+08:00",
+      "publishedAtNote": "CBS News 页面标注 2026-12-11T19:54:00-05:00，即北京时间 12 月 12 日 08:54。",
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-13/morning-05.jpg",
+        "alt": "黄仁勋手捧一个打开的盒子，站在举着文件的特朗普身旁。",
+        "credit": "CBS News 配图（Getty Images）",
+        "sourcePage": "https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/",
+        "retrievedFrom": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/12/9daa84df-64a4-416d-8447-7d64bf33f90e/thumbnail/1200x630g2/1999ea41b3d8727ee7a2adb2c8116f2d/gettyimages-2298607332.jpg",
+        "retrievedAt": "2026-12-13T00:25:00Z"
+      }
+    },
+    {
+      "id": "2026-12-13-morning-06",
+      "rank": 6,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Google & Mercor",
+      "headline": "据报道 Google 暂停与数据标注公司 Mercor 的合作；此前 Mercor 被指允许中国公司蒸馏美国模型，Mercor 否认",
+      "standfirst": "TechCrunch 援引 Forbes 报道，Google 已暂停与 AI 数据标注初创公司 Mercor 的合作。",
+      "paragraphs": [
+        "Google 是 Mercor 最大的客户之一。知情人士称，这一决定与 Mercor 的中国业务无关，但 Meta 首席 AI 官 Alexandr Wang 在相关帖子下写道“fuck around find out”。",
+        "此前，竞争对手 Micro1 称中国 AI 公司通过蒸馏美国模型、购买同样的专家后训练数据缩小差距，一个匿名账号随后指控 Mercor。Mercor 首席执行官 Brendan Foody 称指控是错误的，并称对中国的销售不到营收的 1%。Google 发言人拒绝置评。"
+      ],
+      "whyItMatters": "数据标注和专家数据是前沿模型后训练的关键环节，大客户暂停合作加上“数据流向中国”的争议，可能影响整个 AI 数据供应链的客户选择和合规审查。",
+      "caveats": [
+        "暂停合作的消息来自 Forbes 的消息人士，Google 未确认；暂停原因与中国业务的关系，各方说法不一。"
+      ],
+      "figures": [
+        "对中国的销售不到 Mercor 营收的 1%（Foody 说法）"
+      ],
+      "publishedAt": "2026-12-13T04:50:00+08:00",
+      "publishedAtNote": "TechCrunch 标注 2026-12-12 12:50 PST（2026-12-12T20:50:56Z），即北京时间 12 月 13 日 04:50；Forbes 于 12 月 11 日（美国时间）率先报道。",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+          "role": "primary"
+        },
+        {
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-13/morning-06.webp",
+        "alt": "Mercor 首席执行官 Brendan Foody 在台上接受访谈，背景屏幕上有 Mercor 标志。",
+        "credit": "TechCrunch 配图",
+        "sourcePage": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+        "retrievedFrom": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?w=1024",
+        "retrievedAt": "2026-12-13T00:25:00Z"
+      }
+    },
+    {
+      "id": "2026-12-13-morning-07",
+      "rank": 7,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Xianyu",
+      "headline": "闲鱼发布 AI 商品治理公告：禁止境外大模型账号买卖、代充，以及不分境内外的 API 密钥、中转服务和 Token 交易",
+      "standfirst": "闲鱼 12 月 11 日发布《关于规范 AI 相关商品及服务的治理公告》，列出六类重点治理对象。",
+      "paragraphs": [
+        "六类对象包括：境外大模型（ChatGPT、Claude、Gemini、Sora 等）账号买卖、出租、共享和会员代购代充；不分境内外的大模型 API 密钥和中转、代理、镜像、聚合调用服务；Token 或调用额度；越狱、破解工具；删除或隐匿 AI 生成内容标识的工具；以及 AI 换脸、论文代写、投毒攻击等工具和服务。用谐音、暗语或改名发布的同样在治理范围内。",
+        "闲鱼要求发布者自查并删除违规商品，平台核实后将删除商品，并视情节限制发布或冻结账号。"
+      ],
+      "whyItMatters": "买卖境外模型账号、API 中转和低价 Token 是普通用户接触海外大模型的常见灰色渠道，平台集中治理会直接影响这些用户和卖家。",
+      "caveats": [
+        "公告没有公布已处理的商品或账号数量；治理范围以商品实际提供的内容为准。依据包括《生成式人工智能服务管理暂行办法》等法规。"
+      ],
+      "figures": [
+        "六类重点治理对象"
+      ],
+      "publishedAt": "2026-12-11T21:42:00+08:00",
+      "publishedAtNote": "IT之家标注 2026-12-11 21:42；深潮 TechFlow 标注 2026-12-12 01:30；21世纪经济报道（广州日报）标注 2026-12-12 15:53。",
+      "sources": [
+        {
+          "name": "IT之家（附公告原文）",
+          "url": "https://www.ithome.com/1/040/761.htm",
+          "role": "primary"
+        },
+        {
+          "name": "21世纪经济报道｜广州日报",
+          "url": "https://m.21jingji.com/article/20261212/herald/cb67d231a2f6a7045c250122c4e6fbc0.html",
+          "role": "secondary"
+        },
+        {
+          "name": "深潮 TechFlow",
+          "url": "https://www.techflowpost.com/newsletter/149480/xianyu-ai-governance-bans-llm-accounts-api-keys-relay-tokens",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-13/morning-07.jpg",
+        "alt": "广州日报新闻视频画面：闲鱼页面背景上列出“六类治理清单”，包括境外大模型账号交易、API 密钥与中转、Token、越狱破解、删除 AI 标识服务和违规滥用工具。",
+        "credit": "广州日报新闻视频静帧（不带播放键），刊于 21世纪经济报道",
+        "sourcePage": "https://m.21jingji.com/article/20261212/herald/cb67d231a2f6a7045c250122c4e6fbc0.html",
+        "retrievedFrom": "https://ugcoss.gz-cmc.com/root/huacheng/upload/news/video/2026/12/12/f5aa3c4aad2b473bb6f4e1442297b748.mp4",
+        "retrievedAt": "2026-12-13T00:25:00Z"
+      }
+    },
+    {
+      "id": "2026-12-13-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Cryptography",
+      "headline": "227 名密码学研究者联名公开信：呼吁 Anthropic 和 OpenAI 在防止滥用的有限保护下，向密码学研究社区开放前沿模型",
+      "standfirst": "新事实：一群密码学研究者发布公开信，反对 Anthropic 和 OpenAI 对用其模型研究常用密码学安全性设置的新限制。",
+      "paragraphs": [
+        "公开信说，寻找漏洞对设计安全的密码系统和保护依赖它们的系统都至关重要；攻击者可以用其他模型寻找同样的漏洞，限制防御者反而可能让攻击者占优。",
+        "截至 12 月 13 日清晨，公开信页面列出 227 名签署者，包括 Dan Boneh、Cynthia Dwork 和图灵奖得主 Martin Hellman 等。伯克利副教授 Henry Corrigan-Gibbs 对 Business Insider 说，在最需要新型密码学的时候，这些限制剥夺了密码学家设计新系统的工具。"
+      ],
+      "whyItMatters": "密码学研究关系到网银、通信和加密资产的安全，研究者集体反对头部实验室的使用限制，把“AI 找漏洞”的安全争论推向公开。",
+      "caveats": [
+        "签署人数随时间增加，各媒体报道的数字不同（12 月 12 日报道为超 75 名，Business Insider 称截至周六约 200 名）；Anthropic 和 OpenAI 是否回应尚未见报道。"
+      ],
+      "figures": [
+        "公开信页面列出 227 名签署者（12 月 13 日清晨）"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "公开信页面标注 December 11, 2026（美国时间），未给出钟点；页面最后修改时间为 2026-12-12T21:59:09Z（北京时间 12 月 13 日 05:59）。IT之家 12 月 12 日 14:07、12 月 13 日 08:01。",
+      "sources": [
+        {
+          "name": "公开信 cryptography-letter.ai",
+          "url": "https://cryptography-letter.ai/",
+          "role": "primary"
+        },
+        {
+          "name": "IT之家（12月13日）",
+          "url": "https://www.ithome.com/1/041/077.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家（12月12日）",
+          "url": "https://www.ithome.com/1/040/900.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-13/morning-08.png",
+        "alt": "公开信官方分享图：浅灰背景上的白纸写着“A Statement from Cryptography Researchers”。",
+        "credit": "公开信官网分享图（官方声明封面）",
+        "sourcePage": "https://cryptography-letter.ai/",
+        "retrievedFrom": "https://cryptography-letter.ai/social-card.png",
+        "retrievedAt": "2026-12-13T00:25:00Z"
+      }
+    },
+    {
+      "id": "2026-12-13-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "OpenAI Hardware",
+      "headline": "OpenAI 确认与 Jony Ive 合作的首款消费级硬件不会在 2026 年亮相，推迟到 2027 年；OpenAI 回应在华子公司“奥链”：为支持供应链运营",
+      "standfirst": "Fortune 报道，OpenAI 确认不再计划今年首次公开与 Jony Ive 合作开发的消费级硬件设备。",
+      "paragraphs": [
+        "该设备原本预计 2027 年才开售，OpenAI 没有说明推迟原因。Altman 在 GPT-6.3 Astra 记者会上请媒体不要报道可能出现的泄露：“请让我们给大家一个惊喜。”",
+        "另据 IT之家转述路透社，OpenAI 发言人称在华首家子公司“奥链（上海）供应链管理有限公司”是为支持供应链运营，需要从中国供应商采购部分专用零部件，并称目标是逐步扩大美国本土产能。"
+      ],
+      "whyItMatters": "硬件是 OpenAI 在模型和订阅之外寻找新收入的重要方向，亮相推迟叠加供应链布局，会影响外界对其消费级产品和上市叙事的判断。",
+      "caveats": [
+        "设备形态尚未公布，彭博此前报道它可能是外形像冰球的家用音箱；The Information 此前报道口袋 AI 设备组装交给立讯精密，属于此前报道。"
+      ],
+      "figures": [
+        "亮相时间由 2026 年推迟到 2027 年"
+      ],
+      "publishedAt": "2026-12-12T08:17:00+08:00",
+      "publishedAtNote": "Fortune 页面时间 2026-12-12T00:17:29Z，即北京时间 12 月 12 日 08:17；IT之家 08:55；“奥链”回应 IT之家 12 月 12 日 15:49。",
+      "sources": [
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/",
+          "role": "primary"
+        },
+        {
+          "name": "IT之家（硬件推迟）",
+          "url": "https://www.ithome.com/1/040/814.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家（奥链回应）",
+          "url": "https://www.ithome.com/1/040/962.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-13/morning-09.jpg",
+        "alt": "黑白肖像：Jony Ive 与 OpenAI 首席执行官 Sam Altman 并肩。",
+        "credit": "Fortune 配图",
+        "sourcePage": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/",
+        "retrievedFrom": "https://fortune.com/img-assets/wp-content/uploads/2026/12/portrait.jpg?resize=1200,600",
+        "retrievedAt": "2026-12-13T00:25:00Z"
+      }
+    },
+    {
+      "id": "2026-12-13-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "ERCOT",
+      "headline": "得州电网运营商 ERCOT 审计：申请接入电网的 429 个数据中心中，286 个（67%）没有终端客户，“幽灵”项目或推高居民电价",
+      "standfirst": "ERCOT 发布数据中心影响报告，称大多数数据中心在还没有客户时就申请并网。",
+      "paragraphs": [
+        "429 个设施中有 286 个（67%）报告其算力没有终端客户，这些设施占申请电网需求的 61%；39 个（9%）只有部分容量有客户，104 个（24%）全部容量都有客户。",
+        "IT之家援引伍德麦肯兹的估算称，AI 数据中心申请的电力中有三分之二无法实现，开发商可能重复申请。这种不确定性让 ERCOT 难以预测实际需要多少电力，而为不会实现的需求投资可能推高电价。"
+      ],
+      "whyItMatters": "AI 数据中心的用电需求是美国电价和电网投资争论的核心，审计显示大量申请可能是投机性的，会影响电网规划和普通居民的电费。",
+      "caveats": [
+        "ERCOT 报告写明未独立核实开发商报告的数值；“没有客户”不等于项目不会建成。"
+      ],
+      "figures": [
+        "429 个设施中 286 个（67%）没有终端客户",
+        "这些设施占申请电网需求的 61%",
+        "104 个（24%）全部容量都有客户"
+      ],
+      "publishedAt": "2026-12-12T00:36:00+08:00",
+      "publishedAtNote": "ERCOT 报告于 12 月 10 日（美国时间，周四）发布，具体钟点未核实。Business Insider 页面时间 2026-12-11T16:36:49Z，即北京时间 12 月 12 日 00:36；Utility Dive 标注 Published Dec. 11, 2026；IT之家 12 月 13 日 07:25。",
+      "sources": [
+        {
+          "name": "Business Insider",
+          "url": "https://www.businessinsider.com/texas-ai-data-centers-ercot-audit-ownership-customers-2026-12",
+          "role": "primary"
+        },
+        {
+          "name": "Utility Dive",
+          "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/041/068.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "Business Insider 配图为 Getty 刊用的得州居民抗议数据中心标语照，属通用配图；IT之家配图为通用机房照片；ERCOT 报告 PDF 无法从本机取得封面；其他转载站配图为库存机房照或插画。未找到与本次审计直接相关的合格图片。"
+      }
+    }
+  ]
+}
