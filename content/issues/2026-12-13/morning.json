@@ -1,0 +1,455 @@
+{
+  "issueDate": "2026-12-13",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-13T09:11:00+08:00",
+  "retrievedThrough": "2026-12-13T09:00:00+08:00",
+  "slot": "10:00",
+  "slotNote": "北京时间 09:00 启动及截稿，仓库档期代码为 10:00。取材 12 月 11 日 09:00 至 12 月 13 日 09:00，优先过去 24 小时。",
+  "title": "AI新闻速报",
+  "editorsNote": "十件事，国内四条、海外六条。追踪 AI 如何从素材理解进到实际工作，以及机房、版权和真实场地测评如何改变应用。此前刊过的 Astra 和加州行政令仍在窗口内；旧期原样保留。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-13-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "OPENAI",
+      "headline": "GPT-6.3 Astra 直接读音视频，长任务模式可连续工作数小时",
+      "standfirst": "OpenAI 把听声音、看动作和长时间做同一件事放进了同一款旗舰模型。",
+      "paragraphs": [
+        "GPT-6.3 Astra 可以直接处理音频和视频，不必完全依赖预先做好的转录或静帧。这意味着需要同时对照语气、动作和时机的工作，有机会在原始素材上完成。OpenAI 同时把长任务模式放进 Codex 和 Responses API：模型可以用较长时间反复检查结果，而不是只给一次回答。",
+        "官方公布的内部数学题测试中，最高常规推理档为 67.3%，允许每题最多 24 小时的长任务档为 78.5%。Plus、Pro、Business 的使用额度按官方口径为上一代的三倍。"
+      ],
+      "whyItMatters": "剪辑或排练可以先用一段你熟悉的素材，检查它能否把原话、语气和动作对到同一时间点，再交付整段素材。",
+      "caveats": [
+        "24 小时是这项内部测试的预算，不是普通聊天的承诺时长；长任务模式也不等于自动剪片。"
+      ],
+      "figures": [
+        "内部数学题：67.3% → 78.5%",
+        "官方口径：三类付费计划的用量额度为上一代的 3 倍"
+      ],
+      "publishedAt": "2026-12-12T04:30:16+08:00",
+      "publishedAtNote": "OpenAI 开发者公告帖 12 月 11 日 20:30:16 UTC，折算北京时间。",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "role": "primary"
+        },
+        {
+          "name": "OpenAI 开发者社区",
+          "url": "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732",
+          "role": "secondary"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "role": "secondary"
+        },
+        {
+          "name": "路透社",
+          "url": "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-12/morning-01.jpg",
+        "alt": "深蓝色星空背景上的 GPT-6.3 Astra 字样。",
+        "credit": "OpenAI｜发布页官方主图",
+        "sourcePage": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "retrievedFrom": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+        "retrievedAt": "2026-12-13T01:05:30Z"
+      }
+    },
+    {
+      "id": "2026-12-13-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "COPYRIGHT",
+      "headline": "美国拨款法更改版权局长任命方式，AI 训练争议迎来新变量",
+      "standfirst": "美国总统将提名版权局长，须经参议院确认；这改变的是人事任命，不是训练是否合法。",
+      "paragraphs": [
+        "美国参议院周五通过临时拨款案，特朗普周六签署。随法案通过的条款改变了美国版权局负责人的任命机制：原由国会图书馆馆长任命，今后由总统提名、参议院确认。",
+        "版权局此前对生成式 AI 训练能否构成合理使用发表过分析。怎样取得版权作品、产出是否取代原作市场等问题，仍会影响个案；更换任命方式可能影响该机构日后的意见，但不会替法官决定正在审理的案件。"
+      ],
+      "whyItMatters": "写作者、摄影师和影像团队在谈授权时，不必把这条人事变动理解成作品自动同意训练；真正值得追踪的是后续任命、版权局意见和法院判决。",
+      "caveats": [
+        "截至本期，法律没有给 AI 训练授予一揽子许可，也不能从任命权限推断下一位负责人是谁。"
+      ],
+      "figures": [
+        "任命程序：总统提名、参议院确认"
+      ],
+      "publishedAt": "2026-12-13T01:59:34+08:00",
+      "publishedAtNote": "美联社签署报道 12 月 12 日 17:59 UTC；路透关于版权条款首报为此前一天。",
+      "sources": [
+        {
+          "name": "路透社｜版权条款",
+          "url": "https://www.reuters.com/legal/litigation/potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-2026-12-11/",
+          "role": "primary"
+        },
+        {
+          "name": "美联社｜签署确认",
+          "url": "https://apnews.com/article/f13c82f6a5b1f25e14dc8a0cf4792a03",
+          "role": "secondary"
+        },
+        {
+          "name": "TIME｜签署与版权条款",
+          "url": "https://time.com/article/2026/12/12/trump-signs-stopgap-funding-bill-to-fund-government-through-march/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未采用署名新闻社的国会照片；未核实可用的官方同事件图片。"
+      }
+    },
+    {
+      "id": "2026-12-13-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "NASDAQ",
+      "headline": "纳斯达克百强年度换名单，Anthropic 纳入、CoreWeave 移出",
+      "standfirst": "同一期指数换仓，纳入做模型的 Anthropic，移出提供算力的 CoreWeave。",
+      "paragraphs": [
+        "纳斯达克公布年度名单调整，宣布 12 月 21 日美股开盘前生效。Anthropic 早在此前已获告知按快速纳入条款入选，本轮新信息是完整名单及被移除的 CoreWeave。此次一共新增五家公司，也移除五家。",
+        "纳斯达克称全球有 200 多种投资产品跟踪这个指数，相关产品资产规模超过 8,000 亿美元。被动产品通常需要按指数规则调整持仓，给两家公司的股票带来不同的资金流变化，但交易所并未发布个股的实际买卖量。"
+      ],
+      "whyItMatters": "同在 AI 产业链，并不意味着模型商和 GPU 云商会被资本市场同步对待。指数调整也不能当作谁的业务更健康的结论。",
+      "caveats": [
+        "8000 亿美元是跟踪产品的总规模，不是这次将买入 Anthropic 的金额。"
+      ],
+      "figures": [
+        "12 月 21 日开盘前生效",
+        "纳入 5 家、移出 5 家"
+      ],
+      "publishedAt": "2026-12-12T09:00:00+08:00",
+      "publishedAtNote": "纳斯达克公告 12 月 11 日 20:00 美东时间。",
+      "sources": [
+        {
+          "name": "纳斯达克｜年度名单",
+          "url": "https://rss.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html",
+          "role": "primary"
+        },
+        {
+          "name": "路透社",
+          "url": "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/",
+          "role": "secondary"
+        },
+        {
+          "name": "彭博社",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-enter-nasdaq-100-coreweave-014333648.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "公告分享图仅为小尺寸品牌标识，未找到已核实的换仓现场或合适资料照片。"
+      }
+    },
+    {
+      "id": "2026-12-13-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "KARMAN",
+      "headline": "Karman 融资 3.2 亿美元，谷歌微软押注数据中心冷却",
+      "standfirst": "AI 机房除了争芯片和电，还在为怎么把热量带走投入真金白银。",
+      "paragraphs": [
+        "美国制冷设备公司 Karman Industries 宣布完成 3.2 亿美元 B 轮融资，投后估值 16 亿美元。Interlagos 与 Riot Ventures 联合领投，谷歌、微软和 Vertiv 等参与。资金将用于扩充南加州设备工厂及工程团队。",
+        "公司从工业热泵转向数据中心，用二氧化碳作为工质转移机房热量。TechCrunch 报道其计划在 2027 年夏季生产第一批商用设备。这个案例值得跟踪：融资落在制冷设备和制造而非模型，说明机房建设的瓶颈并不只看 GPU 供货。"
+      ],
+      "whyItMatters": "机房设计选什么冷却方案，会影响水、电、占地和项目工期。眼下应该区分供应商公布的需求与真正投运的项目。",
+      "caveats": [
+        "公司公布的 3 吉瓦以上是客户需求口径，不是已经交付、签约或确认收入的容量。"
+      ],
+      "figures": [
+        "融资 3.2 亿美元；投后估值 16 亿美元"
+      ],
+      "publishedAt": "2026-12-12T00:10:00+08:00",
+      "publishedAtNote": "TechCrunch 12 月 11 日 08:10 PST；公司同日公告。",
+      "sources": [
+        {
+          "name": "Karman Industries｜公司通稿",
+          "url": "https://www.globenewswire.com/fr/news-release/2026/12/11/3419919/0/en/karman-industries-raises-320-million-to-build-modern-thermal-and-power-infrastructure-with-over-3gw-of-data-center-orders.html",
+          "role": "primary"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "role": "secondary"
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/newsletters/axios-pro-rata-b2e94153-6323-4bce-95e2-440045b50509",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "核实的发布配图为公司设备效果图，不是实物新闻照。"
+      }
+    },
+    {
+      "id": "2026-12-13-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "SHANGHAI",
+      "headline": "OpenAI 确认上海设供应链子公司，未宣布开放 ChatGPT",
+      "standfirst": "OpenAI 确认在上海设立公司，用于支持其硬件供应链。",
+      "paragraphs": [
+        "路透社 12 月 11 日报道，OpenAI 已在上海自贸区注册中国内地首家子公司。公司发言人把目的解释为供应链运作和采购专业零部件。工商登记日期是 10 月 12 日，不能写成公司本周才注册。",
+        "登记的业务范围和面向用户的开通政策是两件事。目前披露的是采购与供应链安排，不是推出本地模型、建立内地消费服务渠道，也不是发布一款具体硬件。"
+      ],
+      "whyItMatters": "对做硬件的人，这是观察零部件和供应链的信号；对等 ChatGPT 在内地正式开放的用户，这条消息没有增加任何可用地区。",
+      "caveats": [
+        "未公布部件供应商、订单规模、硬件上市时间或新的内地服务计划。"
+      ],
+      "figures": [
+        "工商注册：10 月 12 日；发言人确认见 12 月 11 日报道"
+      ],
+      "publishedAt": "2026-12-11T17:26:57+08:00",
+      "publishedAtNote": "路透社 12 月 11 日 09:26:57 UTC；新闻点是公司的本窗口确认。",
+      "sources": [
+        {
+          "name": "路透社｜公司发言人回应",
+          "url": "https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/",
+          "role": "primary"
+        },
+        {
+          "name": "南华早报",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3377772/openai-sets-first-mainland-china-subsidiary-focused-hardware-and-supply-chains?module=top_story&pgtype=subsection",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未核实该上海实体的实际办公地点或适合公开使用的官方照片，不用无关城市天际线。"
+      }
+    },
+    {
+      "id": "2026-12-13-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "CALIFORNIA",
+      "headline": "加州签令为紧急关停 AI 做准备，具体权力仍待立法",
+      "standfirst": "加州要求州机构预先设计能落地的模型紧急关停程序，同时要求更新州系统的加密保护。",
+      "paragraphs": [
+        "州长 Gavin Newsom 签署 N-16-26 行政令，要求州机构为正在讨论的人工智能安全法做准备。内容涉及危险模型如何应急隔离或关停，以及如何定义模型协助开发更强模型的能力指标。州机构还被要求更新过时的加密标准。",
+        "已签的是给州机构的行政安排。州政府能否在具体情形强制商业模型立即停用、什么样的模型或研发行为会被设限，仍取决于立法及后续执行规则。"
+      ],
+      "whyItMatters": "前沿模型的治理争论不只剩一条「该不该暂停」：也得明确谁有权发出命令，怎样验证命令有效，以及有哪些程序保障。",
+      "caveats": [
+        "不要把行政令写成全美已出台 AI 关停法，也不要把准备制定的指标当成已经实施的硬上限。"
+      ],
+      "figures": [
+        "行政令编号：N-16-26"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "加州州长办公室与签署原文均标注当地 12 月 11 日，未公开具体签署钟点。",
+      "sources": [
+        {
+          "name": "加州州长办公室",
+          "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+          "role": "primary"
+        },
+        {
+          "name": "行政令原文",
+          "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf",
+          "role": "secondary"
+        },
+        {
+          "name": "Politico",
+          "url": "https://www.politico.com/news/2026/12/11/newsom-new-ai-safety-measures-01206254",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-12/morning-05.png",
+        "alt": "加州州长办公室针对本行政令发布的蓝色新闻主视觉。",
+        "credit": "加州州长办公室｜新闻稿官方配图",
+        "sourcePage": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+        "retrievedFrom": "https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-RSI-and-stronger-encryption-to-inform-pending-legislation-SEO-GFX-v2.png",
+        "retrievedAt": "2026-12-13T01:05:30Z"
+      }
+    },
+    {
+      "id": "2026-12-13-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "ATEC",
+      "headline": "香港机器人决赛让 20 支队伍上山，现场测试自主越障和操作",
+      "standfirst": "香港中文大学与 ATEC 把具身智能决赛从实验室搬到真实山地。",
+      "paragraphs": [
+        "赛事 12 月 12 日在香港北潭涌开赛，来自高校及研究机构的 20 支晋级队伍，要在自然环境里完成山地导航、垃圾识别与拾取，以及自主灭火等比赛任务。活动方公布，两轮预选之后晋级的队伍来自最初报名的 447 支队伍。",
+        "公开视频里的顺利演示往往只能证明一次成功；把障碍、坡道和操作放进同一套现场考验，会暴露不同能力衔接时才出现的问题。赛事组织者把这种真实场地测试作为此次安排的重点。"
+      ],
+      "whyItMatters": "评估一台机器人时，可以先问它是否能不换场地完成整段任务，而不只看最顺的一小段演示。",
+      "caveats": [
+        "截稿时比赛仍在进行，这里写的是已开赛与赛制，不是完赛成绩或商业可靠性。"
+      ],
+      "figures": [
+        "447 支参赛队伍，20 支进入现场决赛",
+        "香港站赛期：12 月 12–13 日"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "香港中文大学开赛公告标注香港当地 12 月 12 日，未提供发布时间。",
+      "sources": [
+        {
+          "name": "香港中文大学｜赛事现场",
+          "url": "https://www.cpr.cuhk.edu.hk/en/press/cuhk-hosts-ai-and-robotics-real-world-extreme-challenge-for-second-consecutive-year/",
+          "role": "primary"
+        },
+        {
+          "name": "具身开发者社区｜现场报道",
+          "url": "https://robotics.hellobike.com/news/2026-12-12-atec2026-e0836e0c",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-13/morning-07.jpg",
+        "alt": "香港中文大学 CURI 的 LRL 队现场展示机器人自主通过障碍。",
+        "credit": "香港中文大学｜赛事官方实拍",
+        "sourcePage": "https://www.cpr.cuhk.edu.hk/en/press/cuhk-hosts-ai-and-robotics-real-world-extreme-challenge-for-second-consecutive-year/",
+        "retrievedFrom": "https://www.cpr.cuhk.edu.hk/wp-content/uploads/newscentre/pressrelease/20261212_ATEC2026_Photo-5-1024x571.png",
+        "retrievedAt": "2026-12-13T01:05:30Z"
+      }
+    },
+    {
+      "id": "2026-12-13-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "ASCEND",
+      "headline": "昇腾联合发布开放智算报告，华为称将为 10 万亿级模型做准备",
+      "standfirst": "华为与产业伙伴公布开放智算报告，同时给出下一代模型预训练的软件方向。",
+      "paragraphs": [
+        "12 月 12 日北京昇腾开源软件大会上，华为与中国信通院、开放原子国际开源基金会及其他伙伴联合发布《开放智算生态发展报告》。华为计算产品线负责人张熙伟表示，团队会改进底层运算模块、并行加速和集群稳定性，为 10T 级模型预训练做准备。",
+        "会上同时介绍了与主流开源推理框架合作，以及 Kimi 模型在昇腾超节点上的适配和小规模微调验证。能把模型运行起来，与以可负担的成本长期稳定运行，是不同阶段。"
+      ],
+      "whyItMatters": "国产模型能否跨芯片部署，不只看硬件峰值。开发团队更实际的验证题是：现有框架、模型和微调流程要改多少，实际服务吞吐能否维持。",
+      "caveats": [
+        "10 万亿是参数量级的方向，不是本次发布了一款 10 万亿参数模型；适配结果是现场口径。"
+      ],
+      "figures": [
+        "10T 约为 10 万亿参数；报告于 12 月 12 日发布"
+      ],
+      "publishedAt": "2026-12-12T20:43:00+08:00",
+      "publishedAtNote": "通信世界网标注北京时间 12 月 12 日 20:43。",
+      "sources": [
+        {
+          "name": "通信世界网｜大会报道",
+          "url": "https://www.cww.net.cn/article?id=618811",
+          "role": "primary"
+        },
+        {
+          "name": "IT之家｜发布会报道",
+          "url": "https://m.ithome.com/html/1041040.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "华为｜昇腾超节点资料照",
+          "url": "https://www.huawei.com/cn/news/2026/7/atlas-950-superpod",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-13/morning-08.jpg",
+        "alt": "资料图｜华为 · 2026 年 7 月世界人工智能大会展示的昇腾 950 超节点。",
+        "credit": "资料图｜华为 · 昇腾 950 超节点展出实拍",
+        "sourcePage": "https://www.huawei.com/cn/news/2026/7/atlas-950-superpod",
+        "retrievedFrom": "https://www-file.huawei.com/dam/asset/view/260717-01.png",
+        "retrievedAt": "2026-12-13T01:05:30Z"
+      }
+    },
+    {
+      "id": "2026-12-13-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "AI FOR SCIENCE",
+      "headline": "中科院两机构在怀柔发布科研 AI 平台，把语料、模型和算力接起来",
+      "standfirst": "北京怀柔先启用一个科研 AI 节点，让研究者能把文献知识用于模型和工具。",
+      "paragraphs": [
+        "中国科学院文献情报中心与计算技术研究所共同研发的「敖仓·智创空间」，12 月 11 日在怀柔科学城发布。平台依托科研语料，面向模型训练、评测、科学智能体和研究场景，首个节点设在当地。",
+        "怀柔同时公布了更大的人工智能元数空间规划。这里的元数空间是当地科研与产业的配套项目，不是一个新大模型；公告提及的算力中心数量和建成规模也明确属于未来规划。"
+      ],
+      "whyItMatters": "科研助手要能落地，光有模型不够。研究材料能否被可靠检索、引用、评估，往往和模型能不能提出下一步同样重要。",
+      "caveats": [
+        "首发不等于全国开放，尚未核实个人申请入口、可申请算力配额或外部可用范围。"
+      ],
+      "figures": [
+        "怀柔为首发节点；其他节点为后续规划"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "人民网与北京怀柔发布均标注北京时间 12 月 11 日。",
+      "sources": [
+        {
+          "name": "北京国际科技创新中心｜发布会",
+          "url": "https://www.ncsti.gov.cn/kjdt/yqdy/yqdt/202612/t20261211_269006.html",
+          "role": "primary"
+        },
+        {
+          "name": "人民网｜敖仓平台",
+          "url": "https://finance.people.com.cn/n1/2026/1211/c1004-40849813.html",
+          "role": "secondary"
+        },
+        {
+          "name": "中国科学报",
+          "url": "https://news.sciencenet.cn/htmlnews/2026/12/576206.shtm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-13/morning-09.jpg",
+        "alt": "怀柔人工智能元数空间发布会现场，台下观众面向主屏幕。",
+        "credit": "北京怀柔官微｜发布会现场，由北京国际科技创新中心转载",
+        "sourcePage": "https://www.ncsti.gov.cn/kjdt/yqdy/yqdt/202612/t20261211_269006.html",
+        "retrievedFrom": "https://www.ncsti.gov.cn/kjdt/yqdy/yqdt/202612/W020261211598483090099.png",
+        "retrievedAt": "2026-12-13T01:05:30Z"
+      }
+    },
+    {
+      "id": "2026-12-13-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "CHIP OVERSIGHT",
+      "headline": "路透查证 Megaspeed 前高管离任后仍参与关联业务，美国调查未结",
+      "standfirst": "路透核对公司文件并采访知情人士，披露公开离任记录与实际经营影响力可能有落差。",
+      "paragraphs": [
+        "路透社 12 月 12 日报道，据其取得的企业记录和两名直接知情人士，新加坡云计算公司 Megaspeed 的前高管 Alice Huang 在宣布离任后，仍曾通过上海关联业务继续参与经营。路透称此次是首次披露她后续参与的程度及相关组织变动。",
+        "这家云公司的芯片采购此前已进入美国调查。报道引述公司早前的说法称，Huang 于 2025 年 8 月离开、目前没有职务；路透没有证实她现在仍控制该公司。"
+      ],
+      "whyItMatters": "对于依赖第三方云的团队，供应商的合规及实控信息关系到服务能否持续。公开头衔不是控制关系的唯一依据。",
+      "caveats": [
+        "调查和媒体发现不等于定罪。路透称 Huang 本人未被指控，相关企业未回应本篇报道的置评请求。"
+      ],
+      "figures": [],
+      "publishedAt": "2026-12-12T18:04:37+08:00",
+      "publishedAtNote": "路透社 12 月 12 日 10:04:37 UTC。",
+      "sources": [
+        {
+          "name": "路透社｜原创调查",
+          "url": "https://www.reuters.com/world/china/alice-boss-huang-ran-a-megaspeed-linked-chinese-firm-months-after-her-official-2026-12-12/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未取得明确可用的当事方公开照片，不以英伟达其他听证现场替代。"
+      }
+    }
+  ]
+}
