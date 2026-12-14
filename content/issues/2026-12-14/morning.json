@@ -1,0 +1,434 @@
+{
+  "issueDate": "2026-12-14",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-14T01:04:05.374Z",
+  "retrievedThrough": "2026-12-14T01:04:05.374Z",
+  "slot": "10:00",
+  "slotNote": "北京时间 12 月 14 日 09:00 档。关注 12 月 12 日 09:00 起近 48 小时信息，明确区分事件时间和披露时间。",
+  "title": "AI新闻速报",
+  "editorsNote": "本期 10 条，6 条主推。关注 AI 安全、数学研究、算力债务与国产硬件生态。合格资料图注明出处，无合格配图的条目保留并注明原因。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-14-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Australia",
+      "headline": "澳大利亚总理在 G20 会见三家 AI 巨头，要求人类保有控制权",
+      "standfirst": "阿尔巴尼斯在迈阿密 G20 峰会期间和 OpenAI、Anthropic、Google 的负责人分别会面，要求更好的监督和透明度。",
+      "paragraphs": [
+        "澳方在近期多家企业及公共服务遭遇网络事件后，提出让 AI 公司与本国网络安全机构建立更紧密的协作。总理在记者会上称，澳大利亚已经发布安全标准，计划明年推进相关立法，并希望企业参与讨论。",
+        "OpenAI 向路透社表示愿意提供支持，但没有发现自家模型与近期澳大利亚事件有关的证据。会面明确了协作方向，比分辨哪一个系统被滥用更先发生。"
+      ],
+      "whyItMatters": "下一步要看政府和模型公司能否把协作变成能执行的报告、援助与责任制度，而不只停留在联合表态。",
+      "caveats": [
+        "三场会面不等于已签协议，也不能用同一解释归因所有事件。"
+      ],
+      "figures": [
+        "会见 3 家模型公司负责人"
+      ],
+      "publishedAt": "2026-12-14T07:29:33+08:00",
+      "publishedAtNote": "路透 12 月 13 日 23:29 UTC；澳总理办公室以澳洲日期标为 12 月 14 日。",
+      "sources": [
+        {
+          "name": "澳大利亚总理办公室记者会",
+          "url": "https://www.pm.gov.au/media/press-conference-miami-usa",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/australian-prime-minister-urges-human-control-ai-amid-wave-cyberattacks-2026-12-13/",
+          "role": "secondary"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+          "role": "secondary"
+        },
+        {
+          "name": "SBS News",
+          "url": "https://www.sbs.com.au/news/article/anthony-albanese-dario-amodei-anthropic-ai-cyber-attacks-g20-miami/2b992zbvu",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未取得可确认转载条件的会面照片，未以其他会议的照片替代。"
+      }
+    },
+    {
+      "id": "2026-12-14-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "OpenAI",
+      "headline": "OpenAI 放出 12 篇数学手稿，黎曼假设相关结果仍待专家审查",
+      "standfirst": "OpenAI 在公开仓库新增 12 篇数学手稿，涉及数论里的几项著名问题，并随部分结果公开形式化材料。",
+      "paragraphs": [
+        "其中一组围绕超越数，包含 Schanuel 猜想；另一组给出与 abc 猜想相关的显式界；还有一份手稿讨论 Dedekind ζ 函数的扩展黎曼假设。仓库也注明，其他研究人员日前已使用 Claude 公布若干问题的相关结果。",
+        "MIT 的 Andrew Sutherland 独立运行了扩展黎曼假设相关的 Lean 检查。形式化检验可以检查已经写进系统的命题与证明；它不能独自确认手稿中的自然语言陈述、数学定义和全部推导都已得到同行认可。"
+      ],
+      "whyItMatters": "有了可以复查的材料，讨论可以从「AI 说它证明了」转向「究竟证明了哪一句」。",
+      "caveats": [
+        "这是手稿和部分形式化核验，不是数学界已经确认黎曼假设被解决。"
+      ],
+      "figures": [
+        "12 篇新手稿"
+      ],
+      "publishedAt": "2026-12-13T01:28:30+08:00",
+      "publishedAtNote": "官方仓库更新标为 12 月 12 日；公开 PR 合并于北京时间 12 月 13 日约 01:28。",
+      "sources": [
+        {
+          "name": "OpenAI 数学仓库",
+          "url": "https://github.com/openai/math/blob/main/history.md#december-12-2026",
+          "role": "primary"
+        },
+        {
+          "name": "原始提交",
+          "url": "https://github.com/openai/math/pull/8",
+          "role": "secondary"
+        },
+        {
+          "name": "Andrew Sutherland｜MIT 独立核验",
+          "url": "https://math.mit.edu/~drew/erh/",
+          "role": "secondary"
+        },
+        {
+          "name": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未取得这组数学手稿的相关合格照片；不把手稿或自动核验页面截图当配图。"
+      }
+    },
+    {
+      "id": "2026-12-14-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Huawei Ascend",
+      "headline": "华为昇腾晒出 3500 万行开源代码，MiniMax 与 Kimi 展示适配结果",
+      "standfirst": "华为在北京的昇腾开源软件大会披露 CANN 社区规模，并由 MiniMax、月之暗面等团队展示已做的移植和优化。",
+      "paragraphs": [
+        "CANN 是连接昇腾硬件与上层模型的软件栈。华为称社区累计开放代码超过 3500 万行，外部开发者贡献占比过半，并公布和 PyTorch、vLLM、SGLang 等常用框架继续共建的方向。",
+        "现场，MiniMax 报告其模型在特定算子优化后吞吐提高；月之暗面说 Kimi K3.1 Pro 已经在昇腾超节点完成首日适配和 LoRA 微调验证。比起单说芯片算力，模型能否迁移、能否部署，才是团队实际换硬件时会遇到的问题。"
+      ],
+      "whyItMatters": "国产算力的选择越来越取决于现有软件和模型能不能顺利跑起来。",
+      "caveats": [
+        "代码量、优化效果和适配结果为现场披露；没有统一条件下与其他硬件的独立对照。"
+      ],
+      "figures": [
+        "3500 万行以上累计开源代码（华为口径）",
+        "外部贡献占比超过 50%（华为口径）"
+      ],
+      "publishedAt": "2026-12-13T12:38:53+08:00",
+      "publishedAtNote": "大会 12 月 12 日在北京举行；IT之家现场报道发布于 12 月 13 日 12:38。",
+      "sources": [
+        {
+          "name": "IT之家现场报道",
+          "url": "https://www.ithome.com/1/041/126.htm",
+          "role": "primary"
+        },
+        {
+          "name": "飞象网活动报道",
+          "url": "https://www.cctime.com/html/2026-12-12/1748324.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "北京市科委、中关村管委会",
+          "url": "https://www.ncsti.gov.cn/kjdt/xwjj/202612/t20261209_268351.html",
+          "role": "secondary"
+        },
+        {
+          "name": "华为官方资料照来源",
+          "url": "https://www.huawei.com/cn/news/2026/7/atlas-950-superpod",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-14/morning-03.jpg",
+        "alt": "资料图｜华为 · 2026 年 7 月世界人工智能大会展示的昇腾 950 超节点。",
+        "credit": "资料图｜华为 · 昇腾 950 超节点展出实拍",
+        "sourcePage": "https://www.huawei.com/cn/news/2026/7/atlas-950-superpod",
+        "retrievedFrom": "https://www-file.huawei.com/dam/asset/view/260717-01.png",
+        "retrievedAt": "2026-12-14T01:04:05.374Z"
+      }
+    },
+    {
+      "id": "2026-12-14-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "AI Infrastructure",
+      "headline": "《金融时报》统计 AI 芯片抵押债务交易已达 2320 亿美元",
+      "standfirst": "《金融时报》估算，截至 12 月，以 AI 芯片支持的债务交易总额达到 2320 亿美元。",
+      "paragraphs": [
+        "这类融资把加速芯片等设备作为重要信用支撑，帮助云算力供应商和部分大型科技公司扩张。《金融时报》举出较早使用类似贷款的 CoreWeave，并指出贷款通常比数据中心项目融资的期限短。",
+        "不过，抵押品的未来售价不是固定的。下一代芯片代际更迭、客户是否续租、云厂商能否按规划买足算力，都会影响旧设备的价值。债务融资扩大了购置算力的能力，同时把一部分需求风险传给出借人。"
+      ],
+      "whyItMatters": "读 AI 基建投资数字时，要同时看资金来源和谁最终为算力利用率承担风险。",
+      "caveats": [
+        "2320 亿美元是媒体统计的相关交易价值，不是官方全球债务余额，也不等于已全部支出。"
+      ],
+      "figures": [
+        "2320 亿美元（《金融时报》统计）"
+      ],
+      "publishedAt": "2026-12-14T05:00:07+08:00",
+      "publishedAtNote": "《金融时报》原发于 12 月 13 日 21:00 UTC。",
+      "sources": [
+        {
+          "name": "Financial Times 原发",
+          "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未取得能代表这批跨公司融资的可用图片，不以通用机房图冒充。"
+      }
+    },
+    {
+      "id": "2026-12-14-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "US China AI",
+      "headline": "《金融时报》称中美正式 AI 对话遇阻，迈阿密会晤前未见重启安排",
+      "standfirst": "《金融时报》引述知情人士称，原本考虑安排的中美官方 AI 对话进展有限。",
+      "paragraphs": [
+        "报道把争议放在两国即将在迈阿密会面的背景下，并提到先进算力获取及美国近期出台的相关限制。两国领导层仍可保持沟通，但这与就人工智能议题启动专门、持续的磋商不是同一件事。",
+        "《金融时报》另在 G20 报道中重申，正式对话安排遇阻的判断来自三名知情人士。就算峰会谈到 AI，也要等后续公开议程、联合声明或工作组安排，才能判断是否出现真正的合作进展。"
+      ],
+      "whyItMatters": "把峰会上的接触和可持续的谈判机制分开看，判断 AI 安全合作有没有往下走。",
+      "caveats": [
+        "未见双方联合确认对话取消，更没有证据说发生过「打电话不接」或双方已同意暂停开发。"
+      ],
+      "figures": [],
+      "publishedAt": "2026-12-13T22:00:07+08:00",
+      "publishedAtNote": "《金融时报》12 月 13 日 14:00 UTC 首发。",
+      "sources": [
+        {
+          "name": "Financial Times 原发",
+          "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06",
+          "role": "primary"
+        },
+        {
+          "name": "Financial Times G20 简报（同一信源）",
+          "url": "https://www.ft.com/content/85ef0a94-6027-475b-a020-6115421e675e",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未取得与这轮被报道的对话安排直接相关的现场图片。"
+      }
+    },
+    {
+      "id": "2026-12-14-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Cryptography",
+      "headline": "逾 200 名密码学界人士联署，呼吁两家 AI 实验室提供受控研究权限",
+      "standfirst": "一封公开信要求 OpenAI、Anthropic 在严格的防滥用条件下，给有资格的密码学研究人员开放前沿模型。",
+      "paragraphs": [
+        "联署者认为，限制不是没有理由，但如果规则让合规研究人员也难以验证安全性，发现和修补问题的机会可能减少。他们提出的是与实验室共同设计的授权渠道，而不是在公开产品里取消全部限制。",
+        "公开信落款 12 月 11 日。Business Insider 在 12 月 12 日的报道中记录了逾 200 名联署者，名单中有多所大学的研究人员及业界人士。此前两家公司已经共同说明，它们就发现的风险向美国政府作过通报。"
+      ],
+      "whyItMatters": "接下来要看平台能否在限制滥用的同时，给外部防御研究留下一条可审计的渠道。",
+      "caveats": [
+        "联署人数是报道时点口径；公开信没有改变两家公司的现行政策。"
+      ],
+      "figures": [
+        "逾 200 人联署（Business Insider 报道时点）"
+      ],
+      "publishedAt": "2026-12-13T02:48:23+08:00",
+      "publishedAtNote": "公开信标注 12 月 11 日；逾 200 人的报道发布于 12 月 12 日 18:48 UTC。",
+      "sources": [
+        {
+          "name": "研究人员公开信",
+          "url": "https://cryptography-letter.ai/",
+          "role": "primary"
+        },
+        {
+          "name": "Business Insider",
+          "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
+          "role": "secondary"
+        },
+        {
+          "name": "OpenAI 与 Anthropic 共同声明",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "无经过授权的现场或人物图片，不以联署网页截图补位。"
+      }
+    },
+    {
+      "id": "2026-12-14-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Chip Forensics",
+      "headline": "IEEE 追踪四家中国实验室模型的芯片线索，研究结果不等于违规",
+      "standfirst": "IEEE Spectrum 报道，开放模型参数中保留的统计痕迹，能为判断部分模型使用过哪类英伟达芯片提供线索。",
+      "paragraphs": [
+        "独立研究者 Will DePue 的分析覆盖六个中国开放权重模型，其中四个的痕迹与其检查的先进芯片吻合，涉及 DeepSeek、月之暗面、MiniMax 和蚂蚁集团。IEEE Spectrum 报道，Institute for Progress 和至少一位独立研究者核验了相关结果。",
+        "这个结论并不回答机器放在哪个国家、何时取得使用权、训练全流程是否始终使用同一款硬件。报道明确区分了推断硬件来源和认定出口法规违规。"
+      ],
+      "whyItMatters": "对公开模型的研究可以提供一条独立核查路径，但仍需要交付、许可和使用地点等其他证据。",
+      "caveats": [
+        "底层研究起于 11 月，本期时效点是 12 月 12 日的独立采访与核验报道；未认定违规。"
+      ],
+      "figures": [
+        "6 个受检模型，4 个匹配"
+      ],
+      "publishedAt": "2026-12-12T22:00:00+08:00",
+      "publishedAtNote": "IEEE Spectrum 的独立报道为 12 月 12 日 14:00 UTC。",
+      "sources": [
+        {
+          "name": "IEEE Spectrum 原发报道",
+          "url": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
+          "role": "primary"
+        },
+        {
+          "name": "Institute for Progress 独立复核",
+          "url": "https://github.com/Institute-for-Progress/checkpoint-forensics-verification-public",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "报道主图为技术示意，不作为新闻照片使用。"
+      }
+    },
+    {
+      "id": "2026-12-14-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Hugging Face",
+      "headline": "Hugging Face 的开源双足机器人 Microduck 开始首批发货",
+      "standfirst": "Hugging Face 联合创始人称，Pollen Robotics 与 Hugging Face 的 Microduck 已开始向第一批买家发货。",
+      "paragraphs": [
+        "据联合创始人的公开进度更新，团队从 8 月下旬首次公布产品，到目前每周生产约 1000 台，用了约 15 周；其目标是 12 月发出 5000 台。此前官方材料已给出面向开发者的模拟训练流程，可以先测试步态和动作，再部署到实物。",
+        "从可看的样机到有用户真正能收货的设备，是具身智能产品的重要一步。接下来更值得看的是早期用户实测：稳定性如何，别人做好的动作能否复用，出了故障能否按公开资料维修。"
+      ],
+      "whyItMatters": "较便宜、可动手改装的实物，让更多小团队有机会把机器人作品从模拟器做到真实场景。",
+      "caveats": [
+        "出货及生产节奏为创始人自述；5000 台是目标，不是已交付数量。"
+      ],
+      "figures": [
+        "约 1000 台／周（创始人说法）",
+        "12 月出货目标 5000 台"
+      ],
+      "publishedAt": "2026-12-12T22:58:00+08:00",
+      "publishedAtNote": "原帖时间按引述记录的美东 12 月 12 日 09:58 换算；原帖公开索引可见。",
+      "sources": [
+        {
+          "name": "Clément Delangue 原帖",
+          "url": "https://x.com/ClementDelangue/status/2131765690029723777",
+          "role": "primary"
+        },
+        {
+          "name": "原帖与配图转引",
+          "url": "https://news.nabulines.com/2026/12/12/hugging-face-starts-shipping-its-first-microduck-robots",
+          "role": "secondary"
+        },
+        {
+          "name": "Hugging Face 官方工作流",
+          "url": "https://huggingface.co/blog/nvidia/microduck-isaac-lab-sim-to-real",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "已找到产品图片出处，但未取得可核验的原图文件及转载条件。"
+      }
+    },
+    {
+      "id": "2026-12-14-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Mojie Technology",
+      "headline": "莫界科技披露三轮累计融资 10 亿元，瞄准带显示的 AI 眼镜量产",
+      "standfirst": "据商道创投网向公司核实，莫界科技 A、A+ 和 B 三轮融资累计约 10 亿元，最新一轮投资方包括联想创投和地方国资。",
+      "paragraphs": [
+        "莫界做的是带显示的智能眼镜光学方案。它把用于将图像引到佩戴者眼前的树脂波导做成晶圆，再从一片晶圆切出多个镜片。创始人对媒体说，新增资金将用于铺产线、改进材料和光学、提升整机佩戴体验，并与品牌方联合开发。",
+        "对消费者来说，模型回答得快不够，眼镜还得轻、戴得久，屏幕也要能在常用场景里看清。供应链资金流向光学量产，能帮助判断还有哪些硬件问题等着解决。"
+      ],
+      "whyItMatters": "轻量化和能否稳定、大批量出货，是带显示的 AI 眼镜能否走向日用的两个可核对指标。",
+      "caveats": [
+        "10 亿元是三轮累计量，不是最新一轮单笔金额；未公布量产后的实际交付。"
+      ],
+      "figures": [
+        "A、A+、B 三轮累计约 10 亿元人民币"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "来源披露于北京时间 12 月 13 日，未给具体时刻。",
+      "sources": [
+        {
+          "name": "商道创投网向公司核实",
+          "url": "https://m.shangdaovc.cn/h-nd-15029.html",
+          "role": "primary"
+        },
+        {
+          "name": "投中网报道（新浪转载）",
+          "url": "https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcycfi2285280.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "融资资料页未找到可确认用权的产品实拍。"
+      }
+    },
+    {
+      "id": "2026-12-14-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "AgiBot",
+      "headline": "智元机器人披露数亿元战略融资，浙智一号领投支持量产",
+      "standfirst": "商道创投网称从智元机器人方面获悉，上海智元新创近日完成数亿元人民币战略融资，由浙江东方旗下浙智一号领投。",
+      "paragraphs": [
+        "报道称，部分参与方来自地方产业资本，科沃斯、立邦等产业方也出现在名单中；常春藤资本担任财务顾问，不计为出资方。公司披露的投入方向包括核心技术迭代、产品扩展、量产和渠道建设。",
+        "这一轮信息的价值在于出资结构和用途，不在于给人形机器人再报一个估值。可以观察工业和商用客户能否从展示、短期试验转成重复采购，机器人要花多少现场维护成本，才知道产能扩张会不会变成收入。"
+      ],
+      "whyItMatters": "判断机器人商业化，已验证的工位、交付量和复购，比舞台动作更能说明问题。",
+      "caveats": [
+        "未公开精确金额和估值；与 12 月初媒体披露金额口径不同，不将两笔信息相加或断言是两轮。"
+      ],
+      "figures": [
+        "数亿元人民币（披露口径）"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "北京时间 12 月 13 日由报道披露，交易完成的具体日期未公布。",
+      "sources": [
+        {
+          "name": "商道创投网向公司核实",
+          "url": "https://m.shangdaovc.cn/h-nd-15026.html",
+          "role": "primary"
+        },
+        {
+          "name": "投中网早前报道（用于区分口径）",
+          "url": "https://www.chinaventure.com.cn/news/114-20261202-394298.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未取得可核原图，不采用融资页面截图。"
+      }
+    }
+  ]
+}
