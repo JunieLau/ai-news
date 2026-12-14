@@ -1,0 +1,429 @@
+{
+  "issueDate": "2026-12-14",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-14T20:04:29+08:00",
+  "retrievedThrough": "2026-12-14T20:04:29+08:00",
+  "slot": "20:00",
+  "slotNote": "北京时间 20:00 档开编，20:04 截稿。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "这一期从学校作品、创作者的镜头账本看到平台发片规则。报道日期、作品首发和颁奖日期分别注明；未找到合格图片的条目照常刊登。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-14-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "kickerEn": "Zijing Cup",
+      "region": "国内",
+      "headline": "香港紫荆杯 AI 短视频收 248 部作品，三组冠军登上银幕",
+      "standfirst": "从小学到大学，三部得奖片把地动仪、龙舟和年俗放进了不同的故事。",
+      "paragraphs": [
+        "香港紫荆文化集团公布紫荆杯 AI 短视频创作大赛结果：全港大、中、小学超过 800 名学生参与前期 AI 工作坊，最终收到 248 部作品。12 月 12 日在香港钻石山举行的颁奖礼上，小学组《后汉书：地动仪之谜》、中学组《龙魂破浪》、大专组《小年》三部冠军片在影院展映。",
+        "香港《文汇报》于 13 日进一步报道了这场放映。三组题材各异，分别从历史科技、竞渡和传统节庆入手；观众看到的是由不同年龄的学生编排的短片，不是一组用同一套技术规格评比的工具演示。"
+      ],
+      "whyItMatters": "文化题材竞赛可以按年龄设不同表达目标，最后让作品在同一块大银幕上接受检验。",
+      "caveats": [
+        "248 部是征集总量，不是展映片数；暂无三部正片统一公开入口。"
+      ],
+      "figures": [
+        "超过 800 人参加工作坊；248 部投稿；3 部冠军片展映。"
+      ],
+      "publishedAt": "2026-12-13T04:09:08+08:00",
+      "publishedAtNote": "12 月 12 日颁奖；12 月 13 日有独立现场报道。",
+      "sources": [
+        {
+          "name": "紫荆文化集团｜赛事结果",
+          "url": "https://zijing.com.cn/web/article/1581383782843748352/web/content_1581383782843748352.html",
+          "role": "primary"
+        },
+        {
+          "name": "香港文汇报｜现场报道",
+          "url": "https://www.wenweipo.com/a/202612/13/AP6b1da9f6e4b028ec0197d812.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-14/evening-01.jpg",
+        "alt": "紫荆杯 AI 短视频创作大赛颁奖典礼现场。",
+        "credit": "大赛主办方供图｜香港文汇报刊载。",
+        "sourcePage": "https://www.wenweipo.com/a/202612/13/AP6b1da9f6e4b028ec0197d812.html",
+        "retrievedFrom": "https://dw-media.wenweipo.com/dams/wwpproduct/image/202612/13/6b1da9e5e4b08bfc2105c365.jpg",
+        "retrievedAt": "2026-12-14T20:04:29+08:00"
+      }
+    },
+    {
+      "id": "2026-12-14-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "kickerEn": "IMPOSSIBLE",
+      "region": "海外",
+      "headline": "首届 I’Mpossible 表彰九部电影，纪录重建与流亡记忆分开评",
+      "standfirst": "从 97 秒的微电影到 33 分钟的记忆作品，获奖名单提供了不同的观看路径。",
+      "paragraphs": [
+        "I’Mpossible 电影节公布首届奖单，43 部正式入选作品中有 9 部获表彰，奖项为 8 项，因为两部作品共享特别提及。加拿大导演 Robert Gaudette 的《A Face Only a Mother Could Love》获 AI 短片奖；葡萄牙导演 Jas Black 的《Dimination》获不可拍故事奖。",
+        "评选还把 AI 纪录重建、流亡与记忆分开：伊朗作品《Labalab》片长 30 分钟，获纪录重建奖；韩国导演 Soonam Bae 的《My Father’s Forest》片长 33 分 06 秒，获流亡与记忆奖。主办方按作品的表达和用途划分类别，不按所用模型或生成比例给片单分组。"
+      ],
+      "whyItMatters": "给历史重建类作品选节时，可先看它是补档案空白、还是表达私人记忆，再决定投哪个单元。",
+      "caveats": [
+        "名单附作品介绍，不代表所有得奖正片均可在线免费观看。"
+      ],
+      "figures": [
+        "43 部正式入选；8 个奖项覆盖 9 部影片。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "官方奖单标 12 月 12 日；12 月 13 日独立报道交叉核对。",
+      "sources": [
+        {
+          "name": "I’Mpossible｜正式奖单",
+          "url": "https://impossiblefilmfest.com/2026/",
+          "role": "primary"
+        },
+        {
+          "name": "ScreenWeaver｜独立核读",
+          "url": "https://www.screenweaver.ai/blog/impossible-film-festival-2026-winners",
+          "role": "secondary"
+        },
+        {
+          "name": "GSM Global｜获奖报道",
+          "url": "https://gsmglobalnews.com/article/d20261213-sub12331-impossibleff1.html",
+          "role": "secondary"
+        },
+        {
+          "name": "官方图源",
+          "url": "https://impossiblefilmfest.com/2026/showcase/a-face-only-a-mother-could-love/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-14/evening-02.webp",
+        "alt": "获奖影片《A Face Only a Mother Could Love》的官方海报。",
+        "credit": "I’Mpossible 电影节｜官方获奖作品海报。",
+        "sourcePage": "https://impossiblefilmfest.com/2026/showcase/a-face-only-a-mother-could-love/",
+        "retrievedFrom": "https://impossiblefilmfest.com/assets/2026/posters/a-face-only-a-mother-could-love-poster.webp",
+        "retrievedAt": "2026-12-14T20:04:29+08:00"
+      }
+    },
+    {
+      "id": "2026-12-14-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "kickerEn": "CUE",
+      "region": "海外",
+      "headline": "美国 Cue Xmas 公布圣诞 AI 电影奖单，入选短片走进有线电视",
+      "standfirst": "这里的交付不是只发一条社交视频，而是让 2 至 6 分钟的片子进入电视节目。",
+      "paragraphs": [
+        "AFRO TV 的首届圣诞 AI 影像活动 Cue Xmas ’26 在佛罗里达奥兰多颁奖。官方奖单将《The Christmas Shop of Lost Memories》列为最佳 AI 影片，并把《Naughty Treats》列为最佳 AI 音乐视频。活动安排同时覆盖现场、有线电视与串流，面向与社交平台观众不同的收看场景。",
+        "主办方要求参赛项目为两至六分钟，并提交创意与 AI 制作过程说明。对创作者来说，作品要能完整编进一档节目，标题、成片时长和声音的交付不能只按短视频平台的习惯来做。"
+      ],
+      "whyItMatters": "当短片有电视出口时，制作方该在交付前核对正片、配乐和播映授权，而不只检查社交平台比例。",
+      "caveats": [
+        "主办方材料没有公布可核验的收视数字；直播安排不等于跨地区都能点播。"
+      ],
+      "figures": [
+        "2 至 6 分钟；美国东部时间 12 月 12 日晚颁奖。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "当地 12 月 12 日晚；对应北京时间 12 月 13 日上午。",
+      "sources": [
+        {
+          "name": "Cue Film Fest｜官方奖单",
+          "url": "https://cuefilmfest.com/",
+          "role": "primary"
+        },
+        {
+          "name": "主办方通稿｜分发安排",
+          "url": "https://www.blackprwire.com/press-releases/afro-tv-brings-ai-filmmaking-to-national-tv-with-cue-film-fest-submissions-open-for-cue-christmas-26",
+          "role": "secondary"
+        },
+        {
+          "name": "AI Field Notes｜播出与赛制核对",
+          "url": "https://ai-fieldnotes.com/competitions/cue-xmas-2026/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-14/evening-03.jpg",
+        "alt": "Cue Xmas ’26 官网的宣传画面。",
+        "credit": "Cue Film Fest｜官方宣传图，非颁奖现场。",
+        "sourcePage": "https://cuefilmfest.com/",
+        "retrievedFrom": "https://cuefilmfest.com/prompt-film-fest-hero-poster.jpg",
+        "retrievedAt": "2026-12-14T20:04:29+08:00"
+      }
+    },
+    {
+      "id": "2026-12-14-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "kickerEn": "Ningbo",
+      "region": "国内",
+      "headline": "14 名宁波残障创作者分工做漫剧，40 天播放超过 4600 万",
+      "standfirst": "一部历史架空漫剧，把原本卡在外拍上的工作，拆成了能远程协作的几个环节。",
+      "paragraphs": [
+        "《人民日报海外版》12 月 14 日报道，浙江宁波 14 名残障创作者经公益培训后合作制作 AI 漫剧《大夏亡了，与我何干》。该剧 6 月 5 日上线。据报道，首周热度达 4400 万，40 天累计播放超过 4600 万，收藏超过 6 万。热度、播放和收藏是三个不同的口径，不能相加，也不是同一时段的数据。",
+        "报道追踪了实际分工：有人写剧本、定人物，有人生成画面，也有人负责统筹与剪辑，团队在线讨论返工。对原本需要协调交通、取景和搬运设备的创作者来说，这套分工少了一层外拍门槛。部分学员已经合伙成立传媒公司，继续承接短剧项目。"
+      ],
+      "whyItMatters": "这个案例值得拆的不是提示词，而是如何把剧本、角色和返工责任分到不同人手里。",
+      "caveats": [
+        "播放和收藏来自报道，不是独立后台审计，也不能推出项目利润。"
+      ],
+      "figures": [
+        "14 名创作者；40 天累计播放超 4600 万。"
+      ],
+      "publishedAt": "2026-12-14T08:40:00+08:00",
+      "publishedAtNote": "12 月 14 日刊发制作报道；成片 6 月 5 日上线，不是本周新片。",
+      "sources": [
+        {
+          "name": "人民日报海外版｜制作分工和播放数据",
+          "url": "https://paper.people.com.cn/rmrbhwb/pc/content/202612/14/content_30196249.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "可核对的原报道照片未见可明确转载的许可，暂缺配图。"
+      }
+    },
+    {
+      "id": "2026-12-14-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "kickerEn": "Fudan",
+      "region": "国内",
+      "headline": "复旦「复新」影像赛收到 263 部作品，四部大奖片现场放映",
+      "standfirst": "同是学生 AI 影像，城市、社会观念、剧情和品牌分别评，不拿一套指标通吃。",
+      "paragraphs": [
+        "据上观新闻 12 月 14 日报道，第二届「复新」全球大学生智能影像创作大赛前一日在上海颁奖。中央戏剧学院《我们的上海图鉴》、中国传媒大学《未来照相馆》、山东艺术学院《囚徒》、复旦大学《HeroCall 譬如昨日生》，分别获城市表达、社会洞察、叙事创新和商业创意四项大奖。",
+        "据报道，本届收到来自 7 个国家和地区、142 所高校的 263 部作品，四部大奖作品在现场放映。另有学生作者以《摆渡时间》《豌豆综合症》《石巢》为例说明从概念到成片的过程。颁奖活动上，复旦大学新闻学院与 B 站、阿里云、小红书等发起智能影像创新生态联盟，第三届赛事也开始筹备。"
+      ],
+      "whyItMatters": "找新人时可把获奖片和创作说明一起看，区分擅长叙事、视觉表达与品牌交付的人。",
+      "caveats": [
+        "263 部为本届赛事投稿数；第三届刚启动筹备，未见新的投稿截止日。"
+      ],
+      "figures": [
+        "142 所高校、263 部投稿、四部大奖作品。"
+      ],
+      "publishedAt": "2026-12-14T10:27:00+08:00",
+      "publishedAtNote": "12 月 13 日上海颁奖；12 月 14 日上观报道，由华盛通转载。",
+      "sources": [
+        {
+          "name": "上观新闻原发｜华盛通转载",
+          "url": "https://www.hstong.com/news/detail/26121410443094534",
+          "role": "primary"
+        },
+        {
+          "name": "复旦大学新闻学院｜赛事官方入口",
+          "url": "https://xwxy.fudan.edu.cn/qqdxsznyxczds/list.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "报道转载页的现场图未提供可验证的图片地址。"
+      }
+    },
+    {
+      "id": "2026-12-14-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "kickerEn": "Production",
+      "region": "海外",
+      "headline": "《LOLLIPOP》导演晒 82 次生成账本，剪成 15 分 45 秒",
+      "standfirst": "先锁角色和地点，再逐镜做连续性，单人团队公开了一套长短片联动的方法。",
+      "paragraphs": [
+        "Serhii Dovhyi 12 月 12 日公开了 AI 短片《LOLLIPOP》的制作拆解，成片 15 分 45 秒。按他的记录，82 次生成剪成了 70 个镜头，12 份角色和地点设计作为固定参考重复使用，后期整理了 39 个音乐提示和音效，并交付 16 种语言的字幕。作者另外做了 12 支竖屏短版。",
+        "他在成片里让机器人陪孩子穿过一座空城。与其每个镜头从头猜场景，他先写世界设定和连续性规则，再以参考静帧生成素材，不能用的段落才重做或改剪。这份资料同时提供成片，可以把数字与实际镜头放在一起看。"
+      ],
+      "whyItMatters": "长片试制时可以先定义角色、场景和剪辑边界，再记录生成与保留的比率，避免拿渲染量当进度。",
+      "caveats": [
+        "镜头与生成数字为导演自报，未披露工时和成本；不能按此倒推其他项目。"
+      ],
+      "figures": [
+        "15:45 成片；82 次生成；70 个成片镜头；16 种字幕。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "创作者项目页标 12 月 12 日；12 月 13 日有公开索引交叉核对。",
+      "sources": [
+        {
+          "name": "Serhii Dovhyi｜制作手记及成片",
+          "url": "https://contra.com/p/LvqNLY2U-lollipop-ai-short-film-art-direction-and-production-pipeline",
+          "role": "primary"
+        },
+        {
+          "name": "云开 Take｜制作拆解索引",
+          "url": "https://take.hk/news/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-14/evening-06.webp",
+        "alt": "创作者在《LOLLIPOP》制作手记发布的机器人主题海报。",
+        "credit": "Serhii Dovhyi｜原制作手记附图。",
+        "sourcePage": "https://contra.com/p/LvqNLY2U-lollipop-ai-short-film-art-direction-and-production-pipeline",
+        "retrievedFrom": "https://media.contra.com/image/upload/fl_progressive/c_limit,q_auto:best,w_2100/iedizplnbylbuqcj0ph6.webp",
+        "retrievedAt": "2026-12-14T20:04:29+08:00"
+      }
+    },
+    {
+      "id": "2026-12-14-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "kickerEn": "Korea",
+      "region": "海外",
+      "headline": "首尔 SVAIFF 公布 49 部入围作品，AI 电影与虚拟偶像同场展评",
+      "standfirst": "官方先放入围清单，12 月 17 日的典礼才是下一节点。",
+      "paragraphs": [
+        "硅谷 AI 电影节韩国站组委会 12 月 14 日公布 49 部入围作品，将于 12 月 17 日在首尔举行活动，同场安排 Global AI IDOL Awards 2026 展示。组委会在公开页面分列电影与虚拟偶像相关项目，便于观众从节目中区分短片和作为长期角色开发的虚拟表演。",
+        "两类作品共用现场，并不意味着共用一张奖项表。公布入围而不是直接公布冠军，也让创作者在典礼前就能核对自己的作品及所处类别。对要投节的制作方，先查哪些单元强调故事成片、哪些允许角色跨作品延展，比只看影展名称更有参考价值。"
+      ],
+      "whyItMatters": "短片如果也是角色样片，策展名单能帮你判断要以故事还是以虚拟表演去定位。",
+      "caveats": [
+        "49 部为本次公布的入围作品数，不是获奖数。"
+      ],
+      "figures": [
+        "49 部入围；首尔活动定于 12 月 17 日。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "韩国站 12 月 14 日官方公告，同日为北京时间日期。",
+      "sources": [
+        {
+          "name": "SVAIFF Korea｜入围公布",
+          "url": "https://korea.svaiff.com/news?post=nominees-1214",
+          "role": "primary"
+        },
+        {
+          "name": "SVAIFF Korea｜片单",
+          "url": "https://korea.svaiff.com/selection?lang=en",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-14/evening-07.jpg",
+        "alt": "首尔 SVAIFF 和 Global AI IDOL 的官方活动图。",
+        "credit": "SVAIFF Korea｜官方活动海报。",
+        "sourcePage": "https://korea.svaiff.com/selection?lang=en",
+        "retrievedFrom": "https://korea.svaiff.com/assets/img/og_1200x630.jpg",
+        "retrievedAt": "2026-12-14T20:04:29+08:00"
+      }
+    },
+    {
+      "id": "2026-12-14-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "kickerEn": "Haimen",
+      "region": "国内",
+      "headline": "海门 AI 数字创意赛约 600 人报名，120 人晋级限时创作",
+      "standfirst": "与带成品投奖不同，决赛给定题目和交稿时间，集中看完整交付。",
+      "paragraphs": [
+        "江苏南通海门「一念明眸·謇公湖杯」AI 数字创意赛在 12 月 12 日至 13 日完成决赛。报道显示，入围者完成工具培训后现场抽题，在 13 日上午八点前交稿；6 位评委按主题创意、AI 应用、画面质量和完成度评审，当天进行颁奖。主办地报道列出约 600 人报名、120 人晋级，结果还包括剧情、剪辑及人物资产等七项独立奖。",
+        "这场比赛把线上初选与线下限时创作分开。对地区影像生产来说，最终评的不只是能不能跑出一段好看的素材，还要看是否能按同一个截止时间完成构思与剪辑。剧情、剪辑和人物资产各自设奖，也让团队能看见哪些环节被单独重视。"
+      ],
+      "whyItMatters": "组建短剧或品牌短片团队时，限时命题比单看精修作品集更容易发现实际交付能力。",
+      "caveats": [
+        "120 人是进入决赛的人数，不是实到核验；未找到完整获奖作品线上播放页。"
+      ],
+      "figures": [
+        "约 600 人报名；120 人晋级；6 位评委；7 项独立奖。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "现场颁奖为 12 月 13 日。",
+      "sources": [
+        {
+          "name": "集微网｜决赛与颁奖报道",
+          "url": "https://new.laoyaoba.com/n/1155870",
+          "role": "primary"
+        },
+        {
+          "name": "人民网江苏｜赛事与赛制来源",
+          "url": "https://js.people.com.cn/n2/2026/1019/c360301-41726460.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-14/evening-08.jpg",
+        "alt": "海门数字创意决赛活动的会场。",
+        "credit": "集微网刊载｜决赛报道配图。",
+        "sourcePage": "https://new.laoyaoba.com/n/1155870",
+        "retrievedFrom": "https://s.laoyaoba.com/push-platform/transfer/6b1f491e6f99e.jpg",
+        "retrievedAt": "2026-12-14T20:04:29+08:00"
+      }
+    },
+    {
+      "id": "2026-12-14-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "kickerEn": "Distribution",
+      "region": "海外",
+      "headline": "NEXTALE 的 20 集短剧征集截止日到，承诺作者首半年拿付费分成",
+      "standfirst": "它把完整剧集、平台上线和付费分成绑在一起，不只评一集试播。",
+      "paragraphs": [
+        "短剧平台 NEXTALE 将 12 月 14 日列为 AI 剧集征集的截止日期，要求在 Studio 上传至少 20 集的完整作品，语言不限。平台称通过完整性检查的作品会在上线时发布，并承诺创作者保留前六个月的付费观看收入。官方列出的大奖为 2000 美元，最早提交且通过检查的 10 部完整剧集各有 100 美元。",
+        "这套规则看重的是能连载的成品，不是单集视觉效果。平台列出 12 月 20 日为公布结果的日期，但最终收入还要取决于平台是否上线、用户是否付费，以及具体结算方式。对已经有样片的团队，最大差异是得先备齐整季。"
+      ],
+      "whyItMatters": "想把比赛当分发渠道，先算稳定交付 20 集的成本，再对照收入期限和分账条款。",
+      "caveats": [
+        "主办方未在其活动页明确截止时区；收入承诺不等于实际收入。"
+      ],
+      "figures": [
+        "至少 20 集；大奖 2000 美元；首六个月付费观看收入按官方承诺归创作者。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "官方页面列 12 月 14 日为截止日期，未明确时区。",
+      "sources": [
+        {
+          "name": "NEXTALE｜官方规则",
+          "url": "https://nextale.com/nextale-award",
+          "role": "primary"
+        },
+        {
+          "name": "AIFC｜条款交叉核对",
+          "url": "https://aifc.news/contest/nextale-award-ai-short-drama-series-oks7",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未找到与本次征集相符且可核验的剧集或官方活动图片。"
+      }
+    },
+    {
+      "id": "2026-12-14-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "kickerEn": "Video Culture",
+      "region": "海外",
+      "headline": "AI 维京短视频带热虚拟歌手，历史学者提醒别把生成画面当史料",
+      "standfirst": "争议不只在画面真假，也在观众能不能从表演里认出虚构和历史证据的区别。",
+      "paragraphs": [
+        "TechCrunch 12 月 13 日发布原创报道，以 AI 生成的维京亲子音乐视频为例，采访历史研究者，讨论生成画面怎样把现代想象包装得像是历史。报道还以虚拟歌手 Bjorn Bonebreaker 为例，称其当时在 Spotify 有超过 85 万月度听众，并在 TikTok 接近 50 万粉丝。这两组数是不同平台的不同指标。",
+        "受访学者把这一类作品的问题放到已有的历史想象里解释：流行影视中熟悉的服装、配乐和群像可以提高可信感，却不代表真实时代细节。报道没有把所有观看行为归因于一种动机，也没有把任何维京题材一概视为同一类。"
+      ],
+      "whyItMatters": "做历史生成内容时，儿童、现场感和第一人称都能增强信服度，也因此要明确标出重建、演绎与虚构。",
+      "caveats": [
+        "听众与粉丝为报道所见快照，不是该条 MV 的播放量或观众画像。"
+      ],
+      "figures": [
+        "报道所载 Spotify 月度听众超 85 万，TikTok 粉丝接近 50 万。"
+      ],
+      "publishedAt": "2026-12-14T00:00:00+08:00",
+      "publishedAtNote": "TechCrunch 原文为 12 月 13 日 08:00 PST，换算北京时间为 12 月 14 日 00:00。",
+      "sources": [
+        {
+          "name": "TechCrunch｜原创采访",
+          "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "报道使用图库照片，未找到可明确使用的原作品静帧。"
+      }
+    }
+  ]
+}
