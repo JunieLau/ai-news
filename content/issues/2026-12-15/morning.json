@@ -1,0 +1,469 @@
+{
+  "issueDate": "2026-12-15",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-15T01:08:59.083Z",
+  "retrievedThrough": "2026-12-15T01:08:59.083Z",
+  "slot": "10:00",
+  "slotNote": "北京时间 12 月 15 日 09:00 档，取材近 48 小时，优先近 24 小时。",
+  "title": "AI新闻速报",
+  "editorsNote": "本期 10 条，6 条主推。关注主动式助手、手机代操作下线、智算训练和版权。资料图另标，缺图不影响入刊。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-15-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Gemini Agent",
+      "headline": "谷歌把主动助手放进 Gemini，美国等四国率先试用",
+      "standfirst": "Gemini 新增 Agent 标签，可以从邮件找待办、整理日历，也能在后台继续查资料。",
+      "paragraphs": [
+        "谷歌说，助手可以把从 Gmail 读到的截止日期加到日历、起草回信、比价，或打电话向商家确认细节。用户可以在一个对话里追问进度。它也能在获准后借助 Google Password Manager 登录，账号密码不会直接展示给模型。",
+        "首批市场是美国、加拿大、澳大利亚和韩国，覆盖网页、移动端以及 Mac 和 Windows。谷歌把它放在原有 Gemini 应用里，用户不必另装一个助手。"
+      ],
+      "whyItMatters": "和每次打开聊天框重新交代背景相比，这次变化是助手可以在后台继续做事，并主动把结果带回来。",
+      "caveats": [
+        "实际能代办什么取决于地区、用户设置和授权。"
+      ],
+      "figures": [
+        "首批 4 国"
+      ],
+      "publishedAt": "2026-12-15T01:00:00+08:00",
+      "publishedAtNote": "谷歌公告标为当地 12 月 14 日；《华尔街日报》12 月 14 日 17:00 UTC 原发。",
+      "sources": [
+        {
+          "name": "Google 官方公告",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/google-launches-gemini-ai-assistant-handle-emails-errands-2026-12-14/",
+          "role": "secondary"
+        },
+        {
+          "name": "WIRED",
+          "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent",
+          "role": "secondary"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-15/morning-01.webp",
+        "alt": "Gemini Agent 官方演示视频封面。",
+        "credit": "Google｜Gemini Agent 官方演示视频封面。",
+        "sourcePage": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+        "retrievedFrom": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/video_6450_wagtailvideo-gynqhcgb.width-1400.format-webp.webp",
+        "retrievedAt": "2026-12-15T01:08:59.083Z"
+      }
+    },
+    {
+      "id": "2026-12-15-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Doubao",
+      "headline": "豆包收回系统级代操作，两款努比亚手机失去跨应用功能",
+      "standfirst": "豆包手机助手团队通知，12 月 14 日 22 时起下线两款手机上的系统级智能体服务。",
+      "paragraphs": [
+        "受影响的是努比亚 M153 和 NaviX Ultra，包括依靠读取图形界面、代替用户点按的智能体。基本的豆包 App 和语音助手仍可用。这次下线涉及一项原本随硬件提供的软件服务，不是宣布停用整部手机。",
+        "此前，豆包推出机制让应用开发者选择是否接受助手代操作。21 世纪经济报道指出，部分高频应用已经明确拒绝。哪些功能获准、哪些能持续提供，成了这类硬件的关键问题。"
+      ],
+      "whyItMatters": "买 AI 手机前，值得把「能和助手聊天」与「能替我操作常用 App」分开看。",
+      "caveats": [
+        "团队只称功能调整，未给出恢复日期。"
+      ],
+      "figures": [
+        "2 款机型；北京时间 22:00"
+      ],
+      "publishedAt": "2026-12-14T22:00:00+08:00",
+      "publishedAtNote": "所列时间为团队通知的下线时间；报道与通知均是北京时间 12 月 14 日。",
+      "sources": [
+        {
+          "name": "澎湃新闻｜团队通知",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34694303",
+          "role": "primary"
+        },
+        {
+          "name": "21 世纪经济报道",
+          "url": "https://m.21jingji.com/article/20261214/herald/6af89de593c887b2342c46de74268aea.html",
+          "role": "secondary"
+        },
+        {
+          "name": "每日经济新闻",
+          "url": "https://www.nbd.com.cn/articles/2026-12-14/4678122.html",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/041/389.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未获可明确转载的受影响机型或团队原图，不用社区通知截图代替。"
+      }
+    },
+    {
+      "id": "2026-12-15-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Meta Copyright",
+      "headline": "诉讼文件披露 Meta 曾拟扫描最多 2000 万册书用于 AI 训练",
+      "standfirst": "《Politico》查阅解封的诉讼材料，披露 Meta 内部项目曾拟大规模采购和扫描纸质书。",
+      "paragraphs": [
+        "文件显示，Project Vellum 曾设想在几个月内取得并扫描最多 2000 万册书；内部优先书单主要包括科学、技术等领域的教材和教育图书。文件中的方案和预算讨论不能用来推算实际完成量。",
+        "Meta 就报道回应称，法院在涉及 Anthropic 的案件中认定某些做法属于合理使用。那一案件区分合法购买后数字化和使用盗版副本，不能直接替代法院对本案材料的判断。"
+      ],
+      "whyItMatters": "即使书是买来的，扫描、留存以及训练用途是否需要额外许可，依然是作者和平台争议的焦点。",
+      "caveats": [
+        "2000 万是曾讨论的上限，不是已扫描或已用于训练的数量。"
+      ],
+      "figures": [
+        "计划上限 2000 万册"
+      ],
+      "publishedAt": "2026-12-14T18:00:00+08:00",
+      "publishedAtNote": "Politico 原报道 12 月 14 日 05:00 美东。",
+      "sources": [
+        {
+          "name": "Politico｜解封材料原发报道",
+          "url": "https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors",
+          "role": "primary"
+        },
+        {
+          "name": "The Verge｜含 Meta 回应",
+          "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+          "role": "secondary"
+        },
+        {
+          "name": "404 Media",
+          "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+          "role": "secondary"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/",
+          "role": "secondary"
+        },
+        {
+          "name": "官方资料图出处",
+          "url": "https://about.fb.com/news/2026/12/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-15/morning-03.webp",
+        "alt": "Meta 品牌标识。",
+        "credit": "资料图｜Meta · 官方品牌标识，非诉讼文件。",
+        "sourcePage": "https://about.fb.com/news/2026/12/",
+        "retrievedFrom": "https://about.fb.com/wp-content/uploads/2021/10/meta-social-16x9-1.jpg?w=1200",
+        "retrievedAt": "2026-12-15T01:08:59.083Z"
+      }
+    },
+    {
+      "id": "2026-12-15-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "DeepSeek",
+      "headline": "DeepSeek 更新 Flash，使用英伟达与昇腾芯片训练且不加价",
+      "standfirst": "新版 V4.1-Flash-1214 已更新到网页、App 和 API，开发者不必改调用方式。",
+      "paragraphs": [
+        "DeepSeek 在模型发布资料中称，训练使用了英伟达图形处理器与华为昇腾 950DT。公开资料没有披露两类硬件分担多少训练，也没有给出在同样任务上的成本对照。此次变更不调整 API 价格。",
+        "团队把更新的重点放在多步骤任务和工具调用，并在 Hugging Face 发布权重。模型权重公开，让开发者有条件做独立对比，同时也需要在关键工作流里回归测试：同一个 API 名称背后的模型已经变了。"
+      ],
+      "whyItMatters": "值得关注的不是两家芯片是否互相替代，而是混合算力训练已经有具体、可试的模型结果。",
+      "caveats": [
+        "官方尚未披露两类芯片的训练比例或成本。"
+      ],
+      "figures": [
+        "API 价格不变；两类训练芯片"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "官方公告及模型卡为北京时间 12 月 14 日，未锁定分钟。",
+      "sources": [
+        {
+          "name": "DeepSeek 模型卡",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "role": "primary"
+        },
+        {
+          "name": "DeepSeek API 更新",
+          "url": "https://api-docs.deepseek.com/news/news261214/",
+          "role": "secondary"
+        },
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/deepseek-flash-model-nvidia-huawei-chips-121426",
+          "role": "secondary"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/deepseek-huawei-nvidia-chips-v4-1-flash-1214",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-15/morning-04.webp",
+        "alt": "DeepSeek 品牌标识。",
+        "credit": "资料图｜DeepSeek · 官方品牌图，非训练现场。",
+        "sourcePage": "https://api-docs.deepseek.com/news/news261214/",
+        "retrievedFrom": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+        "retrievedAt": "2026-12-15T01:08:59.083Z"
+      }
+    },
+    {
+      "id": "2026-12-15-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "OpenAI Skydive",
+      "headline": "OpenAI 推出语音操控 Mac 的 Skydive，自测响应快 17 倍",
+      "standfirst": "Skydive 能实时看屏幕、点按和输入。用户可以边说边改指令，也能中途接管。",
+      "paragraphs": [
+        "和依次截图、判断、再执行动作的方式不同，Skydive 接收连续屏幕画面。它还能在屏幕上圈出控件或显示文字，适合一边操作软件一边指导。OpenAI 称，默认档在同模型对比中响应速度快 17 倍。",
+        "在 OSWorld 桌面任务测试中，公司给出的平均单任务耗时约 2 分钟，旧方案为约 11 分钟，准确率相近。首批开放给部分地区的 Mac 版 Pro 用户及全球 Business Premium 用户。"
+      ],
+      "whyItMatters": "最值得试的是需要随时纠正的操作，例如在陌生软件里边走边问，不必把所有步骤一次说完。",
+      "caveats": [
+        "速度来自厂商测试；网页等待和软件渲染依旧耗时，Windows 暂未开放。"
+      ],
+      "figures": [
+        "默认档响应自测快 17 倍"
+      ],
+      "publishedAt": "2026-12-15T03:35:00+08:00",
+      "publishedAtNote": "北京时间 12 月 15 日 03:35 对应官方社区帖；官方产品公告标为美国当地 12 月 14 日。",
+      "sources": [
+        {
+          "name": "OpenAI 官方发布",
+          "url": "https://openai.com/index/meet-skydive/",
+          "role": "primary"
+        },
+        {
+          "name": "OpenAI 开发者社区",
+          "url": "https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315",
+          "role": "secondary"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-15/morning-05.webp",
+        "alt": "Skydive 发布封面。",
+        "credit": "OpenAI｜Skydive 官方发布封面。",
+        "sourcePage": "https://openai.com/index/meet-skydive/",
+        "retrievedFrom": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+        "retrievedAt": "2026-12-15T01:08:59.083Z"
+      }
+    },
+    {
+      "id": "2026-12-15-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "ClickHouse",
+      "headline": "高盛另类投资领投 ClickHouse 五亿美元，估值升至 250 亿美元",
+      "standfirst": "实时分析数据库公司 ClickHouse 完成 E 轮，上一轮官方估值为 150 亿美元。",
+      "paragraphs": [
+        "公司公告称，E 轮由 Goldman Sachs Alternatives 的成长股权业务领投。Palo Alto Networks 董事长兼首席执行官 Nikesh Arora 同时加入董事会。ClickHouse 把数据库、可观测性与智能体背后的实时查询放在同一平台经营。",
+        "一项智能体工作可能触发大量查询，和人类偶尔打开仪表盘不一样，系统必须承受突发并发，还要能追查哪一步出错。融资体现了投资者对模型下面这层数据工具的兴趣。"
+      ],
+      "whyItMatters": "买模型之外，还要预算数据库、检索和日志的成本；这些成本会和智能体实际调用量一起增长。",
+      "caveats": [
+        "250 亿美元是本轮公司披露估值，不等同于上市定价或审计经营成果。"
+      ],
+      "figures": [
+        "融资 5 亿美元；官方估值 250 亿美元"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "官方新闻稿标为旧金山当地 12 月 14 日，未列时分。",
+      "sources": [
+        {
+          "name": "ClickHouse 融资公告",
+          "url": "https://clickhouse.com/blog/clickhouse-raises-500-million-series-e",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-15/morning-06.webp",
+        "alt": "ClickHouse E 轮融资公告配图。",
+        "credit": "ClickHouse｜本轮融资官方发布图。",
+        "sourcePage": "https://clickhouse.com/blog/clickhouse-raises-500-million-series-e",
+        "retrievedFrom": "https://clickhouse.com/uploads/Click_House_raises_c3866ad07c.png",
+        "retrievedAt": "2026-12-15T01:08:59.083Z"
+      }
+    },
+    {
+      "id": "2026-12-15-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Materials AI",
+      "headline": "元材新界成立不到两个月连融两轮，累计融资超过一亿元",
+      "standfirst": "材料研发团队完成近亿元种子加轮，鼎晖 VGC 和耀途资本联合领投。",
+      "paragraphs": [
+        "据原发报道，本轮距离君联资本与小苗朗程投资的种子轮不到两个月，恒旭资本、珂玺资本跟投，点石资本担任独家财务顾问。报道的「过亿元」是两轮合计，不是单笔金额。",
+        "团队瞄准的是给材料研发人员用的模型，在开展实验之前帮助筛选方向。它还联合高校和产业伙伴公布 FrontierMat 评测，为比较模型在材料问题上的表现提供一个公开尺度。"
+      ],
+      "whyItMatters": "判断工具是否有实际价值，要看建议有多少能通过实验验证，以及团队能否在同样预算下减少无效试验。",
+      "caveats": [
+        "完成融资和公布评测不等于已有规模化工业部署。"
+      ],
+      "figures": [
+        "两轮合计超过 1 亿元"
+      ],
+      "publishedAt": "2026-12-14T14:15:00+08:00",
+      "publishedAtNote": "原发报道标为北京时间 12 月 14 日 14:15；交割的具体时刻未披露。",
+      "sources": [
+        {
+          "name": "AI 科技评论｜独家原发",
+          "url": "https://api.aitntnews.com/newDetail.html?newId=32175",
+          "role": "primary"
+        },
+        {
+          "name": "DoNews",
+          "url": "https://www.donews.com/news/detail/1/6799545.html",
+          "role": "secondary"
+        },
+        {
+          "name": "观点网",
+          "url": "https://www.guandian.hk/article/20261214/10097888.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未获可核验来源及使用条件的本轮融资或公司照片。"
+      }
+    },
+    {
+      "id": "2026-12-15-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Perplexity",
+      "headline": "Perplexity 称完成新一轮融资，估值 350 亿美元且获英伟达支持",
+      "standfirst": "创始人 Aravind Srinivas 披露融资已经完成，但没有披露这轮实际募了多少钱。",
+      "paragraphs": [
+        "TechCrunch 报道，Srinivas 在 LinkedIn 表示英伟达对该轮给予支持。该媒体同时指出，Perplexity 2025 年 9 月一轮融资的报道估值为 200 亿美元。两组数字描述的是投资人给整家公司的估价，不是实际融资额。",
+        "Perplexity 也在把业务从消费者搜索拓展到企业应用。企业如何把工具接进现有数据与设施，将决定它能否从一次性问答走进日常工作，而不只是靠新模型拉动使用。"
+      ],
+      "whyItMatters": "观察重点是企业用户是否长期续费、工具是否能嵌入真实流程，而不是把更高估值当成已经兑现的收入。",
+      "caveats": [
+        "本轮募资金额和英伟达实际出资额未公开。"
+      ],
+      "figures": [
+        "披露估值 350 亿美元"
+      ],
+      "publishedAt": "2026-12-15T04:41:00+08:00",
+      "publishedAtNote": "所列为 TechCrunch 报道时间；创始人在 12 月 14 日公开了此前完成的融资。",
+      "sources": [
+        {
+          "name": "Aravind Srinivas｜创始人原帖",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538273805308391425/",
+          "role": "primary"
+        },
+        {
+          "name": "TechCrunch｜引创始人披露",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "创始人原帖未附本轮配图，未核实第三方照片的授权。"
+      }
+    },
+    {
+      "id": "2026-12-15-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Tencent ASR",
+      "headline": "腾讯混元更新语音转写，覆盖粤语在内的九大汉语方言区",
+      "standfirst": "Hy ASR 3.0 加强了混合语言、长录音和有背景噪声场景的语音识别。",
+      "paragraphs": [
+        "腾讯列出的覆盖范围包括粤语、闽语、吴语、客家话、湘语等，以及多种官话次片区。系统还会参考上下文区分同音词；对粤语和普通话混说的素材，这比简单扩大一个词表更有用。",
+        "据 IT 之家转述，在腾讯选取的 24 个公开测试集上，普通话、英语、粤语和方言汇总的错误率在参评模型中最低；腾讯另有覆盖更多地域变体的内部评测。实际制作时，还是得用自己的录音比对漏字、错字和人名。"
+      ],
+      "whyItMatters": "如果要给粤语采访或对白做字幕，可以先拿一段口音明显、含英语夹杂的原声试跑，再决定要不要换工作流。",
+      "caveats": [
+        "上述成绩是厂商评测口径；接口与热词模式是否可用要看开放状态。"
+      ],
+      "figures": [
+        "9 大方言区；24 个公开测试集"
+      ],
+      "publishedAt": "2026-12-14T19:14:00+08:00",
+      "publishedAtNote": "IT 之家发布报道的北京时间。",
+      "sources": [
+        {
+          "name": "IT之家｜腾讯发布详情",
+          "url": "https://m.ithome.com/html/1041750.htm",
+          "role": "primary"
+        },
+        {
+          "name": "腾讯云产品文档",
+          "url": "https://cloud.tencent.com/document/product/1093/135476",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "原报道以评测图为主，未获可转载的相关官方产品照。"
+      }
+    },
+    {
+      "id": "2026-12-15-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Anthropic Policy",
+      "headline": "Anthropic 掌门上 CBS 谈限制竞速，同时主张美国保持 AI 领先",
+      "standfirst": "Dario Amodei 在《60 Minutes》专访中要求为前沿 AI 设护栏，却不赞成美国单方面放慢。",
+      "paragraphs": [
+        "采访中，Amodei 将前沿模型和普通软件作了区分：人们能看见它完成的工作，却并不完全理解模型内部为何做出这些判断。他也谈到科研机会，不认为所有研究和部署都应该按同一节奏处理。",
+        "这一立场的张力在于，前沿公司可以一边强调竞争压力，一边呼吁行业立规则。一项限制能否实行，最终要看明确的触发条件、谁负责监督，以及遇到问题时谁有权叫停。"
+      ],
+      "whyItMatters": "听企业承诺以前，可以先问它愿意公开哪些测试结果、在什么条件下会暂停发布。",
+      "caveats": [
+        "采访是管理层的政策主张，不是监管规则，也不是对特定模型风险的独立测定。"
+      ],
+      "figures": [
+        "CBS《60 Minutes》完整访谈"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "CBS 节目于美国当地 12 月 13 日播出，完整采访文字同批公开。",
+      "sources": [
+        {
+          "name": "CBS 采访文字稿",
+          "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/?intcid=CNR-02-0623",
+          "role": "primary"
+        },
+        {
+          "name": "CBS 采访要点",
+          "url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "节目照片可在 CBS 原文查看，未查到面向第三方的转载许可。"
+      }
+    }
+  ]
+}
