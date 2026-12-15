@@ -1,0 +1,419 @@
+{
+  "issueDate": "2026-12-15",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-15T12:02:28.213Z",
+  "retrievedThrough": "2026-12-15T12:02:28.213Z",
+  "slot": "20:00",
+  "slotNote": "北京时间 12 月 15 日 20:00 档；回溯近 48 小时，优先近 24 小时。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "本期 10 条、6 条主推。看长段落制作、站内投流、类型片融资和地区发行；缺图按条标注。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-15-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Kling",
+      "headline": "即梦首次接入快手可灵，四十五秒样片不必只在同一家平台试",
+      "standfirst": "快手先发布预览版，字节旗下即梦随后上线同一个视频模型。",
+      "paragraphs": [
+        "可灵 4.5 Preview 于 12 月 14 日向订阅用户开放，单次最长 45 秒；它允许先生成 480p 样片，再决定是否生成 1080p 成片。12 月 15 日，《科创板日报》报道即梦首次接入快手的可灵模型。两个动作放在一起看，重点是同一个模型多了一个创作入口。",
+        "做长段落时，可先用低清稿检查人物动作、空间走向和声音是否接上，再花更高成本出片。换入口也值得对照实际价格和可用功能，不要默认两边的套餐相同。"
+      ],
+      "whyItMatters": "低清样片先判断叙事和空间，再决定在哪个入口花钱出片。",
+      "caveats": [
+        "即梦的实际开放权限与收费以个人账号页面为准；预览版不保证镜头完全按时间码执行。"
+      ],
+      "figures": [
+        "45 秒；480p 样片／1080p 成片"
+      ],
+      "publishedAt": "2026-12-15T11:47:36+08:00",
+      "publishedAtNote": "即梦接入报道时间；快手发布为北京时间前一晚。",
+      "sources": [
+        {
+          "name": "可灵官方",
+          "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+          "role": "primary"
+        },
+        {
+          "name": "科创板日报",
+          "url": "https://api3.cls.cn/share/article/2562331?app=&os=CailianpressWeb&sv=872",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/041/808.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "PChome",
+          "url": "https://www.pchome.tech/article/news/bytedance-jimeng-kling-4-5-preview-sample-mode",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "发布封面为合成宣传视觉，未使用；没有确认可转载的相关实拍图。"
+      }
+    },
+    {
+      "id": "2026-12-15-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "PixVerse",
+      "headline": "爱诗科技发布 PixVerse V7，把对白和切点写进同一条时间轴",
+      "standfirst": "V7 接收十分之一秒粒度的时间戳，支持按时间标动作、对白与声音。",
+      "paragraphs": [
+        "爱诗科技 12 月 15 日推出 V7，可在同一份输入里使用文字、图片、音频与视频。官方列出的上限是 50 张参考图、5 段视频与 5 段音频，实际上传还受时长、格式和入口约束。它提供原生音频，也可输出不带字幕、音乐或旁白的干净素材。",
+        "厂商称，在其内部测试条件下，30 秒、480p 图生视频的中位生成时间约 100 秒。对做音乐片或广告的人，先拿同一条镜头查切点、口型和包材文字，比比较宣传片或只看一次跑完有用。"
+      ],
+      "whyItMatters": "可以把必须对齐音乐的几个点写进生成指令。",
+      "caveats": [
+        "时间戳是输入粒度，不是成片误差保证；耗时不是实际排队承诺。"
+      ],
+      "figures": [
+        "0.1 秒时间戳；30 秒样片内部测试约 100 秒"
+      ],
+      "publishedAt": "2026-12-15T09:39:00+08:00",
+      "publishedAtNote": "官方公众号转载所标时间；英文公告同日。",
+      "sources": [
+        {
+          "name": "PixVerse 官方",
+          "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+          "role": "primary"
+        },
+        {
+          "name": "澎湃新闻",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34702670",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-15/evening-02.webp",
+        "alt": "PixVerse｜V7 官方发布封面",
+        "credit": "PixVerse｜V7 官方发布封面",
+        "sourcePage": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+        "retrievedFrom": "https://media.pixverse.ai/asset/blog/pixverse-v7-press-cover.png?x-oss-process=style/cover-webp-large",
+        "retrievedAt": "2026-12-15T12:02:28.213Z"
+      }
+    },
+    {
+      "id": "2026-12-15-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "HBO Max",
+      "headline": "HBO Max 据报拿下三部 AI 电影的土耳其独家流媒体权",
+      "standfirst": "《Variety》报道，一家伊斯坦布尔制作公司的两部长片和一部短片进入同一笔交易。",
+      "paragraphs": [
+        "片单包括 Vikki Bardot 的 80 分钟实验剧情片《A Woman Asleep》、短片《Dreamt by Another》，以及 Alkan Avcıoğlu 的纪录片《Post Truth》。制作方是 Spongeworthy。《A Woman Asleep》曾进入德国科特布斯电影节竞赛；《Variety》称它计划于 2027 年先在土耳其约 20 个城市上映，再进入流媒体。",
+        "对独立制作人来说，这提供了一条可观察的发行路径：先把作品放进传统节展和本地院线，再卖单一地区的播放权。它不是面向全球的打包发行，也不说明平台会普遍采购生成式作品。"
+      ],
+      "whyItMatters": "生成式影片也可按传统节展、院线和地区窗口拆开谈。",
+      "caveats": [
+        "交易价格、实际在线播放日期及其他地区权利未披露。"
+      ],
+      "figures": [
+        "3 部；仅土耳其；1 部计划约 20 城上映"
+      ],
+      "publishedAt": "2026-12-14T19:40:53+08:00",
+      "publishedAtNote": "《Variety》独家原发时间（换算为北京时间）。",
+      "sources": [
+        {
+          "name": "Variety 独家",
+          "url": "https://variety.com/2026/digital/global/hbo-max-ai-generated-movies-turkey-1236973675",
+          "role": "primary"
+        },
+        {
+          "name": "Euronews 土耳其",
+          "url": "https://tr.euronews.com/2026/12/14/hbo-max-yapay-zekayla-uretilen-uc-turk-filminin-yayin-haklarini-satin-aldi",
+          "role": "secondary"
+        },
+        {
+          "name": "Türkiye Today",
+          "url": "https://www.turkiyetoday.com/culture/hbo-max-buys-3-ai-made-films-from-turkish-studio-in-rare-streaming-deal-3234561",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "原发影视剧照未核实转载条件。"
+      }
+    },
+    {
+      "id": "2026-12-15-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Hongguo",
+      "headline": "红果向制作方开放付费推广，真人短剧和漫剧都能加热",
+      "standfirst": "新工具「果条」让符合条件的版权方为已上架作品购买站内推荐曝光。",
+      "paragraphs": [
+        "据亿邦动力报道，红果于 12 月 14 日上线这一功能，覆盖真人短剧和漫剧，包括仿真人剧。投放对象是已经在红果发布的作品，因而调整的是上线后争取曝光的方式，不是放宽内容审核，也不是让广告主直接购买观众的完播或付费。",
+        "AI 漫剧团队可以把推广预算和制作预算拆开算。更值得观察的是同一部剧在付费和自然流量下的完播、追更与转化，避免把买到的曝光直接当成题材有自然需求。"
+      ],
+      "whyItMatters": "核算新剧的播放量时，值得区分付费曝光和自然推荐。",
+      "caveats": [
+        "具体开户资格、付费档位及自然推荐关系以创作者后台规则为准。"
+      ],
+      "figures": [
+        "真人短剧与漫剧；12 月 14 日上线"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 15 日公开报道回溯前一天的上线。",
+      "sources": [
+        {
+          "name": "华尔街见闻原发",
+          "url": "https://wallstreetcn.com/articles/3788134",
+          "role": "primary"
+        },
+        {
+          "name": "亿邦动力原发",
+          "url": "https://www.ebrun.com/20261215/728575.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未获可转载的现场或产品配图。"
+      }
+    },
+    {
+      "id": "2026-12-15-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Berlin EFM",
+      "headline": "柏林电影市场选中日本 AI 伴侣惊悚片，八个项目进入合拍推介",
+      "standfirst": "《Love Experience》获选的是融资与合拍推介，不是柏林电影节竞赛或成片首映。",
+      "paragraphs": [
+        "类型片市场 Frontières 于 12 月 14 日公布第二届 EFM Frontières Focus 名单，从上一届五个项目增加到八个。下津优太执导的《Love Experience》由日本、法国和美国联合开发，官方列为融资后期的恐怖惊悚项目，计划于 2027 年 2 月 13 日在柏林参与推介。",
+        "这里的 AI 是故事设定：以数字伴侣为切口，把亲密关系与依赖拍成恐怖类型片。创作者可借鉴的是题材如何先找到清晰类型和合拍路径，并不是有了 AI 标签就能拿到融资。"
+      ],
+      "whyItMatters": "AI 题材可用类型与人物推介，不等于必须用 AI 拍。",
+      "caveats": [
+        "名单未说明影片用生成式 AI 制作；入选市场项目不等于资金或发行已落实。"
+      ],
+      "figures": [
+        "8 个项目，上届 5 个"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "主办方公告标为 12 月 14 日，未列发表时刻。",
+      "sources": [
+        {
+          "name": "Frontières 官方名单",
+          "url": "https://frontieresmarket.com/en/news/2027-efm-frontieres-focus-lineup-announcement",
+          "role": "primary"
+        },
+        {
+          "name": "Frontières 项目页",
+          "url": "https://frontieresmarket.com/en/efm-focus/2027-edition",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未找到此项目可核验来源的独立剧照。"
+      }
+    },
+    {
+      "id": "2026-12-15-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Krea Touch",
+      "headline": "Krea 用代码做十二秒短片，观众还能在网页上按出布料褶皱",
+      "standfirst": "《Touch》同时交付成片、可操作的浏览器版本和可复用制作文件。",
+      "paragraphs": [
+        "Krea 公开了两版手指隔布接触的动画：第二只手晚半秒出现，同一动作从彼此靠近变成一方在回应另一方。团队用 GPT‑6.3 Astra 写代码来控制手的姿态、灯光和布料模拟，最终把部分逻辑移入网页，观众可以按住、移动、松开，看到面料随手势变化。",
+        "比起重抽整段视频，可编辑的模拟让导演只改一个节拍，再用同一视角比较表演。团队还给出原始笔记、渲染过程和轻量工程；完整版使用 Mac 的 Metal 图形框架。"
+      ],
+      "whyItMatters": "半秒调整可以单独测试，成片之外也可以保留观众能操作的版本。",
+      "caveats": [
+        "示例来自制作方；轻量版提供 Windows 命令，但团队称未在 Windows 上实测。"
+      ],
+      "figures": [
+        "12 秒；对照版本相差 0.5 秒"
+      ],
+      "publishedAt": "2026-12-14T00:00:00+08:00",
+      "publishedAtNote": "按页面发布元数据换算；文章显示当地 12 月 13 日。",
+      "sources": [
+        {
+          "name": "Krea 制作手记",
+          "url": "https://www.krea.ai/blog/touch",
+          "role": "primary"
+        },
+        {
+          "name": "Dev48 作品索引",
+          "url": "https://dev48.org/en/articles/touch-how-to-make-a-3d-film-with-gpt-63-astra",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-15/evening-06.webp",
+        "alt": "Krea｜《Touch》官方作品图",
+        "credit": "Krea｜《Touch》制作手记原始作品图（代码模拟画面）。",
+        "sourcePage": "https://www.krea.ai/blog/touch",
+        "retrievedFrom": "https://s.krea.ai/blog-posts/touch/Stills/Cover.jpg",
+        "retrievedAt": "2026-12-15T12:02:28.213Z"
+      }
+    },
+    {
+      "id": "2026-12-15-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Artificial",
+      "headline": "《Artificial》点映同日，编剧拆解如何把现实中的科技公司写成电影",
+      "standfirst": "编剧 Simon Rich 在《Vanity Fair》谈到，写这部片不只是重述一次高管被罢免的风波。",
+      "paragraphs": [
+        "影片以发生在人工智能产业里的真实人物和争议为出发点。Rich 在 12 月 15 日刊出的访谈中解释，剧本一方面要让不熟悉 AI 的观众跟上，另一方面也要保留业内人对于技术后果截然不同的认识。美国部分影院当日安排提前点映，不等于已经全面公映。",
+        "这给创作者一个取舍：解释技术时，先看角色在同一个场景里如何理解它，再决定观众必须知道多少背景。记者的采访和影片叙事是两个层次，不能用银幕对白给真实人物补事实。"
+      ],
+      "whyItMatters": "改编科技事件时，可以把技术解释落在角色的选择上。",
+      "caveats": [
+        "这是编剧对改编的说明，不是电影使用生成式工具制作的证据。"
+      ],
+      "figures": [
+        "12 月 15 日部分影院点映"
+      ],
+      "publishedAt": "2026-12-15T19:00:00+08:00",
+      "publishedAtNote": "所列为《Vanity Fair》原发时间；美国点映按当地日期。",
+      "sources": [
+        {
+          "name": "Vanity Fair 编剧原访谈",
+          "url": "https://www.vanityfair.com/story/simon-rich-artificial-script",
+          "role": "primary"
+        },
+        {
+          "name": "影片官网",
+          "url": "https://artificial.movie/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "原发报道人像未核实转载条件。"
+      }
+    },
+    {
+      "id": "2026-12-15-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "James Gray",
+      "headline": "詹姆斯·格雷用三十五毫米胶片拍新片，反问 AI 能否模仿情绪",
+      "standfirst": "接受路透社采访时，格雷把 AI 讨论拉回导演实际选择的画面和表演。",
+      "paragraphs": [
+        "谈到由亚当·德赖弗、斯嘉丽·约翰逊和迈尔斯·特勒出演的《Paper Tiger》，导演詹姆斯·格雷说，他对 AI 反而有一点乐观：它让人重新注意到，人类情绪的幅度并不容易仿造。他也在采访中透露，新片用 35 毫米胶片拍摄，并用了《教父》用过的镜头。",
+        "与其把拍摄材料当立场标语，不如把这次选择当作导演实践：当各种制作方式都能模仿一种外观，影片仍需要把演员的细微反应和摄影的取舍放到故事里检验。"
+      ],
+      "whyItMatters": "演员的细微反应与摄影的取舍，有时比风格相似更重要。",
+      "caveats": [
+        "他表达的是个人判断，并未公布实证测试或行业规则。"
+      ],
+      "figures": [
+        "35 毫米胶片"
+      ],
+      "publishedAt": "2026-12-15T05:29:43+08:00",
+      "publishedAtNote": "路透社 12 月 14 日 21:29 UTC 刊出。",
+      "sources": [
+        {
+          "name": "Reuters 原访谈",
+          "url": "https://www.reuters.com/lifestyle/ai-could-force-filmmakers-toward-more-personal-storytelling-says-paper-tiger-2026-12-14/",
+          "role": "primary"
+        },
+        {
+          "name": "RTÉ 爱尔兰公共广播｜转载及现场采访",
+          "url": "https://www.rte.ie/entertainment/2026/1214/1602914-paper-tiger-director-james-gray-on-the-future-of-cinema/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "原发采访照片未核实转载条件。"
+      }
+    },
+    {
+      "id": "2026-12-15-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Pentera",
+      "headline": "一条三十秒 AI 广告有机会进赛前电视档，但投稿就涉及授权",
+      "standfirst": "品牌报名页主打电视曝光，规则写得更窄：指定地方台档位，且不保证播出。",
+      "paragraphs": [
+        "Pentera 征集为其产品制作的 AI 广告，要求参赛者同时把作品发到 LinkedIn。12 月 15 日，《The Generated》逐项比对宣传页和正式条款：第一名对应的是美国湾区 KGO‑TV 的赛前时段，并非全国比赛正赛插播；品牌给这个档位标示约 1.5 万美元价值，并列出不保证播出的情形。",
+        "正式条款的永久、不可撤销许可适用于所有投稿，覆盖为参赛制作的版本、提示词和工程文件，不限得奖作品。交片前读条款，先确认音乐、肖像和素材的权利能否覆盖这些用途。"
+      ],
+      "whyItMatters": "品牌邀约的曝光价值与授权成本要一起算。",
+      "caveats": [
+        "1.5 万美元为品牌对时段的估值，不是现金奖金。"
+      ],
+      "figures": [
+        "30 秒；KGO-TV 赛前地方档"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 15 日原发条款核查；活动并非当天首次发布。",
+      "sources": [
+        {
+          "name": "The Generated 条款核查",
+          "url": "https://thegenerated.com/stories/pentera-big-game-ai-ad-license-20261215",
+          "role": "primary"
+        },
+        {
+          "name": "Pentera 规则原文",
+          "url": "https://go.pentera.io/hubfs/Pentera%202027%20Big%20Game%20Ad%20Challenge%20-%20Terms%20and%20Conditions.pdf",
+          "role": "secondary"
+        },
+        {
+          "name": "Pentera 活动页",
+          "url": "https://go.pentera.io/pentera-big-game-ad-campaign",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "不使用活动页生成式广告示意图。"
+      }
+    },
+    {
+      "id": "2026-12-15-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Perfect World",
+      "headline": "完美世界披露《弈·1592》制作路径，从数字资产延伸到剪辑",
+      "standfirst": "公司以一部历史谍战网络故事片，说明哪些环节已纳入其影视 AI 流程。",
+      "paragraphs": [
+        "完美世界 12 月 15 日公告，公司的 AI 中台在中国数字文娱大会上获选创新案例。比名单更值得看的是项目拆分：公司称参与联合开发的《弈·1592》，把生成式工具放进策划、数字资产、分镜与剪辑，不只是给个别镜头补特效。该项目也被列入北京 AIGC 视听产业创新中心年度精品项目。",
+        "这并不能证明历史题材可以全自动制作，但提示团队可把协作重点放在资产和分镜交接：谁确认版本、谁判断时代细节、谁负责最后剪辑，应比宣称用了多少模型更早确定。"
+      ],
+      "whyItMatters": "明确素材交接和人工审核，才能判断全流程应用是否有效。",
+      "caveats": [
+        "公司未提供成片上线日期、实际成本、人力节约或可公开验证的成片。"
+      ],
+      "figures": [
+        "4 个公开列明的制作环节"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 15 日公司公告；大会 12 月 11–13 日举行。",
+      "sources": [
+        {
+          "name": "完美世界官方公告",
+          "url": "https://www.pwrd.com/cn/news/press/p2026/20261215/89341.shtml",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未核实大会现场图的来源与使用条件。"
+      }
+    }
+  ]
+}
