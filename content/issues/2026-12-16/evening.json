@@ -1,0 +1,419 @@
+{
+  "issueDate": "2026-12-16",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-16T12:01:47.704Z",
+  "retrievedThrough": "2026-12-16T12:01:47.704Z",
+  "slot": "20:00",
+  "slotNote": "北京时间 12 月 16 日 20:00 档；回溯近 48 小时，优先近 24 小时。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "本期 10 条，6 条主推。从镜头续拍、授权 IP 到短剧分账与影院发行。缺图逐条标明。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-16-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Seedance",
+      "headline": "火山引擎发布 Seedance 2.6，两版本把镜头编辑和续拍放到台前",
+      "standfirst": "新版不只生成新镜头，也重点强化改已有镜头、接着拍和复用参考。",
+      "paragraphs": [
+        "12 月 16 日，火山引擎在上海 FORCE 大会发布 Seedance 2.6，宣布旗舰版和 Flash 版，接口计划近期上线。大会介绍的新方向包括参考素材使用、视频编辑、镜头延长，以及更稳定的运动画面、人物表演和内容一致性。两版本同台宣布，不等于所有入口已同步开放。",
+        "对已经剪到一半的短片，值得先测坏掉的那个镜头：保住角色、背景和动作方向，只改指定细节，然后接长到下一个切点。能不能省下一轮返工，比一次生成一条漂亮样片更能判断它是否适合进正式制作。"
+      ],
+      "whyItMatters": "用同一个待修镜头比较续拍和局部修改，不必先重做整段。",
+      "caveats": [
+        "接口上线日、账号资格和实际价格仍以正式文档为准。"
+      ],
+      "figures": [
+        "旗舰版与 Flash 版"
+      ],
+      "publishedAt": "2026-12-16T16:39:00+08:00",
+      "publishedAtNote": "动点科技报道时间；大会同日。",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www2.xinhuanet.com/tech/20261216/7e9247ce38114fc1bdc0d2569e20eefe/c.html",
+          "role": "primary"
+        },
+        {
+          "name": "动点科技",
+          "url": "https://cn.technode.com/post/2026-12-16/bytedance-seedance-26-video-editing/",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/042/676.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "科创板日报",
+          "url": "https://api3.cls.cn/share/article/2563503?app=stib&os=ios&sv=683",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未核实有合适署名与使用条件的相关实拍图，不使用生成图或无关占位。"
+      }
+    },
+    {
+      "id": "2026-12-16-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Rights",
+      "headline": "火山引擎在 FORCE 披露近百个授权 IP 已上线，李连杰动作片进入演绎场景",
+      "standfirst": "此前是预计上架，本次披露的是上线进展；授权范围仍要逐项查。",
+      "paragraphs": [
+        "新华社 12 月 16 日的大会报道记载，火山引擎的 AI 版权商业化平台已有近百个 IP 上线，其中包括李连杰及其经典动作电影。12 月初平台公开的是版权安全沙箱及近期上架计划，这次的新信息是大会对上线状态的披露。现场用经典动作片做演绎示范，不意味着每类作品都采用同一套授权合同。",
+        "对短片团队，真正值得关注的是能否在生成前把素材、人物形象、二创、发布渠道和商业用途一起确认。这样即使能在沙箱里做出一条演示，也不会把测试资格误当作广告、院线或全球社媒的发行许可。"
+      ],
+      "whyItMatters": "AI 翻拍的制作流程开始把版权确认前移，而不是等成片再补。",
+      "caveats": [
+        "近百个是大会披露的整体数量；未核验每条 IP 的权限或报价。"
+      ],
+      "figures": [
+        "近百个 IP（大会披露）"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "新华社大会报道标注 12 月 16 日。",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www2.xinhuanet.com/tech/20261216/7e9247ce38114fc1bdc0d2569e20eefe/c.html",
+          "role": "primary"
+        },
+        {
+          "name": "快科技",
+          "url": "https://news.mydrivers.com/1/1173/1173823.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家 12 月初报道",
+          "url": "https://www.ithome.com/1/036/003.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未核实有合适署名与使用条件的相关实拍图，不使用生成图或无关占位。"
+      }
+    },
+    {
+      "id": "2026-12-16-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Microdrama",
+      "headline": "韩国手游发行商上线 HypeReels，早期创作者可拿百分百净收入",
+      "standfirst": "这不是流水全归创作者：应用商店手续费和运营成本先扣。",
+      "paragraphs": [
+        "Supercent 发布 HypeReels，面向英语市场发行 AI 微短剧与动画，同时开启制作端 HypeStudio 的封闭测试。厂商公开的初期分账是：扣除商店手续费和运营成本后，平台不再从早期参与者的净收益里额外抽成。这是韩国手游发行商把买量和受众反馈经验带入短剧发行的一次实质动作。",
+        "对想试海外短剧的团队，比头条上的百分比更关键的是合同中的费用定义和报表：同一部剧如果要买量，费用由谁负担、从哪一层先扣，最后能拿到的数会不同。已有可交付作品的团队更容易拿自身成本对照。"
+      ],
+      "whyItMatters": "出现了一个明确披露净收入分账口径的英语短剧入口。",
+      "caveats": [
+        "早期政策不代表永久零抽成；不等于有保底或已经开放全部制作功能。"
+      ],
+      "figures": [
+        "早期参与者 100% 净收入"
+      ],
+      "publishedAt": "2026-12-14T21:00:00+08:00",
+      "publishedAtNote": "公司当地 12 月 14 日发布；Net Influencer 12 月 15 日报道。",
+      "sources": [
+        {
+          "name": "Supercent 官方公告",
+          "url": "https://www.prnewswire.com/news-releases/supercent-takes-its-hit-making-formula-beyond-gaming-launching-hypereels-to-win-the-global-microdrama-market-302966092.html",
+          "role": "primary"
+        },
+        {
+          "name": "Net Influencer",
+          "url": "https://www.netinfluencer.com/mobile-game-publisher-supercent-launches-ai-microdrama-platform-hypereels/",
+          "role": "secondary"
+        },
+        {
+          "name": "Vertical Observer",
+          "url": "https://verticalobserver.com/news/2026-12-14-supercent-launches-hypereels/",
+          "role": "secondary"
+        },
+        {
+          "name": "创作者页",
+          "url": "https://supercent.io/hypereels",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未核实有合适署名与使用条件的相关实拍图，不使用生成图或无关占位。"
+      }
+    },
+    {
+      "id": "2026-12-16-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "PixVerse",
+      "headline": "PixVerse V7 把原生音频带进一分钟测试模式，官方称单次最多四十镜",
+      "standfirst": "有声长段落进入测试，但不是所有账号都能直接生成一分钟。",
+      "paragraphs": [
+        "PixVerse 12 月 15 日发布 V7。官方把最长 60 秒、生成时同时带声音的模式标为测试功能，说明单次最多 40 个镜头、最高 2K；提示词可写到 0.1 秒粒度，用来交代切点、动作、对白或声音。上线公告还列出文字、图片、视频与音频可以混合做参考。",
+        "这次更值得看的不是单个镜头是否漂亮，而是上一个动作怎么接到下一个，人物关系和声音是否连续。测试时可以先锁人物与主场景，再用同一段对白检查声音落点和反打，避免把分镜、声音、角色全换了之后，仍说不清是哪一步出错。"
+      ],
+      "whyItMatters": "开始可以拿一段完整小戏检查连戏，而不只做孤立样片。",
+      "caveats": [
+        "0.1 秒是提示词输入粒度，不等于可承诺的成片误差；长模式仍是测试。"
+      ],
+      "figures": [
+        "60 秒测试；最多 40 镜；最高 2K"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "官方全球发布页日期为 12 月 15 日。",
+      "sources": [
+        {
+          "name": "PixVerse 官方",
+          "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+          "role": "primary"
+        },
+        {
+          "name": "澎湃新闻",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34702670",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未核实有合适署名与使用条件的相关实拍图，不使用生成图或无关占位。"
+      }
+    },
+    {
+      "id": "2026-12-16-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Screening",
+      "headline": "Dreamina 公布《Gods Don’t Give Gifts》首尔场，将安排正片与映后问答",
+      "standfirst": "12 月 20 日首尔开场，节目单把影片时段和主创交流分开列出。",
+      "paragraphs": [
+        "Dreamina 与 FBRC 为 Zack London 的科幻动画长片发布首尔特别场安排。活动页列出 12 月 20 日当地 19:00 开映、20:50 映后制作团队问答。影片由四段相连的故事组成；活动还单独安排创作者支持计划与合作介绍。相比只写巡演城市的预告，这次能看到放映和交流各自发生在什么时候。",
+        "对创作者来说，首尔场是一个可观察的发行设计：正片作为影院内容，工具展示、合作说明和映后交流则另外排，不必把影片变成产品演示。对当地观众，活动有申请入口，但地址须按主办方通知领取。"
+      ],
+      "whyItMatters": "可以用公开节目单区分哪段是正片、哪段是产品和主创交流。",
+      "caveats": [
+        "申请需审核；首尔节目单不证明上海闭门场会放同一部片。"
+      ],
+      "figures": [
+        "12 月 20 日；19:00 开映／20:50 映后（首尔）"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 16 日随巡演团队公开转发；活动日期为 12 月 20 日。",
+      "sources": [
+        {
+          "name": "Dreamina 主办方活动页",
+          "url": "https://luma.com/rplstpmb",
+          "role": "primary"
+        },
+        {
+          "name": "FBRC 巡演通报",
+          "url": "https://commonthread.beehiiv.com/p/shanghai-seoul-travels",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未核实有合适署名与使用条件的相关实拍图，不使用生成图或无关占位。"
+      }
+    },
+    {
+      "id": "2026-12-16-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Editing",
+      "headline": "OpenAI 展示用语音操作 Premiere，剪辑指令开始直接落到时间线",
+      "standfirst": "官方演示的重点是让助手操作现有软件，不是生成一支新视频。",
+      "paragraphs": [
+        "OpenAI 在 12 月 14 日发布 Skydive，北京时间已是 12 月 15 日。它通过 ChatGPT 的 Mac 客户端查看屏幕并点击、输入、操作现有应用；发布演示里，剪辑师在 Premiere 中用口头指令让助手操作，自己看着执行结果。这和在对话框里只给一份剪辑建议不同，动作发生在原有软件界面。",
+        "适合先试的是低风险、容易复查的小步骤，例如在工程副本里整理素材或执行一处明确的时间线调整。切点、节奏和声音之间的判断仍由剪辑师定，最后也需要逐帧对照原素材，不能把示例里一次成功当成整条后期流程已经自动化。"
+      ],
+      "whyItMatters": "能在已有剪辑器里边说边改，不需要改变整条后期工具链。",
+      "caveats": [
+        "首发限符合条件的 macOS 用户，不支持 Windows；演示不代表支持每种操作。"
+      ],
+      "figures": [
+        "官方 Premiere 演示；初期 macOS"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "官方发布为美西 12 月 14 日，北京时间 12 月 15 日。",
+      "sources": [
+        {
+          "name": "OpenAI 官方",
+          "url": "https://openai.com/index/meet-skydive/",
+          "role": "primary"
+        },
+        {
+          "name": "Premiere 官方演示",
+          "url": "https://www.youtube.com/watch?v=HyCI00V-rDA",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未核实有合适署名与使用条件的相关实拍图，不使用生成图或无关占位。"
+      }
+    },
+    {
+      "id": "2026-12-16-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Kling",
+      "headline": "可灵四十五秒预览版接入 fal，低清草稿与高清成片分成两步",
+      "standfirst": "这一入口公开了草稿转成片接口，可把第一次试错和最终出片拆开。",
+      "paragraphs": [
+        "可灵 4.5 Preview 公布了最长 45 秒的单次生成，并开放 480p 草稿与 1080p 成片。fal 列出文生视频、图生视频与草稿转成片入口；先把节奏、镜头过渡和对白方向跑一遍，再决定是否把这份草稿送去输出。此处讨论的是 fal 的制作方式，不是即梦的订阅或收费。",
+        "动作片可以先固定开头和结尾，再重点看人物是否交换了位置、道具是否突然换手、近景物体是否真的有遮挡。确定这些问题不妨碍叙事后才花高清额度。若还要锁更多角色参考，不能假设预览接口和旧版的参考输入相同。"
+      ],
+      "whyItMatters": "脚本长段落可先通过低清版本排除方向错误，再花高清额度。",
+      "caveats": [
+        "预览版功能、时长和收费以各入口为准；草稿也不是逐帧锁定。"
+      ],
+      "figures": [
+        "3–45 秒；480p 草稿／1080p 成片"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "可灵官方页为 12 月 14 日，亦见 15 日多平台接入报道。",
+      "sources": [
+        {
+          "name": "可灵官方",
+          "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+          "role": "primary"
+        },
+        {
+          "name": "fal 草稿转成片",
+          "url": "https://fal.ai/models/kling/v4.5-preview/draft-to-video",
+          "role": "secondary"
+        },
+        {
+          "name": "Higgsfield 说明",
+          "url": "https://higgsfield.ai/creator-hub/changelog/2026-12",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未核实有合适署名与使用条件的相关实拍图，不使用生成图或无关占位。"
+      }
+    },
+    {
+      "id": "2026-12-16-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Production",
+      "headline": "AI 漫剧团队把写提示词与挑镜头交给同一工种，制作瓶颈移向选择",
+      "standfirst": "《北京青年报》采访的从业者要补镜头、改镜头，还要判断哪些画面能剪到一起。",
+      "paragraphs": [
+        "《北京青年报》12 月 16 日刊出的采访勾勒出 AI 漫剧里的一个具体工种：前期团队先拆剧本和分镜，俗称「抽卡师」的从业者把动作、表情、光影、运镜写成生成要求，再从结果中挑镜头、补缺口，最后交剪辑。报道同时采访不同团队，没有把单一公司的产量当行业标准。",
+        "这份分工提醒制作方，报价不能只按生成时长算。人物在相邻镜头是否看向同一方向、一段动作能否分几次生成后剪在一起、补镜需要几次复审，都属于实际工时。确认谁有最终选镜权，比把生成次数压到最低更直接影响成片。"
+      ],
+      "whyItMatters": "试片预算应给选镜、补镜和交接留出时间，而不只有算力。",
+      "caveats": [
+        "采访中的效率和人力说法来自个别团队，不是行业普查。"
+      ],
+      "figures": [
+        "分镜到生成、选镜、补镜再交剪辑"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "中新网 12 月 16 日 07:31 刊载北京青年报采访，不作为首次报道时刻。",
+      "sources": [
+        {
+          "name": "北京青年报原采访（中新网刊载）",
+          "url": "https://www.chinanews.com/cj/2026/12-16/10749420.shtml",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未核实有合适署名与使用条件的相关实拍图，不使用生成图或无关占位。"
+      }
+    },
+    {
+      "id": "2026-12-16-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Commercials",
+      "headline": "五款模型同做四道广告题，Commercial Bench 开放成片盲比",
+      "standfirst": "同一道广告题的作品并排放，观众先选，再看是谁做的。",
+      "paragraphs": [
+        "Boring Marketing 公开 Commercial Bench，将五款模型在四道广告题中的输出整理成可对比的广告短片。实验页把观众选择和机器评审分开显示，先看创意、节奏、卖点是否读得懂，再揭晓模型。这比把各家公司最满意的一支宣传片放在一起，更容易比较交付同一份简报会出现的差异。",
+        "这个实验可以照搬到自己的提案测试：给每个方案相同的产品信息、素材和限制，不先告诉同事用了哪个模型；一轮看故事和产品，另一轮再看制作难度。盲选偏好可以辅助判断，但不能替代真正投放后才测得到的完播、点击和销售表现。"
+      ],
+      "whyItMatters": "提供一种能拿同题成片直接比较的广告创意评审方法。",
+      "caveats": [
+        "只有四道题；不是媒体投放实验，也不是通用模型榜单。"
+      ],
+      "figures": [
+        "5 款模型 × 4 道广告题"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "原作者 12 月 14 日美西发布，北京时间 12 月 15 日。",
+      "sources": [
+        {
+          "name": "Boring Marketing 实验页",
+          "url": "https://boringmarketing.com/labs",
+          "role": "primary"
+        },
+        {
+          "name": "作者发布帖",
+          "url": "https://x.com/boringmarketer/status/2132508485002711432",
+          "role": "secondary"
+        },
+        {
+          "name": "Daily Design 对照",
+          "url": "https://studios.greatcreations.art/daily-design/editions/2026-12-14/noon.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未核实有合适署名与使用条件的相关实拍图，不使用生成图或无关占位。"
+      }
+    },
+    {
+      "id": "2026-12-16-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Costs",
+      "headline": "短视频平台公开九百余次完成渲染，六十秒成片价差超过四倍",
+      "standfirst": "Kineo 公布的是其用户在该平台完成渲染的成本和用时，不是画质评测。",
+      "paragraphs": [
+        "Kineo 12 月 16 日的公开数据页显示，近 90 天完成渲染 921 次，排除了创始人和测试账号。同一站点的 60 秒成片示例里，MiniMax H3 Turbo 为 35 点、普通 H3 为 45 点，Seedance 2.5 为 150 点。Kineo 也分别公开从请求到成片的中位耗时，但不同模型对应的用法并不完全一样。",
+        "这组数据最适合用来提醒团队不要把一个镜头的标价直接当整部短片的预算。要从实际工作流里记录成片时长、重试和等待，再按旁白段落、说话人物和大场面各自选择工具。平台点数只适合在站内核算，与厂商的接口价格不是一回事。"
+      ],
+      "whyItMatters": "用完成一条成片的成本来比较，比看单次生成标价更贴近交付。",
+      "caveats": [
+        "只统计完成渲染，不包含失败率、画质或人工后期成本；数字随滚动窗口变化。"
+      ],
+      "figures": [
+        "921 次完成渲染；60 秒为 35、45 或 150 点"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 16 日公开数据页快照；滚动样本。",
+      "sources": [
+        {
+          "name": "Kineo 原始统计",
+          "url": "https://www.usekineo.com/seedance-vs-veo-vs-kling",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未核实有合适署名与使用条件的相关实拍图，不使用生成图或无关占位。"
+      }
+    }
+  ]
+}
