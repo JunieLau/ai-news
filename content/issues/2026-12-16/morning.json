@@ -1,0 +1,434 @@
+{
+  "issueDate": "2026-12-16",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-16T01:05:57.073Z",
+  "retrievedThrough": "2026-12-16T01:05:57.073Z",
+  "slot": "10:00",
+  "slotNote": "北京时间 12 月 16 日 09:00 档，近 48 小时取材，优先近 24 小时。",
+  "title": "AI新闻速报",
+  "editorsNote": "本期 10 条，6 条主推。关注 CPU 算力长约、中国大陆的苹果智能、英国的 AI 助手接入规则，以及可编辑的三维资产。两张官方配图；其余缺图如实标注。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-16-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Cloudflare CPU Deal",
+      "headline": "Cloudflare 签下逾 86 亿美元协议，最大一笔买的是 CPU 算力",
+      "standfirst": "美国一家未具名 AI 公司签下七年合同，其中 79 亿美元用于通用处理器基础设施。",
+      "paragraphs": [
+        "Cloudflare 于美国当地 12 月 14 日披露，合同还包括逾 7.5 亿美元云服务承诺。合同额分多年履行，不等于当季收入。公司预计到 2027 财年第二季度末先交付约 45% 的 CPU 算力容量，到该财年年底再完成部署。",
+        "相比用 GPU 训练模型，这笔订单采购的是跑工具、代码和其他通用任务所需的 CPU 基础设施。模型每次调用外部工具都要有系统执行，规模足够大时，这部分成本也会成为长约。"
+      ],
+      "whyItMatters": "看智能体的成本，别只看模型调用价格，也要看它执行操作用掉多少计算资源。",
+      "caveats": [
+        "买方未披露，交付时间和资本支出均为公司预期。"
+      ],
+      "figures": [
+        "逾 86 亿美元；7 年；79 亿美元 CPU 合同"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "合同公告当地 12 月 14 日；路透跟进于北京时间 12 月 15 日 06:17。",
+      "sources": [
+        {
+          "name": "Cloudflare 公告",
+          "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
+          "role": "primary"
+        },
+        {
+          "name": "SEC 披露",
+          "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "Reuters｜Fidelity 收录",
+          "url": "https://www.fidelity.com/news/article/default/202612141731RTRSNEWSCOMBINED_KCN3XJ2R3-OUSBS_1",
+          "role": "secondary"
+        },
+        {
+          "name": "The Information",
+          "url": "https://www.theinformation.com/briefings/cloudflare-announces-8-6-billion-deal-unnamed-customer",
+          "role": "secondary"
+        },
+        {
+          "name": "Investor's Business Daily",
+          "url": "https://www.investors.com/news/technology/cloudflare-stock/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-16/morning-01.webp",
+        "alt": "Cloudflare 官方公告的品牌配图。",
+        "credit": "资料图｜Cloudflare · 本次官方公告附带的品牌配图，不是设施现场。",
+        "sourcePage": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
+        "retrievedFrom": "https://www.cloudflare.com/_emdash/api/media/file/01M9V4F893FW2EP45DBA4446KR.01M9V4F8PJ5FFY0R15N64534KZ.png",
+        "retrievedAt": "2026-12-16T01:05:57.073Z"
+      }
+    },
+    {
+      "id": "2026-12-16-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Apple Intelligence China",
+      "headline": "苹果智能随 27.3 登陆中国大陆，千问接入三项系统功能",
+      "standfirst": "支持设备更新后可用首批苹果智能功能，部分 Siri、写作工具和视觉智能请求可接入千问。",
+      "paragraphs": [
+        "苹果 12 月 15 日在中国新闻稿宣布，首批功能随 iOS、iPadOS 和 macOS 的 27.3 更新落地，包括实时翻译、文字校对和摘要，以及照片消除。千问是部分体验里的接入选项，并非接管每项系统功能。",
+        "苹果列出的兼容设备包括 iPhone 15 Pro 和 15 Pro Max、iPhone 16 系列及后续适用机型，另有符合条件的 Mac 和 iPad。设备和 Siri 语言需同时设为简体中文或英文；部分能力仍受机型或地区限制。"
+      ],
+      "whyItMatters": "系统里的写作和翻译入口开始能直接使用，不必先打开独立聊天应用。",
+      "caveats": [
+        "这不是 WWDC 2026 公布的下一代 Siri AI。"
+      ],
+      "figures": [
+        "27.3；3 个千问接入入口"
+      ],
+      "publishedAt": "2026-12-15T08:23:00+08:00",
+      "publishedAtNote": "苹果中国公告日期为 12 月 15 日；MacRumors 原发 12 月 14 日 16:23 PST。",
+      "sources": [
+        {
+          "name": "Apple 中国新闻稿",
+          "url": "https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/",
+          "role": "primary"
+        },
+        {
+          "name": "TechNode",
+          "url": "https://technode.com/2026/12/15/apple-intelligence-launches-in-china-with-alibaba-qwen-integration/",
+          "role": "secondary"
+        },
+        {
+          "name": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/",
+          "role": "secondary"
+        },
+        {
+          "name": "TechTimes",
+          "url": "https://www.techtimes.com/articles/332605/20261215/apple-intelligence-launches-china-alibaba-qwen-behind-sign-siri-ai-withheld.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-16/morning-02.webp",
+        "alt": "Apple 官方新闻稿展示 iPhone、iPad、Mac 上的苹果智能。",
+        "credit": "Apple｜中国大陆上线公告的官方产品图，展示三类支持设备。",
+        "sourcePage": "https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/",
+        "retrievedFrom": "https://www.apple.com.cn/newsroom/images/2026/12/apple-intelligence-features-are-available-to-users-in-china/tile/Apple-Intelligence-hero-lp.jpg.og.jpg?202612151502",
+        "retrievedAt": "2026-12-16T01:05:57.073Z"
+      }
+    },
+    {
+      "id": "2026-12-16-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "WhatsApp Competition",
+      "headline": "英国下临时令，Meta 须让竞品 AI 助手继续留在 WhatsApp",
+      "standfirst": "竞争监管机构要求保持调查开始前的接入条件，暂时阻止 Meta 把第三方 AI 助手踢出平台。",
+      "paragraphs": [
+        "英国竞争与市场管理局在 12 月 9 日启动调查，关注 Meta 是否利用 WhatsApp 的入口优势偏袒自家助手 Muse。12 月 14 日公布的临时命令要求 Meta 在调查期间让竞争对手按原有条件继续接入。",
+        "监管者解释，等最终裁定再处理，可能已经错过新服务刚开始争取用户的阶段。命令针对英国，重点是现有助手能否继续提供服务，不是要求 Meta 在全球改变政策，也没有为所有新开发者自动开放入口。"
+      ],
+      "whyItMatters": "AI 助手能否出现在用户常用的聊天软件里，和模型本身能不能用一样重要。",
+      "caveats": [
+        "临时措施不等于认定 Meta 已违反竞争法。"
+      ],
+      "figures": [
+        "12 月 9 日立案；12 月 14 日临时令"
+      ],
+      "publishedAt": "2026-12-15T02:29:00+08:00",
+      "publishedAtNote": "监管命令为英国当地 12 月 14 日；路透原发 18:29 UTC。",
+      "sources": [
+        {
+          "name": "英国 CMA",
+          "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters｜Fidelity 收录",
+          "url": "https://www.fidelity.com/news/article/company-news/202612141417RTRSNEWSCOMBINED_KCN3XJ2C0-OUSBS_1",
+          "role": "secondary"
+        },
+        {
+          "name": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/antitrust/meta-ordered-to-allow-ai-rivals-access-to-whatsapp-by-uk",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "政府公告为文字，未核实可使用的现场或相关官方照片。"
+      }
+    },
+    {
+      "id": "2026-12-16-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Seed3D",
+      "headline": "字节发布 Seed3D 3.0，六视角建模最高支持 8K 纹理",
+      "standfirst": "新模型用一到六张参考图生成三维资产，可以拆分部件并单独重做细节。",
+      "paragraphs": [
+        "字节 Seed 团队 12 月 14 日公布，几何精度最高支持其标注的 4K 档，纹理最高 8K。单张参考图看不到背面时，可以补侧面和背面。对只需要返修一个部件的资产，先拆分再细化，不用把整件重新生成。",
+        "即梦已上线该模型；火山引擎及 BytePlus 的接口按公告仍是后续安排。这里的尺寸指标描述的是资产生成设置，不是视频画质，也不能直接推断模型适合实时游戏或无需拓扑整理。"
+      ],
+      "whyItMatters": "做分镜道具时，多视角参考和局部返修比单纯拉高纹理更能减少重复劳动。",
+      "caveats": [
+        "薄件、小字、细部连接仍应逐项检查。"
+      ],
+      "figures": [
+        "1–6 张参考图；最高 4K 几何、8K 纹理"
+      ],
+      "publishedAt": "2026-12-14T20:57:00+08:00",
+      "publishedAtNote": "字节官方为北京时间 12 月 14 日；同日 20:57 有公开交叉报道。",
+      "sources": [
+        {
+          "name": "字节 Seed 官方公告",
+          "url": "https://seed.bytedance.com/zh/blog/introducing-seed3d-3-0-finer-detail-more-control",
+          "role": "primary"
+        },
+        {
+          "name": "TechNode",
+          "url": "https://technode.com/2026/12/15/bytedance-launches-seed3d-3-0-with-multi-view-references-and-part-level-editing/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "官方示例为生成资产；未用生成示意占位。"
+      }
+    },
+    {
+      "id": "2026-12-16-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Unified ChatGPT",
+      "headline": "ChatGPT 合并 Chat 和 Work，复杂任务不用再切标签页",
+      "standfirst": "一个对话里能从即时问答转为较高推理；中等推理以上可操作云端文件和内置浏览器。",
+      "paragraphs": [
+        "OpenAI 在 12 月 14 日的更新说明确认，原有 Chat 和 Work 标签会逐步合并。用户可在输入框调整推理强度，开启自动切换，也可以直接从较高档位开始。网页、手机和桌面端面向 Plus、Pro 和 Business 分批推出，企业版先测试。",
+        "ChatGPT 和 Codex 共用使用额度，但 Codex 仍是桌面端里的独立体验。用完额度后，即时纯文字聊天仍可用；这不表示浏览器操作和云端文件工具也不受额度约束。"
+      ],
+      "whyItMatters": "写创意简报时可以直接在原对话转入文件制作，少一次复制背景和另开工作区。",
+      "caveats": [
+        "这是入口和界面的变化，并非新的模型发布或人人当日可用。"
+      ],
+      "figures": [
+        "中等推理及以上启用网页与文件操作"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "OpenAI 更新说明列 12 月 14 日，未标具体钟点。",
+      "sources": [
+        {
+          "name": "OpenAI 更新说明",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "role": "primary"
+        },
+        {
+          "name": "TechCrunch｜额度背景",
+          "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未核实适合转载的相关官方照片。"
+      }
+    },
+    {
+      "id": "2026-12-16-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Anthropic Economic Index",
+      "headline": "Anthropic 追踪 AI 与就业：生产率有变化，工资尚无清晰信号",
+      "standfirst": "研究称 AI 使用较集中的行业生产率增长相对较快，但没有发现清楚的工资或失业率变化。",
+      "paragraphs": [
+        "12 月 15 日报告把美国行业统计和 Claude 的使用分布放在一起，并单列个人订阅用户调查。在两个时间点都参加调查、且工作较多接触 AI 的人中，认为 AI 对自己生产率提升很大的人从 73% 升到 84%。",
+        "受访者估计可完全交给 AI 的任务占比也从约 36% 升到 44%。这反映受访者对工作的判断，不是已经被替代的岗位或工时，也不能将 Claude 的用户样本视为全体劳动者。"
+      ],
+      "whyItMatters": "评估 AI 对工作的影响，最好把节省的工时、就业和工资分别看，不能用一个数字概括。",
+      "caveats": [
+        "行业对比是观察结果，无法单独证明因果。"
+      ],
+      "figures": [
+        "73% → 84%；36% → 44%"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "报告标注 12 月 15 日；无独立核实分钟。",
+      "sources": [
+        {
+          "name": "Anthropic 经济指数报告",
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+          "role": "primary"
+        },
+        {
+          "name": "Anthropic 数据发布",
+          "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "报告主图及数据图不作为现场照片使用。"
+      }
+    },
+    {
+      "id": "2026-12-16-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "SenseNova Flash",
+      "headline": "商汤发布 SenseNova 6.9 Flash，能把描述做成可编辑场景",
+      "standfirst": "商汤展示模型与 Blender 配合搭建三维空间，并公布输入和输出计费。",
+      "paragraphs": [
+        "商汤 12 月 14 日展示了由模型与 Blender 配合生成的图书馆场景：从中庭、双向楼梯到天窗和材质，结果可以继续编辑。模型也能用代码控制动态画面。这类示例的实际价值在于能不能回到场景里单独调整，而不只是看最后一张漂亮静帧。",
+        "商汤给出的接口单价是每百万输入 Token 1 元、输出 4 元，命中缓存的输入为 0.1 元。Token 是模型计量文本等输入输出的单位；软件执行、迭代次数以及人工检查不包含在这组单价里。"
+      ],
+      "whyItMatters": "做空间预演可以先比较楼梯与视线是否连贯，再考虑把效果做到精细。",
+      "caveats": [
+        "Blender 样例是厂商演示，不代表任意场景都能交付。"
+      ],
+      "figures": [
+        "每百万输入 1 元、输出 4 元"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "商汤新闻页标 12 月 14 日。",
+      "sources": [
+        {
+          "name": "商汤官方发布",
+          "url": "https://www.sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902",
+          "role": "primary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1042374.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未核实产品演示画面以外的合格可转载图片。"
+      }
+    },
+    {
+      "id": "2026-12-16-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Perplexity Funding",
+      "headline": "Perplexity 按 350 亿美元估值完成新融资，英伟达参与",
+      "standfirst": "创始人披露融资已完成，并把企业业务和智能体任务作为增长重点，没有公布新筹金额。",
+      "paragraphs": [
+        "据 TechCrunch 报道，Perplexity 首席执行官 Aravind Srinivas 在 12 月 14 日的年终更新里称，公司最近按 350 亿美元估值完成一轮融资，获得英伟达支持。报道还指出，这高于 2025 年 9 月那轮融资时的 200 亿美元估值。",
+        "创始人表示企业业务已占收入 48%，公司今年处理的 Token 中有 74% 来自智能体任务。两组数说的不是一个口径：前者是收入占比，后者是模型处理量，不能相互换算。"
+      ],
+      "whyItMatters": "搜索入口之外，能替企业完成多步任务的产品正成为这家公司的重点。",
+      "caveats": [
+        "上述业务数据为创始人口径，350 亿美元是估值，不是融资额。"
+      ],
+      "figures": [
+        "350 亿美元估值；企业收入占 48%"
+      ],
+      "publishedAt": "2026-12-15T04:41:00+08:00",
+      "publishedAtNote": "TechCrunch 原发 12 月 14 日 12:41 PST，转引创始人当日披露。",
+      "sources": [
+        {
+          "name": "创始人 Aravind Srinivas 原帖",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538273805308391425/",
+          "role": "primary"
+        },
+        {
+          "name": "TechCrunch｜创始人融资披露",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未核实报道人物照片的转载许可。"
+      }
+    },
+    {
+      "id": "2026-12-16-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Hygon DCU",
+      "headline": "海光发布深算四号与配套互连，工程样片进入客户验证",
+      "standfirst": "中国芯片厂商同时公布新一代处理器、交换芯片和超节点方案，暂未量产交付。",
+      "paragraphs": [
+        "海光在 12 月 15 日的光合组织人工智能创新大会发布深算四号和 HySwitch 2.0。目标是让多颗芯片在一个高速互连系统里协作，以应对长上下文、大模型推理和多智能体任务，而不是只比较单卡峰值。",
+        "据公司披露，新芯片已完成内部功能测试并向部分客户及合作方送出工程样片，用于验证软硬件适配。眼下能确认的是发布和送样；不同负载中的稳定吞吐、成本和供货仍要等客户验证。"
+      ],
+      "whyItMatters": "国内算力竞争逐渐从单卡规格转到芯片之间能不能足够快、足够稳定地协同。",
+      "caveats": [
+        "工程送样不等于已经规模化供货。"
+      ],
+      "figures": [
+        "DCU-4G；HySwitch 2.0"
+      ],
+      "publishedAt": "2026-12-15T19:51:00+08:00",
+      "publishedAtNote": "大会发布为北京时间 12 月 15 日；证券时报现场报道 19:51。",
+      "sources": [
+        {
+          "name": "证券时报｜发布会报道",
+          "url": "https://www.stcn.com/article/detail/4382453.html",
+          "role": "primary"
+        },
+        {
+          "name": "证券时报｜产业交叉报道",
+          "url": "https://stcn.com/article/detail/4382678.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未核实发布会原图的授权和出处。"
+      }
+    },
+    {
+      "id": "2026-12-16-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Korea AI For All",
+      "headline": "韩国上线三个政府支持的免费 AI 助手，首日一度出现故障",
+      "standfirst": "三个本土团队同日开放服务，部分用户很快遇到访问错误、响应延迟和搜索限制。",
+      "paragraphs": [
+        "据韩联社，韩国科学技术信息通信部推动的全民 AI 计划 12 月 15 日上线。SK Telecom、KT 和 Kakao 分别提供助手。前两家接受电话或短信访问，Kakao 的服务可在 KakaoTalk 里使用，公众不必先学习一个全新的入口。",
+        "三个服务开放后均出现过短时故障。KT 与 Kakao 称恢复较快，SK Telecom 稍后也确认故障。政府计划将基础服务至少提供至 2030 年，部分教育或健康等专门服务则可以商业化。"
+      ],
+      "whyItMatters": "把助手做成公共入口，能不能在高峰时稳定回答，比发布会演示更能说明问题。",
+      "caveats": [
+        "首日故障不等于持续停服，也不证明模型准确率高低。"
+      ],
+      "figures": [
+        "3 个免费助手；基础服务计划至少到 2030 年"
+      ],
+      "publishedAt": "2026-12-15T13:35:00+08:00",
+      "publishedAtNote": "韩联社连续报道，更新稿 12 月 15 日 14:35 韩国时间。",
+      "sources": [
+        {
+          "name": "韩联社｜首日情况",
+          "url": "https://en.yna.co.kr/view/AEN20261215001352320",
+          "role": "primary"
+        },
+        {
+          "name": "Korea JoongAng Daily",
+          "url": "https://www.koreajoongangdaily.com/business/governmentbacked-ai-agents-have-bumpy-first-day-as-users-experience-service-disruptions-errors/13023489",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "通讯社现场照片版权未获核实。"
+      }
+    }
+  ]
+}
