@@ -1,0 +1,437 @@
+{
+  "issueDate": "2026-12-17",
+  "sequence": 2,
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-17T01:05:34.254Z",
+  "retrievedThrough": "2026-12-17T01:05:34.254Z",
+  "slot": "10:00",
+  "slotNote": "北京时间 09:00 档编发；仓库档期代码仍为 10:00。同日 2.0 独立追加。",
+  "title": "AI新闻速报",
+  "editorsNote": "12 月 17 日早报 2.0。10 条，6 条主推，1 条有现场配图；原刊不变。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-17-2-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "US AI LAWSUIT",
+      "headline": "美国四州起诉中美头部模型公司，要求高风险研发接受独立监督",
+      "standfirst": "四州总检察长要求联邦法院给部分前沿 AI 的训练和发布设置条件。",
+      "paragraphs": [
+        "新墨西哥州、罗得岛州、肯塔基州和新罕布什尔州的总检察长于美国当地时间 12 月 16 日在罗得岛州联邦地区法院提起诉讼。被告包括 OpenAI、Anthropic、谷歌母公司 Alphabet、Meta、SpaceX，以及阿里巴巴、DeepSeek、月之暗面和智谱相关实体。州方援引公共妨害等主张，请求独立安全监督，并要求在建立足够的安全措施前，停止继续训练及发布新的高风险系统。诉状把部分公司已披露的风险和测试事故列作理由，但那些材料仍需接受法院审查。"
+      ],
+      "whyItMatters": "争论开始从厂商公布什么安全承诺，转向谁能核实承诺、以及高风险模型发布前要完成哪些程序。",
+      "caveats": [
+        "这是起诉和诉请，不是法院已颁禁令，也不是针对所有现有 AI 产品的停用令。"
+      ],
+      "figures": [
+        "4 个州",
+        "16 日提交联邦诉状"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "美国司法部州级官网注明 12 月 16 日（当地）；未刊发精确时刻。",
+      "sources": [
+        {
+          "name": "新墨西哥州司法部",
+          "url": "https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-2026-12-16/",
+          "role": "secondary"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/",
+          "role": "secondary"
+        },
+        {
+          "name": "Politico",
+          "url": "https://www.politico.com/news/2026/12/16/four-states-sue-to-block-ai-development",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "只查到诉状页面和旧资料，未找到本案合适的现场照。"
+      }
+    },
+    {
+      "id": "2026-12-17-2-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "ADOBE",
+      "headline": "Adobe 给 Photoshop 和 Lightroom 加总开关，生成式工具可整组关闭",
+      "standfirst": "Photoshop、Lightroom 和 Lightroom Classic 的新版本允许关闭生成式功能，同时保留部分普通 AI 工具。",
+      "paragraphs": [
+        "Adobe 12 月 16 日表示，用户更新后可以在偏好设置里关掉由生成式模型驱动的功能。Photoshop 的生成式填充和扩展、Lightroom 的生成式移除属于关闭范围；选取主体和遮罩这类非生成式工具仍然可用。部分禁用入口会变灰，提醒用户哪些操作会调用生成模型。这对有不同交付规范的团队尤其直观：修饰画面时仍能用选区和遮罩，但不必让生成式填充出现在同一套工作流程里。Adobe 也在官方说明中将开关与生成内容来源的透明度分开解释。"
+      ],
+      "whyItMatters": "摄影、修图和广告团队可以把「不使用生成式 AI」变成软件里可执行的一步，而不是靠逐个工具判断。",
+      "caveats": [
+        "默认仍开启；开关不会去掉已有生成元数据，也管不到第三方插件中的生成式功能。"
+      ],
+      "figures": [
+        "Photoshop 28.1",
+        "Lightroom 10.1",
+        "Lightroom Classic 16.1"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Adobe 官方博文注明 12 月 16 日；未刊发精确时刻。",
+      "sources": [
+        {
+          "name": "Adobe 官方博客",
+          "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+          "role": "primary"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+          "role": "secondary"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "Adobe 相关页面的头图是功能界面截图，没有核实到合适的新闻照片。"
+      }
+    },
+    {
+      "id": "2026-12-17-2-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "PHYSICAL INTELLIGENCE",
+      "headline": "Physical Intelligence 发布 π1，机器人学着自己接续多步任务",
+      "standfirst": "同一机器人模型既处理文字和画面，也直接预测身体动作；公司展示了长流程任务。",
+      "paragraphs": [
+        "Physical Intelligence 于 12 月 16 日发布 π1。研究团队将语言、图像、视频和真实机器人动作一起用于训练，让系统不仅能听懂要做什么，也能把任务拆成连续动作。公司的演示包括整理和装箱等任务；遇到一步没完成时，系统可以根据观察尝试恢复，而不是一定等人重新从头下指令。论文把经过真实动作数据训练的做法，与依靠通用语言模型再接动作模块的方法区分开。路透同日报道称，公司已筹集 15 亿美元新一轮资金，来自知情人士，而非发布博文给出的金额。"
+      ],
+      "whyItMatters": "真正拉开差距的不只是机器人第一次成功，还包括物体没抓住、场景有变化时能否自己接着做。",
+      "caveats": [
+        "能力是公司演示和研究结果，不等于家用机器人已经上市；融资金额按路透消息人士口径。"
+      ],
+      "figures": [
+        "π1",
+        "据路透：15 亿美元"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "模型发布及融资报道均为 12 月 16 日（美国当地）；报告无精确时刻。",
+      "sources": [
+        {
+          "name": "Physical Intelligence 技术报告",
+          "url": "https://www.pi.website/download/pi1.pdf#page=1",
+          "role": "primary"
+        },
+        {
+          "name": "Physical Intelligence 发布页",
+          "url": "https://www.pi.website/blog/pi1",
+          "role": "secondary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/",
+          "role": "secondary"
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/16/physical-intelligence-unveils-a-new-robot-brain-as-openais-skydive-fuels-talk-of-a-chatgpt-moment-for-robotics/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "报告和发布页主要提供测试图表、演示素材，未核实可用于归档的实拍静帧。"
+      }
+    },
+    {
+      "id": "2026-12-17-2-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "CHINA MOBILE",
+      "headline": "中国移动公示 5.2 万卡超节点采购，七家候选均为昇腾伙伴",
+      "standfirst": "按公示报价和比例测算，第二批集采约 266.56 亿元，仍处候选公示阶段。",
+      "paragraphs": [
+        "中国移动 12 月 15 日公示 2026 至 2027 年新一代人工智能超节点第二批采购候选人。财新根据各家报价及拟中标份额测算，合计金额约 266.56 亿元人民币，不含税。七家候选人包括河南昆仑、华鲲振宇和宝德计算，均为华为昇腾整机合作伙伴。证券时报披露，第二批的 52,160 卡明显高于第一批的 20,480 卡。超节点是把多台算力设备高速互连起来的系统，适合让同一任务调用更多计算资源；这次公示能看见的是中国移动的采购规模和硬件生态选择。"
+      ],
+      "whyItMatters": "上层模型和服务背后，运营商对国产算力的采购正在由小批量试验走向规模部署。",
+      "caveats": [
+        "公示不等于已签合同或完成交付，金额为按投标数据测算，不是最终付款。"
+      ],
+      "figures": [
+        "52,160 卡",
+        "约 266.56 亿元，不含税",
+        "7 家候选"
+      ],
+      "publishedAt": "2026-12-16T13:45:00+08:00",
+      "publishedAtNote": "中移动 12 月 15 日公示；财新 12 月 16 日 13:45 北京时间发稿。",
+      "sources": [
+        {
+          "name": "财新原发",
+          "url": "https://www.caixin.com/2026-12-16/102516070.html",
+          "role": "primary"
+        },
+        {
+          "name": "证券时报",
+          "url": "https://www.stcn.com/article/detail/4382635.html",
+          "role": "secondary"
+        },
+        {
+          "name": "采购公示存档",
+          "url": "https://www.arrbid.com/biddetail/2026-CC73B20DD0FB4749AFA90C769B5E78BA.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "现有图多为旧机房或通用资料照，未找到明确对应本轮采购的可用照片。"
+      }
+    },
+    {
+      "id": "2026-12-17-2-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "CLOUDFLARE",
+      "headline": "Cloudflare 年报：其网络六成网页请求来自机器人，不等于人少了",
+      "standfirst": "机器人已占 Cloudflare 所见 HTML 请求的多数，但用户活动没有随之萎缩。",
+      "paragraphs": [
+        "Cloudflare 12 月 16 日发表年度网络回顾。按该公司统计，2026 年其网络中有约 60% 的 HTML 网页请求来自自动化程序。若只看访问量平稳的网站，并把所有内容类型都计入，真人请求也增长了 27%，自动化请求则增长 94%。两者是不同取样口径，不能直接相减。报告另称，11 月经验证的机器人请求中，搜索爬虫约占 18.5%，AI 训练爬虫约占 17.5%；机器人并不都是训练模型，搜索索引等用途同样重要。"
+      ],
+      "whyItMatters": "对网站和创作者来说，请求数增长不一定意味着多了同样数量的读者，更不能直接当成作品传播效果。",
+      "caveats": [
+        "60% 指 Cloudflare 网络所见 HTML 请求，不是全网所有流量、访问人数或 AI 请求的比例。"
+      ],
+      "figures": [
+        "HTML 请求：60% 来自机器人",
+        "平稳样本站点：真人请求 +27%，自动请求 +94%"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Cloudflare 新闻稿注明 12 月 16 日（旧金山当地）；未刊发精确时刻。",
+      "sources": [
+        {
+          "name": "Cloudflare Radar 原报告",
+          "url": "https://blog.cloudflare.com/radar-2026-year-in-review",
+          "role": "primary"
+        },
+        {
+          "name": "Cloudflare 官方新闻稿",
+          "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-publishes-top-internet-trends-for-2026/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "原报告可见图表及品牌视觉，未找到可用真图。"
+      }
+    },
+    {
+      "id": "2026-12-17-2-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "BAIDU",
+      "headline": "百度文心智能体平台 12 月 31 日零点停服，旧工作流与知识库需备份",
+      "standfirst": "百度称部分产品能力整合进数字人平台「百度一镜」，但旧平台资产不能据此视为已迁移。",
+      "paragraphs": [
+        "百度开发者社区公告称，文心智能体平台将于 12 月 31 日零点停止运营。届时已创建的智能体、插件、工作流、知识库及其他相关功能将不能使用；平台提醒有需要的开发者提前备份和迁移，有收益者可前往百度交易平台提现。百度向澎湃新闻回应称，智能体和数字人业务正在整合，相关产品能力已经并入旗下的「百度一镜」。这里要分清两件事：公司在新入口继续提供相关能力，不意味着用户原来创建的每个知识库、外部依赖或访问链接都会自动跟过去。"
+      ],
+      "whyItMatters": "正在用旧平台做交付的人，现在就需要把材料和流程拿在自己手里，再核实替代平台能否重建。",
+      "caveats": [
+        "没有自动迁移或兼容性承诺；不要将「能力整合」当成旧项目已经迁完。"
+      ],
+      "figures": [
+        "12 月 31 日 00:00 停服"
+      ],
+      "publishedAt": "2026-12-16T18:16:00+08:00",
+      "publishedAtNote": "澎湃新闻 12 月 16 日 18:16 北京时间报道并刊载公司回应。",
+      "sources": [
+        {
+          "name": "百度开发者社区",
+          "url": "https://agents.baidu.com/community/list.html?categoryId=3",
+          "role": "primary"
+        },
+        {
+          "name": "澎湃新闻｜百度回应",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34713420",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "报道相关配图为网页公告截图；未找到可核实、可用的原始照片。"
+      }
+    },
+    {
+      "id": "2026-12-17-2-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "DOUBAO FORCE",
+      "headline": "豆包披露日均调用超 400 万亿词元，双擎座舱在上海首次亮相",
+      "standfirst": "火山引擎公布模型使用规模，并让部分车内指令在车本地处理。",
+      "paragraphs": [
+        "火山引擎 12 月 16 日在上海 FORCE 大会上披露，豆包模型最新日均调用量超过 400 万亿词元。词元是模型处理文本等输入输出时使用的计量单位，不能直接换算成使用人数。会上同时展示与 AIVA 合作的豆包座舱助手双擎版，AIVA ME7 是首搭车型。方案让部分语音识别、车控和实时感知在车端运行，较复杂的问题交给云端模型，而非把所有操作都放在云里。厂商披露的是发布会口径；在不同车型、网络条件和噪声环境中的实际体验，还得等待交付之后验证。"
+      ],
+      "whyItMatters": "大模型在车里是否有用，除了会说什么，还取决于离线状态下哪些操作依旧能响应。",
+      "caveats": [
+        "词元不是用户数或收入，发布会首秀也不代表车辆已交付。"
+      ],
+      "figures": [
+        "日均超 400 万亿词元",
+        "AIVA ME7 首搭"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "上海 FORCE 大会 12 月 16 日作上述披露；不以网页后续更新时间代替发布时间。",
+      "sources": [
+        {
+          "name": "新华财经现场报道",
+          "url": "https://www.cnfin.com/gs-lb/detail/20261216/4509979_1.html",
+          "role": "primary"
+        },
+        {
+          "name": "火山引擎 FORCE 官方页",
+          "url": "https://www.volcengine.com/event/force-2612",
+          "role": "secondary"
+        },
+        {
+          "name": "新京报贝壳财经",
+          "url": "https://www.bjnews.com.cn/detail/1797425059168178.html",
+          "role": "secondary"
+        },
+        {
+          "name": "经济观察网",
+          "url": "https://www.eeo.com.cn/2026/1216/1128400.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-17/morning-2-07.webp",
+        "alt": "上海 FORCE 原动力大会演讲现场，大屏显示「智能激发创造」。",
+        "credit": "新华财经｜2026 火山引擎 FORCE 大会现场。",
+        "sourcePage": "https://www.cnfin.com/gs-lb/detail/20261216/4509979_1.html",
+        "retrievedFrom": "https://idea-cp.cnfin.com/ice/2026/12/16/1dbc11c0d5c548c4ae74ab57ff646d37.jpeg",
+        "retrievedAt": "2026-12-17T01:05:34.254Z"
+      }
+    },
+    {
+      "id": "2026-12-17-2-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "ARM AND ANTHROPIC",
+      "headline": "Anthropic 联手 Arm 推进硬件标准，让 AI 按设备权限操作机器",
+      "standfirst": "协议拟把科研设备、机器人和工业装置接到统一的授权机制中，目前仍是研究预览。",
+      "paragraphs": [
+        "Anthropic 和芯片架构公司 Arm 于 12 月 16 日介绍了与 HHMI Janelia 联手推进的 MHS，也就是模型硬件标准。它为传感器、机器人或工业设备向智能体说明自身能力提供共同接口。Arm 的 Device Connect 技术让不同网络上的设备可以被发现和协调；设备所有者决定哪些智能体有权连接、能发什么请求，设备仍自行执行安全限制。公司希望从科研仪器扩到机械臂和工业设备，并向开源推进。此次公开的是协作方式和标准的进展，不是所有参与方的设备已经投入生产。"
+      ],
+      "whyItMatters": "关键不是给 AI 一把能开所有门的钥匙，而是让每台设备明确哪些动作能交给它、哪些动作依然不能。",
+      "caveats": [
+        "仍是研究预览；发布计划不等于所有设备已经兼容，也不代替实体设备的安全验证。"
+      ],
+      "figures": [
+        "Model Hardware Standard（MHS）",
+        "Device Connect"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Anthropic 与 Arm 官方页均标注 12 月 16 日；无精确时刻。",
+      "sources": [
+        {
+          "name": "Anthropic 官方公告",
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+          "role": "primary"
+        },
+        {
+          "name": "Arm 新闻室",
+          "url": "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "Arm 官网页配图为抽象示意，不是设备或现场实拍。"
+      }
+    },
+    {
+      "id": "2026-12-17-2-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "RAMP",
+      "headline": "Ramp 宣布融资 30 亿美元、估值 780 亿美元，继续押注 AI 财务流程",
+      "standfirst": "这轮钱进入的是已经处理企业支出的软件商，而不是训练通用模型的公司。",
+      "paragraphs": [
+        "企业财务软件公司 Ramp 公布了新一轮融资。按公司公告和 TechCrunch 报道，本轮为 30 亿美元的一级融资，公司估值达到 780 亿美元；今年 6 月报道的估值是 440 亿美元。Ramp 原先从企业卡和报销管理切入，现在把 AI 用在支出审批、会计和内部软件开发等环节。它的扩张方式是把 AI 放进企业已有的交易和审批流程，而不是另做一个无上下文的对话窗口。用户能否实际省时间，仍要看财务工具与审批规则、账目及权限的衔接。"
+      ],
+      "whyItMatters": "企业 AI 的一个商业落点已经很清楚：谁手里有真实的账、权限和流程，谁就更容易让模型干完一件事。",
+      "caveats": [
+        "融资与估值不代表已实现收入、利润或所有 AI 功能的效果。"
+      ],
+      "figures": [
+        "30 亿美元本轮融资",
+        "780 亿美元估值",
+        "6 月前次 440 亿美元"
+      ],
+      "publishedAt": "2026-12-16T23:54:00+08:00",
+      "publishedAtNote": "TechCrunch 12 月 16 日 07:54 PST，北京时间同日 23:54。",
+      "sources": [
+        {
+          "name": "Ramp 官方公告",
+          "url": "https://ramp.com/blog/ramp-at-78-billion",
+          "role": "primary"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "官方发布页及原报道未获得能确认对象和使用条件的本轮实拍图。"
+      }
+    },
+    {
+      "id": "2026-12-17-2-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "TENCENT WORKBUDDY",
+      "headline": "腾讯把 WorkBuddy 积分上架微信小店，99 元月卡也能送给好友",
+      "standfirst": "AI 使用额度从订阅页面走进微信的购买、送礼环节。",
+      "paragraphs": [
+        "科创板日报 12 月 16 日在微信小店看到，腾讯旗下 WorkBuddy 开始销售积分卡和个人标准版月卡，用户可通过微信小店购买，也可以通过微信礼物功能转送给好友。报道显示，标准月卡为 99 元，包含 4,000 基础积分及 2,000 赠送积分，并带有自动任务和项目协作限制。更小的加量包按另行标价出售。重要变化不只是多出一个付费入口：过去通常由使用者本人去服务里订阅，现在同事、家人或朋友可像送礼品券一样把一定使用额度送给别人。"
+      ],
+      "whyItMatters": "原来是使用者自己来买订阅，现在可以经微信送人；这改变的是分发方式，不代表积分更便宜。",
+      "caveats": [
+        "积分不是跨平台通兑的词元；价格、赠送及任务限额以对应商品页为准。"
+      ],
+      "figures": [
+        "99 元月卡",
+        "4,000 基础积分 + 2,000 赠送积分"
+      ],
+      "publishedAt": "2026-12-16T19:13:00+08:00",
+      "publishedAtNote": "科创板日报 12 月 16 日 19:13 北京时间发稿。",
+      "sources": [
+        {
+          "name": "科创板日报实测报道",
+          "url": "https://api3.cls.cn/share/article/2564001?app=&os=CailianpressWeb&sv=864",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "微信小店配图主要为商品页截图，未找到可用新闻照片。"
+      }
+    }
+  ]
+}
