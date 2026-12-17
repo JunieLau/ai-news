@@ -190,3 +190,12 @@ node scripts/upsert.mjs --file <issue.json> [--content content] [--replace]
 第三个独立栏目的最新一期在 `/x-headlines/`，日期归档在 `/x-headlines/YYYY-MM-DD/`。每日新增 `content/x-headlines/YYYY-MM-DD.json`，沿用该目录首期字段。`stories` 按同一来源、同一统计窗口的 `posts`（讨论发帖数）降序排列；每条附 X 原帖与官方出处。`note` 须注明采样时间和统计局限，不把第三方样本当 X 全站官方排名。X 栏不占早晚报条数，也不会替换首页。
 
 X 头条每条尽量填写 `preview`：`text` 是原帖要点，不能把编辑部改写冒充引文；`textLabel` 用「原帖要点」，若原帖正文无法核对则用「关联信息」。核验后可加 `image`、`alt`、`imageLabel`、`imageSource`：图片优先原帖实图或视频封面，亦可用官方同一事件的发布图，明确标注其来源，不能把后者写成原帖配图。图片归档在 `content/media/YYYY-MM-DD/x-*.webp`。查不到可靠图时不插假图。默认显示站内图文卡；用户点「展开原帖」才加载 X 的官方嵌入。
+
+X 栏覆盖全球全类别话题，不限 AI。以同一 Worldwide 追踪来源为主，按可查相关发帖量降序。按事件合并同义热词，不叠加计数；用 `trend` 展示用于排序的热词，`metricLabel` 如实区分窗口与样本快照。代表性 X 帖不一定是最早发帖，用 `preview.postLabel` 标「X 代表帖」。内容和图文仍需核实，不因热词上榜就把传闻写成事实。
+
+X 有两条独立的每日流：
+
+- 全平台：`/x-headlines/`，源稿 `content/x-headlines/YYYY-MM-DD.json`。
+- 仅 AI：`/x-ai-headlines/`，源稿 `content/x-ai-headlines/YYYY-MM-DD.json`。
+
+两栏各自保留日期归档和排行，不混用不同统计来源的发帖数。只有已核实、可公开访问的来源图才可作为远程备选，优先用归档图。
