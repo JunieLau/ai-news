@@ -1,0 +1,514 @@
+{
+  "issueDate": "2026-12-17",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-17T00:30:00.000Z",
+  "retrievedThrough": "2026-12-17T00:30:00.000Z",
+  "slot": "10:00",
+  "slotNote": "北京时间 12 月 17 日约 08:10 开编，近 48 小时取材，优先近 24 小时。仓库档期代码仍为 10:00。",
+  "title": "AI新闻速报",
+  "editorsNote": "本期 10 条，6 条主推。关注四州起诉 AI 公司、谷歌与 FTC 的儿童隐私和解、英伟达对华芯片供应，以及 OpenAI 融资和字节大模型业务数据。10 条均有配图。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-17-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Four States Sue AI Companies",
+      "headline": "美国四州联合起诉 OpenAI、Anthropic、谷歌等中美 AI 公司，要求暂停训练和发布高风险 AI",
+      "standfirst": "四州检察长请求法院在企业经独立验证证明模型合理安全之前，暂停继续训练和发布新的高风险 AI。",
+      "paragraphs": [
+        "罗得岛、肯塔基、新墨西哥、新罕布什尔四州检察长 12 月 16 日在罗得岛联邦地区法院提起诉讼。被告包括 OpenAI、Anthropic、谷歌、Meta、SpaceX 相关实体，以及阿里巴巴、DeepSeek、月之暗面和智谱。",
+        "各州还请求指定独立监督人员、要求披露安全事故，并要求企业至少把 10% 的算力用于安全研究。诉讼不寻求经济处罚，也不限制普遍使用的商用 AI。"
+      ],
+      "whyItMatters": "州检察长直接请求法院叫停前沿模型的训练和发布，监管压力从发布后的合规延伸到开发阶段。",
+      "caveats": [
+        "这是起诉和禁令请求，法院尚未作出裁决。"
+      ],
+      "figures": [
+        "4 个州；被告含 4 家中国 AI 公司；至少 10% 算力用于安全研究"
+      ],
+      "publishedAt": "2026-12-16T22:28:00+08:00",
+      "publishedAtNote": "新墨西哥州司法部新闻稿 2026-12-16T14:28:25Z，折算北京时间 22:28；罗得岛州检察长办公室标注当地 12 月 16 日。",
+      "sources": [
+        {
+          "name": "罗得岛州检察长办公室",
+          "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+          "role": "primary"
+        },
+        {
+          "name": "新墨西哥州司法部",
+          "url": "https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/",
+          "role": "secondary"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+          "role": "secondary"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/artificial-intelligence-lawsuit-states-highrisk-c04a27399f3094ae1889776549b9e252",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/043/119.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-17/morning-01.webp",
+        "alt": "四州起诉 AI 公司的起诉书首页，列出原告四州和被告公司名单。",
+        "credit": "官方诉讼文件｜四州起诉书首页，由 IT之家报道刊出。",
+        "sourcePage": "https://www.ithome.com/1/043/119.htm",
+        "retrievedFrom": "https://img.ithome.com/newsuploadfiles/2026/12/80d74901-edf6-4873-8020-d622f58046b8.png",
+        "retrievedAt": "2026-12-17T00:20:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-17-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Google FTC Settlement",
+      "headline": "谷歌与美国 FTC 达成 10 亿美元和解，学校和家长将可关闭搜索中的 AI 功能",
+      "standfirst": "FTC 指控谷歌默认向 13 岁以下儿童开启 Gemini，谷歌同意支付 10 亿美元并提供不带 AI 的搜索选项。",
+      "paragraphs": [
+        "谷歌 12 月 16 日在官方博客说明，未来几个月，全球 K-12 学校管理员可以选择不含 AI Overviews、AI Mode 和 Google Lens 的搜索版本，保留网页、图片、视频、新闻和图书；家长也可以通过 Family Link 为孩子的账户做同样选择。",
+        "报道称，这笔 10 亿美元是美国《儿童在线隐私保护法》下金额最高的和解。面向学校的 Gemini 将继续默认关闭。"
+      ],
+      "whyItMatters": "学校和家庭第一次可以在继续使用谷歌搜索的同时，把 AI 功能整体关掉。",
+      "caveats": [
+        "不带 AI 的搜索选项将在未来几个月推出，并非当天可用。"
+      ],
+      "figures": [
+        "10 亿美元；13 岁以下儿童"
+      ],
+      "publishedAt": "2026-12-17T00:16:00+08:00",
+      "publishedAtNote": "Google 官方博客 datePublished 2026-12-16T16:16:00Z，折算北京时间 12 月 17 日 00:16。",
+      "sources": [
+        {
+          "name": "Google 官方博客",
+          "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+          "role": "primary"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/",
+          "role": "secondary"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/google-artificial-intelligence-education-students-39f1e77e7fe235b8b00e10af06ef8b27",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/043/192.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-17/morning-02.webp",
+        "alt": "谷歌官方博客配图，展示学校管理员选择搜索版本的设置，包括 Standard、Enhanced learning、Web 和 Blocked。",
+        "credit": "Google｜官方博客配图，学校管理员的搜索版本设置界面。",
+        "sourcePage": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+        "retrievedFrom": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Experience_Keyword_Hero.width-1300.png",
+        "retrievedAt": "2026-12-17T00:20:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-17-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Nvidia China Shipments",
+      "headline": "英伟达据报暂停向中国交付 L20 等合规 AI 芯片，财新跟进证实",
+      "standfirst": "暂停涉及四款符合美国出口规定的 AI 芯片，RTX Pro 5500 原定 12 月的小批量出货也被取消。",
+      "paragraphs": [
+        "路透 12 月 15 日援引知情人士报道，英伟达已通知中国客户暂停供应 L20、RTX Pro 5000、RTX Pro 6000D 等芯片。这些芯片主要用于运行 AI 模型，部分中国企业也用来训练较小的模型。",
+        "12 月 16 日，财新报道多名知情人士证实停供；一名互联网云厂商人士称，相关产品在 11 月 16 日美国新规发布前就已暂停发货。路透 10 月曾报道，字节跳动、阿里巴巴和腾讯订购了超过 300 万张 RTX Pro 5500。"
+      ],
+      "whyItMatters": "连合规芯片也暂停交付，国内大厂可采购的英伟达推理芯片进一步收窄。",
+      "caveats": [
+        "消息来自知情人士，英伟达未回应；暂停原因和持续时间未披露。"
+      ],
+      "figures": [
+        "四款芯片；RTX Pro 5500 订单超过 300 万张"
+      ],
+      "publishedAt": "2026-12-15T13:29:00+08:00",
+      "publishedAtNote": "联合早报转述路透，发布于 2026-12-15 13:29（UTC+8）；财新跟进于 12 月 16 日 19:59。",
+      "sources": [
+        {
+          "name": "联合早报｜转述路透",
+          "url": "https://www.zaobao.com.sg/news/world/story20261215-10156643",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters｜Investing.com 收录",
+          "url": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-several-ai-chips-that-comply-with-us-export-rules-sources-say-5086400",
+          "role": "secondary"
+        },
+        {
+          "name": "财新",
+          "url": "https://www.caixin.com/2026-12-16/102516220.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-17/morning-03.webp",
+        "alt": "中国国旗前的 NVIDIA 标识，示意图。",
+        "credit": "资料图｜联合早报配图（路透）· 示意图，不是交付现场。",
+        "sourcePage": "https://www.zaobao.com.sg/news/world/story20261215-10156643",
+        "retrievedFrom": "https://cassette.sphdigital.com.sg/image/zaobao/58da73dde1912004f32c3d23d0128eac664938d034c119f4dc8aecd5edef5b4a",
+        "retrievedAt": "2026-12-17T00:20:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-17-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "OpenAI Funding Round",
+      "headline": "OpenAI 最新一轮融资仍未完成，部分投资者转向已上市的 Anthropic",
+      "standfirst": "OpenAI 寻求以 1.25 万亿美元估值融资至多 200 亿美元，11 月初完成 110 亿美元后，剩余资金难以筹集。",
+      "paragraphs": [
+        "《财富》12 月 16 日援引投资者和 OpenAI 前员工报道，越来越多投资者怀疑 OpenAI 的高估值；这一估值目标已从此前的至少 1.4 万亿美元下调。一些投资者在参与 OpenAI 私募轮和直接购买 Anthropic 股票之间，更倾向后者。",
+        "路透同日另援引知情人士报道，OpenAI 在 IPO 前寻求扩大约 52 亿美元、尚未动用的循环信贷额度，部分银行不愿增加对它的风险敞口。"
+      ],
+      "whyItMatters": "融资和信贷同时遇阻，说明资本市场正在重新衡量头部 AI 公司的估值和现金消耗。",
+      "caveats": [
+        "消息来自投资者和知情人士，OpenAI 未回应；融资仍可能完成。"
+      ],
+      "figures": [
+        "至多 200 亿美元；估值 1.25 万亿美元；已完成 110 亿美元"
+      ],
+      "publishedAt": "2026-12-17T04:25:00+08:00",
+      "publishedAtNote": "Fortune datePublished 2026-12-16T20:25:56Z，折算北京时间 12 月 17 日 04:25。",
+      "sources": [
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/",
+          "role": "primary"
+        },
+        {
+          "name": "财联社",
+          "url": "https://www.cls.cn/detail/2564331",
+          "role": "secondary"
+        },
+        {
+          "name": "Reuters｜信贷报道，Investing.com 收录",
+          "url": "https://www.investing.com/news/economy-news/exclusiveopenai-faces-resistance-from-banks-in-bid-for-additional-credit-sources-say-5090475",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家｜信贷报道",
+          "url": "https://www.ithome.com/1/043/180.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-17/morning-04.webp",
+        "alt": "OpenAI CEO Sam Altman 在户外被记者围住。",
+        "credit": "Fortune｜文章配图，Getty Images 拍摄的 Sam Altman 资料照片。",
+        "sourcePage": "https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/",
+        "retrievedFrom": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2309415408-e1797452375406.jpg?resize=1200,600",
+        "retrievedAt": "2026-12-17T00:20:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-17-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "ByteDance Model Revenue",
+      "headline": "字节跳动披露大模型业务 ARR 超 500 亿元，豆包工作日活突破 1200 万",
+      "standfirst": "字节跳动 CEO 梁汝波在火山引擎 FORCE 大会上首次现场披露大模型业务收入和用户数据。",
+      "paragraphs": [
+        "12 月 16 日，梁汝波在大会上披露，豆包工作上线 4 个月日活跃用户突破 1200 万，飞书与豆包工作的企业客户 ARR 合计超过 65 亿元。截至 11 月底，字节大模型业务 ARR 突破 500 亿元；截至 12 月，豆包大模型日均 Token 调用量超过 400 万亿。",
+        "梁汝波还表示，视频生成的 Token 仅占字节全部推理 Token 的 1.4%，Seedance 视频生成不需要高带宽内存，使用的是五年前为搜索、推荐业务设计的旧芯片，单颗成本 30 美元。"
+      ],
+      "whyItMatters": "国内头部公司首次公开大模型业务 ARR，为衡量国内 AI 商业化提供了参照。",
+      "caveats": [
+        "ARR 为公司披露的年度经常性收入口径，并非已实现的年度收入。"
+      ],
+      "figures": [
+        "ARR 超 500 亿元；豆包工作日活 1200 万；日均 Token 调用超 400 万亿"
+      ],
+      "publishedAt": "2026-12-16T11:07:00+08:00",
+      "publishedAtNote": "财联社/科创板日报 2026-12-16 11:07（北京时间）；财新 13:04。",
+      "sources": [
+        {
+          "name": "财联社",
+          "url": "https://www.cls.cn/detail/2563435",
+          "role": "primary"
+        },
+        {
+          "name": "财新",
+          "url": "https://www.caixin.com/2026-12-16/102516060.html",
+          "role": "secondary"
+        },
+        {
+          "name": "金融界｜凤凰网科技",
+          "url": "https://m.jrj.com.cn/madapter/finance/2026/12/16130359527643.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-17/morning-05.webp",
+        "alt": "北京字节跳动大楼外景。",
+        "credit": "资料图｜财新配图（视觉中国）· 字节跳动大楼外景，不是大会现场。",
+        "sourcePage": "https://www.caixin.com/2026-12-16/102516060.html",
+        "retrievedFrom": "https://img.caixin.com/2025-06-24/175072252958186_560_373.jpg",
+        "retrievedAt": "2026-12-17T00:20:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-17-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Trump Xi Chip Talks",
+      "headline": "特朗普称美国愿向中国出口更多芯片，并与习近平讨论 AI 安全护栏",
+      "standfirst": "新华社报道双方同意在芯片领域合作；美国官员则表示芯片出口政策没有改变。",
+      "paragraphs": [
+        "新华社报道，习近平 12 月 15 日应邀出席特朗普在迈阿密多拉尔举行的晚宴，特朗普表示美国愿向中国出口更多芯片，双方同意在芯片领域开展合作。",
+        "特朗普 12 月 16 日接受路透采访时说，涉及的是「非精英」芯片，并称双方讨论了设置 AI 安全护栏的概念。一名美国官员对 CNBC 表示，美国芯片或半导体出口政策「没有改变」。"
+      ],
+      "whyItMatters": "元首层面的表态会影响芯片出口预期，但具体型号和许可条件都还没有说明。",
+      "caveats": [
+        "目前只有双方表态，没有公布具体芯片型号或出口安排。"
+      ],
+      "figures": [
+        "晚宴在美国当地 12 月 15 日"
+      ],
+      "publishedAt": "2026-12-16T12:12:00+08:00",
+      "publishedAtNote": "新华社英文快讯标注 2026-12-16 12:12:15（北京时间）。",
+      "sources": [
+        {
+          "name": "新华社（英文）",
+          "url": "https://english.news.cn/20261216/1f8fc6d3e30642b1bacd2bdd45ca2200/c.html",
+          "role": "primary"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+          "role": "secondary"
+        },
+        {
+          "name": "联合早报",
+          "url": "https://www.zaobao.com.sg/news/world/story20261217-10166000",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-17/morning-06.webp",
+        "alt": "习近平与特朗普在 G20 晚宴现场交谈。",
+        "credit": "CNBC｜报道配图，Getty Images 拍摄的 G20 晚宴现场。",
+        "sourcePage": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+        "retrievedFrom": "https://image.cnbcfm.com/api/v1/image/108571411-1797376890698-gettyimages-2309936432-0d6a2176_putbikax.jpeg?v=1797377038&w=1920&h=1080",
+        "retrievedAt": "2026-12-17T00:20:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-17-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Anthropic Chip Financing",
+      "headline": "Anthropic 据报洽谈约 170 亿美元融资，用于采购英伟达芯片",
+      "standfirst": "若达成，这将是英伟达 5000 亿美元融资合作计划下的首笔交易。",
+      "paragraphs": [
+        "路透援引知情人士报道，Anthropic 正与 Apollo、黑石和高盛洽谈约 170 亿美元融资，用于购买英伟达芯片，交易可能在明年年初敲定。",
+        "英伟达 8 月宣布与六家金融机构合作，计划引入超过 5000 亿美元第三方资金支持 AI 基础设施，并可为具体项目提供最高 25% 的残值保障。"
+      ],
+      "whyItMatters": "上市后的 Anthropic 继续用债务为算力融资，芯片采购越来越依赖金融安排。",
+      "caveats": [
+        "谈判处于早期阶段，规模和结构可能变化；Anthropic 拒绝置评。"
+      ],
+      "figures": [
+        "约 170 亿美元；英伟达 5000 亿美元融资平台"
+      ],
+      "publishedAt": "2026-12-17T03:23:00+08:00",
+      "publishedAtNote": "财联社 2026-12-17 03:23（北京时间）；Reuters 经 Investing.com 收录，标注当地 12 月 16 日 11:46。",
+      "sources": [
+        {
+          "name": "Reuters｜Investing.com 收录",
+          "url": "https://www.investing.com/news/stock-market-news/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports-5090601",
+          "role": "primary"
+        },
+        {
+          "name": "财联社",
+          "url": "https://www.cls.cn/detail/2564313",
+          "role": "secondary"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/anthropic-in-talks-for-17bn-financing-to-purchase-nvidia-ai-chips-126121601675_1.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-17/morning-07.webp",
+        "alt": "Anthropic CEO Dario Amodei 的人物照片。",
+        "credit": "资料图｜Business Standard 报道配图 · Dario Amodei 人物照，不是融资现场。",
+        "sourcePage": "https://www.business-standard.com/companies/news/anthropic-in-talks-for-17bn-financing-to-purchase-nvidia-ai-chips-126121601675_1.html",
+        "retrievedFrom": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-07/28/thumb/fitandfill/1200X628/1785207315-3625.jpg",
+        "retrievedAt": "2026-12-17T00:20:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-17-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Databricks Funding",
+      "headline": "Databricks 完成 40 亿美元融资，估值升至 2360 亿美元",
+      "standfirst": "公司同时披露收入年化规模超过 80 亿美元，第三季度同比增长超过 70%。",
+      "paragraphs": [
+        "Databricks 12 月 16 日宣布完成 40 亿美元战略融资，估值 2360 亿美元，较 8 月的 1900 亿美元增长 24%。本轮由 TPG 领投，Clearlake、摩根大通资产管理和 T. Rowe Price 联合领投。",
+        "新资金将用于企业智能体 Genie 和数据上下文层 Unity Ontology，后者将作为 Unity Catalog OSS 的一部分开源。"
+      ],
+      "whyItMatters": "企业要把智能体接到自己的数据上，数据平台因此继续获得大额融资。",
+      "caveats": [
+        "收入年化规模由公司自行披露。"
+      ],
+      "figures": [
+        "40 亿美元；估值 2360 亿美元；收入年化超 80 亿美元"
+      ],
+      "publishedAt": "2026-12-16T17:22:00+08:00",
+      "publishedAtNote": "Databricks 新闻稿标注 12/16/2026 01:22，按美国太平洋时间折算北京时间 17:22，页面未注明时区。",
+      "sources": [
+        {
+          "name": "Databricks 新闻稿",
+          "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters｜Investing.com 收录",
+          "url": "https://www.investing.com/news/stock-market-news/databricks-valued-at-236-billion-in-latest-funding-round-5090133",
+          "role": "secondary"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-17/morning-08.webp",
+        "alt": "Databricks 官方新闻稿配图，列出收入年化超过 80 亿美元、40 亿美元融资和 2360 亿美元估值。",
+        "credit": "Databricks｜官方新闻稿配图。",
+        "sourcePage": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year",
+        "retrievedFrom": "https://www.databricks.com/sites/default/files/blog_images/databricks-surpasses-8-billion-revenue-run-rate-blog-img-og.png",
+        "retrievedAt": "2026-12-17T00:20:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-17-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Gemini Live Duplex 1",
+      "headline": "谷歌发布 Gemini Live 1 和首款全双工模型 Gemini Live Duplex 1",
+      "standfirst": "Gemini Live Duplex 1 能同时看、听、说，Gemini Live 1 面向大规模语音智能体。",
+      "paragraphs": [
+        "谷歌 12 月 16 日发布两款实时音视频对话模型。Gemini Live Duplex 1 会在用户说话时给出回应，也可以主动插话，并在说话时继续观看摄像头或屏幕画面，主要针对英语优化。",
+        "Gemini Live 1 支持 70 多种语言和 2000 多种音色。两款模型可在 Google AI Studio 试用，Gemini Live 1 已在 Gemini 应用手机端上线。"
+      ],
+      "whyItMatters": "语音助手从轮流问答走向可以边听边说，交互方式更接近人与人的对话。",
+      "caveats": [
+        "Duplex 模型的开放范围和语言支持以官方页面为准。"
+      ],
+      "figures": [
+        "70 多种语言；2000 多种音色"
+      ],
+      "publishedAt": "2026-12-17T04:00:00+08:00",
+      "publishedAtNote": "Google 官方博客 datePublished 2026-12-16T20:00:00Z，折算北京时间 12 月 17 日 04:00。",
+      "sources": [
+        {
+          "name": "Google 官方博客",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "role": "primary"
+        },
+        {
+          "name": "9to5Google",
+          "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/043/187.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-17/morning-09.webp",
+        "alt": "谷歌官方博客封面，写有 Introducing Gemini Live 1 & Gemini Live Duplex 1。",
+        "credit": "Google｜官方发布封面。",
+        "sourcePage": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "retrievedFrom": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+        "retrievedAt": "2026-12-17T00:20:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-17-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Baidu Agent Platform Shutdown",
+      "headline": "百度文心智能体平台宣布 12 月 31 日停止运营",
+      "standfirst": "停运后用户创建的智能体、插件、工作流和知识库将无法使用，百度称相关能力已整合至「百度一镜」。",
+      "paragraphs": [
+        "百度文心智能体平台发布停服公告，平台将于 12 月 31 日 0 点停止运营，提醒用户提前备份和迁移，有收益的用户尽快在百度交易平台提现。平台在 8 月 31 日已关闭智能体创建、做同款和工作流创建入口。",
+        "澎湃新闻报道，百度回应称已将智能体能力与数字人业务融合，相关产品能力整合至全场景数字人平台「百度一镜」。"
+      ],
+      "whyItMatters": "早期智能体搭建平台退出，开发者需要在年底前完成迁移。",
+      "caveats": [
+        "停运针对文心智能体平台，不代表百度其他智能体产品下线。"
+      ],
+      "figures": [
+        "12 月 31 日 0 点停运"
+      ],
+      "publishedAt": "2026-12-16T10:54:00+08:00",
+      "publishedAtNote": "IT之家 2026-12-16 10:54（北京时间）；澎湃新闻 18:16。",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/042/616.htm",
+          "role": "primary"
+        },
+        {
+          "name": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34713420",
+          "role": "secondary"
+        },
+        {
+          "name": "新京报",
+          "url": "https://www.bjnews.com.cn/detail/1797410607129753.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-17/morning-10.webp",
+        "alt": "文心智能体平台页面上弹出的停服公告，写明平台将于 2026 年 12 月 31 日 0 点停止运营。",
+        "credit": "IT之家｜报道配图，平台页面上的停服公告弹窗。",
+        "sourcePage": "https://www.ithome.com/1/042/616.htm",
+        "retrievedFrom": "https://img.ithome.com/newsuploadfiles/2026/12/ed9dcf28-42bf-4d43-9a34-dbb1690605c7.jpg",
+        "retrievedAt": "2026-12-17T00:20:00.000Z"
+      }
+    }
+  ]
+}
