@@ -1,0 +1,473 @@
+{
+  "issueDate": "2026-12-17",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "slot": "20:00",
+  "slotNote": "北京时间 12 月 17 日 20:00 档第二期；优先近 24 小时，最远回溯至 12 月 15 日 20:20。",
+  "title": "AI电影与视频速报",
+  "sequence": 2,
+  "editorsNote": "同日第一期电影晚报已上线，本期为第二期 17-2，按独立判断编排 10 条，6 条主推。盖博一条在第一期已出现，今晚有 The Guardian 新报道的家属回应和长片计划；其余条目为第一期未收的电影与视频新闻。不覆盖第一期。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-17-2-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Shortical",
+      "headline": "克拉克·盖博之子谈 AI 短剧《The King of Hollywood》：父亲会为此感到荣幸，Shortical 还计划拍一部 AI 盖博长片",
+      "standfirst": "已故影星的授权数字形象进入竖屏短剧，家属公开为这次授权辩护。",
+      "paragraphs": [
+        "短剧平台 Shortical 的圣诞题材短剧《The King of Hollywood》定于 12 月 17 日上线，计划先推出 20 集，由 AI 生成的克拉克·盖博与贝蒂·佩奇数字形象出演。盖博之子 John Clark Gable 对 The Guardian 说：「我觉得父亲会很荣幸我们用这种方式让他回来。」他还说，这能让没听过父亲名字的年轻人回头看他的原作电影。盖博的儿子和儿媳参与了制作，会核对成片里的声音、外形、举止和性格。",
+        "The Guardian 还披露，Shortical 正在计划一部由 AI 盖博出演的长片项目。从短剧走向长片，说明平台把已故明星的授权数字形象当作可以连续开发的内容资产。"
+      ],
+      "whyItMatters": "这是好莱坞黄金时代巨星以授权 AI 形象出演竖屏短剧的高关注案例；家属公开背书，会让更多遗产方重新评估同类授权。",
+      "figures": [
+        "首发 20 集",
+        "The Guardian 12 月 17 日 20:02 报道"
+      ],
+      "caveats": [
+        "长片项目只是 Shortical 的计划，没有公布档期、预算或发行方。",
+        "家属的说法是授权方立场，不代表行业对 AI 复活已故演员没有争议。"
+      ],
+      "publishedAt": "2026-12-17T05:21:07+08:00",
+      "publishedAtNote": "Entertainment Weekly 原发为美东 12 月 16 日 21:21，即北京时间 12 月 17 日 05:21；The Guardian 为美东 12 月 17 日 07:02，即北京时间 20:02。",
+      "sources": [
+        {
+          "name": "Entertainment Weekly 原始采访",
+          "url": "https://ew.com/ai-generated-clark-gable-bettie-page-star-online-microdrama-12377999",
+          "role": "primary"
+        },
+        {
+          "name": "The Guardian 盖博之子回应",
+          "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
+          "role": "secondary"
+        },
+        {
+          "name": "Deadline 报道",
+          "url": "https://deadline.com/2026/12/clark-gable-ai-microdrama-series-1237252780/",
+          "role": "secondary"
+        },
+        {
+          "name": "Variety 报道",
+          "url": "https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-17/evening-2-01.png",
+        "alt": "克拉克·盖博黑白肖像照",
+        "credit": "Deadline 报道配图｜克拉克·盖博资料肖像，非本剧画面",
+        "sourcePage": "https://deadline.com/2026/12/clark-gable-ai-microdrama-series-1237252780/",
+        "retrievedFrom": "https://deadline.com/wp-content/uploads/2026/12/gable.png?w=1024",
+        "retrievedAt": "2026-12-17T12:36:00+00:00"
+      }
+    },
+    {
+      "id": "2026-12-17-2-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Avengers Doomsday",
+      "headline": "《复仇者联盟5：毁灭之日》被批画面像 AI 生成，漫威此前称未使用生成式 AI；内地首日票房约 2.62 亿元",
+      "standfirst": "观众和部分影评把成片片段看成廉价 AI 画面，口碑争议与高票房同时出现。",
+      "paragraphs": [
+        "《复仇者联盟5：毁灭之日》12 月 16 日在中国内地上映。界面新闻援引猫眼专业版数据称，首日票房约 2.62 亿元，观影人次 561.3 万。与此同时，海外社交平台上大量观众批评片中片段看起来像 AI 生成，有人称「比多数 AI 垃圾还差」。影评人 Scott Menzel 写道，剧本像是有人让 AI 重写《复仇者联盟3：无限战争》，只是把反派换成毁灭博士。国内也有讨论，胡锡进 12 月 17 日吐槽影片「让 AI 写剧本也不至于这么差」。",
+        "漫威影业总裁 Kevin Feige 此前在首尔宣传期间对韩国 YTN 表示，漫威电影迄今没有使用生成式 AI，对 AI 生成的剧本、故事或表演「没有兴趣」。导演 Joe Russo 也对 Vanity Fair 说过片中没有 AI。"
+      ],
+      "whyItMatters": "全球最大的商业电影系列被观众用「像 AI」来批评，说明观众对画面质感的判断已经和 AI 生成联系在一起；片方便否认也难以平息。",
+      "figures": [
+        "内地首日票房约 2.62 亿元",
+        "观影人次 561.3 万",
+        "片长 165 分钟"
+      ],
+      "caveats": [
+        "「像 AI」是观众和影评的观感判断，没有证据证明影片使用了生成式 AI；漫威和导演均否认。",
+        "首日票房为猫眼专业版口径。"
+      ],
+      "publishedAt": "2026-12-17T15:34:00+08:00",
+      "publishedAtNote": "India Today 发布于印度时间 12 月 17 日 13:04，即北京时间 15:34；界面新闻（融中财经）12 月 17 日 18:08 北京时间。",
+      "sources": [
+        {
+          "name": "India Today AI 画面争议报道",
+          "url": "https://www.indiatoday.in/movies/hollywood/story/avengers-doomsday-ai-criticism-marvel-kevin-feige-denial-3063031-2026-12-17",
+          "role": "primary"
+        },
+        {
+          "name": "界面新闻 首日票房与漫威回应",
+          "url": "https://www.jiemian.com/article/15459647.html",
+          "role": "secondary"
+        },
+        {
+          "name": "Tech Times 导演回应",
+          "url": "https://www.techtimes.co.uk/avengers-doomsday-ai-cgi-debate-joe-russo-1811158",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-17/evening-2-02.jpg",
+        "alt": "《复仇者联盟5：毁灭之日》片段截图，被观众指像 AI 生成",
+        "credit": "India Today 报道配图｜影片片段截图，图注称来自 X 用户",
+        "sourcePage": "https://www.indiatoday.in/movies/hollywood/story/avengers-doomsday-ai-criticism-marvel-kevin-feige-denial-3063031-2026-12-17",
+        "retrievedFrom": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/the-clips-from-avengers-doomsday-look-ai-generated-171035235-16x9_0.jpg?VersionId=q9SZWAmF5D64lUNnx5VKLwaubptVhKVA",
+        "retrievedAt": "2026-12-17T12:36:00+00:00"
+      }
+    },
+    {
+      "id": "2026-12-17-2-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Meta Muse",
+      "headline": "Meta 发布 Muse Video 2：一次生成最长 30 秒带同步声音的视频，三项 Arena 视频榜单登顶",
+      "standfirst": "新模型支持多镜头、延长和按文字修改，并进入 Instagram、Edits 等 Meta 应用。",
+      "paragraphs": [
+        "Meta 发布视频模型 Muse Video 2 和图像模型 Muse Image 2。Muse Video 2 可用文字、图片、视频或音频作参考，一次生成最长 30 秒、带对白、音乐和音效的视频，还能把多个镜头串起来、延长片段或按文字指令修改。API 价格为每秒 0.08 美元，30 秒约 2.40 美元。",
+        "VentureBeat 援引 Arena 数据：文生视频 1,595 分，领先 Google Gemini Omni 1.2 Flash 的 1,539 分；图生视频 1,580 分对 1,508 分；视频编辑 1,451 分，阿里 Wan 3.0 落后 27 分。模型已接入 Muse 应用，以及 Runway、Higgsfield、fal 等平台。"
+      ],
+      "whyItMatters": "Meta 把视频生成直接放进 Instagram 等大众应用和广告工具，价格也压到每秒 0.08 美元，短视频和广告创作者的工具选择会随之变化。",
+      "figures": [
+        "最长 30 秒",
+        "API 每秒 0.08 美元",
+        "文生视频 Arena 1,595 分"
+      ],
+      "caveats": [
+        "榜单分数来自 Arena 用户投票，不等于专业制作中的成片质量。",
+        "各平台开放范围和地区可用性以官方页面为准。"
+      ],
+      "publishedAt": "2026-12-17T07:00:36+08:00",
+      "publishedAtNote": "The Verge 发布于 12 月 16 日 23:00 UTC，即北京时间 12 月 17 日 07:00；VentureBeat 为太平洋时间 12 月 16 日 18:57，即北京时间 10:57。",
+      "sources": [
+        {
+          "name": "Meta AI 官方博客",
+          "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+          "role": "primary"
+        },
+        {
+          "name": "The Verge 报道",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057864/meta-says-its-new-muse-video-2-model-can-generate-and-edit-multiple-clips-from-one-prompt",
+          "role": "secondary"
+        },
+        {
+          "name": "VentureBeat 榜单与价格",
+          "url": "https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40",
+          "role": "secondary"
+        },
+        {
+          "name": "Meta 新闻稿",
+          "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-17/evening-2-03.jpg",
+        "alt": "手机界面中展示 Muse Video 2 生成的视频画面",
+        "credit": "The Verge 报道配图｜Meta 提供的 Muse Video 2 演示画面",
+        "sourcePage": "https://www.theverge.com/ai-artificial-intelligence/1057864/meta-says-its-new-muse-video-2-model-can-generate-and-edit-multiple-clips-from-one-prompt",
+        "retrievedFrom": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/meta-muse-video-2.jpg?quality=90&strip=all&crop=0.47125091552734%2C40.145542703368%2C99.528749084473%2C59.854457296632&w=1200",
+        "retrievedAt": "2026-12-17T12:36:00+00:00"
+      }
+    },
+    {
+      "id": "2026-12-17-2-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "CICC Report",
+      "headline": "中金 AI 短剧报告：10 月红果总榜前五由 AI 短剧包揽，11 月红果日活 2.24 亿、人均单日使用 173 分钟",
+      "standfirst": "报告认为，随着监管落地和技术成本下降，AI 短剧的创意空间有望迎来二次爆发。",
+      "paragraphs": [
+        "中金公司发布《AI应用参考（8）：AI短剧》。报告称，10 月红果总榜前五由 AI 短剧包揽；字节旗下 PineDrama 海外 10 月月活用户超过 4500 万；11 月红果日活达到 2.24 亿，人均单日使用时长 173 分钟。",
+        "中金判断，随着监管落地、AIGC 技术能力提升和成本下降，行业仍有明确发展空间；长期看，故事创意可能直接面向视频生产。报告当天被多家财经媒体转载。"
+      ],
+      "whyItMatters": "这些数字说明 AI 短剧已经占据国内头部短剧平台的榜首位置，而且用户时长很长，是普通人每天都在消费的内容形态。",
+      "figures": [
+        "红果 11 月日活 2.24 亿",
+        "人均单日 173 分钟",
+        "PineDrama 海外 10 月月活超 4500 万"
+      ],
+      "caveats": [
+        "数据为中金报告口径，未公布统计方法。",
+        "日活和时长是红果平台整体数据，不只来自 AI 短剧。"
+      ],
+      "publishedAt": "2026-12-17T08:44:00+08:00",
+      "publishedAtNote": "观点网 12 月 17 日 08:44 北京时间报道；新浪财经、凤凰网科技等在当日下午至傍晚转载。",
+      "sources": [
+        {
+          "name": "观点网 中金报告报道",
+          "url": "https://www.guandian.cn/article/20261217/644055.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "观点网报道页只有站点和推荐位图片，与报告或红果无关；其他转载页未找到可核实来源的报告封面或相关画面。"
+      }
+    },
+    {
+      "id": "2026-12-17-2-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Jet Li",
+      "headline": "李连杰执导全 AI 功夫短片《寻找李连杰》：五个经典角色跨时空同框对打，他称「圆梦了」",
+      "standfirst": "短片由 Seedance 2.6 全片生成，以李连杰经典作品中的真实武打片段为动作基底。",
+      "paragraphs": [
+        "12 月 16 日，火山引擎在 FORCE 大会上发布 Seedance 2.6，并首映与李连杰合作的全 AI 功夫短片《寻找李连杰》。李连杰以导演身份参与，片中他本人与陈真、方世玉、张三丰、许正阳等经典角色跨时空同框对打；片尾五个不同造型的李连杰围在监视器前看片。李连杰在首映后发文说「圆梦了」。",
+        "据报道，短片采用动作迁移，以李连杰经典影视作品中的真实武打片段为基底。李连杰表示，AI 可以拓展武侠想象和创作边界，但真实的身体记忆、表演体验和人生经历不能被简单复制。"
+      ],
+      "whyItMatters": "一线功夫明星亲自担任 AI 短片导演，并把经典角色交给模型重新演绎，是国内明星参与 AI 影视的标志性案例，也把授权和动作表演的边界摆上台面。",
+      "figures": [
+        "片中 5 个李连杰经典形象同框"
+      ],
+      "caveats": [
+        "短片是大会上的模型能力展示，不是院线发行作品。",
+        "李连杰关于 AI 与身体记忆的表态来自首映相关采访的媒体转述。"
+      ],
+      "publishedAt": "2026-12-16T16:05:24+08:00",
+      "publishedAtNote": "凤凰网科技（快科技）12 月 16 日 16:05 北京时间；网易号 16:23；12 月 17 日中华网娱乐、新浪娱乐等继续报道。",
+      "sources": [
+        {
+          "name": "凤凰网科技 短片报道",
+          "url": "https://tech.ifeng.com/c/8yu8tKxilgI",
+          "role": "primary"
+        },
+        {
+          "name": "网易号（快科技）短片画面",
+          "url": "https://www.163.com/dy/article/LE9JIK9U0511CPVM.html",
+          "role": "secondary"
+        },
+        {
+          "name": "新浪娱乐 李连杰表态",
+          "url": "https://k.sina.cn/article_7879776356_1d5abd86406801bhux.html",
+          "role": "secondary"
+        },
+        {
+          "name": "新浪娱乐 首映报道",
+          "url": "https://ent.sina.cn/2026-12-17/detail-inkemupz0401922.d.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-17/evening-2-05.png",
+        "alt": "《寻找李连杰》画面：人物在屋顶之间腾跃",
+        "credit": "网易号刊载的快科技报道配图｜《寻找李连杰》短片画面",
+        "sourcePage": "https://www.163.com/dy/article/LE9JIK9U0511CPVM.html",
+        "retrievedFrom": "https://dingyue.ws.126.net/2026/1216/5a93ead7j00tq4pz0005ad000go0070g.jpg",
+        "retrievedAt": "2026-12-17T12:36:00+00:00"
+      }
+    },
+    {
+      "id": "2026-12-17-2-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "AI Film Award",
+      "headline": "迪拜 1 Billion Followers Summit 公布 100 万美元 AI 电影奖 10 部入围片，中国导演 Shani Tsai 的《Outside The Gate》在列",
+      "standfirst": "公众投票选出五强，1 月 6 日在迪拜 VOX 影院放映，获奖片在 2027 年 1 月峰会上揭晓。",
+      "paragraphs": [
+        "1 Billion Followers Summit 公布第二届 AI-Generated Film Award 的 10 部入围作品，奖金额为 100 万美元，主办方称这是同类奖项中金额最高的一个。本届收到来自 138 个国家的 8000 多部投稿。入围名单包括中国导演 Shani Tsai 的《Outside The Gate》，以及美国、阿尔及利亚、澳大利亚、阿联酋、印度、印度尼西亚、突尼斯、沙特的作品。",
+        "公众投票持续到 12 月 22 日，选出的五部作品将于 2027 年 1 月 6 日在迪拜 VOX Cinemas 放映，再由国际评审团评选；获奖作品在 1 月 8 日至 10 日的峰会上公布。奖项由 BytePlus 合作主办，TikTok 提供支持。"
+      ],
+      "whyItMatters": "百万美元奖金加上公众投票和院线放映，让 AI 电影赛事走向大众参与；中国导演入围也给国内创作者一个可对照的国际舞台。",
+      "figures": [
+        "奖金 100 万美元",
+        "8000 多部投稿，来自 138 个国家",
+        "公众投票截至 12 月 22 日"
+      ],
+      "caveats": [
+        "入围不等于获奖；五强由公众投票决定，最终奖项由评审团评定。"
+      ],
+      "publishedAt": "2026-12-17T17:29:55+08:00",
+      "publishedAtNote": "Gulf News 更新时间 12 月 17 日 13:29（UTC+4），即北京时间 17:29。",
+      "sources": [
+        {
+          "name": "Gulf News 入围名单",
+          "url": "https://gulfnews.com/entertainment/1-billion-followers-summit-shortlists-10-films-for-1-million-ai-film-award-1.500787159",
+          "role": "primary"
+        },
+        {
+          "name": "AI Film Award 官方投票网站",
+          "url": "https://aifilm.1billionsummit.com/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-17/evening-2-06.png",
+        "alt": "AI Film Award 官方投票网站的奖项标识",
+        "credit": "AI Film Award 官方投票网站分享图｜奖项标识，非入围影片画面",
+        "sourcePage": "https://aifilm.1billionsummit.com/",
+        "retrievedFrom": "https://aifilm.1billionsummit.com/og-image.png",
+        "retrievedAt": "2026-12-17T12:36:00+00:00"
+      }
+    },
+    {
+      "id": "2026-12-17-2-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Alibaba HappyWan",
+      "headline": "HappyWan 上线后阿里视频模型单日收入一周暴增 250%，阿里 MaaS 年化收入突破 300 亿元",
+      "standfirst": "阿里提前 3 个月完成截至 2027 年 3 月底的财年目标。",
+      "paragraphs": [
+        "澎湃新闻、快科技等报道，在新模型 HappyWan 的推动下，阿里巴巴 MaaS（AI 模型与应用服务）年化经常性收入突破 300 亿元，提前 3 个月完成本财年目标。HappyWan 上线后，阿里视频模型单日收入在一周内暴增 250%。",
+        "HappyWan 单次可生成最长 45 秒、含对白和配乐的视频，最多支持 70 个参考素材，API 价格每秒 0.3 元起；发布当天已有 40 多家国内外 AI 创作平台接入。"
+      ],
+      "whyItMatters": "视频模型开始直接贡献大厂收入，说明 AI 视频已经形成可观的企业付费需求，而不只是演示效果。",
+      "figures": [
+        "MaaS 年化收入突破 300 亿元",
+        "视频模型单日收入一周增 250%",
+        "最长 45 秒，API 每秒 0.3 元起"
+      ],
+      "caveats": [
+        "收入增幅和年化收入均为阿里或媒体转述口径，未披露视频模型的绝对收入。",
+        "MaaS 收入包含语言模型等其他模型服务。"
+      ],
+      "publishedAt": "2026-12-17T14:39:14+08:00",
+      "publishedAtNote": "快科技 12 月 17 日 14:39 北京时间；澎湃财讯 12 月 17 日 07:01 UTC，即北京时间 15:01。",
+      "sources": [
+        {
+          "name": "快科技 HappyWan 收入报道",
+          "url": "https://news.mydrivers.com/1/1174/1174093.htm",
+          "role": "primary"
+        },
+        {
+          "name": "澎湃新闻 阿里 MaaS 收入",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34721355",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-17/evening-2-07.png",
+        "alt": "HappyWan 全球首发宣传画面",
+        "credit": "快科技报道配图｜HappyWan 发布宣传画面",
+        "sourcePage": "https://news.mydrivers.com/1/1174/1174093.htm",
+        "retrievedFrom": "https://img1.mydrivers.com/img/20261217/s_62e167dee46f40be82702b0e56cecc1b.png",
+        "retrievedAt": "2026-12-17T12:36:00+00:00"
+      }
+    },
+    {
+      "id": "2026-12-17-2-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Mr. Unknown",
+      "headline": "AI 生成演员的信仰题材长片《Mr. Unknown》获得北美发行，计划 2027 年第二季度院线上映",
+      "standfirst": "演员和场景由 AI 生成，剧本、导演和原创配乐由真人完成。",
+      "paragraphs": [
+        "The Hollywood Reporter 独家报道，Lion Heart Distribution 拿下 TGA Productions 影片《Mr. Unknown》的北美发行权，计划 2027 年第二季度院线上映。影片号称首部 AI 实现的信仰题材长片，讲述纽约一名受虐孤儿卷入犯罪、出狱后在心理学家帮助下获得救赎的故事，改编自真实经历。",
+        "导演 D. Paul Thomas 表示，剧本、导演构想和音乐是人类创作，AI 是把这些选择呈现在银幕上的媒介。"
+      ],
+      "whyItMatters": "AI 生成演员的长片进入传统院线发行渠道，信仰题材这一观众群也开始接触 AI 制作的电影。",
+      "figures": [
+        "计划 2027 年第二季度北美院线上映"
+      ],
+      "caveats": [
+        "「首部 AI 实现的信仰题材长片」是片方说法。",
+        "发行安排不等于票房或观众接受度。"
+      ],
+      "publishedAt": "2026-12-16T02:41:10+08:00",
+      "publishedAtNote": "The Hollywood Reporter 发布于 12 月 15 日 18:41 UTC，即北京时间 12 月 16 日 02:41。",
+      "sources": [
+        {
+          "name": "The Hollywood Reporter 独家报道",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/mr-unknown-ai-realized-faith-based-tga-productions-release-1236776842/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-17/evening-2-08.jpg",
+        "alt": "《Mr. Unknown》海报与心理学家 Dr. Sam Mayhugh 的合图",
+        "credit": "The Hollywood Reporter 报道配图｜TGA Productions 提供",
+        "sourcePage": "https://www.hollywoodreporter.com/movies/movie-news/mr-unknown-ai-realized-faith-based-tga-productions-release-1236776842/",
+        "retrievedFrom": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Mr-Unknown-Movie-Poster-and-Dr.-Sam-Mayhugh-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
+        "retrievedAt": "2026-12-17T12:36:00+00:00"
+      }
+    },
+    {
+      "id": "2026-12-17-2-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Finding Jack",
+      "headline": "IndieWire 调查：詹姆斯·迪恩 AI 电影《Finding Jack》因舆论反弹、疫情和俄乌战争搁浅，导演仍希望拍成",
+      "standfirst": "2019 年宣布用全 CG 詹姆斯·迪恩出演的项目，七年来几乎没有公开进展。",
+      "paragraphs": [
+        "IndieWire 专访导演 Anton Ernst 及项目相关人士，还原 2019 年公布的《Finding Jack》后来发生了什么。当时宣布由「全身」CGI 版詹姆斯·迪恩出演，引发 Chris Evans、Elijah Wood 等演员公开反对。Ernst 说这件事让他在个人和经济上都付出代价，与合作导演 Tati Golykh 也因此分手，但他仍希望有一天拍成由迪恩主演的这部电影。",
+        "Ernst 表示，如果重启项目，他不拿片酬，全部票房收入捐给慈善机构，并会确保迪恩遗产方获得补偿。"
+      ],
+      "whyItMatters": "对照本周盖博 AI 短剧获得家属授权和公开支持，可以看到好莱坞对已故明星数字形象的态度在七年间发生了变化。",
+      "figures": [
+        "项目 2019 年 11 月公布"
+      ],
+      "caveats": [
+        "这是调查报道，主要依据导演本人和相关人士的说法；项目没有明确的重启计划。"
+      ],
+      "publishedAt": "2026-12-15T23:00:00+08:00",
+      "publishedAtNote": "IndieWire 页面标注 12 月 15 日 10:00 am，发布时间为 15:00 UTC，即北京时间 23:00。",
+      "sources": [
+        {
+          "name": "IndieWire 调查报道",
+          "url": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-17/evening-2-09.jpg",
+        "alt": "詹姆斯·迪恩在《无因的反叛》中的剧照",
+        "credit": "IndieWire 报道配图｜《Rebel Without a Cause》剧照，Everett Collection，非《Finding Jack》画面",
+        "sourcePage": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+        "retrievedFrom": "https://www.indiewire.com/wp-content/uploads/2024/04/MSDREWI_EC026_b1e718.jpg",
+        "retrievedAt": "2026-12-17T12:36:00+00:00"
+      }
+    },
+    {
+      "id": "2026-12-17-2-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Stars Collective",
+      "headline": "梦露与黑泽明相遇的小说《Angel and Samurai》被 Stars Collective 拿下改编权，将拍成 AI 辅助电影",
+      "standfirst": "小说描写 1954 年梦露在东京度蜜月期间与黑泽明结下的一段虚构友谊。",
+      "paragraphs": [
+        "Variety 独家报道，洛杉矶 IP 与娱乐公司 Stars Collective 获得日本作家远藤斗志也（Endo Tomuya）小说《Angel and Samurai: Marilyn Monroe and Akira Kurosawa》的电影改编权，将与 Stars Collective Japan 联合制作。项目将大量使用 AI 辅助制作工具，是公司片单中首批把这项技术纳入制作的作品之一。",
+        "小说 2026 年 2 月出版，从 1954 年 2 月东京帝国饭店写起，讲述与 Joe DiMaggio 度蜜月的梦露结识黑泽明。Stars Collective 还在筹建一个让好莱坞电影人与生成式技术结合的 AI 原生工作室。"
+      ],
+      "whyItMatters": "AI 辅助制作正在进入以传奇人物为主角的剧情长片开发，已故明星的形象如何呈现会再次成为讨论焦点。",
+      "figures": [
+        "小说 2026 年 2 月出版"
+      ],
+      "caveats": [
+        "项目处于开发阶段，没有公布导演、演员、是否使用梦露数字形象或上映时间。"
+      ],
+      "publishedAt": "2026-12-16T18:30:00+08:00",
+      "publishedAtNote": "Variety 标注 12 月 16 日 2:30 am PT，发布时间为 10:30 UTC，即北京时间 18:30。",
+      "sources": [
+        {
+          "name": "Variety 独家报道",
+          "url": "https://variety.com/2026/film/news/marilyn-monroe-kurosawa-novel-angel-samurai-ai-film-1236976408/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-17/evening-2-10.jpg",
+        "alt": "小说《天使与侍》封面与黑泽明在片场的照片拼图",
+        "credit": "Variety 报道配图｜Slogan/Everett Collection",
+        "sourcePage": "https://variety.com/2026/film/news/marilyn-monroe-kurosawa-novel-angel-samurai-ai-film-1236976408/",
+        "retrievedFrom": "https://variety.com/wp-content/uploads/2026/12/Monroe-Kurosawa.jpg?w=1000&h=667&crop=1",
+        "retrievedAt": "2026-12-17T12:36:00+00:00"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-17T20:40:00+08:00",
+  "retrievedThrough": "2026-12-17T20:35:00+08:00"
+}
