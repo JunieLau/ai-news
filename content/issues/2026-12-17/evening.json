@@ -1,0 +1,434 @@
+{
+  "issueDate": "2026-12-17",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "slot": "20:00",
+  "slotNote": "北京时间 12 月 17 日 20:00 档；优先近 24 小时，最远回溯至 12 月 15 日 20:00。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "本期 10 条，6 条主推，覆盖许可、发行、导演工作流和展映。无法确认来源或使用条件的图片逐条标为缺图。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-17-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Shortical",
+      "headline": "克拉克·盖博与贝蒂·佩奇以授权数字形象出演，短剧定于首发20集",
+      "standfirst": "这部圣诞题材短剧不是修复旧片，而是让已故演员的数字形象演新角色。",
+      "paragraphs": [
+        "Shortical 把《The King of Hollywood》的首发定在 12 月 17 日，计划先免费推出 20 集，每集约 90 秒到两分钟。Entertainment Weekly 在直接访问盖博家属后报道，盖博和贝蒂·佩奇的形象授权由 CMG Worldwide 协调；盖博家属会看成片里的声音、外形、举止和性格是否符合他们对本人的理解。",
+        "这与拿旧电影片段做剪辑不同：团队要给数字形象写新的剧情，同时保住授权方认定不能改变的人物性格。写这种短剧时，变化可以来自对手戏、处境与选择，不一定要让被还原的人物改性格。"
+      ],
+      "whyItMatters": "数字形象获授权也不等于角色可以随意改写，审核边界会影响编剧和制作。",
+      "caveats": [
+        "报道确认的是首发安排与本项目授权，没有公布授权费、使用期限或完整合同。"
+      ],
+      "figures": [
+        "首发计划 20 集；约 90 秒至 2 分钟一集"
+      ],
+      "publishedAt": "2026-12-17T05:21:07+08:00",
+      "publishedAtNote": "Entertainment Weekly 原始采访以 UTC 12 月 16 日 21:21 发布；换算为北京时间 12 月 17 日。",
+      "sources": [
+        {
+          "name": "Entertainment Weekly 原始采访",
+          "url": "https://ew.com/ai-generated-clark-gable-bettie-page-star-online-microdrama-12377999",
+          "role": "primary"
+        },
+        {
+          "name": "People 报道",
+          "url": "https://people.com/clark-gable-recreated-by-ai-for-new-hollywood-series-12388275",
+          "role": "secondary"
+        },
+        {
+          "name": "The Generated 项目核对",
+          "url": "https://thegenerated.com/stories/shortical-ai-clark-gable-estate-microdrama-20261217",
+          "role": "secondary"
+        },
+        {
+          "name": "Wikimedia Commons 资料照",
+          "url": "https://commons.wikimedia.org/wiki/File:Clark_Gable_publicity_portrait_circa_1945.jpg",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-17/evening-01.webp",
+        "alt": "克拉克·盖博约 1945 年黑白宣传照",
+        "credit": "资料图｜克拉克·盖博约 1945 年宣传照，Wikimedia Commons（公有领域）；非本剧画面",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Clark_Gable_publicity_portrait_circa_1945.jpg",
+        "retrievedFrom": "https://upload.wikimedia.org/wikipedia/commons/6/61/Clark_Gable_Publicity_Photo%2C_1945.jpg",
+        "retrievedAt": "2026-12-17T12:08:33+00:00"
+      }
+    },
+    {
+      "id": "2026-12-17-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "IP Licensing",
+      "headline": "火山引擎称近百个影视 IP 已入版权平台，经典动作片可走授权二创",
+      "standfirst": "平台提出把生成工具和素材许可放在同一流程，李连杰经典动作片出现在首批公开介绍里。",
+      "paragraphs": [
+        "火山引擎在 12 月 16 日上海 FORCE 大会上介绍 AI 版权商业化平台。新华网报道，当时已有近百个 IP 上线，包含李连杰及其经典动作电影。12 月 17 日《商业内幕》进一步关注这套把影视片段或角色授权接进生成流程的做法。这里值得关注的是许可机制，不是 Seedance 的版本号。",
+        "影视二创常常在作品完成后才回过头查权利。这套入口把一部分权利核查提前，但项目仍要逐项看准许用哪段、可在哪些平台发布、能否商业化，以及能否独立使用人物形象。"
+      ],
+      "whyItMatters": "需要可商用素材的团队，可以先比较授权范围，再决定是否把经典素材写进方案。",
+      "caveats": [
+        "近百个是大会公开口径；不代表所有原片、演员肖像、音乐权利和全球发行都已打包，也不等于免费。"
+      ],
+      "figures": [
+        "大会口径：近百个 IP"
+      ],
+      "publishedAt": "2026-12-16T17:01:30+08:00",
+      "publishedAtNote": "新华网现场原发为北京时间 12 月 16 日；Business Insider 的独立报道为 12 月 17 日。",
+      "sources": [
+        {
+          "name": "新华网大会报道",
+          "url": "https://www3.xinhuanet.com/tech/20261216/7e9247ce38114fc1bdc0d2569e20eefe/c.html",
+          "role": "primary"
+        },
+        {
+          "name": "Business Insider 原发",
+          "url": "https://www.businessinsider.com/bytedance-trying-make-ai-fication-movie-stars-legit-jet-li-2026-12",
+          "role": "secondary"
+        },
+        {
+          "name": "火山引擎原文镜像",
+          "url": "https://freewechat.com/a/MzI0NzU1NzI5NQ%3D%3D/2247547408/1",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-17/evening-02.webp",
+        "alt": "火山引擎 FORCE 原动力大会会场演讲",
+        "credit": "新华网｜2026 年 12 月 16 日 FORCE 大会现场，非版权合同或影片画面",
+        "sourcePage": "https://www3.xinhuanet.com/tech/20261216/7e9247ce38114fc1bdc0d2569e20eefe/c.html",
+        "retrievedFrom": "https://www3.xinhuanet.com/tech/20261216/7e9247ce38114fc1bdc0d2569e20eefe/202612167e9247ce38114fc1bdc0d2569e20eefe_2026121661460705316f45d3a4e689ccf50ab54d.png",
+        "retrievedAt": "2026-12-17T12:08:33+00:00"
+      }
+    },
+    {
+      "id": "2026-12-17-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Roku",
+      "headline": "Roku 将免费播出三部 AI 辅助圣诞动画，制作团队超过50人",
+      "standfirst": "MASSIVE 把生成式工具放进传统动画团队，而不是用它取代编剧、配音和音乐。",
+      "paragraphs": [
+        "CapCut 宣布与 MASSIVE Studios 合作的三部动画将于美东 12 月 24 日 15:00 起在 Roku VOD 与 Fairground TV 免费观看。三部作品分别围绕《Up on the Housetop》《Feliz Navidad》和《Deck the Halls》展开。其中有仿定格木偶、墨西哥节日村庄和毛毡故事书等不同视觉方向。",
+        "合作方披露参与者超过 50 人，包括画师、动画师、编剧、演员与音乐人。对做节日内容的团队，更值得借鉴的是三部片怎样分开设计材质和场景、又沿用同一发行档期，而不是把观众看到的手工感等同于真实定格拍摄。"
+      ],
+      "whyItMatters": "AI 辅助动画已经能进入免费流媒体的家庭节日档，仍需要完整的创作分工。",
+      "caveats": [
+        "这是宣布的播出安排，不是已经播出或已有播放成绩。合作方没有公布可独立比较的完整成本。"
+      ],
+      "figures": [
+        "3 部；50 多位参与者；美东 12 月 24 日 15:00"
+      ],
+      "publishedAt": "2026-12-17T02:45:00+08:00",
+      "publishedAtNote": "AWN 标示美西 12 月 16 日 10:45，换算北京时间 12 月 17 日 02:45。",
+      "sources": [
+        {
+          "name": "CapCut 合作公告",
+          "url": "https://www.capcut.com/newsroom/capcut-massive",
+          "role": "primary"
+        },
+        {
+          "name": "Animation World Network 原发",
+          "url": "https://www.awn.com/news/3-free-ai-assisted-christmas-specials-massive-capcut-hit-roku",
+          "role": "secondary"
+        },
+        {
+          "name": "Laughing Place 原发",
+          "url": "https://www.laughingplace.com/entertainment/up-on-the-housetop-feliz-navidad-deck-the-halls-christmas-specials/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "截至截稿未核实可用的现场照、官方资料照或原报道照片，不用未确认图占位。"
+      }
+    },
+    {
+      "id": "2026-12-17-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Shanghai",
+      "headline": "上海把东方明珠微短剧中试基地与沉浸体验列入三年行动方案",
+      "standfirst": "政策点名短剧生产传播全流程，也把剧场之外的 AI 与 VR、MR 体验列为建设方向。",
+      "paragraphs": [
+        "上海市商务委等八部门公布 2026 至 2028 年人工智能消费发展行动方案。文旅部分明确提出支持东方明珠 AI 微短剧中试基地建设与运营，推动 AI 用于微短剧内容的生产和传播，并结合虚拟场景推出 AI 与 VR、MR 沉浸式体验。文件落款 12 月 11 日，官网 17 日公开。",
+        "中试基地的含义更接近把一个流程放到真实制作和发行中验证，不只是举办展览。对团队而言，可以关注将来是否有公开试制项目、可使用的制作空间或与平台联动的规则。对于做沉浸式作品的人，这也是值得留意的线下试映和用户测试入口。"
+      ],
+      "whyItMatters": "找场地和落地合作的创作者有了可追踪的政策项目，但要等后续实施消息。",
+      "caveats": [
+        "方案没有在这份通知中公布对外招募、补贴金额、具体场地开放时间或已建成名单。"
+      ],
+      "figures": [
+        "2026–2028 年；八部门联合发文"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "文件落款北京时间 12 月 11 日；上海市商务委 12 月 17 日公开，页面未取可靠钟点。",
+      "sources": [
+        {
+          "name": "上海市商务委员会 原文",
+          "url": "https://sww.sh.gov.cn/zwgkgfqtzcwj/20261217/87bd1e921e224c639f039798561f9627.html",
+          "role": "primary"
+        },
+        {
+          "name": "澎湃新闻 原发",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34720285",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "截至截稿未核实可用的现场照、官方资料照或原报道照片，不用未确认图占位。"
+      }
+    },
+    {
+      "id": "2026-12-17-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Now",
+      "headline": "许宏宇发布3分17秒《此刻》，把东方神话放进一部新电影的先导",
+      "standfirst": "与其用它判断模型有多强，不如直接看镜头切换是否保住了同一个世界。",
+      "paragraphs": [
+        "许宏宇和热血动物联盟于 12 月 16 日发布《此刻》。火山方舟片单标注片长 3 分 17 秒，使用 Seedance 2.6。创作团队把作品称作一部新电影的先导，火山引擎的发布材料则把它放在东方神话与中式科幻交叉的架空世界里，重点呈现场景布局和空间调度。",
+        "在这样的样片里，怪物是否逼真不是唯一看点。更实用的观察方法是看连续切镜是否保留角色方向、空间距离和影调，以及画面是否交代够观众理解下一步动作。先导片呈现出的做法可以比较，长片能否把同样的质感维持下去仍得另看。"
+      ],
+      "whyItMatters": "想比较国产 AI 短片的导演选择，可以直接看主创发布的作品，不必只看参数演示。",
+      "caveats": [
+        "主创把它称为先导，不等于长片已定档。没有采用未经主创或正式制作记录核实的成本数字。"
+      ],
+      "figures": [
+        "片长 3 分 17 秒"
+      ],
+      "publishedAt": "2026-12-16T12:42:00+08:00",
+      "publishedAtNote": "热血动物联盟账号发帖显示北京时间 12 月 16 日 12:42。",
+      "sources": [
+        {
+          "name": "热血动物联盟 原帖",
+          "url": "https://weibo.com/2/detail/5376799187927173",
+          "role": "primary"
+        },
+        {
+          "name": "火山方舟 作品片单",
+          "url": "https://console.volcengine.com/ark/region%3Acn-beijing/gallery/showcase",
+          "role": "secondary"
+        },
+        {
+          "name": "主创账号时间与先导说明",
+          "url": "https://www.sina.cn/media/6513416769",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "截至截稿未核实可用的现场照、官方资料照或原报道照片，不用未确认图占位。"
+      }
+    },
+    {
+      "id": "2026-12-17-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Filmmaking",
+      "headline": "Henry Daubrez 发布九分钟以上的短片，用分段续接做叙事而非一镜到底",
+      "standfirst": "《The Keepers of Odds and Ends》的长度来自多段制作与剪接，不是一次提示生成九分钟。",
+      "paragraphs": [
+        "Meta 在 12 月 16 日公布的创作者作品页收录了 Henry Daubrez 的《The Keepers of Odds and Ends》。导演在公开分享中说，这次用了连续片段的延长能力，在生成之外把更多时间留给旁白、节奏和故事。作品走的是怀旧寓言方向，和常见快速切镜的模型样片不同。",
+        "片段接得上只是第一关，长形作品还要决定什么时候该停留、什么时候利用旁白跨场、什么时候干脆不延长而换镜头。观察这部片可以从几个转场入手：接续的作用是让动作或氛围延续，还是只把画面撑得更长。"
+      ],
+      "whyItMatters": "把长片段能力用在需要连贯的段落里，仍然为旁白、表演和剪辑留出决策空间。",
+      "caveats": [
+        "这是厂商向创作者开放早期测试后的作品案例，不能保证普通项目可以复制同样的时间表或效果。"
+      ],
+      "figures": [
+        "成片 9 分钟以上"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Meta 创作者页面与影片发布日期为 12 月 16 日；没有采用近似的钟点。",
+      "sources": [
+        {
+          "name": "Meta 官方作品页",
+          "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+          "role": "primary"
+        },
+        {
+          "name": "Henry Daubrez 创作分享",
+          "url": "https://www.reddit.com/r/accelerate/comments/1ymrzit/aigenerated_film_the_keepers_of_odds_and_ends/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "截至截稿未核实可用的现场照、官方资料照或原报道照片，不用未确认图占位。"
+      }
+    },
+    {
+      "id": "2026-12-17-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Vigloo",
+      "headline": "Vigloo 开放外部 AI 短剧入驻栏目，作品获选后才能进入发行",
+      "standfirst": "韩国平台把曾经集中在活动期的创作者投稿，改成可持续的站内发行入口。",
+      "paragraphs": [
+        "SpoonLabs 运营的竖屏短剧平台 Vigloo 在美东时间 12 月 15 日宣布开设 Vigloo Showcase，给外部独立创作者提交 AI 短剧。平台称此前 9 月和 11 月两次短剧节累计收到超过 1,300 件投稿。新栏目是站内长期入口，不是只放一轮获奖作品。",
+        "创作者需要分清提交、入选与签约。提交材料能否被接受、短剧是否在特定地区发布、是否会升级为平台正式项目，都不是同一承诺。独立团队可以把它纳入发行备选，但在提交完整剧集前仍应看清许可能不能与其他渠道并行。"
+      ],
+      "whyItMatters": "竖屏 AI 短剧多了可追踪的发行入口，平台分账和版权条件仍需逐项看。",
+      "caveats": [
+        "公开公告没有给出统一分成、保底、独家期限或保证入选的条款。"
+      ],
+      "figures": [
+        "两次短剧节累计超过 1,300 件投稿，平台口径"
+      ],
+      "publishedAt": "2026-12-16T03:01:00+08:00",
+      "publishedAtNote": "平台通稿发布于美东 12 月 15 日 14:01，换算北京时间 12 月 16 日 03:01。",
+      "sources": [
+        {
+          "name": "Vigloo 平台公告",
+          "url": "https://www.globenewswire.com/de/news-release/2026/12/15/3422071/0/en/vigloo-launches-vigloo-showcase-to-connect-ai-microdrama-creators-to-global-audiences.html",
+          "role": "primary"
+        },
+        {
+          "name": "The Generated 韩英稿交叉核对",
+          "url": "https://thegenerated.com/stories/vigloo-showcase-ai-microdramas-20261216",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "截至截稿未核实可用的现场照、官方资料照或原报道照片，不用未确认图占位。"
+      }
+    },
+    {
+      "id": "2026-12-17-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Anamana",
+      "headline": "Anamana 偶像短剧排定30集第二季，主创把观众反馈写进巡演剧情",
+      "standfirst": "平台披露的首季成本只含算力，观众在季末点屏也不等于自行选择了分支结局。",
+      "paragraphs": [
+        "Gamehaus 投资者关系稿把《Fake Alpha on an Idol Show》第二季首发排在 12 月 16 日：Dragon Studio 的六人团队让剧中男团走上世界巡演，续作规划 30 个新短章。主创称观众反馈影响了舞台、歌曲与感情线。首季结尾曾让角色直接邀请观众双击，代替当时没做出来的站内投票功能。",
+        "这个案例可以把两种参与区分开：观众反馈帮助决定下一季写什么，与观众直接在本集选出一条分支，是不同的节目形式。团队原本想做投票，没有为了制造噱头把双击说成一个已经实现的剧情控制系统。"
+      ],
+      "whyItMatters": "做互动叙事时，先说明观众的输入究竟影响这一集、下一集，还是只被主创参考。",
+      "caveats": [
+        "首季约 2,500 美元仅为平台算力，另有约 1,300 美元废弃原型算力，不含人工和营销；未独立确认第二季在所有地区同时开放。"
+      ],
+      "figures": [
+        "第二季 30 集；主创团队 6 人"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 9 日公告明示 12 月 16 日为第二季首发档期，本条不把公告日期改写成新消息。",
+      "sources": [
+        {
+          "name": "Gamehaus 投资者关系 原始公告",
+          "url": "https://ir.gamehaus.com/2026-12-09-Anamanas-Hit-Series-Fake-Alpha-on-an-Idol-Show-Returns-for-Season-2-Dec-16",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "截至截稿未核实可用的现场照、官方资料照或原报道照片，不用未确认图占位。"
+      }
+    },
+    {
+      "id": "2026-12-17-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Production",
+      "headline": "北青走访 AI 漫剧制作：复杂镜头十余次重试，成片账不能只看首抽",
+      "standfirst": "一线采访记录了从文字分镜到生成筛选、补镜和剪辑的分工，以及不同制作阶段的成本差异。",
+      "paragraphs": [
+        "北京青年报的调查稿记录了 AI 漫剧制作里俗称「抽卡师」的工种：把已有剧本和镜头意图写成生成要求，挑选、补拍和修改，再交剪辑。报道中一位从业者为做大禹治水里的岩石遇冷裂开镜头反复生成十余次；另一位受访者对比了简单镜头和多人镜头所需的多次尝试。",
+        "走访还显示，有剧组给付费点之前的集数做得更细，后面为了提高产量会简化镜头，但并非所有公司都这样。用同一题材估预算时，建议把表演、运动速度与景别写进验收清单，并统计每个成片镜头经过了几轮，而不是只用单次生成单价乘时长。"
+      ],
+      "whyItMatters": "衡量效率要算重试、人工判断和剪辑，不能拿工具标出的最低单价代表制作预算。",
+      "caveats": [
+        "数字来自具体受访者的项目经历，不是行业统一的工资、时长或成本。"
+      ],
+      "figures": [
+        "一个复杂镜头重试十余次，受访者案例"
+      ],
+      "publishedAt": "2026-12-16T09:46:00+08:00",
+      "publishedAtNote": "中国青年网刊发署名北京青年报的该篇采访，页面时间为北京时间 12 月 16 日 09:46；不是 12 月 14 日的另一篇报道。",
+      "sources": [
+        {
+          "name": "北京青年报 采访稿（中国青年网刊发）",
+          "url": "https://qnzs.youth.cn/tsxq/202612/t20261216_17017783.htm",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-17/evening-09.webp",
+        "alt": "河南艾思动漫员工在工作室制作 AI 漫剧",
+        "credit": "北京青年报采访配图，经中国青年网刊发｜艾思动漫工作场景",
+        "sourcePage": "https://qnzs.youth.cn/tsxq/202612/t20261216_17017783.htm",
+        "retrievedFrom": "https://qnzs.youth.cn/tsxq/202612/W020261216352840037011.jpg",
+        "retrievedAt": "2026-12-17T12:08:33+00:00"
+      }
+    },
+    {
+      "id": "2026-12-17-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "SVAIFF",
+      "headline": "首尔 AI 电影节排映21部作品，中国动画《退潮》列在开场片单",
+      "standfirst": "现场放映、奖项候选和获奖名单是三件事，主办方单列了约两小时的节目。",
+      "paragraphs": [
+        "硅谷 AI 电影节韩国站把 12 月 17 日首场排映安排在首尔 Gabin Art Hall。主办方公布的片单包含 21 部、共 130 分 5 秒，首部是中国动画《退潮》，第四部是《出门大作战》；片单也包含韩国动画、叙事短片和音乐视频。",
+        "这个节目有意义的地方不是宣称每一部都得奖，而是同一场能把叙事、动画与音乐视频放在一起看。创作者如果准备把项目递到区域电影节，值得分别确认观众是否真的能看到成片、奖项是否为独立评审、进入下一轮是否需要另外报名。"
+      ],
+      "whyItMatters": "从可核实的放映清单看真实展映，不把入围、排映和获奖混为一谈。",
+      "caveats": [
+        "截至截稿未核实完整奖单；主办方明确排映不代表获奖，不将计划中的全球环节写成已经成行。"
+      ],
+      "figures": [
+        "21 部；130 分 5 秒"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "报道节点是首尔当地与北京时间均为 12 月 17 日的排映活动；节目单早于当日公布。",
+      "sources": [
+        {
+          "name": "SVAIFF 韩国站 放映单",
+          "url": "https://korea.svaiff.com/screening",
+          "role": "primary"
+        },
+        {
+          "name": "SVAIFF 韩国站 主办方资料",
+          "url": "https://korea.svaiff.com/press?lang=en",
+          "role": "secondary"
+        },
+        {
+          "name": "主办方原始媒体资料",
+          "url": "https://korea.svaiff.com/assets/docs/SVAIFF_KOREA_2026_PR01_Overview_EN.pdf",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-17/evening-10.webp",
+        "alt": "首尔 Gabin Art Hall 的礼堂舞台",
+        "credit": "资料图｜SVAIFF 韩国站主办方媒体资料中的场地原照片；非 12 月 17 日现场",
+        "sourcePage": "https://korea.svaiff.com/assets/docs/SVAIFF_KOREA_2026_PR01_Overview_EN.pdf",
+        "retrievedFrom": "https://korea.svaiff.com/assets/docs/SVAIFF_KOREA_2026_PR01_Overview_EN.pdf",
+        "retrievedAt": "2026-12-17T12:08:33+00:00"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-17T12:08:33+00:00",
+  "retrievedThrough": "2026-12-17T12:08:33+00:00"
+}
