@@ -709,3 +709,29 @@ select:focus-visible {
   .teaser-lead h2, .story h3 { font-size: 26px; }
   .identity { gap: 4px 12px; }
 }
+
+/* X headlines: editorial summary at left, its primary X post at right. */
+.x-headlines { padding: clamp(18px, 4vw, 42px) 0; }
+.x-headlines > h1 { font-size: clamp(30px, 5vw, 56px); margin: 0 0 8px; line-height: 1.2; }
+.x-headlines > p { color: var(--muted); max-width: 82ch; line-height: 1.65; }
+.x-story { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: clamp(18px, 4vw, 62px); padding: clamp(20px, 3vw, 39px) 0; border-top: 1px solid var(--rule); align-items: start; }
+.x-story:first-of-type { margin-top: 22px; }
+.x-story-news, .x-post-card { min-width: 0; }
+.x-story-news h2 { font-size: clamp(21px, 3vw, 38px); line-height: 1.32; margin: 10px 0; }
+.x-story-news > p:not(.kicker) { line-height: 1.75; max-width: 48em; margin: 0 0 12px; }
+.x-lead-label { color: var(--pink); font-weight: 700; margin-inline-start: 8px; }
+.x-post-card { border: 1px solid var(--rule); padding: clamp(12px, 2vw, 20px); border-radius: 8px; }
+.x-post-card figure { margin: 0 0 10px; }
+.x-post-card img { width: 100%; max-height: 320px; aspect-ratio: 16 / 9; object-fit: contain; display: block; border-radius: 4px; background: color-mix(in srgb, var(--paper) 90%, var(--ink)); }
+.x-post-card figcaption { font-size: 12px; color: var(--muted); padding-top: 5px; }
+.x-post-byline, .x-post-actions { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 14px; row-gap: 6px; }
+.x-post-byline { margin-bottom: 10px; font-size: 14px; }
+.x-post-byline span, .x-post-text span { color: var(--muted); }
+.x-post-byline a { font-weight: 700; overflow-wrap: anywhere; }
+.x-post-text { font-size: 14px; line-height: 1.6; margin: 0 0 10px; }
+.x-post-actions button { font: inherit; font-size: 13px; padding: 5px 10px; background: var(--paper); color: var(--ink); border: 1px solid var(--rule); border-radius: 4px; cursor: pointer; }
+.x-post-actions .source { font-size: 13px; }
+.x-post-live:not(:empty) { margin-top: 10px; font-size: 13px; color: var(--muted); overflow-wrap: anywhere; }
+@media (max-width: 690px) {
+  .x-story { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+}

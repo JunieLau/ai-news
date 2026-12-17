@@ -397,15 +397,37 @@ export function buildManifest(issues, base) {
 export function renderXHeadlines({ issue, dates, base, latest }) {
   const route = joinBase(base, latest ? "x-headlines/" : `x-headlines/${issue.date}/`);
   const archive = dates.map(date => `<li><a href="${escapeHtml(joinBase(base, `x-headlines/${date}/`))}">${escapeHtml(date)}</a></li>`).join("");
-  const stories = issue?.stories.map((story, i) => `<article class="block">
-    <p class="kicker"><span class="num">${String(i + 1).padStart(2, "0")}</span><span class="en">${story.posts.toLocaleString("zh-CN")} 帖 / 24H</span></p>
-    <h3>${escapeHtml(story.headline)}</h3><p>${escapeHtml(story.summary)}</p>
-    <p>${externalLink(story.post, "X 原帖", "source")} · ${externalLink(story.primary, "官方来源", "source")}</p>
-  </article>`).join("") ?? "<p>暂未发布。</p>";
+  const stories = issue?.stories.map((story, i) => {
+    const postId = story.post.split("/").at(-1);
+    const handle = story.post.split("/")[3];
+    const preview = story.preview;
+    const image = preview?.image && /^\d{4}-\d{2}-\d{2}\/x-[a-z0-9-]+\.webp$/.test(preview.image)
+      ? `<figure><a href="${safeHref(story.post)}" target="_blank" rel="noopener noreferrer">
+           <img src="${escapeHtml(joinBase(base, `media/${preview.image}`))}" alt="${escapeHtml(preview.alt)}" decoding="async" ${i < 2 ? "" : 'loading="lazy"'}>
+         </a><figcaption>${escapeHtml(preview.imageLabel)}</figcaption></figure>` : "";
+    return `<article class="x-story" ${i === 0 ? 'data-lead="true"' : ""}>
+      <div class="x-story-news">
+        <p class="kicker"><span class="num">${String(i + 1).padStart(2, "0")}</span><span class="en">${story.posts.toLocaleString("zh-CN")} 帖 / 24H</span>${i === 0 ? '<span class="x-lead-label">本期最热</span>' : ""}</p>
+        <h2>${escapeHtml(story.headline)}</h2><p>${escapeHtml(story.summary)}</p>
+        <p>${externalLink(story.primary, "官方来源", "source")}</p>
+      </div>
+      <aside class="x-post-card" aria-label="X 原帖 @${escapeHtml(handle)}">
+        <div class="x-post-byline"><span>X 原帖</span><a href="${safeHref(story.post)}" target="_blank" rel="noopener noreferrer">@${escapeHtml(handle)}</a></div>
+        ${image}
+        ${preview?.text ? `<p class="x-post-text"><span>${escapeHtml(preview.textLabel || "原帖要点")}</span> ${escapeHtml(preview.text)}</p>` : ""}
+        <div class="x-post-actions">
+          <button type="button" data-x-post="${escapeHtml(postId)}" hidden>展开原帖</button>
+          ${externalLink(story.post, "在 X 查看 ↗", "source")}
+        </div>
+        <div class="x-post-live" aria-live="polite"></div>
+      </aside>
+    </article>`;
+  }).join("") ?? "<p>暂未发布。</p>";
   return pageShell({base, title:"X 热议头条 | AI NEWS", description:"每天汇总 X 上热议的 AI 话题。", canonical:route,
     role:latest ? "latest" : "issue", edition:"x-headlines", issueDate:issue?.date ?? "", latest, streamLatest:dates[0] ?? "",
-    dateline:issue ? escapeHtml(issue.date) : "", body:{stack:"X HEADLINES",main:`
-    <section class="archive"><h1>X 热议头条</h1>
+    dateline:issue ? escapeHtml(issue.date) : "",
+    script:`<script src="${escapeHtml(joinBase(base, "assets/x-posts.js"))}" defer></script>`, body:{stack:"X HEADLINES",main:`
+    <section class="x-headlines"><h1>X 热议头条</h1>
     ${issue ? `<p>${escapeHtml(issue.note)} · ${externalLink(issue.measurement, "讨论量来源", "source")}</p>` : ""}
     ${latest ? "" : `<p><a href="${escapeHtml(joinBase(base, "x-headlines/"))}">返回最新一期</a></p>`}
     ${stories}</section>

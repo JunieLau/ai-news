@@ -188,3 +188,5 @@ node scripts/upsert.mjs --file <issue.json> [--content content] [--replace]
 ## X 热议头条
 
 第三个独立栏目的最新一期在 `/x-headlines/`，日期归档在 `/x-headlines/YYYY-MM-DD/`。每日新增 `content/x-headlines/YYYY-MM-DD.json`，沿用该目录首期字段。`stories` 按同一来源、同一统计窗口的 `posts`（讨论发帖数）降序排列；每条附 X 原帖与官方出处。`note` 须注明采样时间和统计局限，不把第三方样本当 X 全站官方排名。X 栏不占早晚报条数，也不会替换首页。
+
+X 头条每条尽量填写 `preview`：`text` 是原帖要点，不能把编辑部改写冒充引文；`textLabel` 用「原帖要点」，若原帖正文无法核对则用「关联信息」。核验后可加 `image`、`alt`、`imageLabel`、`imageSource`：图片优先原帖实图或视频封面，亦可用官方同一事件的发布图，明确标注其来源，不能把后者写成原帖配图。图片归档在 `content/media/YYYY-MM-DD/x-*.webp`。查不到可靠图时不插假图。默认显示站内图文卡；用户点「展开原帖」才加载 X 的官方嵌入。
