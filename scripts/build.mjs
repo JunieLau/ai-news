@@ -9,6 +9,7 @@ import {
   renderIssuePage,
   renderNotFound,
   renderSearchPage,
+  renderXHeadlines,
 } from "./render.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -77,6 +78,28 @@ export function buildSite({ contentDir, outDir, base = "/ai-news" }) {
     }
   }
 
+
+  const xDir = path.join(contentDir, "x-headlines");
+  const xDates = fs.existsSync(xDir) ? fs.readdirSync(xDir)
+    .filter(file => /^\d{4}-\d{2}-\d{2}\.json$/.test(file))
+    .map(file => file.slice(0, -5)).sort().reverse() : [];
+  const xIssues = xDates.map(date => {
+    const issue = JSON.parse(fs.readFileSync(path.join(xDir, `${date}.json`), "utf8"));
+    if (issue.date !== date || typeof issue.note !== "string" ||
+      !/^https:\/\//.test(issue.measurement) || !Array.isArray(issue.stories) || issue.stories.length === 0 ||
+      issue.stories.some((story, index) => !Number.isSafeInteger(story.posts) || story.posts < 0 ||
+        (index > 0 && issue.stories[index - 1].posts < story.posts) ||
+        typeof story.headline !== "string" || typeof story.summary !== "string" ||
+        !/^https:\/\/x\.com\/[A-Za-z0-9_]+\/status\/\d+$/.test(story.post) || !/^https:\/\//.test(story.primary))) {
+      throw new Error(`无效的 X 头条稿：${date}`);
+    }
+    return issue;
+  });
+  writeFile(path.join(outDir, "x-headlines", "index.html"), renderXHeadlines({ issue: xIssues[0], dates: xDates, base, latest: true }));
+  for (const issue of xIssues) {
+    writeFile(path.join(outDir, "x-headlines", issue.date, "index.html"), renderXHeadlines({ issue, dates: xDates, base, latest: false }));
+  }
+
   writeFile(path.join(outDir, "search", "index.html"), renderSearchPage({ base }));
   writeFile(path.join(outDir, "404.html"), renderNotFound({ base }));
   writeFile(path.join(outDir, "search-index.json"), `${JSON.stringify(buildSearchIndex(issues, base))}\n`);
@@ -88,7 +111,7 @@ export function buildSite({ contentDir, outDir, base = "/ai-news" }) {
     urls.push(`${edition}/`);
     for (const issue of streams[edition]) urls.push(`${edition}/${issueKey(issue)}/`);
   }
-  urls.push("search/");
+  urls.push("x-headlines/", ...xDates.map(date => `x-headlines/${date}/`), "search/");
   const body = urls.map((rel) => {
     const loc = rel ? `${base.replace(/\/$/, "")}/${rel}` : `${base.replace(/\/$/, "")}/`;
     return `  <url><loc>${loc}</loc></url>`;

@@ -167,6 +167,7 @@ function pageShell({
         <nav class="nav" aria-label="版面">
           <a href="${escapeHtml(morningHref)}"${current("morning")}>${escapeHtml(EDITIONS.morning.nav)}</a>
           <a href="${escapeHtml(eveningHref)}"${current("evening")}>${escapeHtml(EDITIONS.evening.nav)}</a>
+          <a href="${escapeHtml(joinBase(base, "x-headlines/"))}"${current("x-headlines")}>X 热议头条</a>
           <a href="${escapeHtml(searchHref)}"${role === "search" ? ` aria-current="page"` : ""}>检索</a>
           <span class="nav-gap"></span>
           <span class="dateline">${dateline}</span>
@@ -391,4 +392,22 @@ export function buildManifest(issues, base) {
       : null,
     streams,
   };
+}
+
+export function renderXHeadlines({ issue, dates, base, latest }) {
+  const route = joinBase(base, latest ? "x-headlines/" : `x-headlines/${issue.date}/`);
+  const archive = dates.map(date => `<li><a href="${escapeHtml(joinBase(base, `x-headlines/${date}/`))}">${escapeHtml(date)}</a></li>`).join("");
+  const stories = issue?.stories.map((story, i) => `<article class="block">
+    <p class="kicker"><span class="num">${String(i + 1).padStart(2, "0")}</span><span class="en">${story.posts.toLocaleString("zh-CN")} 帖 / 24H</span></p>
+    <h3>${escapeHtml(story.headline)}</h3><p>${escapeHtml(story.summary)}</p>
+    <p>${externalLink(story.post, "X 原帖", "source")} · ${externalLink(story.primary, "官方来源", "source")}</p>
+  </article>`).join("") ?? "<p>暂未发布。</p>";
+  return pageShell({base, title:"X 热议头条 | AI NEWS", description:"每天汇总 X 上热议的 AI 话题。", canonical:route,
+    role:latest ? "latest" : "issue", edition:"x-headlines", issueDate:issue?.date ?? "", latest, streamLatest:dates[0] ?? "",
+    dateline:issue ? escapeHtml(issue.date) : "", body:{stack:"X HEADLINES",main:`
+    <section class="archive"><h1>X 热议头条</h1>
+    ${issue ? `<p>${escapeHtml(issue.note)} · ${externalLink(issue.measurement, "讨论量来源", "source")}</p>` : ""}
+    ${latest ? "" : `<p><a href="${escapeHtml(joinBase(base, "x-headlines/"))}">返回最新一期</a></p>`}
+    ${stories}</section>
+    ${archive ? `<section class="archive"><h2 class="section-title"><span>往期</span><span class="en">ARCHIVE</span></h2><ul>${archive}</ul></section>` : ""}` }});
 }

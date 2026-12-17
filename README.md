@@ -184,3 +184,7 @@ node scripts/upsert.mjs --file <issue.json> [--content content] [--replace]
 本次查看时，仓库的 Pages 没有打开（`has_pages` 为 false，Pages API 返回 404）。工作流本身不会替任何人修改仓库设置或域名。合并之后，需要在这个仓库把 Pages 的构建来源设为 GitHub Actions。预期地址是 `https://junielau.github.io/ai-news/`。在那之前，没有已核实的线上地址。
 
 字体是 SIL Open Font License 的 Big Shoulders Display 和 Noto Serif SC，许可文本在 `src/fonts/`。
+
+## X 热议头条
+
+第三个独立栏目的最新一期在 `/x-headlines/`，日期归档在 `/x-headlines/YYYY-MM-DD/`。每日新增 `content/x-headlines/YYYY-MM-DD.json`，沿用该目录首期字段。`stories` 按同一来源、同一统计窗口的 `posts`（讨论发帖数）降序排列；每条附 X 原帖与官方出处。`note` 须注明采样时间和统计局限，不把第三方样本当 X 全站官方排名。X 栏不占早晚报条数，也不会替换首页。
