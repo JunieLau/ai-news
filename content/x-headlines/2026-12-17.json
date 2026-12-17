@@ -1,8 +1,15 @@
 {
   "date": "2026-12-17",
-  "note": "上海时间 12 月 17 日 09:21 快照。按 toolhype 追踪的近 24 小时相关发帖数，对下列已核对的 AI 话题排序；不是 X 官方全站榜，也不是原帖浏览量。",
+  "note": "上海时间 12 月 17 日 09:21 快照。根据 toolhype 追踪的近 24 小时发帖数，将本期 10 个 AI 话题从高到低排序。数字是相关帖子数，不等于独立人数、原帖浏览量或 X 官方全站榜；旧发布仍可因当天讨论热度入选。",
   "measurement": "https://toolhype.dev/trending",
   "stories": [
+    {
+      "posts": 13785,
+      "headline": "GPT‑6.3 Astra：持久模式和音视频理解继续引发讨论",
+      "summary": "这不是今天新发的模型。讨论集中在持续运行的工作模式，以及能否直接理解视频里的动作和声音。",
+      "post": "https://x.com/OpenAI/status/2131466959531442389",
+      "primary": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
     {
       "posts": 5750,
       "headline": "可灵 4.5 Preview：45 秒单次生成与低清草稿",
@@ -18,6 +25,13 @@
       "primary": "https://openai.com/index/meet-skydive/"
     },
     {
+      "posts": 3475,
+      "headline": "DeepSeek 更新 V4.1 Flash：开放权重，支持并行调用工具",
+      "summary": "这一版更新面向较长的多步任务，开放权重已发布；讨论焦点是开源模型能否更快完成需要多次工具调用的工作。",
+      "post": "https://x.com/deepseek_ai/status/2132452693746864478",
+      "primary": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
       "posts": 2497,
       "headline": "Google Lyria 4：改一段音乐，不必整首重来",
       "summary": "Google 在 Flow Music 推出可分段修改的音乐模型。对短片配乐来说，价值在于调整局部时保留已经满意的段落。",
@@ -25,11 +39,39 @@
       "primary": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
     },
     {
+      "posts": 2161,
+      "headline": "阿里 HappyWan：长片段生成和参考素材用法仍受关注",
+      "summary": "讨论焦点是如何把参考画面、镜头和声音放进同一段生成。阿里云文档列出了文本、图片和参考素材等输入方式。",
+      "post": "https://x.com/alibaba_cloud/status/2129975796445970693",
+      "primary": "https://www.alibabacloud.com/help/en/model-studio/happywan-guide"
+    },
+    {
+      "posts": 1937,
+      "headline": "Gemini Decision 2：不是写答案，而是替应用做选择",
+      "summary": "这款模型用来分类、排序或为请求选路线，输出选项概率；它和用来写作聊天的 Gemini 不是同一类产品。",
+      "post": "https://x.com/OfficialLoganK/status/2132955991616741488",
+      "primary": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    },
+    {
       "posts": 1752,
       "headline": "PixVerse V7：测试一次生成 60 秒带声音的视频",
       "summary": "官方把最长 60 秒的连续音视频生成功能标为 Beta；不代表所有入口或工作区都已开放。",
       "post": "https://x.com/PixVerse/status/2132648926906097676",
       "primary": "https://pixverse.ai/en/blog/pixverse-unveils-v7"
+    },
+    {
+      "posts": 715,
+      "headline": "NVIDIA 开放 Nemotron 3.5 Decision：8B 模型专做小决策",
+      "summary": "官方把它定位在工具选择、请求分流等明确的判断上；复杂情况仍可交给更大的模型或人工。",
+      "post": "https://x.com/NVIDIAAI/status/2132869189526512018",
+      "primary": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+    },
+    {
+      "posts": 685,
+      "headline": "Google Gemini Live Duplex 1：可以边听边说",
+      "summary": "Google 同时发布 Gemini Live 1 和 Duplex 1。后者主打实时双向语音，能在用户说话时继续听取信息，也能主动插话。",
+      "post": "https://x.com/GoogleDeepMind/status/2133291643482599751",
+      "primary": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
     }
   ]
 }
