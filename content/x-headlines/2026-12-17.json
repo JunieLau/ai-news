@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-17",
+  "note": "上海时间 12 月 17 日 09:21 快照。按 toolhype 追踪的近 24 小时相关发帖数，对下列已核对的 AI 话题排序；不是 X 官方全站榜，也不是原帖浏览量。",
+  "measurement": "https://toolhype.dev/trending",
+  "stories": [
+    {
+      "posts": 5750,
+      "headline": "可灵 4.5 Preview：45 秒单次生成与低清草稿",
+      "summary": "创作者在讨论如何把起承转合放进一次生成。可灵官方确认预览版最长 45 秒，可先出 480p 草稿，再做 1080p 成片。",
+      "post": "https://x.com/Kling_ai/status/2132489260481613928",
+      "primary": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access"
+    },
+    {
+      "posts": 5708,
+      "headline": "OpenAI Skydive：ChatGPT 开始实时操作 Mac",
+      "summary": "讨论焦点是从口头指令到桌面操作。发布时面向符合条件的 macOS 用户，不代表 Windows 已支持。",
+      "post": "https://x.com/OpenAI/status/2132557293476823050",
+      "primary": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "posts": 2497,
+      "headline": "Google Lyria 4：改一段音乐，不必整首重来",
+      "summary": "Google 在 Flow Music 推出可分段修改的音乐模型。对短片配乐来说，价值在于调整局部时保留已经满意的段落。",
+      "post": "https://x.com/GoogleDeepMind/status/2132898781733761348",
+      "primary": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
+    },
+    {
+      "posts": 1752,
+      "headline": "PixVerse V7：测试一次生成 60 秒带声音的视频",
+      "summary": "官方把最长 60 秒的连续音视频生成功能标为 Beta；不代表所有入口或工作区都已开放。",
+      "post": "https://x.com/PixVerse/status/2132648926906097676",
+      "primary": "https://pixverse.ai/en/blog/pixverse-unveils-v7"
+    }
+  ]
+}
