@@ -1,0 +1,475 @@
+{
+  "edition": "morning",
+  "issueDate": "2026-12-18",
+  "sequence": 2,
+  "timezone": "Asia/Shanghai",
+  "slot": "10:00",
+  "title": "AI新闻速报",
+  "slotNote": "北京时间 09:00 档早报，截稿 09:09。",
+  "editorsNote": "12 月 18 日早报 2.0，独立于今日首版，共 10 条。优先核对近日原始公告；资料图均注明来源，与新闻相关但不代表当日现场。",
+  "showSendShortlist": true,
+  "retrievedThrough": "2026-12-18T09:09:00+08:00",
+  "updatedAt": "2026-12-18T09:09:00+08:00",
+  "stories": [
+    {
+      "id": "2026-12-18-2-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "FTC Gemini",
+      "headline": "美国 FTC 公布 10 亿美元 Gemini 儿童隐私拟议和解，谷歌将提供可关闭 AI 的学校搜索",
+      "standfirst": "美国联邦贸易委员会公布针对 Gemini 的拟议和解，把儿童默认使用 AI 与家长的同意权摆到了同一份法院文件里。",
+      "paragraphs": [
+        "FTC 指控，谷歌在未经充分通知并取得家长同意的情况下，向 13 岁以下儿童默认开启 Gemini 聊天与相关搜索功能。根据拟议命令，谷歌将支付 10 亿美元，并为 13 岁以下用户提供不带相关 AI 聊天模式的搜索版本。谷歌另表示，未来几个月会给全球中小学管理员提供关闭 AI 摘要、AI 模式和 Lens 的选择。"
+      ],
+      "whyItMatters": "学校管理员将有机会保留搜索工具，又不必把生成式 AI 当作默认入口。",
+      "caveats": [
+        "这是拟议命令，仍须法院批准；学校开关也并非已经全球上线。"
+      ],
+      "figures": [
+        "10 亿美元；13 岁以下"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 16 日美国 FTC 公告",
+      "sources": [
+        {
+          "name": "FTC",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+          "role": "primary"
+        },
+        {
+          "name": "美联社",
+          "url": "https://apnews.com/article/39f1e77e7fe235b8b00e10af06ef8b27",
+          "role": "secondary"
+        },
+        {
+          "name": "Google",
+          "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+          "role": "secondary"
+        },
+        {
+          "name": "FTC 官方人物介绍",
+          "url": "https://www.ftc.gov/about-ftc/commissioners-staff/andrew-n-ferguson",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/morning-2-01.jpg",
+        "alt": "美国联邦贸易委员会主席 Andrew Ferguson 官方肖像",
+        "credit": "资料图｜FTC · 主席 Andrew Ferguson 官方肖像",
+        "sourcePage": "https://www.ftc.gov/about-ftc/commissioners-staff/andrew-n-ferguson",
+        "retrievedFrom": "https://www.ftc.gov/system/files/styles/square_sm/private/ftc_gov/images/Commissioner-Andrew-N-Ferguson-headshot.jpg?h=fa4f33d7&itok=8yGU-ymX",
+        "retrievedAt": "2026-12-18T09:09:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-18-2-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Databricks",
+      "headline": "Databricks 融资 40 亿美元、估值升至 2360 亿美元，把企业数据权限接进智能体",
+      "standfirst": "Databricks 披露 40 亿美元战略融资，同时公布面向智能体的企业数据工具。",
+      "paragraphs": [
+        "这轮由 TPG 领投，估值为 2360 亿美元。公司称第三财季的营收运行率已超过 80 亿美元，同比增长超过 70%。同日公布的 Unity Ontology 是一套企业数据语义层，尝试把数据库字段与客户、订单等业务对象关联起来，让智能体能够在已有权限和治理规则下使用这些数据。"
+      ],
+      "whyItMatters": "企业智能体能否找到正确的数据、按谁的权限访问数据，比能否写一条查询语句更关键。",
+      "caveats": [
+        "营收运行率是年化指标，不等于已实现的全年收入；本次是私募融资，不是上市。"
+      ],
+      "figures": [
+        "40 亿美元融资；2360 亿美元估值"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 16 日美国公司公告",
+      "sources": [
+        {
+          "name": "Databricks",
+          "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year",
+          "role": "primary"
+        },
+        {
+          "name": "路透社",
+          "url": "https://www.reuters.com/business/databricks-valued-236-billion-strategic-funding-round-2026-12-16/",
+          "role": "secondary"
+        },
+        {
+          "name": "华尔街日报",
+          "url": "https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1",
+          "role": "secondary"
+        },
+        {
+          "name": "Databricks 官方人物介绍",
+          "url": "https://www.databricks.com/dataaisummit/speaker/ali-ghodsi",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/morning-2-02.jpg",
+        "alt": "Databricks 联合创始人兼首席执行官 Ali Ghodsi 官方肖像",
+        "credit": "资料图｜Databricks · Ali Ghodsi 官方肖像",
+        "sourcePage": "https://www.databricks.com/dataaisummit/speaker/ali-ghodsi",
+        "retrievedFrom": "https://www.databricks.com/dataaisummit/sites/default/files/styles/headshot/public/media/images/dataaisummit_speaker/Ali%2520Ghodsi_1778605226123001yzTc.jpg?h=93fa4828&itok=luCXpk4x",
+        "retrievedAt": "2026-12-18T09:09:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-18-2-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Gemini Live",
+      "headline": "谷歌推出 Gemini Live 两款实时模型，全双工版可同时看、听和说",
+      "standfirst": "Gemini Live Duplex 1 打破了语音助手通常要等人说完再回答的轮流对话方式。",
+      "paragraphs": [
+        "谷歌发布 Gemini Live 1 与 Gemini Live Duplex 1。前者面向大规模语音对话，支持 70 多种语言，已经进入手机 Gemini App。全双工版可以在听到用户说话的同时处理实时图像并开口回应，主要为英语优化。两款模型都可在 Google AI Studio 试用，也能通过 Live Interactions API 接入。"
+      ],
+      "whyItMatters": "拍摄现场边走边讨论镜头，或展示一个道具时边问边改，真正可测试的是打断后对话能否自然接上。",
+      "caveats": [
+        "不要把手机 App 中上线的 Live 1 当成已经向 App 用户开放的全双工版。"
+      ],
+      "figures": [
+        "两款实时模型；Live 1 支持 70 多种语言"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Google 官方博客标注 12 月 16 日",
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "role": "primary"
+        },
+        {
+          "name": "Google DeepMind 模型卡",
+          "url": "https://deepmind.google/models/model-cards/gemini-live-duplex-1/",
+          "role": "secondary"
+        },
+        {
+          "name": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/google-releases-gemini-live-duplex-1-and-gemini-live-1/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/morning-2-03.jpg",
+        "alt": "Gemini Live 1 与 Gemini Live Duplex 1 的官方发布图",
+        "credit": "Google 官方发布图",
+        "sourcePage": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "retrievedFrom": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+        "retrievedAt": "2026-12-18T09:09:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-18-2-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Alibaba Cloud",
+      "headline": "阿里模型服务年化经常性收入突破 300 亿元，企业 API 付费是主要来源",
+      "standfirst": "12 月 17 日，新华财经报道阿里模型与应用服务年化经常性收入已超过 300 亿元。",
+      "paragraphs": [
+        "据报道，这一指标提前约三个月达到截至 2027 年 3 月的财年目标。收入来自模型接口调用和 AI 原生软件订阅，付费企业对模型接口的调用占大头。报道把新上线的 HappyWan 列为推动因素之一。阿里云此前已推出 HappyWan，并将它接入百炼等渠道，客户既能在网页使用，也能把视频生成嵌进自己的流程。"
+      ],
+      "whyItMatters": "模型公司除了卖聊天订阅，也开始通过企业把生成能力嵌入其他产品和制作流程来收费。",
+      "caveats": [
+        "300 亿元是整个模型与应用服务的年化经常性收入，不是 HappyWan 单项收入，也不是已入账的全年营收。"
+      ],
+      "figures": [
+        "300 亿元 ARR；提前约三个月"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 17 日国内媒体原发",
+      "sources": [
+        {
+          "name": "新华财经",
+          "url": "https://www.cnfin.com/gs-lb/detail/20261217/4510354_1.html",
+          "role": "primary"
+        },
+        {
+          "name": "科创板日报",
+          "url": "https://m.cls.cn/detail/2564735",
+          "role": "secondary"
+        },
+        {
+          "name": "阿里云开发者社区",
+          "url": "https://developer.aliyun.com/article/1795660",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "原报道无可用采访照，官方产品页主要为网站截图和生成示例，未以页面截图替代新闻图。"
+      }
+    },
+    {
+      "id": "2026-12-18-2-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "STMicroelectronics",
+      "headline": "意法半导体与 AWS 签多年数十亿美元协议，为 AI 数据中心供应光互连激光器",
+      "standfirst": "意法半导体将为 AWS 的数据中心光互连平台供应激光器，交易覆盖多年。",
+      "paragraphs": [
+        "意法半导体 12 月 16 日宣布与 AWS 扩大合作，公司将供应面向云端光互连的激光产品，并向亚马逊发出可购入最多约 1360 万股的认股权证。同日，意法半导体另公布 ST Lumiere 光互连技术平台及收购 Almae 激光技术相关事项。光互连利用光来搬运数据，这笔交易关注的不是模型推理芯片本体，而是计算设备之间如何交换数据。"
+      ],
+      "whyItMatters": "算力扩建还要解决带宽与功耗，成熟的光器件供货能力因此成了云厂商争夺的资源。",
+      "caveats": [
+        "公告只给出多年、数十亿美元级别，未披露逐年交付额；认股权证不等于已行权。"
+      ],
+      "figures": [
+        "数十亿美元级；最多约 1360 万股权证"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 16 日公司公告；路透 07:12 UTC 跟进",
+      "sources": [
+        {
+          "name": "意法半导体",
+          "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html",
+          "role": "primary"
+        },
+        {
+          "name": "路透社",
+          "url": "https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/",
+          "role": "secondary"
+        },
+        {
+          "name": "ST Lumiere 官方图与公告",
+          "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html?ecmp=tt52150_gl_social_dec2026",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/morning-2-05.jpg",
+        "alt": "意法半导体 ST Lumiere 官方光互连产品资料",
+        "credit": "资料图｜意法半导体 · ST Lumiere 发布素材",
+        "sourcePage": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html?ecmp=tt52150_gl_social_dec2026",
+        "retrievedFrom": "https://newsroom.st.com/wp-content/uploads/2026/12/ST-Lumiere_PR-image-1.jpg",
+        "retrievedAt": "2026-12-18T09:09:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-18-2-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Replit and Cline",
+      "headline": "Replit 收购开源编程智能体 Cline，原工具继续维护但关闭新账号注册",
+      "standfirst": "Replit 收购 Cline 团队，为自己的编程产品补上企业可控部署的能力。",
+      "paragraphs": [
+        "Replit 表示，这是公司迄今最大的一笔收购，Cline 团队将加入 Replit。Cline 是面向开发者的开源编程智能体，原工具的公告说明开源项目将继续，但从 12 月 16 日起关闭新账户注册。对现有用户来说，首先要区分编辑器中的开源代码、本地设置和由 Cline 公司提供的账号服务，这三者并不是一件事。"
+      ],
+      "whyItMatters": "团队如果已把 Cline 写进内部流程，应先盘点依赖的是本地扩展、自带模型密钥，还是托管账户。",
+      "caveats": [
+        "未公开交易金额；未来企业版的部署选项和定价未公布。"
+      ],
+      "figures": [
+        "Replit 迄今最大收购；12 月 16 日停止新账号注册"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 16 日 Replit 和 Cline 分别公告",
+      "sources": [
+        {
+          "name": "Replit",
+          "url": "https://replit.com/news/replit-acquires-cline",
+          "role": "primary"
+        },
+        {
+          "name": "Cline",
+          "url": "https://cline.bot/announcement",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/morning-2-06.jpg",
+        "alt": "Cline 和 Replit 团队在 Replit 办公室的合影",
+        "credit": "Replit 官方收购公告 · 双方团队合影",
+        "sourcePage": "https://replit.com/news/replit-acquires-cline",
+        "retrievedFrom": "https://imagedelivery.net/3caXs657xcWBvFz04GwEnw/a920999d-2e4e-4c4f-218f-9df1a516b900/width=800,quality=80,fit=scale-down,format=auto",
+        "retrievedAt": "2026-12-18T09:11:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-18-2-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Volcano Managed Agents",
+      "headline": "火山引擎发布全托管智能体平台，把会话状态和运行环境放进统一接口",
+      "standfirst": "火山引擎在上海 FORCE 大会推出 Managed Agents，并通过后续官方发布说明统一接口的接入方式。",
+      "paragraphs": [
+        "新平台面向需要把智能体从一台电脑搬到多用户线上服务的团队。火山引擎把智能体的运行环境、会话与状态和工具接入等放进托管服务，减少应用方为每个应用自行搭建运行时的工作。开发者可从火山方舟的相关文档确认接入方式。对于原先只在测试机器上跑的任务，更实际的变化是现在有一个云端入口可以验证。"
+      ],
+      "whyItMatters": "迁移复杂流程时，值得测试的是重启后能否恢复状态，以及跨团队的权限与操作记录是否清楚。",
+      "caveats": [
+        "全托管不等同于结果正确、权限自动配置妥当，成本也要按具体调用方式核对。"
+      ],
+      "figures": [
+        "统一智能体接口；云端托管运行环境"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 16 日大会披露；12 月 17 日官方渠道发布平台说明",
+      "sources": [
+        {
+          "name": "火山引擎 FORCE 官方材料",
+          "url": "https://docs.volcengine.com/docs/force/02-efficiency-growth-agent-foundation?lang=zh",
+          "role": "primary"
+        },
+        {
+          "name": "火山方舟文档",
+          "url": "https://docs.volcengine.com/docs/ark/overview?lang=zh",
+          "role": "secondary"
+        },
+        {
+          "name": "东方财富网刊载报道",
+          "url": "https://finance.eastmoney.com/a/202612173958112239.html",
+          "role": "secondary"
+        },
+        {
+          "name": "新华社 FORCE 现场报道",
+          "url": "https://www1.xinhuanet.com/tech/20261216/7e9247ce38114fc1bdc0d2569e20eefe/c.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/morning-2-07.jpg",
+        "alt": "上海火山引擎 FORCE 原动力大会照片",
+        "credit": "资料图｜新华社 FORCE 大会报道配图",
+        "sourcePage": "https://www1.xinhuanet.com/tech/20261216/7e9247ce38114fc1bdc0d2569e20eefe/c.html",
+        "retrievedFrom": "https://www1.xinhuanet.com/tech/20261216/7e9247ce38114fc1bdc0d2569e20eefe/202612167e9247ce38114fc1bdc0d2569e20eefe_2026121661460705316f45d3a4e689ccf50ab54d.png",
+        "retrievedAt": "2026-12-18T09:09:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-18-2-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Deutsche Telekom",
+      "headline": "德国电信把 OpenAI 实时翻译接进普通手机通话，对方不必另装 App",
+      "standfirst": "OpenAI 公开了与德国电信合作的电话翻译案例，双方把实时翻译放进运营商网络。",
+      "paragraphs": [
+        "德国电信宣布 Magenta AI Assistant 自 12 月 15 日起向用户推出，OpenAI 于 12 月 16 日披露项目做法。核心是通话双方仍用正常的手机拨号流程，不需要约到同一个翻译应用。德国电信把语音翻译接入移动网络，按需在电话中启用。OpenAI 表示，翻译依赖其模型接口，Codex 参与了项目开发。"
+      ],
+      "whyItMatters": "跨语言打给商家或服务方，不必先要求对方注册另一个 App。对方是否能听清、打断是否自然，比单句翻译更决定体验。",
+      "caveats": [
+        "德国电信服务，不要据此推断其他运营商或所有套餐均可用。"
+      ],
+      "figures": [
+        "自 12 月 15 日推出；无需对方另装应用"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 16 日 OpenAI 披露工作流；12 月 15 日为运营商上线日期",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw/",
+          "role": "primary"
+        },
+        {
+          "name": "德国电信",
+          "url": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/12/goodbye-language-barriers-more-than-words-magenta-ai-assistant-revolutionizes-phone-calls",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/morning-2-08.jpg",
+        "alt": "德国电信介绍 Magenta AI Assistant 的官方图片",
+        "credit": "德国电信新闻室",
+        "sourcePage": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/12/goodbye-language-barriers-more-than-words-magenta-ai-assistant-revolutionizes-phone-calls",
+        "retrievedFrom": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:29876416-ff08-4145-a20d-fdb593bad5d6/as/image.webp?quality=90",
+        "retrievedAt": "2026-12-18T09:09:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-18-2-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Seres AIROB",
+      "headline": "赛力斯在上海首展首款消费级四足机器人 Brio，未披露价格与发售日",
+      "standfirst": "赛力斯旗下 AIROB 在 12 月 17 日的火山引擎 FORCE 大会上首次公开展出 Brio。",
+      "paragraphs": [
+        "赛力斯此前公布了物理 AI 品牌 AIROB，本次在上海展示的 Brio 是该品牌首款面向消费场景的四足机器人。此前赛力斯公开讲到的机器人应用大多是工厂巡检、底盘质检、接待或生产线验证，Brio 则被放在消费产品一侧。现阶段能确定的是产品已经公开亮相，不能从展台演示推断在普通家庭连续使用的表现。"
+      ],
+      "whyItMatters": "汽车公司的机器人开始面向消费者，接下来该看的不是台上能做什么，而是何时交付、如何维护。",
+      "caveats": [
+        "未见售价、开售日及独立续航测试；亮相不是量产。"
+      ],
+      "figures": [
+        "品牌首款消费级四足机器人；12 月 17 日首次公开亮相"
+      ],
+      "publishedAt": "2026-12-17T19:03:33+08:00",
+      "publishedAtNote": "《每日经济新闻》12 月 17 日 19:03 北京时间原发",
+      "sources": [
+        {
+          "name": "每日经济新闻",
+          "url": "https://www.nbd.com.cn/articles/2026-12-17/4681049.html",
+          "role": "primary"
+        },
+        {
+          "name": "赛力斯",
+          "url": "https://www.seres.cn/company-news/1529.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/morning-2-09.jpg",
+        "alt": "赛力斯消费级四足机器人 Brio",
+        "credit": "赛力斯供图／每日经济新闻",
+        "sourcePage": "https://www.nbd.com.cn/articles/2026-12-17/4681049.html",
+        "retrievedFrom": "https://smcos.cdmgiml.com/tx/prod/others/200/img-1797502560152_transcode.jpg",
+        "retrievedAt": "2026-12-18T09:09:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-18-2-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "MIIT Anti-fraud",
+      "headline": "工信部推动 AI 用于电诈前端治理，盯上电话卡、风险账号和涉诈云服务",
+      "standfirst": "工信部 12 月 17 日召开工作会议，要求推进电信网络诈骗前端治理，并把 AI 用于相关风险识别。",
+      "paragraphs": [
+        "新华社报道，这次部署希望在诈骗联络链的前端切断渠道：电话卡入网环节加强风险控制，对各类涉诈资源提高监测和识别能力，同时清理高风险网络账号，推进对 App 和云服务的监管。会议提到的 AI 主要是技术防范手段，重点不是给用户装一个新的聊天助手，而是让通信与互联网平台更早识别可疑资源并处置。"
+      ],
+      "whyItMatters": "普通用户最可能感受到的是办卡、账号和平台服务的核验变化。对正常用户如何解释误判、提供申诉，也值得关注。",
+      "caveats": [
+        "这是工作部署，未公布统一上线日期或识别准确率。"
+      ],
+      "figures": [
+        "12 月 17 日部署；涉及电话卡、账号、App 和云服务"
+      ],
+      "publishedAt": "2026-12-17T19:37:02+08:00",
+      "publishedAtNote": "新华社 12 月 17 日 19:37 北京时间原发",
+      "sources": [
+        {
+          "name": "新华社",
+          "url": "https://www.news.cn/politics/20261217/8ca78d9727b0465880281ca9a9586aa0/c.html",
+          "role": "primary"
+        },
+        {
+          "name": "第一财经",
+          "url": "https://www.yicai.com/brief/103495391.html",
+          "role": "secondary"
+        },
+        {
+          "name": "经济观察网刊载工信微报",
+          "url": "https://www.eeo.com.cn/2026/1217/1129930.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "没有核实到与本次反诈会议对应的现场照；相关页面的推荐图并非会议图。"
+      }
+    }
+  ]
+}
