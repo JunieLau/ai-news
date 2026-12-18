@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-18",
+  "note": "本期核实 8 条，不限 AI。按 XTrends Worldwide 可见的 Tweets 栏估算量降序。采集于 12 月 18 日约 18:09（上海）；采用当前及回看 1 小时、4 小时的同来源快照，回看的条目单独标注。站点显示更新 09:20，未明示时区。数字不是独立人数、单帖浏览量或 X 官方完整榜；同题不相加。",
+  "measurement": "https://www.xtrends.today/en/?by=posts",
+  "metricLabel": "帖 · 快照估计",
+  "stories": [
+    {
+      "posts": 1212028,
+      "trend": "Epstein",
+      "headline": "美国国会推翻总统否决，爱泼斯坦档案法案生效",
+      "summary": "美联社报道，美国参众两院相继推翻总统否决，要求公开更多相关档案。法案生效不等于档案已全部公开。",
+      "post": "https://x.com/NBCNews/status/2133639236943282677",
+      "primary": "https://apnews.com/article/de06349c70ec020b657821abf48e9105",
+      "preview": {
+        "text": "NBC News 的代表帖报道参议院跟进众议院推翻否决。统计取来源页面回看 4 小时的 Worldwide 快照。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://i.iheart.com/v3/re/assets.getty/6b2413239e34e718e37931a6?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+        "imageLabel": "Getty Images / iHeart：此前公开档案展陈资料图",
+        "alt": "此前展陈的爱泼斯坦档案资料图",
+        "image": "2026-12-18/x-world-epstein.webp"
+      }
+    },
+    {
+      "posts": 104423,
+      "trend": "ドゥームズデイ",
+      "headline": "《复仇者联盟：末日》进入美国上映日",
+      "summary": "迪士尼列出的美国上映日期为 12 月 18 日。日文片名热词继续上榜。",
+      "post": "https://x.com/MarvelStudios/status/2124865772824809474",
+      "primary": "https://movies.disney.com/avengers-doomsday",
+      "preview": {
+        "text": "漫威影业此前发布的最终预告；不是今天的新预告。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://i.ytimg.com/vi/Wb8Tq_HD4E8/mqdefault.jpg",
+        "imageLabel": "漫威官方最终预告封面",
+        "alt": "漫威官方最终预告封面",
+        "image": "2026-12-17/x-world-marvel.webp"
+      }
+    },
+    {
+      "posts": 59350,
+      "trend": "モンストクリスマス",
+      "headline": "《怪物弹珠》上线《五等分的新娘》圣诞联动",
+      "summary": "日本地区 12 月 18 日中午起开放联动，五姐妹以圣诞造型登场，活动持续到 1 月 2 日。",
+      "post": "https://x.com/monst_campaign/status/2133487385237451260",
+      "primary": "https://www.monster-strike.com/news/20261217_2.html",
+      "preview": {
+        "text": "活动官方账号介绍本次圣诞联动及一次必出联动角色的免费抽取活动。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "imageSource": "https://www.monster-strike.com/assets_mt/upload/vBwDGpFH20261217.png",
+        "imageLabel": "《怪物弹珠》运营方活动图",
+        "alt": "《怪物弹珠》运营方活动图",
+        "image": "2026-12-18/x-world-monster.webp"
+      }
+    },
+    {
+      "posts": 52150,
+      "trend": "49ers",
+      "headline": "NFL：49 人队 31 比 21 击败闪电队",
+      "summary": "旧金山在客场赢下第 15 周周四夜赛，战绩来到 13 胜 1 负。统计采用来源页面回看 1 小时的 Worldwide 快照。",
+      "post": "https://x.com/NFL/status/2133779817795551305",
+      "primary": "https://www.chargers.com/game-day/2026/reg-week15/49ers-at-chargers/",
+      "preview": {
+        "text": "NFL 官方账号发布本场比赛片段；正式比分见球队比赛中心。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://i.ytimg.com/vi/8nlttlNPyX4/mqdefault.jpg",
+        "imageLabel": "比赛集锦视频封面",
+        "alt": "比赛集锦视频封面",
+        "image": "2026-12-18/x-world-49ers.webp"
+      }
+    },
+    {
+      "posts": 25215,
+      "trend": "安保3文書",
+      "headline": "日本自民党与维新会分别认可安保三文件修订案",
+      "summary": "共同社报道，自民党和日本维新会在 12 月 18 日通过党内程序认可政府修订案。党内认可不等于这里已核实内阁正式决定。",
+      "post": "https://x.com/japanpeacecom/status/2133521724235034691",
+      "primary": "https://www.kumanichi.com/articles/2070152",
+      "preview": {
+        "text": "相关代表帖来自反对修订的民间团体；其立场不代表政府决定。",
+        "textLabel": "关联信息",
+        "postLabel": "X 代表帖"
+      }
+    },
+    {
+      "posts": 23592,
+      "trend": "カウコン",
+      "headline": "STARTO 跨年演唱会将在 Netflix 全球直播",
+      "summary": "Netflix 宣布，东京巨蛋的 2026–2027 跨年演唱会将向全球同步直播。",
+      "post": "https://x.com/startocountdown/status/2132230330488598707",
+      "primary": "https://about.netflix.com/en/news/countdown-concert-2026-2027-starto-to-world-artists-trailer",
+      "preview": {
+        "text": "演唱会官方账号预告跨年演出；开播时间以 Netflix 页面为准。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://i.ytimg.com/vi/FDuQXTufNvQ/hqdefault.jpg",
+        "imageLabel": "Netflix 发布会预告封面",
+        "alt": "Netflix 发布会预告封面",
+        "image": "2026-12-18/x-world-starto.webp"
+      }
+    },
+    {
+      "posts": 22429,
+      "trend": "#HarryPotterHBO",
+      "headline": "HBO《哈利·波特》剧集圣诞节首播两集",
+      "summary": "HBO 公布首两集在 12 月 25 日上线，各地区开播时刻不同。取回看 4 小时的 Worldwide 快照；最终预告并非今日发布。",
+      "post": "https://x.com/WW_Direct/status/2130332004432707969",
+      "primary": "https://press.wbd.com/us/media-release/hbo-original-series-harry-potter-and-philosophers-stone-debut-around-world-christmas",
+      "preview": {
+        "text": "Wizarding World Direct 代表帖分享最终预告和首播日期。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://i.ytimg.com/vi/5wUzpKCAD6k/mqdefault.jpg",
+        "imageLabel": "HBO Max 官方最终预告封面",
+        "alt": "HBO Max 官方最终预告封面",
+        "image": "2026-12-18/x-world-hbo.webp"
+      }
+    },
+    {
+      "posts": 20869,
+      "trend": "#NHK紅白",
+      "headline": "日本红白歌会临近，《吉伊卡哇》特别企划受关注",
+      "summary": "第 77 届 NHK 红白歌会将于除夕播出。这里以 NHK 官方公布的《吉伊卡哇》企划作为代表内容，不把节目旧消息当成今天刚公布。",
+      "post": "https://x.com/nhk_kouhaku/status/2128670834336358732",
+      "primary": "https://www.nhk.or.jp/kouhaku/topics77/topics_261204-1.html",
+      "preview": {
+        "text": "NHK 红白歌会官方账号宣布《吉伊卡哇》特别企划。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖"
+      }
+    }
+  ]
+}
