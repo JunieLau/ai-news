@@ -1,0 +1,442 @@
+{
+  "issueDate": "2026-12-18",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "slot": "20:00",
+  "slotNote": "北京时间 12 月 18 日 20:00 档第二期；优先近 24 小时，最远回溯至 12 月 16 日 20:15。",
+  "title": "AI电影与视频速报",
+  "sequence": 2,
+  "editorsNote": "同日第一期电影晚报已上线，本期为第二期 18-2，按独立判断编排 10 条，6 条主推，涵盖实时 AI 电视频道、好莱坞 AI 题材新片与导演表态、海内外视频模型原生 4K HDR 与 60 秒长镜头突破及创作者生态动态。不覆盖第一期。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-18-2-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Higgsfield",
+      "headline": "Higgsfield 推出 24 小时实时生成频道 Endless TV，探索全 AI 频道广告植入",
+      "standfirst": "全天候频道按秒生成动画、剧情与荒诞喜剧，并准备把品牌广告做进播出流。",
+      "paragraphs": [
+        "Higgsfield 推出全天候 AI 电视实验 Endless TV，用 Meta 的 Muse Video 2 不间断生成动画、剧情与荒诞喜剧。官方称每秒 0.04 美元的生成成本，加上角色表演能力，可以支撑频道实时续播，并预告下一步探索全 AI 频道的品牌植入广告。"
+      ],
+      "whyItMatters": "AI 视频开始从单条片段工具走向低成本实时流媒体频道，直接触及电视台、流媒体与广告主的商业模式想象。",
+      "figures": [
+        "单秒生成成本 0.04 美元；24 小时不间断实时生成"
+      ],
+      "caveats": [
+        "官方尚未披露互动机制、版权合规方案与商业化时间表，「每秒 0.04 美元」为平台公布口径"
+      ],
+      "publishedAt": "2026-12-18T03:45:00+08:00",
+      "publishedAtNote": "官方帖为 2026-12-17 19:45 UTC，即北京时间 12 月 18 日 03:45。",
+      "sources": [
+        {
+          "name": "Higgsfield (X)",
+          "url": "https://x.com/i/status/2133649856694833624",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/evening-2-01.jpg",
+        "alt": "Endless TV 官方视频静帧，画面大面积接近白色",
+        "credit": "@higgsfield_ai 官方视频静帧｜Endless TV，画面大面积接近白色",
+        "sourcePage": "https://x.com/i/status/2133649856694833624",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2133648070625959936/img/EkUFqy3TrvWYTq0J.jpg",
+        "retrievedAt": "2026-12-18T12:24:00Z"
+      }
+    },
+    {
+      "id": "2026-12-18-2-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Artificial",
+      "headline": "Andrew Garfield 谈在 OpenAI 电影《Artificial》中饰演 Sam Altman，编剧 Simon Rich 同步发声",
+      "standfirst": "他在谈话节目里谈饰演 Sam Altman，编剧同日说对 AI 风险的担忧可能为时已晚。",
+      "paragraphs": [
+        "Andrew Garfield 登上 NBC《Late Night with Seth Meyers》，宣传 Luca Guadagnino 执导的 OpenAI 题材影片《Artificial》。他饰演 Sam Altman，并说这让他感到少数科技巨头的人际关系与弱点正在决定人类未来，点名 Sam Altman、Jensen Huang、Elon Musk 与 Dario Amodei。",
+        "同日编剧 Simon Rich 接受 The Hollywood Reporter 专访，称自己对 AI 风险的担忧是「可能为时已晚」。"
+      ],
+      "whyItMatters": "好莱坞顶级导演与一线演员正将硅谷 AI 权力斗争拍成主流院线级话题片，进一步放大公众对 AI 治理与巨头人物的讨论。",
+      "figures": [
+        "影片聚焦 2023 年 11 月 OpenAI 董事会风波；两家好莱坞主流媒体 12 月 17 日同步深度报道"
+      ],
+      "caveats": [
+        "主创表态属于影片宣传期个人观点，不代表 OpenAI 官方立场"
+      ],
+      "publishedAt": "2026-12-18T02:18:00+08:00",
+      "publishedAtNote": "TheWrap 发布于太平洋标准时间 12 月 17 日 10:18，即北京时间 12 月 18 日 02:18。The Hollywood Reporter 与 BroadwayWorld 同日刊出。",
+      "sources": [
+        {
+          "name": "TheWrap",
+          "url": "https://www.thewrap.com/industry-news/tech/andrew-garfield-artificial-intelligence-sam-altman-ai-future/",
+          "role": "primary"
+        },
+        {
+          "name": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/simon-rich-interview-artificial-1236777324/",
+          "role": "secondary"
+        },
+        {
+          "name": "BroadwayWorld",
+          "url": "https://www.broadwayworld.com/bwwtv/article/Andrew-Garfield-on-Playing-Sam-Altman-in-ARTIFICIAL-as-AI-Dominates-the-News-20261217",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/evening-2-02.jpg",
+        "alt": "Andrew Garfield 坐在晚间谈话节目的沙发上，身后是城市夜景的窗格",
+        "credit": "TheWrap 报道配图｜NBC《Late Night with Seth Meyers》节目剧照",
+        "sourcePage": "https://www.thewrap.com/industry-news/tech/andrew-garfield-artificial-intelligence-sam-altman-ai-future/",
+        "retrievedFrom": "https://www.thewrap.com/wp-content/uploads/2026/12/andrew-ai.jpg",
+        "retrievedAt": "2026-12-18T12:24:00Z"
+      }
+    },
+    {
+      "id": "2026-12-18-2-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Melius",
+      "headline": "Melius 上线 Microdrama Factory：瞄准 140 亿美元微短剧市场的单人 AI 制片平台",
+      "standfirst": "剧本、角色与分集进入同一界面，单人也能连续制作竖屏短剧。",
+      "paragraphs": [
+        "创意 AI 公司 Melius 上线 Microdrama Factory，把剧本、角色形象、世界观与分集剧情放进同一界面，减轻提示词结果不稳定、人物画风不连贯给个人创作者带来的困难。创作者可自带剧本，或让 AI 助手 Mel 续写下一集。付费方案赠送一集免费制作，其余用户截至 12 月 31 日最高可享 5 折。"
+      ],
+      "whyItMatters": "海外竖屏微短剧与 AI 视频生成加速合流，面向单人创作者的端到端制片工具正在进一步压低连续剧生产门槛。",
+      "figures": [
+        "瞄准 140 亿美元微短剧市场；单集 1–2 分钟；12 月 31 日前非付费用户最高 5 折"
+      ],
+      "caveats": [
+        "「140 亿美元市场」及「确定性输出」效果为创始方发布口径，长剧叙事与角色一致性仍待实测检验"
+      ],
+      "publishedAt": "2026-12-17T23:59:00+08:00",
+      "publishedAtNote": "官方帖为 2026-12-17 15:59 UTC，即北京时间 12 月 17 日 23:59。",
+      "sources": [
+        {
+          "name": "n0w00j (X)",
+          "url": "https://x.com/i/status/2133592831180562589",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/evening-2-03.jpg",
+        "alt": "宅邸石阶上，一名女子向穿西装背心的男子挥手，前景是一辆白色汽车",
+        "credit": "@n0w00j 官方视频静帧｜Microdrama Factory 演示画面",
+        "sourcePage": "https://x.com/i/status/2133592831180562589",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2133586767588564992/img/dfeO1F_f2-scqAvY.jpg",
+        "retrievedAt": "2026-12-18T12:24:00Z"
+      }
+    },
+    {
+      "id": "2026-12-18-2-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Hollywood",
+      "headline": "Ben Affleck 播客谈 AI 拍电影：批驳“AI 意识”论，强调影视需要垂直定制工具",
+      "standfirst": "他把 AI 说成数学运算，并主张影视制作使用垂直定制工具。",
+      "paragraphs": [
+        "Ben Affleck 做客《The Atlantic》CEO Nicholas Thompson 主持的播客《The Most Interesting Thing in AI》。他批驳「AI 意识」的说法，称 AI 只是浮点运算、线性代数和乘法。结合创办 InterPositive 的经验，他认为视频数据远比文本复杂，影视行业需要结合专业知识与定制数据集的垂直工具，同时警惕 AI 沦为类似社交媒体的「必要之恶」。"
+      ],
+      "whyItMatters": "兼具好莱坞一线导演与高价退出 AI 影视创业者的双重身份，Affleck 的表态为行业如何务实评估 AI 制作工具提供了罕见参照。",
+      "figures": [
+        "播客时长 49 分钟；Affleck 创办的 InterPositive 此前以约 5.87 亿美元售予 Netflix"
+      ],
+      "caveats": [
+        "播客为个人访谈观点，未披露 Netflix 收购 InterPositive 后的新产品路线"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "YouTube 页面未给出可换算的单一发布时间；The Scale Mag 的报道日期为 12 月 18 日，播客页标注的发布日为 12 月 17 日。",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=ILLlsADWyK0",
+          "role": "primary"
+        },
+        {
+          "name": "The Scale Mag",
+          "url": "https://thescalemag.com/nota/ben-affleck-says-ai-is-just-math-not-a-mind-and-predicts-every-software-product--62178.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/evening-2-04.jpg",
+        "alt": "播客封面：Nicholas Thompson 与手持话筒的 Ben Affleck 对坐，画面叠有节目名和引语",
+        "credit": "YouTube 官方播客视频封面｜《The Most Interesting Thing in AI》",
+        "sourcePage": "https://www.youtube.com/watch?v=ILLlsADWyK0",
+        "retrievedFrom": "https://i.ytimg.com/vi/ILLlsADWyK0/maxresdefault.jpg",
+        "retrievedAt": "2026-12-18T12:24:00Z"
+      }
+    },
+    {
+      "id": "2026-12-18-2-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "HappyWan",
+      "headline": "阿里 HappyWan 原生 4K SDR/HDR 密集铺开：鲸锐 AI、Pika 与 Runway API 同日接入",
+      "standfirst": "原生 4K SDR 与 4K HDR 同日进入鲸锐 AI、Pika 和 Runway。",
+      "paragraphs": [
+        "阿里视频大模型 HappyWan 上线原生 4K SDR 与 4K HDR，支持 UHD（3840×2160）与影院 DCI（4096×2160），色度采样为 10-bit 4:4:4。虎鲸文娱旗下鲸锐 AI 同步接入。同日 Pika 与 Runway Dev API 上线 HappyWan Prime 4K HDR，支持文生视频、图生视频与视频生视频。"
+      ],
+      "whyItMatters": "国产视频大模型在原生 4K HDR 专业交付规格上同步打通国内制片平台与海外主流创意 API，直接降低商业广告与院线级素材的后期升频成本。",
+      "figures": [
+        "原生 UHD 3840×2160 与 DCI 4096×2160；10-bit 4:4:4 色度采样；Runway API 支持 2–45 秒，SDR 51 credits/秒、HDR 59 credits/秒"
+      ],
+      "caveats": [
+        "Runway Dev API 文档注明关键帧（keyframes）模式暂不支持 UHD 与 DCI 4K，高规格输出按秒计费成本更高"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "鲸锐 AI、Pika 与 Runway 的公开时间落在北京时间 12 月 18 日 00:39 至 04:41，没有单一钟点。",
+      "sources": [
+        {
+          "name": "Runway Dev Changelog",
+          "url": "https://docs.dev.runwayml.com/changelog/",
+          "role": "primary"
+        },
+        {
+          "name": "Pika (X)",
+          "url": "https://x.com/i/status/2133663775542911232",
+          "role": "secondary"
+        },
+        {
+          "name": "ITBear",
+          "url": "https://www.itbear.com.cn/html/2026-12/1633195.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/evening-2-05.jpg",
+        "alt": "Pika 官方视频静帧：穿橙色长裤和粉色鞋的人走在浅色台阶上",
+        "credit": "@pika_labs 官方视频静帧｜HappyWan 相关演示画面",
+        "sourcePage": "https://x.com/i/status/2133663775542911232",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2133663490883928064/img/-c6BReTJWCY_NV2a.jpg",
+        "retrievedAt": "2026-12-18T12:24:00Z"
+      }
+    },
+    {
+      "id": "2026-12-18-2-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "PixVerse V7",
+      "headline": "爱诗科技 × 北京大学联合发布 PixVerse V7 技术报告：60 秒长镜头 Beta、推理成本降约 60%",
+      "standfirst": "技术报告开放 60 秒长镜头 Beta，并称推理成本下降约 60%。",
+      "paragraphs": [
+        "爱诗科技与北京大学 DAGroup 联合发布 PixVerse V7 技术报告《Beyond Trial and Error》，披露统一全模态架构 PixVerse Omni-One。发布前，该模型已登顶 Artificial Analysis 文生视频榜，并并列图生视频第一。",
+        "模型首次开放最高 60 秒长镜头 Beta，支持 0.1 秒级时间戳编排，推理成本降低约 60%。官方称后续将开放原生最长 90 秒、2K。测试环境中，约 100 秒可生成 30 秒 480P 视频，耗时约为同类旗舰的五分之一。"
+      ],
+      "whyItMatters": "长时序一致性与推理成本是 AI 影视工业化的核心瓶颈，60 秒单镜头与六成降本若在商用中稳定兑现，将直接改写短剧与商业片预算结构。",
+      "figures": [
+        "最高 60 秒长镜头 Beta；测试环境下约 100 秒生成 30 秒 480P 视频（耗时约为同类旗舰 1/5）；推理成本降约 60%；原生最长 90 秒 2K 能力"
+      ],
+      "caveats": [
+        "「约百秒生成 30 秒视频」为 480P 测试环境数据，90 秒 2K 能力尚未向公众开放"
+      ],
+      "publishedAt": "2026-12-17T22:42:00+08:00",
+      "publishedAtNote": "科技日报为北京时间 12 月 17 日 22:42；中国日报网为 12 月 18 日 11:10。PixVerse 博客未单列钟点。",
+      "sources": [
+        {
+          "name": "科技日报",
+          "url": "https://www.stdaily.com/web/gdxw/2026-12/17/content_631910.html",
+          "role": "primary"
+        },
+        {
+          "name": "中国日报网",
+          "url": "https://cn.chinadaily.com.cn/a/202612/18/WS6b24a425e4b0e14252fd2326.html",
+          "role": "secondary"
+        },
+        {
+          "name": "PixVerse Blog",
+          "url": "https://pixverse.ai/en/blog/inside-pixverse-v7-architecture-ai-video-generation",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/evening-2-06.webp",
+        "alt": "技术报告封面：金色怀表右侧化作发光方块，旁题 Inside PixVerse V7 与 Beyond Trial and Error",
+        "credit": "PixVerse 官方博客技术报告封面",
+        "sourcePage": "https://pixverse.ai/en/blog/inside-pixverse-v7-architecture-ai-video-generation",
+        "retrievedFrom": "https://media.pixverse.ai/asset/blog/pixverse-v7-technical-report-cover.png?x-oss-process=style/cover-webp-large",
+        "retrievedAt": "2026-12-18T12:24:00Z"
+      }
+    },
+    {
+      "id": "2026-12-18-2-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "RUN TIME",
+      "headline": "Higgsfield RUN:TIME AI 电影黑客松收官：1.6 万创作者 6 天拍出 6,750 部片，接档 20 万美元动画赛",
+      "standfirst": "六天黑客松交出 6,750 部影片，下一场把 20 万美元奖金放到动画赛道。",
+      "paragraphs": [
+        "Higgsfield 公布 RUN:TIME 黑客松成绩：16,323 名创作者在 6 天内产出 6,750 部 AI 影片，X 累计播放 2,514,125 次，55 部获奖作品瓜分 50 万美元。下一场面向动画的 RUN:TIME Sakuga 总奖金 20 万美元。"
+      ],
+      "whyItMatters": "高额现金黑客松正成为 AI 视频平台拉动创作者生态与筛选爆款样片的核心打法，动画（Sakuga）成为下一阶段重点竞逐赛道。",
+      "figures": [
+        "16,323 名创作者；6 天 6,750 部影片；2,514,125 次 X 播放；55 部获奖；50 万美元奖金；接档动画赛奖金 20 万美元"
+      ],
+      "caveats": [
+        "参与人数、作品数与播放量均为平台自报数据"
+      ],
+      "publishedAt": "2026-12-18T09:36:00+08:00",
+      "publishedAtNote": "官方帖为 2026-12-18 01:36 UTC，即北京时间 12 月 18 日 09:36。",
+      "sources": [
+        {
+          "name": "Higgsfield (X)",
+          "url": "https://x.com/i/status/2133738089625657831",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/evening-2-07.jpg",
+        "alt": "品红色皮卡的车尾在城市街道上行驶，两侧楼房和树木向后掠过",
+        "credit": "@higgsfield_ai 官方视频静帧｜RUN:TIME 黑客松公布视频画面",
+        "sourcePage": "https://x.com/i/status/2133738089625657831",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2133737984516386816/img/wnQFrY2VU_N8Z7u1.jpg",
+        "retrievedAt": "2026-12-18T12:24:00Z"
+      }
+    },
+    {
+      "id": "2026-12-18-2-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Runway",
+      "headline": "Runway 推出 Microsoft Copilot 插件，并上线 Runway Ads 可试玩游戏广告",
+      "standfirst": "插件进入 Microsoft Copilot，广告产品开始生成可试玩的游戏广告。",
+      "paragraphs": [
+        "Runway 推出 Runway for Microsoft Copilot 插件，企业可在 Copilot Chat 和 Cowork 中直接生成演示视觉、广告故事板与产品视频。数小时后，Runway Ads 上线可试玩广告（playables）：上传商店链接或实机片段，数分钟内即可生成匹配美术风格的互动试玩广告。"
+      ],
+      "whyItMatters": "头部 AI 视频厂商正加速嵌入微软办公套件与游戏买量广告流水线，争夺更高粘性的企业与营销预算。",
+      "figures": [
+        "同日发布两项企业与广告产品；可试玩广告可在数分钟内生成"
+      ],
+      "caveats": [
+        "Copilot 插件需消耗用户自身的 Runway credits，企业定价与地区可用性以官方条款为准"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Copilot 插件帖为北京时间 12 月 17 日 22:31；Runway Ads 可试玩广告帖为 12 月 18 日 01:38。两条产品公告没有合并成单一钟点。",
+      "sources": [
+        {
+          "name": "Runway (X)",
+          "url": "https://x.com/i/status/2133570826431860739",
+          "role": "primary"
+        },
+        {
+          "name": "Runway Ads (X)",
+          "url": "https://x.com/i/status/2133617956634468561",
+          "role": "secondary"
+        },
+        {
+          "name": "Karasukami",
+          "url": "https://karasukami.com/en/news/runway-microsoft-copilot-plugin-chat-cowork-pitch-visuals/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/evening-2-08.jpg",
+        "alt": "办公室里一位短发女性看向侧面，画面左侧叠有 runway 与 Copilot 标识",
+        "credit": "@runwayml 官方视频静帧｜Runway for Microsoft Copilot 演示画面",
+        "sourcePage": "https://x.com/i/status/2133570826431860739",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2133570771952062464/img/oJCHOgKlvuNnbLnl.jpg",
+        "retrievedAt": "2026-12-18T12:24:00Z"
+      }
+    },
+    {
+      "id": "2026-12-18-2-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Flick TV",
+      "headline": "Flick 首映 Fall 2026 AI 驻地电影季：21 位创作者 21 部原创片，含 90 分钟全片",
+      "standfirst": "21 位驻地电影人交出 21 部原创片，其中一部片长 90 分钟。",
+      "paragraphs": [
+        "AI 影视平台 Flick 在 Flick TV 首映 Fall 2026 Residency Film Series，展映来自洛杉矶、澳大利亚等地 21 位驻地电影人用 Flick 全流程制作的 21 部原创影片。其中一位导演在驻地周期内完成了一部 90 分钟长片。"
+      ],
+      "whyItMatters": "独立 AI 电影驻地项目正从概念短片迈向 90 分钟完整长片交付，体现创作者工具链在长叙事生产上的成熟度。",
+      "figures": [
+        "累计三期驻地项目；本期 21 位导演、21 部原创片；含 1 部 90 分钟长片"
+      ],
+      "caveats": [
+        "目前仅在平台自有 Flick TV 展映，未公布院线发行或票房计划"
+      ],
+      "publishedAt": "2026-12-18T01:00:00+08:00",
+      "publishedAtNote": "官方帖为 2026-12-17 17:00 UTC，即北京时间 12 月 18 日 01:00。",
+      "sources": [
+        {
+          "name": "Flick (X)",
+          "url": "https://x.com/i/status/2133608173177286845",
+          "role": "primary"
+        },
+        {
+          "name": "Flick 创作者帖 (X)",
+          "url": "https://x.com/i/status/2133616400350769661",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/evening-2-09.jpg",
+        "alt": "男子闭眼的面部特写，湿发贴在额前，一侧颧骨有一道血痕",
+        "credit": "@flickartHQ 官方视频静帧｜Fall 2026 驻地电影季展映画面",
+        "sourcePage": "https://x.com/i/status/2133608173177286845",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2133472297336078336/img/DA0eJvclQLMwF0Rx.jpg",
+        "retrievedAt": "2026-12-18T12:24:00Z"
+      }
+    },
+    {
+      "id": "2026-12-18-2-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Guangzhou",
+      "headline": "广州签约五大 AIGC 创意中心，全球首部粤剧 AI 微短剧《焚香记》亮相并定档 12 月 25 日",
+      "standfirst": "五个 AIGC 创意中心集中签约，粤剧微短剧《焚香记》定档 12 月 25 日。",
+      "paragraphs": [
+        "12 月 17 日「光影花城·乐游广州」开幕，七猫、明略、广州电信三个大湾区 AIGC 创意中心，与泰国、菲律宾两个出海中心集中签约。同场首映全球首部粤剧 AI 微短剧《焚香记》先导片。该剧由广州粤剧院出品，全剧 20 集，以「真人实拍+AI 延展」保留唱腔与身段，定档 12 月 25 日在爱奇艺、红果短剧、七猫、咪咕视频首播。"
+      ],
+      "whyItMatters": "地方政府与主流平台正将 AIGC 微短剧与非遗戏曲、东南亚出海结合，探索「屏幕反哺舞台」的传统艺术新流量入口。",
+      "figures": [
+        "5 个新签约 AIGC 创意中心（含 2 个出海中心）；全剧 20 集、每集 5–8 分钟、总时长约 2 小时；12 月 25 日四大平台首播"
+      ],
+      "caveats": [
+        "《焚香记》采用「真人实拍+AI 延展」混合方式而非全 AI 生成，观众口碑待开播后检验"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "广州日报大洋网为北京时间 12 月 17 日 20:59；羊城晚报见报为 12 月 18 日 A07 版，报纸未给出单一钟点。",
+      "sources": [
+        {
+          "name": "羊城晚报",
+          "url": "https://ep.ycwb.com/epaper/ycwb/html/2026-12/18/content_2980_775880.htm",
+          "role": "primary"
+        },
+        {
+          "name": "广州日报大洋网",
+          "url": "https://news.dayoo.com/guangzhou/202612/17/139995_55034840.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/evening-2-10.jpg",
+        "alt": "《焚香记》舞台剧照：粤剧演员群像，中央红衣主角，两侧绿衣演员，左上角有剧名",
+        "credit": "羊城晚报 2026-12-18 A07 版｜《焚香记》剧照",
+        "sourcePage": "https://ep.ycwb.com/epaper/ycwb/html/2026-12/18/content_2980_775880.htm",
+        "retrievedFrom": "https://ep.ycwb.com/epaper/ycwb/resfile/2026-12-18/A07/28882768_dzzzz10_1797503410836_b.jpg",
+        "retrievedAt": "2026-12-18T12:24:00Z"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-18T20:30:00+08:00",
+  "retrievedThrough": "2026-12-18T20:24:00+08:00"
+}
