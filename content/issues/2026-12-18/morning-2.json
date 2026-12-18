@@ -284,8 +284,13 @@
         }
       ],
       "image": {
-        "status": "gap",
-        "gapReason": "已查双方公告，尚未核实可用于归档的并购照片或合适的公司官方素材。"
+        "status": "archived",
+        "file": "2026-12-18/morning-2-06.jpg",
+        "alt": "Cline 和 Replit 团队在 Replit 办公室的合影",
+        "credit": "Replit 官方收购公告 · 双方团队合影",
+        "sourcePage": "https://replit.com/news/replit-acquires-cline",
+        "retrievedFrom": "https://imagedelivery.net/3caXs657xcWBvFz04GwEnw/a920999d-2e4e-4c4f-218f-9df1a516b900/width=800,quality=80,fit=scale-down,format=auto",
+        "retrievedAt": "2026-12-18T09:11:00+08:00"
       }
     },
     {
