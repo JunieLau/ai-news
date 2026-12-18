@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-18",
+  "note": "本期核实 10 条。使用 toolhype 12 月 18 日 09:30 HKT（上海同一时间）快照的近 24 小时发帖数，不用 Buzz Score。按站点公开关键词查询，各项不含转发，不是独立人数或 X 全站完整榜。宽泛品牌词与具体更新不混计。持续讨论的已发布产品不当作今日新发布。",
+  "measurement": "https://toolhype.dev/buzz",
+  "metricLabel": "帖 · 24h",
+  "stories": [
+    {
+      "posts": 11577,
+      "headline": "GPT‑6.3 Astra 持久任务和音视频输入仍受关注",
+      "summary": "这不是新一次发布。今天继续追踪围绕同一模型的讨论；长任务和音视频输入来自原发布资料。",
+      "post": "https://x.com/OpenAI/status/2131466959531442389",
+      "primary": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "preview": {
+        "text": "OpenAI 在原帖宣布 GPT‑6.3 Astra 开始推送，并介绍它对视频、音频及长任务的支持。",
+        "textLabel": "原帖要点",
+        "image": "2026-12-17/x-astra.webp",
+        "alt": "OpenAI 的 GPT‑6.3 Astra 发布视频封面",
+        "imageLabel": "OpenAI 官方视频封面",
+        "imageSource": "https://i.ytimg.com/vi/DqJv5m-Tr6s/mqdefault.jpg"
+      },
+      "trend": "GPT-6.3 Astra"
+    },
+    {
+      "posts": 8365,
+      "trend": "Muse Video 2 / Muse Image 2",
+      "headline": "Meta 向 Muse 推出视频与图像生成新模型",
+      "summary": "Meta 12 月 16 日公布 Muse Video 2 与 Muse Image 2，用于生成可继续编辑的带声视频和图片。此热词将两个同次发布的名称合并。",
+      "post": "https://x.com/finkd/status/2133321305361613137",
+      "primary": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "preview": {
+        "text": "Mark Zuckerberg 分享本轮 Muse 生成图片与视频能力。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "imageSource": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Image2_Social-Share.png?w=1200",
+        "imageLabel": "Meta 公告的 Muse Image 2 配图（同次发布）",
+        "alt": "Meta 公告的 Muse Image 2 配图（同次发布）",
+        "image": "2026-12-18/x-muse.webp"
+      }
+    },
+    {
+      "posts": 3445,
+      "headline": "可灵 4.5 预览版：先做低清草稿，再输出高清",
+      "summary": "官方发布的预览版支持最长 45 秒。对于需要先检验动作和段落的创作者，可用 480p 草稿再决定是否制作 1080p 版本。",
+      "post": "https://x.com/Kling_ai/status/2132489260481613928",
+      "primary": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+      "preview": {
+        "text": "可灵在原帖发布 4.5 Preview，主打一次出 45 秒，以及先试草稿再做高清。",
+        "textLabel": "原帖要点",
+        "image": "2026-12-17/x-kling.webp",
+        "alt": "可灵 4.5 Preview 官方短片《45 Seconds of Us》封面",
+        "imageLabel": "可灵官方视频封面",
+        "imageSource": "https://i.ytimg.com/vi/6G0bhpXgOaE/mqdefault.jpg"
+      },
+      "trend": "Kling 4.5 Preview"
+    },
+    {
+      "posts": 3276,
+      "headline": "Skydive 的 Mac 桌面演示继续被讨论",
+      "summary": "讨论围绕 ChatGPT 实时执行 Mac 上的操作。此前发布支持的是符合条件的 macOS 用户，不能据此推断 Windows 可用。",
+      "post": "https://x.com/OpenAI/status/2132557293476823050",
+      "primary": "https://openai.com/index/meet-skydive/",
+      "preview": {
+        "text": "OpenAI 演示给 ChatGPT 说一句话或打字，让它操作 Mac 上的桌面应用。",
+        "textLabel": "原帖要点",
+        "image": "2026-12-17/x-skydive.webp",
+        "alt": "OpenAI 的 Skydive 桌面操作演示封面",
+        "imageLabel": "OpenAI 官方视频封面",
+        "imageSource": "https://i.ytimg.com/vi/suIHOhNhgao/mqdefault.jpg"
+      },
+      "trend": "Skydive"
+    },
+    {
+      "posts": 2604,
+      "headline": "DeepSeek V4.1 Flash 开放权重：持续追踪工具调用",
+      "summary": "新版模型卡介绍并行工具调用等能力。发帖数是相关关键词的讨论量，不是下载量或实测结果。",
+      "post": "https://x.com/deepseek_ai/status/2132452693746864478",
+      "primary": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "preview": {
+        "text": "DeepSeek 原帖介绍更新版的工具调用和长任务能力，并指向开放权重。",
+        "textLabel": "原帖要点",
+        "image": "2026-12-17/x-deepseek.webp",
+        "alt": "DeepSeek V4.1 Flash 1214 模型卡预览",
+        "imageLabel": "Hugging Face 官方模型卡预览",
+        "imageSource": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-V4.1-Flash-1214.png"
+      },
+      "trend": "DeepSeek V4.1 Flash 1214"
+    },
+    {
+      "posts": 2009,
+      "headline": "HappyWan 长镜头生成与参考控制仍有热度",
+      "summary": "阿里云的公开指南展示长片段生成和参考素材用法。这里跟踪的是同一模型讨论，不代表今天发布了新版本。",
+      "post": "https://x.com/alibaba_cloud/status/2129975796445970693",
+      "primary": "https://www.alibabacloud.com/help/en/model-studio/happywan-guide",
+      "preview": {
+        "text": "阿里云原帖展示一次生成长片段，并介绍多参考素材和定点修改。",
+        "textLabel": "原帖要点",
+        "image": "2026-12-17/x-happywan.webp",
+        "alt": "阿里云 HappyWan 介绍视频封面",
+        "imageLabel": "阿里云官方视频封面",
+        "imageSource": "https://i.ytimg.com/vi/CDH3PSal6wM/mqdefault.jpg"
+      },
+      "trend": "HappyWan"
+    },
+    {
+      "posts": 1968,
+      "headline": "Gemini Live Duplex 1：实时双向语音讨论升温",
+      "summary": "谷歌发布的 Duplex 1 主打听与说同时进行。AI Studio 的演示和移动端实际开放范围不完全相同。",
+      "post": "https://x.com/GoogleDeepMind/status/2133291643482599751",
+      "primary": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "preview": {
+        "text": "Google DeepMind 在原帖介绍两款语音模型；Duplex 1 的重点是听、看和说可同时进行。",
+        "textLabel": "原帖要点",
+        "image": "2026-12-17/x-duplex.webp",
+        "alt": "Gemini Live 1 和 Duplex 1 发布配图",
+        "imageLabel": "Google 官方发布图",
+        "imageSource": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
+      },
+      "trend": "Gemini Live Duplex 1"
+    },
+    {
+      "posts": 1650,
+      "trend": "Mistral 5 (Nano and Flash)",
+      "headline": "Mistral 5 预览版推出两款开放权重模型",
+      "summary": "Mistral 发布 Nano 与 Flash 预览版，与 NVIDIA 合作开发。权重已放出，但商用受其许可证条款约束。",
+      "post": "https://x.com/MistralAI/status/2133629913743663493",
+      "primary": "https://mistral.ai/news/mistral-5/",
+      "preview": {
+        "text": "Mistral AI 的发布帖介绍 Nano 与 Flash 两款模型。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "imageSource": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg",
+        "imageLabel": "Mistral 5 官方发布图",
+        "alt": "Mistral 5 官方发布图",
+        "image": "2026-12-18/x-mistral.webp"
+      }
+    },
+    {
+      "posts": 912,
+      "headline": "PixVerse V7：单次生成长片段仍受创作者关注",
+      "summary": "这期跟踪 V7 而不是 PixVerse 全品牌。官方公布了最长 60 秒的有声生成方向，不能据此认定所有工作台都已开放。",
+      "post": "https://x.com/PixVerse/status/2132648926906097676",
+      "primary": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+      "preview": {
+        "text": "PixVerse 原帖展示最长 60 秒、带原生声音的单次生成。",
+        "textLabel": "原帖要点",
+        "image": "2026-12-17/x-pixverse.webp",
+        "alt": "PixVerse V7 官方发布视频封面",
+        "imageLabel": "PixVerse 官方视频封面",
+        "imageSource": "https://i.ytimg.com/vi/VBmTo1SeVrM/mqdefault.jpg"
+      },
+      "trend": "PixVerse V7"
+    },
+    {
+      "posts": 698,
+      "headline": "Lyria 4 的局部音乐编辑仍有讨论",
+      "summary": "Google 的 Flow Music 工具允许用户选定片段进行修改。今天的计数不表示该功能在这一天新上线。",
+      "post": "https://x.com/GoogleDeepMind/status/2132898781733761348",
+      "primary": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "preview": {
+        "text": "Google DeepMind 在原帖展示音乐的局部编辑：要改一段，不用重做整首。",
+        "textLabel": "原帖要点",
+        "image": "2026-12-17/x-lyria.webp",
+        "alt": "Lyria 4 与 Flow Music 发布配图",
+        "imageLabel": "Google 官方发布图",
+        "imageSource": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.width-1300.png"
+      },
+      "trend": "Lyria 4"
+    }
+  ]
+}
