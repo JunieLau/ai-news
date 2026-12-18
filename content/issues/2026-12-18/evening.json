@@ -1,0 +1,444 @@
+{
+  "issueDate": "2026-12-18",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "slot": "20:00",
+  "slotNote": "北京时间 12 月 18 日 20:00 档；取材窗口 12 月 16 日 20:00 至 18 日 20:00，优先近 24 小时。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "本期 10 条，6 条主推。配图注明新闻现场、资料剧照或官方预告封面；四条没有采用不匹配的图。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-18-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Shortical",
+      "headline": "盖博家属解释为何授权数字替身，圣诞微短剧把审核带进片场之外",
+      "standfirst": "已故演员不是在旧片里重新出现，而是以获授权的数字形象出演一段新故事。",
+      "paragraphs": [
+        "《卫报》12 月 17 日刊出对克拉克·盖博之子约翰的采访。他表示，授权的一个理由是让年轻观众认识自己的父亲。Shortical 的《The King of Hollywood》也以贝蒂·佩奇的数字形象参与故事，报道给出的首发规模为 20 集。这不是修复档案影像，而是为既有人物写新台词、安排新的表演。",
+        "有了授权，也不能默认声音、表演和续作都在同一份许可里。项目开发时就该决定谁有最终审核权、哪些举止会被认为偏离本人，以及这些边界会怎样影响重写和返工。"
+      ],
+      "whyItMatters": "数字替身项目应在剧本阶段就列清授权对象和内容审核权限。",
+      "caveats": [
+        "报道未公开完整合同、费用或使用期限；长片只是计划。"
+      ],
+      "figures": [
+        "20 集（报道口径）"
+      ],
+      "publishedAt": "2026-12-17T20:02:00+08:00",
+      "publishedAtNote": "《卫报》英国时间 12 月 17 日 12:02 原始采访。",
+      "sources": [
+        {
+          "name": "The Guardian 原始采访",
+          "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
+          "role": "primary"
+        },
+        {
+          "name": "BroadwayWorld 独立报道",
+          "url": "https://www.broadwayworld.com/bwwmusic/article/Clark-Gable-and-Bettie-Page-Star-in-Holiday-Microdrama-THE-KING-OF-HOLLYWOOD-on-Shortical-20261217",
+          "role": "secondary"
+        },
+        {
+          "name": "Wikimedia Commons 盖博资料照片",
+          "url": "https://commons.wikimedia.org/wiki/File:Clark_Gable_publicity_portrait_circa_1945.jpg",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-17/evening-01.webp",
+        "alt": "克拉克·盖博约 1945 年黑白宣传照",
+        "credit": "资料图｜克拉克·盖博约 1945 年宣传照，Wikimedia Commons（公有领域）；非本剧画面",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Clark_Gable_publicity_portrait_circa_1945.jpg",
+        "retrievedFrom": "https://upload.wikimedia.org/wikipedia/commons/6/61/Clark_Gable_Publicity_Photo%2C_1945.jpg",
+        "retrievedAt": "2026-12-17T12:08:33+00:00"
+      }
+    },
+    {
+      "id": "2026-12-18-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Song-Era Drama",
+      "headline": "28 岁美术老师单人制作《卿本红尘却相宜》，新访谈披露现金投入",
+      "standfirst": "金铭说，两季的模型直接现金投入超过 5 万元，不含他自己的时间。",
+      "paragraphs": [
+        "12 月 17 日，《每日经济新闻》刊出对金铭的采访。他从构思、分镜到生成、剪辑都自己完成，两季已上线。该媒体称全平台累计播放突破 10 亿；这不是红果单平台独立核验的数字，也不是独立观众人数。创作者说自己没有付费投流。",
+        "方法比总播放更有参考价值：他先考据服饰与器物，再确定画面的颜色和质感。例如参考宋式婚礼时，把绿改成带青调的蓝绿；做一轮更新时，他先花两天集中处理构思、剧本和镜头，再把后期单独留一天。"
+      ],
+      "whyItMatters": "小团队更值得参考的是历史考据和剪辑安排，不是把全网播放当作可预测回报。",
+      "caveats": [
+        "现金支出不含人工、时间和其他成本，播放数不能推算分账。"
+      ],
+      "figures": [
+        "全平台累计超 10 亿（媒体口径）；模型直接投入逾 5 万元（创作者口径）"
+      ],
+      "publishedAt": "2026-12-17T21:29:33+08:00",
+      "publishedAtNote": "《每日经济新闻》主创采访，北京时间 12 月 17 日。",
+      "sources": [
+        {
+          "name": "每日经济新闻主创采访",
+          "url": "https://www.nbd.com.cn/articles/2026-12-17/4681175.html",
+          "role": "primary"
+        },
+        {
+          "name": "千龙网原发稿（新京报刊载）",
+          "url": "https://www.bjnews.com.cn/detail/1797472248189350.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/evening-02.webp",
+        "alt": "金铭坐在工作台前剪辑短剧，一只猫站在桌上",
+        "credit": "每日经济新闻原报道配图｜金铭的制作工作台",
+        "sourcePage": "https://www.nbd.com.cn/articles/2026-12-17/4681175.html",
+        "retrievedFrom": "https://smcos.cdmgiml.com/tx/prod/others/200/5B49FA870F37454400A77AA9E23F16CF-1797510498358_transcode.jpg",
+        "retrievedAt": "2026-12-18T12:07:11.896Z"
+      }
+    },
+    {
+      "id": "2026-12-18-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Koyal",
+      "headline": "影视制作平台 Koyal 获 335 万美元种子轮，押注从剧本逐镜头制作",
+      "standfirst": "融资与 Act 3 推出同期披露，重点是镜头如何回到同一份剧本下管理。",
+      "paragraphs": [
+        "Koyal 在 12 月 16 日美东时间披露获 335 万美元种子资金。创始人接受 Business Insider 和 SiliconANGLE 采访时介绍，Act 3 从剧本开始，把角色、场景和镜头拆成可单独控制的部分；创作者可以针对每个镜头选模型，而不只把整场戏写成一个提示词。",
+        "这个做法解决的是重做的范围：发现反打有问题时，目标是换一个镜头，而不是重生成整段。对制作方来说，真正有用的验证是角色在多镜头间是否连贯、剪辑能否回溯，以及同一场戏反复修改之后的总成本。"
+      ],
+      "whyItMatters": "可按镜头返工，比单次生成一整段更贴近导演和剪辑师的工作。",
+      "caveats": [
+        "融资规模不代表已交付长片；片长、制作效率和一致性不视为独立测试结果。"
+      ],
+      "figures": [
+        "种子轮 335 万美元"
+      ],
+      "publishedAt": "2026-12-17T08:00:54+08:00",
+      "publishedAtNote": "SiliconANGLE 原发元数据为 12 月 17 日 00:00 UTC。",
+      "sources": [
+        {
+          "name": "SiliconANGLE 创始人与投资人采访",
+          "url": "https://siliconangle.com/2026/12/16/ai-filmmaking-startup-koyal-bags-3-35m-in-seed-funding-to-turn-scripts-into-feature-length-films/",
+          "role": "primary"
+        },
+        {
+          "name": "Business Insider 创始人采访",
+          "url": "https://www.businessinsider.com/koyal-ai-film-startup-raises-3-million-y-combinator-2026-12",
+          "role": "secondary"
+        },
+        {
+          "name": "Y Combinator 项目介绍",
+          "url": "https://www.ycombinator.com/companies/koyal",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未核实可转载的团队照片；不使用报道里的产品界面截图占位。"
+      }
+    },
+    {
+      "id": "2026-12-18-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "KT Studio Genie",
+      "headline": "韩国 KT Studio Genie 与谷歌签约，先从剧本分析和视觉预演试起",
+      "standfirst": "影视制作公司签了合作协议；此前已在播出剧集用过 AI 生成画面。",
+      "paragraphs": [
+        "12 月 17 日，KT Studio Genie 与 Google 签署合作协议。《韩国时报》报道，双方将研究从早期视觉概念到剪辑和后期的生成式 AI 用法。KT Studio Genie 已有内部 AI Cinema Studio，并曾在播出军旅喜剧《The New Recruit》第四季时使用 AI 生成场景。该公司还在筹备一部混合真人与 AI 的武打短剧，预计明年初推出。",
+        "对中型制作团队，预演比直接承诺整片生成更容易衡量成效。一场戏可以先用同一份剧本比较美术方案和镜头方向，再决定现场拍哪些、后期补哪些。比起采购了多少工具，更值得追踪的是最终采用了哪些镜头以及审核怎么做。"
+      ],
+      "whyItMatters": "与其承诺整片生成，影视团队可以先量化前期预演到底节省了哪些决策。",
+      "caveats": [
+        "此前播出的剧集不是这次合作的结果；新合作尚未公开具体成片、预算或发行日。"
+      ],
+      "figures": [
+        "已签合作协议；未列明上映项目"
+      ],
+      "publishedAt": "2026-12-17T13:29:03+08:00",
+      "publishedAtNote": "《韩国时报》首发当地 14:29，换算北京时间 13:29。",
+      "sources": [
+        {
+          "name": "The Korea Times 签约报道",
+          "url": "https://www.koreatimes.co.kr/business/companies/20261217/kt-studio-genie-partners-with-google-to-use-ai-in-film-drama-production",
+          "role": "primary"
+        },
+        {
+          "name": "KT Studio Genie 新闻室",
+          "url": "https://www.studiogenie.co.kr/news/press/81",
+          "role": "secondary"
+        },
+        {
+          "name": "Financial News 独立报道",
+          "url": "https://en.fnnews.com/news/202612170923209318",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/evening-04.webp",
+        "alt": "KT Studio Genie 与 Google 代表在签约背景板前握手",
+        "credit": "KT Studio Genie 供图／The Korea Times｜签约现场",
+        "sourcePage": "https://www.koreatimes.co.kr/business/companies/20261217/kt-studio-genie-partners-with-google-to-use-ai-in-film-drama-production",
+        "retrievedFrom": "https://newsimg.koreatimes.co.kr/2026/12/17/2f3e259e-5713-4f9e-84a0-3b2870181b2a.jpg",
+        "retrievedAt": "2026-12-18T12:07:11.896Z"
+      }
+    },
+    {
+      "id": "2026-12-18-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "FORCE GenMedia",
+      "headline": "《不问凡尘》在上海拆解互动影像：先做视频，再用游戏逻辑组合",
+      "standfirst": "火山引擎论坛上的制作案例回答了一个具体问题：拍好的视频如何随玩家操作发生变化。",
+      "paragraphs": [
+        "12 月 18 日，上海 FORCE GenMedia 主论坛展示了《不问凡尘》的制作过程。现场报道说，团队用生成工具准备大量场景、角色和视频素材，再根据玩家输入调用不同部分；制作组此前也解释过，战斗中的角色动作和反应可以分别作为视频层，再放进同一场景合成。",
+        "团队并不在玩家每一次按键后生成整场戏。它把动作和反应先当作独立素材，再交给程序决定何时播放、叠加和切换。对互动短片，这提供了一个成本更低的起点：先用一组可组合镜头验证选择有没有效果，再决定哪些部分真需要实时生成。今天的新信息是制作拆解，不是游戏首次上线。"
+      ],
+      "whyItMatters": "把操作规则和镜头素材分别设计，视频就能承接观众选择。",
+      "caveats": [
+        "数量为主办方和团队披露，未独立审计；不同报道的场景数量不一致，不采用该数字。"
+      ],
+      "figures": [
+        "现场报道：逾 5,000 条 AI 视频素材"
+      ],
+      "publishedAt": "2026-12-18T16:28:00+08:00",
+      "publishedAtNote": "扬子晚报原文元数据为北京时间 12 月 18 日 16:28。",
+      "sources": [
+        {
+          "name": "扬子晚报论坛报道",
+          "url": "https://www.yzwb.net/news/ch/202612/t20261218_423701.html",
+          "role": "primary"
+        },
+        {
+          "name": "粤TV 论坛报道",
+          "url": "https://m.itouchtv.cn/article/9419133932aea70c36ea675557352e38",
+          "role": "secondary"
+        },
+        {
+          "name": "制作人访谈",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6aeb2f0597726cd4675ccd53",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/evening-05.webp",
+        "alt": "火山引擎 GenMedia 主论坛演讲现场",
+        "credit": "扬子晚报报道配图｜GenMedia 主论坛现场；不是《不问凡尘》实机画面",
+        "sourcePage": "https://www.yzwb.net/news/ch/202612/t20261218_423701.html",
+        "retrievedFrom": "https://imgcdn.yzwb.net/newscontent-4e777642-2121-470b-9a0a-829bb5a9c50e-1797580903947.jpg",
+        "retrievedAt": "2026-12-18T12:07:11.896Z"
+      }
+    },
+    {
+      "id": "2026-12-18-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "M.AI Festival",
+      "headline": "意大利首届 M.AI 开幕，100 部竞赛短片分成 12 套放映节目",
+      "standfirst": "卡利亚里把 AI 短片按节目单放映，不用模型品牌来划分单元。",
+      "paragraphs": [
+        "官方节目单显示，首届 M.AI 于意大利当地 12 月 18 日在卡利亚里 Sa Manifattura Tabacchi 开幕，100 部作品进入竞赛。主办方编排了 12 套约 50 分钟的节目，其中两套专门放动画，另外有六场重复放映。入围决赛作品定于当地 12 月 20 日 17:00 集中放映，接着举行颁奖。",
+        "对导演而言，这套编排让短片在真实影院时长里与其他作品并列，没有把技术演示和叙事作品混成一个奖项。官方页面还列了各组影片与创作者，适合沿片名找作品原始渠道，而不是把节目页误当作线上片库。"
+      ],
+      "whyItMatters": "节目单给创作者一个按电影类型观察同行作品的入口。",
+      "caveats": [
+        "开幕和节目来自主办方；截至本期没有奖单，未确认线上完整回放。"
+      ],
+      "figures": [
+        "100 部竞赛短片；12 套节目；2 个动画专场"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "主办方列当地 12 月 18 日 10:00 开幕（北京时间 17:00）；未公开节目单发布时间。",
+      "sources": [
+        {
+          "name": "M.AI 电影节官方节目",
+          "url": "https://www.maifestival.org/",
+          "role": "primary"
+        },
+        {
+          "name": "电影节官方征件页",
+          "url": "https://filmfreeway.com/MAIINTERNATIONALAISHORTFILMFESTIVAL",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "已找到官方节目设计图，未核实可刊用的本届现场照片，不用来源未明的生成图占位。"
+      }
+    },
+    {
+      "id": "2026-12-18-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Meta Ads",
+      "headline": "Meta 把生成视频指向广告制作后台，明确区分消费端和投放端",
+      "standfirst": "带声音的视频已经进入 Muse，广告后台的上线时间并未公布。",
+      "paragraphs": [
+        "Meta 宣布用 Muse Video 2 为 Ads Creative Studio 提供视频生成，用 Muse Image 2 为 Advantage+ creative 提供图像生成。公司在原文里把广告产品写成将来的用途，与已经在 Muse 中展示的生成、续写和局部编辑分开。同期独立报道把它放到广告生产里比较，值得留意的是交付路径，不是再多一个版本号。",
+        "对短片和品牌团队，这会把问题从做不做得出一段画面，转到品牌审核后能否迅速交出多种比例和剪辑变体。审核和投放是独立的两关；即便消费端能生成，也不能把广告账户里未开放的入口写进立即交付的排期。"
+      ],
+      "whyItMatters": "能生成广告素材，不等于广告账户现在就可以直接投放。",
+      "caveats": [
+        "官方未给 Ads Creative Studio 视频功能的公开开放日期，不视为已投放。"
+      ],
+      "figures": [
+        "消费端可生成带声音的短视频；投放端未公布日期"
+      ],
+      "publishedAt": "2026-12-16T22:00:09Z",
+      "publishedAtNote": "官方新闻稿 12 月 16 日 10:00 UTC（早于窗口约两小时）；引用窗口内同日 22:00 UTC 当事人公开发布及 12 月 17 日独立报道，不称今日首发。",
+      "sources": [
+        {
+          "name": "Meta Newsroom",
+          "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+          "role": "primary"
+        },
+        {
+          "name": "Mark Zuckerberg 原帖",
+          "url": "https://x.com/finkd/status/2133321305361613137",
+          "role": "secondary"
+        },
+        {
+          "name": "The Keyword 12 月 17 日报道",
+          "url": "https://www.thekeyword.co/news/meta-muse-video-2-image-2",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "官方发布图主要为生成演示；未核实符合本刊规则的活动或团队照片。"
+      }
+    },
+    {
+      "id": "2026-12-18-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "CapCut and Roku",
+      "headline": "三部 AI 辅助圣诞动画将上 Roku 免费档，官方先公开制作幕后",
+      "standfirst": "50 多位参与者把生成工具放进动画制作，而不是把整部作品交给一次生成。",
+      "paragraphs": [
+        "CapCut 宣布与 MASSIVE Studios 合作的三部短片，将在美东 12 月 24 日 15:00 于 Roku VOD 和 Fairground TV 免费播出。三部分别采用木偶般的运动与材质、墨西哥节日场景和毛毡故事书式的画面。官方幕后介绍了团队怎样用 Seedance 2.5 4K 和 Video Studio调整镜头。",
+        "可借鉴的是先给每一部确立视觉材料与节奏，再用同一套后期与发行安排把作品做成系列。合作方仍为编剧、艺术、配音和音乐保留了不同岗位；一个团队是否更快，不能拿生成一条镜头的耗时当成整片制作周期。"
+      ],
+      "whyItMatters": "同一交付档期下，三部作品可以保留各自不同的美术和声音策略。",
+      "caveats": [
+        "播出是片方预告，不是已经上映；未披露完整成本和覆盖地区。"
+      ],
+      "figures": [
+        "3 部短片；50 多位参与者（合作方口径）"
+      ],
+      "publishedAt": "2026-12-17T02:45:00+08:00",
+      "publishedAtNote": "AWN 美西 12 月 16 日 10:45 披露，换算北京时间 12 月 17 日；播出日期另计。",
+      "sources": [
+        {
+          "name": "CapCut 合作公告及幕后入口",
+          "url": "https://www.capcut.com/newsroom/capcut-massive",
+          "role": "primary"
+        },
+        {
+          "name": "CapCut 公告内嵌预告",
+          "url": "https://www.youtube.com/watch?v=mDYAeedWwDE",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/evening-08.webp",
+        "alt": "三部圣诞动画的播出宣传图，右侧为影片中的圣诞人物",
+        "credit": "CapCut 官方预告封面｜制作方发行宣传图，非上映现场",
+        "sourcePage": "https://www.youtube.com/watch?v=mDYAeedWwDE",
+        "retrievedFrom": "https://i.ytimg.com/vi/mDYAeedWwDE/maxresdefault.jpg",
+        "retrievedAt": "2026-12-18T12:07:11.896Z"
+      }
+    },
+    {
+      "id": "2026-12-18-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Seed-World",
+      "headline": "火山方舟开放实时互动影像接入说明，邀测单次上限 60 秒",
+      "standfirst": "试用文档明确区分可复用的起始世界与一次观看者可操控的会话。",
+      "paragraphs": [
+        "12 月 17 日更新的火山方舟文档把 Seed-World 1.0 标为邀测。创作者可以设定起始场景；观看者在会话里用键鼠、语言或拖拽改变后续画面，模型实时回传视频。官方示例包含在微缩厨房里移动和观察棱镜反射，不是可下载的 3D 场景。",
+        "对互动叙事，这能用来试一扇门、一次转身或一次选择是否看得懂。单次会话最长 60 秒，结束可拿到 720p 录制和操作事件记录。它说明了怎么验证一段交互，也说明了目前还不能把它直接当持续运行的影片世界。"
+      ],
+      "whyItMatters": "试一段互动可以少做素材，但长期叙事与保存状态仍须另行设计。",
+      "caveats": [
+        "仅限邀测；没有证据表明跨会话保留完整状态，也不意味着已交付长期可编辑场景。"
+      ],
+      "figures": [
+        "每次最长 60 秒；录制 720p、24 fps"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "火山方舟文档标注 12 月 17 日更新，未标具体时刻。",
+      "sources": [
+        {
+          "name": "火山方舟接入与演示文档",
+          "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/seed-world-1-0",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "官方配图是模型演示首帧；未找到可刊的非生成资料图。"
+      }
+    },
+    {
+      "id": "2026-12-18-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Dune Part Three",
+      "headline": "维伦纽瓦谈《沙丘3》的实拍选择，明确区分数字特效与生成式 AI",
+      "standfirst": "在一部讲技术禁忌的科幻片里，导演仍把演员带进真实沙漠。",
+      "paragraphs": [
+        "IndieWire 12 月 17 日刊出维伦纽瓦访谈的预告。他说，三部曲沿用沙漠现场拍摄，同时也大量使用电脑完成视觉特效；谈到生成式 AI 时，他把话题拉回赫伯特小说里对思考机器的警惕。《洛杉矶时报》此前的直接采访也记录了他对本片采用 AI 的明确态度。",
+        "这个区别对制作讨论有用：可以大量依赖数字特效，同时对生成式工具设边界。谈一部电影如何拍，最好明确是哪一步没用、哪些画面实拍、哪些经过合成，而不是把电脑参与和 AI 生成当作同一个标签。"
+      ],
+      "whyItMatters": "分清数字特效和生成式 AI，才能讨论一部电影究竟改变了哪道工序。",
+      "caveats": [
+        "这是导演对作品和制作选择的描述，不是对供应商或每个后期镜头的独立技术审计。"
+      ],
+      "figures": [
+        "12 月 17 日刊出访谈预告；完整节目预告 12 月 21 日"
+      ],
+      "publishedAt": "2026-12-18T03:57:00+08:00",
+      "publishedAtNote": "IndieWire 原稿 12 月 17 日 19:57 UTC，换算为北京时间 18 日。",
+      "sources": [
+        {
+          "name": "IndieWire 导演访谈",
+          "url": "https://www.indiewire.com/features/interviews/dune-3-denis-villeneuve-robert-pattinson-bond-ai-1235237537/",
+          "role": "primary"
+        },
+        {
+          "name": "Los Angeles Times 导演与演员采访",
+          "url": "https://www.latimes.com/entertainment-arts/movies/story/2026-12-16/anya-taylor-joy-denis-villeneuve-making-dune-part-three",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/evening-10.webp",
+        "alt": "《沙丘3》剧照，两个人物身处深青色阶梯场景",
+        "credit": "Warner Bros.／IndieWire｜影片资料剧照，非采访现场",
+        "sourcePage": "https://www.indiewire.com/features/interviews/dune-3-denis-villeneuve-robert-pattinson-bond-ai-1235237537/",
+        "retrievedFrom": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDDUPA_WB132.jpg?w=650",
+        "retrievedAt": "2026-12-18T12:07:11.896Z"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-18T12:07:20Z",
+  "retrievedThrough": "2026-12-18T20:00:00+08:00"
+}
