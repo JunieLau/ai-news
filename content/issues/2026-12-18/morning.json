@@ -1,0 +1,474 @@
+{
+  "issueDate": "2026-12-18",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-18T08:15:00+08:00",
+  "retrievedThrough": "2026-12-18T08:15:00+08:00",
+  "slot": "10:00",
+  "slotNote": "按北京时间约 08:00 早报档期编发。",
+  "title": "AI新闻速报",
+  "editorsNote": "2026 年 12 月 18 日早报，覆盖过去 24—48 小时国内外综合 AI 硬新闻，共 10 条。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-18-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Claude Conjectures",
+      "headline": "Anthropic 发布「Claude Conjectures」开放数百项分子生物学候选发现，并设最高 1 亿美元科研资助",
+      "standfirst": "Anthropic 公布过去两个月由 Claude 智能体团队挖掘的生物学候选发现开放目录，并提供最高 1 亿美元供学界实验验证。",
+      "paragraphs": [
+        "Anthropic 12 月 17 日宣布，其分子生物学团队在过去两个月里协同多个 Claude 智能体团队分析公开基因组学数据，产出数万项候选发现。",
+        "公司现将首批精选的数百项候选发现公开为「Claude Conjectures」目录，同时启动最高 1 亿美元科研资助计划，支持科研人员验证并推进其中有潜力的方向。"
+      ],
+      "whyItMatters": "大模型从科研辅助工具走向规模化提出可验证科学假设，厂商开始直接出资打通计算发现到湿实验验证的最后一公里。",
+      "caveats": [
+        "这些条目目前属于待实验验证的候选发现，尚未等同于经同行评审确认的科学结论。"
+      ],
+      "figures": [
+        "过去 2 个月产出数万项候选发现；首批公开数百项；最高 1 亿美元资助"
+      ],
+      "publishedAt": "2026-12-18T01:21:04+08:00",
+      "publishedAtNote": "Anthropic 官方 X 帖发布于 2026-12-17T17:21:04Z，折算北京时间 12 月 18 日 01:21；官网文章标注 Dec 17, 2026。",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/conjectures",
+          "role": "primary"
+        },
+        {
+          "name": "Anthropic (X)",
+          "url": "https://x.com/i/status/2133613460378243115",
+          "role": "secondary"
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/morning-01.jpg",
+        "alt": "Anthropic「Claude Conjectures」官方发布页视觉图",
+        "credit": "Anthropic 官方公告主图",
+        "sourcePage": "https://www.anthropic.com/conjectures",
+        "retrievedFrom": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
+        "retrievedAt": "2026-12-18T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-18-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Micron 25B HBM",
+      "headline": "美光科技宣布投资 250 亿美元在纽约州建设美国首个 HBM 先进封装基地",
+      "standfirst": "美光将在纽约州马西建设美国本土首个高带宽内存先进封装设施，预计创造约 18,000 个就业岗位。",
+      "paragraphs": [
+        "美光科技（Micron）12 月 17 日宣布在纽约州马西（Marcy）投资 250 亿美元，建设其在美国的首个高带宽内存（HBM）先进封装基地，并租用 Wolfspeed 当地现有洁净室部分空间以加快推进。",
+        "该基地将与纽约州克莱（Clay）晶圆制造基地形成协同走廊，预计创造约 18,000 个就业岗位（含 3,000 个直接岗位），计划于 2031 年支持 HBM 生产。"
+      ],
+      "whyItMatters": "HBM 先进封装是 AI 芯片最紧缺的瓶颈之一，美国正加速把这一长期集中在亚洲的环节补齐至本土供应链。",
+      "caveats": [
+        "该基地 HBM 生产计划从 2031 年开始，短期内无法缓解当前产能紧张。"
+      ],
+      "figures": [
+        "250 亿美元投资；约 18,000 个就业岗位（含 3,000 个直接岗位）；2031 年投产"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "美光科技官方新闻稿与纽约州州长办公室均标注 2026 年 12 月 17 日（美国当地时间），未提供精确钟点。",
+      "sources": [
+        {
+          "name": "Micron",
+          "url": "https://www.micron.com/about/press/news/micron-to-invest-25-billion-in-marcy-new-york-for-its-first-us-advanced-packaging-site-for-high-bandwidth-memory",
+          "role": "primary"
+        },
+        {
+          "name": "Office of the Governor of New York",
+          "url": "https://www.governor.ny.gov/news/micron-doubles-down-new-york-governor-hochul-announces-micron-establish-25-billion",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/morning-02.jpg",
+        "alt": "纽约州马西纳米中心（SUNY Poly Marcy Nanocenter）园区航拍图",
+        "credit": "纽约州州长办公室官方新闻稿配图",
+        "sourcePage": "https://www.governor.ny.gov/news/micron-doubles-down-new-york-governor-hochul-announces-micron-establish-25-billion",
+        "retrievedFrom": "https://www.governor.ny.gov/sites/default/files/thumbnails/image/SUNY_Poly_Marcy_Nanocenter_1280.jpg",
+        "retrievedAt": "2026-12-18T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-18-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "White House AI Accord",
+      "headline": "微软与亚马逊正式加入白宫自愿性 AI 安全协议《超级智能协议》",
+      "standfirst": "在四州联合起诉 AI 公司的背景下，白宫自愿性前沿 AI 安全协议签署方由 6 家增至 8 家。",
+      "paragraphs": [
+        "据 CNBC 报道，微软与亚马逊已正式加入特朗普政府牵头的白宫自愿性 AI 安全协议（White House Accord on Super Intelligence）。",
+        "此前 Google、Anthropic、Meta、OpenAI、NVIDIA 与 SpaceX AI 部门已于 9 月 29 日签约；协议要求企业在训练和部署期监测风险、设立内部安全团队、引入独立审计方并接受董事会监督。"
+      ],
+      "whyItMatters": "美国主要云与模型巨头已悉数入列联邦自愿安全框架，科技业正以联邦级自律协议应对来自州检察长的强硬诉讼压力。",
+      "caveats": [
+        "该协议属于自愿性承诺，不具备联邦强制立法约束力。"
+      ],
+      "figures": [
+        "签署企业由 6 家扩至 8 家；首签日期 9 月 29 日"
+      ],
+      "publishedAt": "2026-12-17T09:22:00+08:00",
+      "publishedAtNote": "CNBC 报道发布于 2026 年 12 月 16 日 20:22 EST，折算北京时间 12 月 17 日 09:22。",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+          "role": "primary"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/cq98xxl48wy6o",
+          "role": "secondary"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/policy/technology/6287907-amazon-microsoft-sign-white-house-ai-accord/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/morning-03.jpg",
+        "alt": "特朗普与微软首席执行官 Satya Nadella 在白宫握手的资料照片",
+        "credit": "CNBC 报道主图（AFP / Getty Images）",
+        "sourcePage": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+        "retrievedFrom": "https://image.cnbcfm.com/api/v1/image/106682664-1598633439397-gettyimages-697897004-AFP_PQ15Z.jpeg?v=1756504778&w=1920&h=1080",
+        "retrievedAt": "2026-12-18T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-18-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Mistral 5 NemoChonks",
+      "headline": "Mistral AI 联合 NVIDIA 发布开源权重模型 Mistral 5 Nano 与 Flash，直面中国开源模型竞争",
+      "standfirst": "两款基于 NVIDIA Nemotron 4 基座从零预训练的混合专家模型主打高性价比与本地部署，Nano 单张 H100 即可运行。",
+      "paragraphs": [
+        "法国 AI 公司 Mistral AI 12 月 17 日联合 NVIDIA 发布两款开源权重模型 Mistral 5 Nano（总参数 95B、激活 7B）与 Mistral 5 Flash（总参数 422B、激活 24B），代号 NemoChonks。",
+        "Mistral 科学副总裁 Pierre Stock 对 TechCrunch 表示，Flash 5 能力比肩 DeepSeek V4.1 Flash，而参数体量仅为月之暗面 Kimi K3.1 的七分之一；Nano 可在单张 H100 上运行，瞄准重视数据不出本地的欧美企业市场。"
+      ],
+      "whyItMatters": "欧洲头号开源模型厂商联合 NVIDIA 用更小体量、更低部署门槛正面回应中国开源模型的全球领先优势。",
+      "caveats": [
+        "与 DeepSeek V4.1 Flash 及 Kimi K3.1 的对比主要基于 Mistral 高管表述与 Artificial Analysis 评测，仍有待社区独立实测。"
+      ],
+      "figures": [
+        "Mistral 5 Nano：95B 总参数 / 7B 激活，1 张 H100 可运行；Mistral 5 Flash：422B 总参数 / 24B 激活，8 张 H100 或 2 张 B200/B300 可运行"
+      ],
+      "publishedAt": "2026-12-18T02:26:27+08:00",
+      "publishedAtNote": "Mistral 官方 X 帖发布于 2026-12-17T18:26:27Z，折算北京时间 12 月 18 日 02:26；TechCrunch 报道发布于 02:29。",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "role": "primary"
+        },
+        {
+          "name": "Mistral AI (X)",
+          "url": "https://x.com/i/status/2133629913743663493",
+          "role": "secondary"
+        },
+        {
+          "name": "NVIDIA (X)",
+          "url": "https://x.com/i/status/2133634176046014569",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/morning-04.jpg",
+        "alt": "TechCrunch 关于 Mistral AI 新模型发布报道的配图",
+        "credit": "TechCrunch 报道主图（NurPhoto / Getty Images）",
+        "sourcePage": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+        "retrievedFrom": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800",
+        "retrievedAt": "2026-12-18T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-18-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Alibaba MaaS ARR",
+      "headline": "阿里巴巴披露 MaaS 年化经常性收入（ARR）突破 300 亿元，提前三个月完成本财年目标",
+      "standfirst": "受新模型 HappyWan 带动视频模型调用激增推动，阿里 MaaS ARR 从今年 5 月的 80 亿元在 7 个月内攀升至 300 亿元以上。",
+      "paragraphs": [
+        "每日经济新闻 12 月 17 日获悉，阿里巴巴 MaaS（AI 模型与应用服务）年化经常性收入（ARR）已突破 300 亿元，提前三个月完成截至 2027 年 3 月底的本财年目标。",
+        "报道称视频模型调用需求的快速增长加快了整体收入攀升；此前今年 5 月阿里首次披露 MaaS ARR 为 80 亿元，8 月升至 160 亿元。"
+      ],
+      "whyItMatters": "继字节跳动前一日披露大模型 ARR 超 500 亿元后，阿里紧随给出 300 亿元里程碑，国内头部云厂的大模型变现已进入数百亿元规模。",
+      "caveats": [
+        "该数字由媒体援引消息人士披露，未同时公开利润率及具体核算口径。"
+      ],
+      "figures": [
+        "MaaS ARR 突破 300 亿元；提前 3 个月完成财年目标；5 月 80 亿元 → 8 月 160 亿元 → 12 月 300 亿元"
+      ],
+      "publishedAt": "2026-12-17T14:32:07+08:00",
+      "publishedAtNote": "每日经济新闻发布于北京时间 2026-12-17 14:32:07。",
+      "sources": [
+        {
+          "name": "每日经济新闻",
+          "url": "https://www.nbd.com.cn/articles/2026-12-17/4680805.html",
+          "role": "primary"
+        },
+        {
+          "name": "新浪财经",
+          "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-18/doc-inkenrtu3307122.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34721480",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/morning-05.jpg",
+        "alt": "新浪财经关于阿里 MaaS 业务 ARR 突破 300 亿元报道的配图",
+        "credit": "新浪财经报道配图",
+        "sourcePage": "https://finance.sina.com.cn/stock/bxjj/2026-12-18/doc-inkenrtu3307122.shtml",
+        "retrievedFrom": "https://n.sinaimg.cn/spider20261218/559/w700h659/20261218/c2ef-00703586e2772c57fa7aac50170964f5.jpg",
+        "retrievedAt": "2026-12-18T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-18-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "200M Nvidia Chips Heist",
+      "headline": "美国加州警方截获两辆被盗半挂卡车，追回价值超 2 亿美元英伟达芯片",
+      "standfirst": "南加州警方在追捕行动中起获装满 NVIDIA 芯片的两辆被盗半挂货车，并逮捕两名嫌疑人。",
+      "paragraphs": [
+        "据 CNBC 与美联社报道，美国南加州警方通报在追捕中截获两辆被盗半挂卡车，车内载有价值超过 2 亿美元的 NVIDIA 芯片，两名涉案人员已被捕。",
+        "高端 AI 芯片单车货值极高，这起案件也出现在美国国会与监管机构加强审查高端 AI 芯片流向和分销渠道的敏感节点。"
+      ],
+      "whyItMatters": "两辆货车即可承载逾 2 亿美元算力硬件，AI 芯片已成为与黄金和高端电子品相当的高风险物流与安保目标。",
+      "caveats": [
+        "警方未披露涉案芯片的具体型号及原定收货方。"
+      ],
+      "figures": [
+        "2 辆被盗半挂卡车；价值超 2 亿美元的 NVIDIA 芯片"
+      ],
+      "publishedAt": "2026-12-17T00:55:00+08:00",
+      "publishedAtNote": "CNBC 报道发布于 2026 年 12 月 16 日 11:55 EST（北京时间 12 月 17 日 00:55），并于当日 18:11 EST（北京时间 07:11）更新。",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+          "role": "primary"
+        },
+        {
+          "name": "AP News",
+          "url": "https://apnews.com/article/nvidia-chips-stolen-025341a3f23c2fabbbe411d2d311cc8b",
+          "role": "secondary"
+        },
+        {
+          "name": "Los Angeles Times",
+          "url": "https://www.latimes.com/california/story/2026-12-16/200-million-nvidia-chips-recovered",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/morning-06.jpg",
+        "alt": "CNBC 关于加州追回 2 亿美元被盗 NVIDIA 芯片报道的配图",
+        "credit": "CNBC 报道主图（Reuters）",
+        "sourcePage": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+        "retrievedFrom": "https://image.cnbcfm.com/api/v1/image/108553391-17949447362026-11-17t193939z_1286777315_rc2vpoa14paa_rtrmadp_0_nvidia-results.jpeg?v=1797312196&w=1920&h=1080",
+        "retrievedAt": "2026-12-18T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-18-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "China Mobile Supernode",
+      "headline": "中国移动 266.5 亿元 AI 超节点集采开标，7 家华为昇腾整机伙伴包揽 52,160 卡",
+      "standfirst": "中国移动第二批新一代 AI 超节点设备集采规模较第一批扩容 2.55 倍，单卡均价约 51.09 万元。",
+      "paragraphs": [
+        "每日经济新闻 12 月 17 日报道，中国移动已公示《2026 年至 2027 年新一代人工智能超节点设备（第二批）集中采购项目》中标候选人，合计 52,160 卡。",
+        "河南昆仑技术、华鲲振宇、宝德计算机等 7 家候选企业全部为华为昇腾整机伙伴，平均报价约 266.47 亿元；近期中国移动与中国电信两家超节点集采合计已达 500 亿元。"
+      ],
+      "whyItMatters": "在海外高端芯片受限的背景下，国内运营商正以百亿元级订单推动国产超节点算力进入规模化商用阶段。",
+      "caveats": [
+        "目前为中标候选人公示阶段，最终份额与交付节奏以正式中标通知为准。"
+      ],
+      "figures": [
+        "52,160 卡（较第一批 20,480 卡扩容 2.55 倍）；平均报价约 266.47 亿元；单卡均价约 51.09 万元"
+      ],
+      "publishedAt": "2026-12-17T08:52:33+08:00",
+      "publishedAtNote": "每日经济新闻报道发布于北京时间 2026-12-17 08:52:33。",
+      "sources": [
+        {
+          "name": "每日经济新闻",
+          "url": "https://www.nbd.com.cn/articles/2026-12-17/4680430.html",
+          "role": "primary"
+        },
+        {
+          "name": "财联社",
+          "url": "https://www.cls.cn/detail/2565328",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/morning-07.jpg",
+        "alt": "财联社关于国产算力超节点竞速报道的配图",
+        "credit": "财联社报道配图",
+        "sourcePage": "https://www.cls.cn/detail/2565328",
+        "retrievedFrom": "https://image.cls.cn/images/20261217/AN1Y1Kix8F_1920x1284.jpg",
+        "retrievedAt": "2026-12-18T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-18-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "OpenAI Hardware Delay",
+      "headline": "OpenAI 据报将首款 AI 硬件推迟至最早明年 3—4 月发布，并评估企业应用场景",
+      "standfirst": "受供应链复杂性与供应商变动影响，OpenAI 原定 2027 年 2 月推出的智能音箱延期，管理层正推动增加企业级功能。",
+      "paragraphs": [
+        "Ars Technica 12 月 17 日援引 The Information 报道称，OpenAI 已将其首款智能音箱硬件的发布时间从原定的 2027 年 2 月推迟至最早明年 3 月或 4 月，该设备预计售价超过 300 美元。",
+        "报道指出延期与供应链复杂性及此前与苹果硬件商业秘密诉讼引发的供应商变动有关；OpenAI 总裁 Greg Brockman 要求该设备至少支持一项面向企业的应用场景。"
+      ],
+      "whyItMatters": "从纯软件走向消费与企业硬件，OpenAI 正面临供应链整合、巨头诉讼和产品定位摇摆的多重现实考验。",
+      "caveats": [
+        "信息来自媒体援引匿名知情人士，OpenAI 尚未官宣硬件形态与发售时间。"
+      ],
+      "figures": [
+        "原定 2027 年 2 月推迟至最早 3—4 月；预计售价超 300 美元"
+      ],
+      "publishedAt": "2026-12-18T05:45:45+08:00",
+      "publishedAtNote": "Ars Technica 报道发布于 2026-12-17T21:45:45Z，折算北京时间 12 月 18 日 05:45。",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+          "role": "primary"
+        },
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/17/new-details-on-openai-hardware-product-include-release-timing-software-more/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/morning-08.jpg",
+        "alt": "Ars Technica 关于 OpenAI 智能音箱延期报道的主图",
+        "credit": "Ars Technica 报道主图（NurPhoto / Getty Images）",
+        "sourcePage": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+        "retrievedFrom": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg",
+        "retrievedAt": "2026-12-18T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-18-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Tencent Hy Image 3.5",
+      "headline": "腾讯混元发布专业图像生成模型 Hy Image 3.5，支持 Agentic 创作与透明图层分离",
+      "standfirst": "新模型面向专业视觉设计场景，新增透明生成、组图生成与视觉指代能力，2K 图像 API 定价 0.20 元/张。",
+      "paragraphs": [
+        "腾讯混元 12 月 17 日发布图像生成模型 Hy Image 3.5，单次最多支持 5 张参考图与最高 2K 输出，并强化多轮上下文连续编辑一致性；内部盲测综合能力较预览版提升超 30%。",
+        "模型已同步上线腾讯元宝、WorkBuddy、Miora 等应用及腾讯云 TokenHub，2K 图像 API 定价 0.20 元/张；官方称其与 Seedream 5.5 持平、但与海外 GPT-Image-2.6 仍有差距。"
+      ],
+      "whyItMatters": "国内大厂生图竞争正从单张出图效果转向多轮可控编辑、透明图层和低价 API 的商业设计工作流落地。",
+      "caveats": [
+        "“提升超 30%”和梯队对比均来自腾讯官方披露与内部盲测。"
+      ],
+      "figures": [
+        "内部盲测提升超 30%；最多 5 张参考图；最高 2K 分辨率；0.20 元/张"
+      ],
+      "publishedAt": "2026-12-17T11:06:40+08:00",
+      "publishedAtNote": "IT之家报道发布于北京时间 2026-12-17 11:06:40。",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/043/296.htm",
+          "role": "primary"
+        },
+        {
+          "name": "财联社",
+          "url": "https://www.cls.cn/detail/2565434",
+          "role": "secondary"
+        },
+        {
+          "name": "界面新闻",
+          "url": "https://www.jiemian.com/article/15457323.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/morning-09.png",
+        "alt": "腾讯混元 Hy Image 3.5 官方发布示意图",
+        "credit": "IT之家报道内官方发布图",
+        "sourcePage": "https://www.ithome.com/1/043/296.htm",
+        "retrievedFrom": "https://img.ithome.com/newsuploadfiles/2026/12/eac2c6e7-53f5-4096-acee-d7799721ab4e.png",
+        "retrievedAt": "2026-12-18T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-18-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "EvoInf Open Source",
+      "headline": "无问芯穹开源 EvoInf 社区，用国产大模型自动优化四大国产芯片，推理提速 2.2—4.2 倍",
+      "standfirst": "首批开源三大面向底层算子与推理引擎的递归自我改进 Agent，并同步完成昇腾、沐曦、海光、摩尔线程 Day0 适配。",
+      "paragraphs": [
+        "新京报 12 月 17 日报道，无问芯穹正式发起开源社区 EvoInf，首批开源 EvoKernel、EvoInfer 与 EvoEngine 三大基础设施 Agent 项目，覆盖底层算子、端到端推理与专属推理引擎优化。",
+        "项目同步完成昇腾、沐曦、海光、摩尔线程四大国产芯片平台 Day0 适配，在 GLM-5.3-Flash 单并发推理场景实现 2.2 至 4.2 倍加速，且 DeepSeek V4-Flash 算子优化成本低于对照模型的 50%。"
+      ],
+      "whyItMatters": "国产芯片与海外生态的最大差距在软件栈，用大模型自动化调优算子有望大幅降低多芯片适配的人力瓶颈。",
+      "caveats": [
+        "2.2—4.2 倍加速数据来自官方公布的特定单并发推理场景测试，复杂多并发生产负载表现仍待社区复现。"
+      ],
+      "figures": [
+        "3 大开源 Agent；4 大国产芯片 Day0 适配；推理提速 2.2—4.2 倍；优化成本低于对照模型 50%"
+      ],
+      "publishedAt": "2026-12-17T19:39:00+08:00",
+      "publishedAtNote": "新京报报道发布于北京时间 2026-12-17 19:39；量子位 18:54 跟进。",
+      "sources": [
+        {
+          "name": "新京报",
+          "url": "https://www.bjnews.com.cn/detail/1797507071129782.html",
+          "role": "primary"
+        },
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/517805.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-18/morning-10.png",
+        "alt": "无问芯穹 EvoInf 开源社区发布配图",
+        "credit": "量子位报道内官方图",
+        "sourcePage": "https://www.qbitai.com/2026/12/517805.html",
+        "retrievedFrom": "https://i.qbitai.com/wp-content/uploads/2026/12/c428f981d1a24d1046158148f0c7ac9c.png",
+        "retrievedAt": "2026-12-18T00:15:00Z"
+      }
+    }
+  ]
+}
