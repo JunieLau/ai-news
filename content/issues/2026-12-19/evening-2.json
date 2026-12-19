@@ -1,0 +1,455 @@
+{
+  "issueDate": "2026-12-19",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "slot": "20:00",
+  "slotNote": "北京时间 12 月 19 日 20:00 档第二期；优先近 24 小时，最远不超过 48 小时。",
+  "title": "AI电影与视频速报",
+  "sequence": 2,
+  "editorsNote": "同日第一期电影晚报已上线，本期为第二期 19-2，按独立判断编排 10 条，6 条主推，涵盖 Seedance 2.6 全球多平台开闸、OpenAI 营销创意插件生态、Higgsfield 开源短片管线、国内首个 AI 影视肖像权保险、好莱坞 2027 排片前瞻与 TCL 跨界入局 AI 短剧。不覆盖第一期。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-19-2-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Seedance 2.6",
+      "headline": "Seedance 2.6 与 2.6 Flash 全球正式开闸，24 小时内横扫 Dreamina、CapCut、Runway、Luma 与 Pika",
+      "standfirst": "字节新一代视频模型同步登陆十余家海内外创作平台，支持原生 4K、30 秒长镜头与 50 项多模态参考。",
+      "paragraphs": [
+        "字节跳动新一代视频生成模型 Seedance 2.6 及轻量版 2.6 Flash 面向全球开放。除 Dreamina 与 CapCut 外，Runway、Luma、Pika、fal、Krea、OpenArt、invideo、Synthesia 及国内 360 纳米大片流水线均在 24 小时内完成接入，主打原生 4K、复杂 3D 动作编排与视频编辑延长。"
+      ],
+      "whyItMatters": "海外头部视频创作平台集体在一天内抢先接入同一款中国模型，说明 Seedance 2.6 已成为全球创作者默认工作流的必选项。",
+      "figures": [
+        "Dreamina 海外定价 Seedance 2.6 起步 0.053 美元/秒、2.6 Flash 起步 0.018 美元/秒（限时最高 14 天不限量）；CapCut 支持单次最多 50 个参考素材（30 图、10 视频、10 音频）与最长 30 秒生成；CapCut 与 Dreamina 官宣帖阅读分别超 80.8 万与 55.4 万。"
+      ],
+      "caveats": [
+        "各平台定价、最高分辨率与地区开放范围存在差异，限时优惠与不限量额度受套餐条款限制。"
+      ],
+      "publishedAt": "2026-12-18T21:00:00+08:00",
+      "publishedAtNote": "Dreamina 与 CapCut 官宣帖发布于 2026-12-18 13:00–13:09 UTC（北京时间 21:00–21:09），后续多平台接力至 12 月 19 日晚。",
+      "sources": [
+        {
+          "name": "Dreamina (X)",
+          "url": "https://x.com/i/status/2133910285727756380",
+          "role": "primary"
+        },
+        {
+          "name": "CapCut (X)",
+          "url": "https://x.com/i/status/2133912629139882328",
+          "role": "secondary"
+        },
+        {
+          "name": "Runway (X)",
+          "url": "https://x.com/i/status/2133920233325043715",
+          "role": "secondary"
+        },
+        {
+          "name": "Luma AI (X)",
+          "url": "https://x.com/i/status/2134070763519115560",
+          "role": "secondary"
+        },
+        {
+          "name": "快科技",
+          "url": "https://news.mydrivers.com/1/1174/1174604.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-19/evening-2-01.jpg",
+        "alt": "CapCut 官方 Seedance 2.6 上线视频静帧",
+        "credit": "@capcutapp 官方发布帖视频静帧｜Seedance 2.6 & 2.6 Flash",
+        "sourcePage": "https://x.com/i/status/2133912629139882328",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2133907190989856768/img/h6arCPA8hrbDQ0vm.jpg",
+        "retrievedAt": "2026-12-19T12:25:00Z"
+      }
+    },
+    {
+      "id": "2026-12-19-2-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "OpenAI",
+      "headline": "OpenAI 发布 ChatGPT for Marketing 插件中心，拉入 Higgsfield、Magnific、CapCut 与 Suno 进驻对话流",
+      "standfirst": "近 50 款营销与创意制作工具接入同一 ChatGPT 对话界面，打通品牌简报到视频广告产出。",
+      "paragraphs": [
+        "OpenAI 推出 ChatGPT for Marketing 及其 Marketing 插件，将品牌规范、受众调研、创意制作与效果归因整合进单一对话流。首批视频、音频与视觉合作方涵盖 Higgsfield、Magnific、CapCut、Suno、Adobe Creative Cloud、Adobe Express、Remotion、Canva 与 Figma。"
+      ],
+      "whyItMatters": "OpenAI 把分散的 AI 视频、配乐与平面工具收编进品牌营销总入口，直接改写广告代理与品牌内部制作团队的采购和协作方式。",
+      "figures": [
+        "首批接入近 50 款营销与创意工具；@ChatGPT 官方发布帖阅读超 93.5 万、点赞超 5,700。"
+      ],
+      "caveats": [
+        "部分第三方插件需另行订阅对应平台账号，实际商业素材的版权与品牌安全条款仍取决于各合作工具。"
+      ],
+      "publishedAt": "2026-12-19T05:32:00+08:00",
+      "publishedAtNote": "@ChatGPT 官方发布于 2026-12-18 21:32 UTC（北京时间 12 月 19 日 05:32）。",
+      "sources": [
+        {
+          "name": "ChatGPT (X)",
+          "url": "https://x.com/i/status/2134039032632135764",
+          "role": "primary"
+        },
+        {
+          "name": "Creative Frontier Daily",
+          "url": "https://thekstate.com/frontier/creative-frontier-daily/creative-frontier-daily-2026-12-19",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-19/evening-2-02.jpg",
+        "alt": "ChatGPT for Marketing 官方发布视频静帧",
+        "credit": "@ChatGPT 官方发布帖视频静帧｜ChatGPT for Marketing",
+        "sourcePage": "https://x.com/i/status/2134039032632135764",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2134037618904182784/img/ss6vw-DkObBM6JLD.jpg",
+        "retrievedAt": "2026-12-19T12:25:00Z"
+      }
+    },
+    {
+      "id": "2026-12-19-2-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Higgsfield",
+      "headline": "Higgsfield 发布首部 Seedance 2.6 短片《Arena Zero 2》，公开 39,934 次生成账单并开源 Claude + MCP 全流程",
+      "standfirst": "4 分 46 秒短片消耗 731 万积分，由 Claude 拆剧本、查参考并通过 MCP 自动调度出镜。",
+      "paragraphs": [
+        "Higgsfield 发布首部基于 Seedance 2.6 制作的 AI 短片《Arena Zero 2》，罕见公开工业级 AI 短片的真实「抽卡成本」。该片由 Claude 负责拆解剧本、核对视觉参考，再经 Higgsfield MCP 自动生成镜头，官方并宣布按提示词逐段开源整套制作管线。"
+      ],
+      "whyItMatters": "近 4 万次生成的真实数据打破了「一键出大片」的营销幻觉，同时示范了大模型 Agent 经由 MCP 批量导演视频模型的新范式。",
+      "figures": [
+        "短片全长 4 分 46 秒（286 秒）；累计消耗 7,314,632 credits、发起 39,934 次生成；官宣帖阅读近 9.5 万、点赞超 800。"
+      ],
+      "caveats": [
+        "积分与生成次数为平台自报口径，未披露对应美元现金成本及后期人工剪辑工时。"
+      ],
+      "publishedAt": "2026-12-19T05:06:00+08:00",
+      "publishedAtNote": "@higgsfield_ai 官方发布于 2026-12-18 21:06 UTC（北京时间 12 月 19 日 05:06）。",
+      "sources": [
+        {
+          "name": "Higgsfield (X)",
+          "url": "https://x.com/i/status/2134032667264131125",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-19/evening-2-03.jpg",
+        "alt": "Higgsfield 短片 Arena Zero 2 官方视频静帧",
+        "credit": "@higgsfield_ai 官方发布帖视频静帧｜Arena Zero 2",
+        "sourcePage": "https://x.com/i/status/2134032667264131125",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2134005100234633216/img/UUrfQzJ8JWMkQ_Ap.jpg",
+        "retrievedAt": "2026-12-19T12:25:00Z"
+      }
+    },
+    {
+      "id": "2026-12-19-2-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Volcengine x PICC",
+      "headline": "火山引擎联合中国人保推出国内首个「AI 影视制作肖像权专属保险」，Gossip Goblin 导演 Zack London 等亮相 FORCE 大会",
+      "standfirst": "直击 AI 影视商业化最大合规痛点，好莱坞与国内一线片方同台披露混合实拍落地数据。",
+      "paragraphs": [
+        "在 12 月 18 日上海火山引擎 FORCE 原动力大会 GenMedia 论坛上，火山引擎宣布以自研侵权识别算法降低风险，并联合中国人民保险推出国内首个 AI 影视制作肖像权专属保险及 IP 版权商业化平台。好莱坞公司 Innovative Dreams CEO Jon Erwin、Gossip Goblin 导演 Zack London、奥斯卡提名制片人 Michael Shamberg 与导演许宏宇等同台分享 Seedance 影视实操。"
+      ],
+      "whyItMatters": "影视投资方与品牌方迟迟不敢规模化投用 AI 生成画面，核心卡点正是版权与肖像权索赔；专属保险落地意味着合规兜底开始补齐。",
+      "figures": [
+        "国内首个 AI 影视制作肖像权专属保险；导演许宏宇 10 人团队 1 个月完成原本约半年的实拍+AI 混制短片《此刻》特效；WPP Production 将品牌视频制作周期从数周压至数小时；徐工集团演示视频从 5 天缩至 4 小时。"
+      ],
+      "caveats": [
+        "报道尚未公开该专属保险的具体保费费率、免赔条款与理赔上限，实际承保范围仍待细则披露。"
+      ],
+      "publishedAt": "2026-12-18T19:31:00+08:00",
+      "publishedAtNote": "雷峰网/新浪财经与扬子晚报报道发布于 2026-12-18 晚，证券日报/新浪财经跟进于 12 月 19 日。",
+      "sources": [
+        {
+          "name": "新浪财经（证券日报）",
+          "url": "https://cj.sina.com.cn/articles/view/2311077472/89c03e6002002rfea",
+          "role": "primary"
+        },
+        {
+          "name": "新浪财经（雷峰网）",
+          "url": "http://finance.sina.com.cn/stock/t/2026-12-18/doc-inkeqcvf6017506.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "新浪财经（扬子晚报）",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkepxnk6018481.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-19/evening-2-04.jpg",
+        "alt": "2026 火山引擎 FORCE 原动力大会 GenMedia 论坛现场",
+        "credit": "新浪财经（扬子晚报）报道配图｜火山引擎 FORCE 大会 GenMedia 论坛",
+        "sourcePage": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkepxnk6018481.shtml",
+        "retrievedFrom": "https://n.sinaimg.cn/front20261218ac/300/w720h380/20261218/6b40-9ea996e98f8870890979d4a5151da18b.jpg",
+        "retrievedAt": "2026-12-19T12:25:00Z"
+      }
+    },
+    {
+      "id": "2026-12-19-2-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Hollywood 2027",
+      "headline": "TheWrap 年终调查：好莱坞 2027 年迎 AI 电影爆发潮，Timur Bekmambetov 预言「明年将出现数百部 AI 电影」",
+      "standfirst": "从年初律师函围剿转向全面降本增效，多部院线与电影节 AI 长片定档 2027。",
+      "paragraphs": [
+        "好莱坞行业媒体 TheWrap 发布年终与 2027 前瞻调查称，大厂已从抵制 Seedance 转向全面拥抱 AI。《通缉令》导演 Timur Bekmambetov 预测明年将涌现数百部 AI 电影；报道同时梳理 2027 排片：Fable Studios 全 AI 长片《Gods Don't Give Gifts》将于 1 月 22 日扩大北美院线发行，Doug Liman 的《Bitcoin: Killing Satoshi》采用灰箱实拍+AI 补景，Secret Level 混合 AI 恐怖片《Terrarium》瞄准明年初电影节首映，Arcana Labs 也在推进全 AI 动画长片《The Furry Wild West》。"
+      ],
+      "whyItMatters": "2027 年不再停留在「能不能拍」的争论，而是第一批院线与电影节级别 AI 长片正面接受买票观众检验的商业大考。",
+      "figures": [
+        "Timur Bekmambetov 预测 2027 年将出现「数百部 AI 电影，也许 10 部不错、2 部极佳」；《Gods Don't Give Gifts》定于 2027 年 1 月 22 日扩大北美院线发行；Netflix 今年以 5.87 亿美元现金收购 Ben Affleck 的 AI 后期公司 InterPositive。"
+      ],
+      "caveats": [
+        "受众是否愿意为全 AI 长片买单仍未经大盘验证，且行业内对 AI 动画与替代岗位的舆论反弹依然激烈。"
+      ],
+      "publishedAt": "2026-12-18T22:00:00+08:00",
+      "publishedAtNote": "TheWrap 发布于 2026-12-18 06:00 PT（北京时间 22:00）。",
+      "sources": [
+        {
+          "name": "TheWrap",
+          "url": "https://www.thewrap.com/industry-news/tech/hollywood-ai-2026-review-2027-look-ahead-analysis/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-19/evening-2-05.jpg",
+        "alt": "TheWrap 2026 好莱坞 AI 年终盘点与 2027 前瞻主视觉",
+        "credit": "Chris Smith / TheWrap｜Hollywood's AI Flirtation Will Be a Full-Blown Affair Next Year",
+        "sourcePage": "https://www.thewrap.com/industry-news/tech/hollywood-ai-2026-review-2027-look-ahead-analysis/",
+        "retrievedFrom": "https://www.thewrap.com/wp-content/uploads/2026/12/121726-Featured-art-for-AI-year-in-review.jpg",
+        "retrievedAt": "2026-12-19T12:25:00Z"
+      }
+    },
+    {
+      "id": "2026-12-19-2-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "TCL V-Drama",
+      "headline": "TCL 跨界入局 AI 短剧赛道：携海外 App V-Drama 与全链路平台 VMagic 亮相，最高给创作者 100% 算力补贴与 60% 分成",
+      "standfirst": "硬件巨头直接下场搭建「出海短剧平台 + 6 环节 AI 生产管线」，用高额算力补贴抢创作者。",
+      "paragraphs": [
+        "在 2026 TCL 全球技术创新大会上，TCL 首次对外展示 AI 短剧布局：面向海外的竖屏短剧 App「V-Drama」已于 12 月初上线 Web 与 Android 端；AI 短剧生产平台「VMagic」贯通剧本、资产、分镜、生成、审片、译制 6 个环节，支持爆款复刻、竖转横、五层质检与多语种译制。旗下雷鸟短剧同步启动创作者激励计划。"
+      ],
+      "whyItMatters": "当显示与家电巨头都带着真金白银的算力补贴杀入出海短剧，AI 创作者的变现路径正从纯接外包转向高分成内容合伙。",
+      "figures": [
+        "V-Drama 已上线百余部原创短剧；兼备编剧与制作能力的创作者可获最高 100% 算力补贴与最高 300 元/分钟制作费，缺剧本团队获 30% 算力补贴，深度合作利润分成最高达 60%。"
+      ],
+      "caveats": [
+        "V-Drama 刚于 12 月初上线，目前尚未公布海外下载量、付费留存与单剧 ROI 数据。"
+      ],
+      "publishedAt": "2026-12-19T07:00:00+08:00",
+      "publishedAtNote": "《中国经营报》经新浪财经发布于 2026-12-19 07:00，报道 12 月 18 日大会现场。",
+      "sources": [
+        {
+          "name": "新浪财经（中国经营报）",
+          "url": "https://finance.sina.com.cn/roll/2026-12-19/doc-inkerffu5649214.shtml",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-19/evening-2-06.jpg",
+        "alt": "2026 TCL 全球技术创新大会 V-Drama 与 VMagic 展区报道配图",
+        "credit": "新浪财经（中国经营报）报道配图｜TCL 入局 AI 短剧赛道",
+        "sourcePage": "https://finance.sina.com.cn/roll/2026-12-19/doc-inkerffu5649214.shtml",
+        "retrievedFrom": "https://n.sinaimg.cn/front20261219ac/225/w1280h545/20261219/6609-858d0c64aad366a5aea6ae9464b8350d.jpg",
+        "retrievedAt": "2026-12-19T12:25:00Z"
+      }
+    },
+    {
+      "id": "2026-12-19-2-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Kling 4.5",
+      "headline": "快手 Kling 4.5 Preview 全球铺开 45 秒单镜头与 480p Draft 模式，同日启动 7.2 万美元动作片与动画片双赛",
+      "standfirst": "长镜头与低价草稿验镜齐发，同步登陆 Vidu 与 OpenArt 多模型工作台。",
+      "paragraphs": [
+        "快手可灵团队面向全球推进 Kling 4.5 Preview，将单次连续生成时长从 30 秒延至 45 秒（1080p），并加入低成本 480p Draft 预览模式方便导演先试镜再出成片。12 月 19 日该模型同步登陆 Vidu 与 OpenArt，Kling AI 官方也连发动作片与动画片两场全球创作赛。"
+      ],
+      "whyItMatters": "480p 草稿模式切中了创作者抽卡烧钱的痛点，叠加高额奖金赛，可灵正在动作戏与动画长镜头赛道正面卡位。",
+      "figures": [
+        "单次最长生成 45 秒（1080p）；动作片大赛奖金 2.5 万美元 + 70 万积分（12 月 28 日截止），动画片大赛奖金 4.7 万美元 + 110 万积分（12 月 30 日截止），合计 7.2 万美元现金与 180 万积分。"
+      ],
+      "caveats": [
+        "Kling 4.5 目前仍为 Preview 阶段，正式版全面定价与 API 限流细则尚未公布。"
+      ],
+      "publishedAt": "2026-12-19T17:00:00+08:00",
+      "publishedAtNote": "通稿发布于 2026-12-18 23:30，动作片与动画片双赛官宣于 12 月 19 日 10:51 与 17:00。",
+      "sources": [
+        {
+          "name": "Business Insider (FinanceWire)",
+          "url": "https://markets.businessinsider.com/2026/12/18/kling-4-5-preview-introduces-45-second-ai-video-and-480p-draft-mode-a91dsj",
+          "role": "primary"
+        },
+        {
+          "name": "Kling AI Action Challenge (X)",
+          "url": "https://x.com/i/status/2134119322087825701",
+          "role": "secondary"
+        },
+        {
+          "name": "Kling AI Animation Challenge (X)",
+          "url": "https://x.com/i/status/2134212150147023008",
+          "role": "secondary"
+        },
+        {
+          "name": "Vidu AI (X)",
+          "url": "https://x.com/i/status/2134161835490410606",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-19/evening-2-07.jpg",
+        "alt": "Kling 4.5 Preview Action Film Challenge 官方活动海报",
+        "credit": "@Kling_ai 官方海报｜Kling 4.5 Preview Action Film Challenge",
+        "sourcePage": "https://x.com/i/status/2134119322087825701",
+        "retrievedFrom": "https://pbs.twimg.com/media/HZ3pt4jWUAAtTnO.jpg",
+        "retrievedAt": "2026-12-19T12:25:00Z"
+      }
+    },
+    {
+      "id": "2026-12-19-2-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Muse Video 2",
+      "headline": "Meta Muse Video 2 登陆 Pika、Krea 与 OpenArt，30 秒原生音画模型加速向第三方平台扩散",
+      "standfirst": "发布仅两日便密集接入三大海外主流创作工具，与 Seedance 2.6 正面同台抢客。",
+      "paragraphs": [
+        "继 Meta 发布 Muse Video 2 后，12 月 19 日凌晨 Pika、Krea 与 OpenArt 三家海外热门创作平台相继宣布上线该模型。新接入主打最高 30 秒原生音画同步、细腻角色微表情、画面文字渲染与全模态参考，Krea 更同步祭出年付 Max 套餐 70% 折扣吸引视频创作者。"
+      ],
+      "whyItMatters": "模型发布后 48 小时内即全面涌入聚合工作台，意味着视频模型竞争已进入「谁先占领创作者常用界面」的渠道争夺战。",
+      "figures": [
+        "支持最高 30 秒原生音画同步与图/视/音全模态参考；Krea 同步推出年付 Max 套餐限时 70% 折扣。"
+      ],
+      "caveats": [
+        "Krea 宣称其为「盲测排名第一」属平台宣传口径，且不同平台的实际生成分辨率与单秒成本存在差异。"
+      ],
+      "publishedAt": "2026-12-19T08:16:00+08:00",
+      "publishedAtNote": "OpenArt、Krea、Pika 官方帖发布于 2026-12-19 06:12–08:16（UTC+8）。",
+      "sources": [
+        {
+          "name": "Pika (X)",
+          "url": "https://x.com/i/status/2134080477560820187",
+          "role": "primary"
+        },
+        {
+          "name": "Krea (X)",
+          "url": "https://x.com/i/status/2134061469360963899",
+          "role": "secondary"
+        },
+        {
+          "name": "OpenArt (X)",
+          "url": "https://x.com/i/status/2134049089604243598",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-19/evening-2-08.jpg",
+        "alt": "Pika 上线 Meta Muse Video 2 官方视频静帧",
+        "credit": "@pika_labs 官方发布帖视频静帧｜Muse Video 2 on Pika",
+        "sourcePage": "https://x.com/i/status/2134080477560820187",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2134080101663088640/img/1XTBpssqgO14ffey.jpg",
+        "retrievedAt": "2026-12-19T12:25:00Z"
+      }
+    },
+    {
+      "id": "2026-12-19-2-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "fal x Stencil Labs",
+      "headline": "AI 视频底层推理平台 fal 收购 Stencil Labs（omp 团队），押注「Creative Coding」驱动视频与 3D 创作 10 倍增长",
+      "standfirst": "大语言模型直接协同扩散模型「写代码拍片」，并同步上线实验影像账号 @fal_folio。",
+      "paragraphs": [
+        "服务大批 AI 影视工具的底层算力与推理平台 fal 宣布收购 omp 背后团队 Stencil Labs，提出「Creative Coding（创意编程）」方向——由大语言模型直接协同扩散模型完成视频导演与合成、3D 建模和游戏开发。次日 fal 还上线实验影像号 @fal_folio，专门展示实验叙事与视频作品。"
+      ],
+      "whyItMatters": "底层算力平台开始亲自收编创意编排层，预示「代码 + Agent 调度多模态扩散模型」正成为下一代 AI 影视工具的核心形态。",
+      "figures": [
+        "官宣帖阅读超 10.6 万、点赞 674；fal 预测 Creative Coding 将在未来数月带动生成式媒体市场 10 倍增长。"
+      ],
+      "caveats": [
+        "双方未披露具体收购金额与团队整合时间表，「10 倍增长」为公司高管判断。"
+      ],
+      "publishedAt": "2026-12-18T08:08:00+08:00",
+      "publishedAtNote": "@fal 官宣收购于 2026-12-18 00:08 UTC（北京时间 08:08），@fal_folio 官宣于 12 月 19 日 04:38。",
+      "sources": [
+        {
+          "name": "fal (X)",
+          "url": "https://x.com/i/status/2133716064248758504",
+          "role": "primary"
+        },
+        {
+          "name": "fal folio launch (X)",
+          "url": "https://x.com/i/status/2134025595139056104",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-19/evening-2-09.jpg",
+        "alt": "fal 宣布收购 Stencil Labs 官方公告配图",
+        "credit": "@fal 官方公告配图｜fal acquires Stencil Labs",
+        "sourcePage": "https://x.com/i/status/2133716064248758504",
+        "retrievedFrom": "https://pbs.twimg.com/media/HZx7cyKXQAE1n9c.jpg",
+        "retrievedAt": "2026-12-19T12:25:00Z"
+      }
+    },
+    {
+      "id": "2026-12-19-2-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "LibTV",
+      "headline": "LibTV 发布跨端创作功能 Remote Control，联合阅文、番茄小说与点众科技推进「抓马剧场」AI 剧集全球发行",
+      "standfirst": "手机口述故事即可由桌面端自动接手定妆、分镜与成片，并向一人公司开放正版网文 IP。",
+      "paragraphs": [
+        "演语科技旗下 AI 视频平台 LibTV 在火山引擎 FORCE 大会独家论坛宣布上线 Seedance 2.6，并演示跨端功能 Remote Control：创作者对着手机说出故事构想，桌面端自动完成角色定妆、动态试镜、关键分镜与 AI Agent 音画编排。同时公布「抓马剧场计划」，联合火山方舟版权中心、番茄小说、阅文集团与点众科技，向制作机构和 OPC（一人公司）开放正版 IP 并提供算力、现金及全球发行分账。"
+      ],
+      "whyItMatters": "国内 AI 剧集平台正从卖生成额度升级为「正版网文 IP + 算力垫资 + 全球分账」的制片发行一体化模式。",
+      "figures": [
+        "LibTV 不到一个月已首发 5 款视频模型；「抓马剧场」联动 4 家头部版权与网文合作方（火山方舟版权中心、番茄小说、阅文集团、点众科技）。"
+      ],
+      "caveats": [
+        "Remote Control 仍属现场前瞻演示功能，正式开放时间及「抓马剧场」具体分账比例尚未公布。"
+      ],
+      "publishedAt": "2026-12-19T11:17:00+08:00",
+      "publishedAtNote": "投资界报道发布于 2026-12-19 11:17，观点网首发报道于 12 月 18 日 22:07。",
+      "sources": [
+        {
+          "name": "投资界",
+          "url": "https://news.pedaily.cn/202612/573443.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "观点网",
+          "url": "https://www.guandian.hk/article/20261218/10103279.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-19/evening-2-10.jpg",
+        "alt": "LibTV 火山引擎 FORCE 大会独家论坛报道配图",
+        "credit": "投资界报道配图｜LibTV 独家论坛亮相火山引擎 FORCE 大会",
+        "sourcePage": "https://news.pedaily.cn/202612/573443.shtml",
+        "retrievedFrom": "https://pic2.pedaily.cn/26/202612/20261219@1196276.png",
+        "retrievedAt": "2026-12-19T12:25:00Z"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-19T20:25:00+08:00",
+  "retrievedThrough": "2026-12-19T20:25:00+08:00"
+}
