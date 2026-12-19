@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-19",
+  "note": "本期核实 9 条，不限 AI。同一 XTrends Worldwide 快照的 Tweets 栏，按显示整数降序。12 月 19 日约 18:35（上海）采集；来源标示更新于 Dec 19, 8:46 AM，未明示时区。站点按近 24 小时追踪趋势，Tweets 栏未明示每条计数的独立统计窗口。数字是该快照的发帖量读数，不是人数、浏览量或 X 官方全站榜；漏值不作零，同一事项的标签不相加。",
+  "measurement": "https://www.xtrends.today/en/?by=posts",
+  "metricLabel": "帖 · 同一快照",
+  "stories": [
+    {
+      "posts": 168624,
+      "trend": "ジャンプフェスタ",
+      "headline": "Jump Festa 2027 在千叶幕张开幕",
+      "summary": "集英社的漫画与动画活动于 12 月 19–20 日举办。尽管活动名称写着 2027，实际会期在 2026 年 12 月。",
+      "post": "https://x.com/jump_henshubu/status/2132279409474146329",
+      "primary": "https://www.jumpfesta.com/",
+      "preview": {
+        "text": "周刊少年 Jump 编辑部的预告确认会期及舞台安排。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "image": "2026-12-19/x-world-jump.webp",
+        "imageSource": "https://www.jumpfesta.com/assets/images/ogimage.jpg",
+        "alt": "Jump Festa 2027 在千叶幕张开幕：Jump Festa 官方主视觉",
+        "imageLabel": "Jump Festa 官方主视觉"
+      }
+    },
+    {
+      "posts": 127837,
+      "trend": "Momo",
+      "headline": "TWICE 发布 MOMO 写真幕后片",
+      "summary": "TWICE 官方频道发布《Yes, I am MOMO.》幕后片。Momo 是宽泛热词，快照计数未按这条视频单独切分。",
+      "post": "https://x.com/JYPETWICE/status/2133849760603992227",
+      "primary": "https://www.youtube.com/watch?v=vf7skgFvSMI",
+      "preview": {
+        "text": "TWICE 官方帖分享了写真企划的幕后视频。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "image": "2026-12-19/x-world-momo.webp",
+        "imageSource": "https://pbs.twimg.com/media/HZy5m8vaIAAV7d_.jpg?name=orig",
+        "alt": "TWICE 发布 MOMO 写真幕后片：X 原帖配图",
+        "imageLabel": "X 原帖配图"
+      }
+    },
+    {
+      "posts": 102249,
+      "trend": "#国会前集合1219",
+      "headline": "东京国会前集会引发讨论",
+      "summary": "主办方将活动称作“民主主义祭”。同一快照里 #民主主義まつり 也指向同一场活动，未叠加计数。",
+      "post": "https://x.com/48daisyukai/status/2133215824269988197",
+      "primary": "https://sogakari.com/?p=9094",
+      "preview": {
+        "text": "共同主办方之一转发了活动公告，两个相关标签都出现在原帖。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "image": "2026-12-19/x-world-rally.webp",
+        "imageSource": "https://sogakari.com/wp-content/uploads/2026/11/20261219.jpg",
+        "alt": "东京国会前集会引发讨论：集会主办方活动海报",
+        "imageLabel": "集会主办方活动海报"
+      }
+    },
+    {
+      "posts": 75287,
+      "trend": "Naruto",
+      "headline": "岸本齐史新作《NARUTO: SHADOW RISING》确认 2027 年连载",
+      "summary": "《火影忍者》官网公布了 Jump Festa 专场的后续消息：新作将在《周刊少年 Jump》连载。这一专场发布与展会开幕分属不同消息，计数不相加。",
+      "post": "https://x.com/NARUTO_kousiki/status/2133487377620631741",
+      "primary": "https://naruto-official.com/news/01_2750",
+      "preview": {
+        "text": "《火影忍者》官方 X 帖预告新漫画将在专场公布更多消息，连载确认见官网。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "image": "2026-12-19/x-world-naruto.webp",
+        "imageSource": "https://pbs.twimg.com/media/HZuoDb3a0AAoMAR.jpg?name=orig",
+        "alt": "岸本齐史新作《NARUTO: SHADOW RISING》确认 2027 年连载：X 原帖配图",
+        "imageLabel": "X 原帖配图"
+      }
+    },
+    {
+      "posts": 29943,
+      "trend": "ターコイズS",
+      "headline": "Joyful News 赢下中山赛马场绿松石锦标",
+      "summary": "12 月 19 日在中山举行的 GⅢ 赛事中，Joyful News 夺冠。据 netkeiba，领先第二名五个马身；同场马名热词未叠加。",
+      "post": "https://x.com/shigeruinagaki3/status/2133241719026237907",
+      "primary": "https://news.netkeiba.com/?no=352545&pid=news_view",
+      "preview": {
+        "text": "代表帖是赛前的骑师换人消息，不是赛果；赛果见所附报道。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-19/x-world-race.webp",
+        "imageSource": "https://cdnv2.netkeiba.com/img.news/?pid=news_img&id=1109916",
+        "alt": "Joyful News 赢下中山赛马场绿松石锦标：netkeiba 赛果报道配图",
+        "imageLabel": "netkeiba 赛果报道配图"
+      }
+    },
+    {
+      "posts": 26531,
+      "trend": "BABYLOLO FIRST WINTER MARKET",
+      "headline": "BabyLOLO 冬日市集应援登上快照",
+      "summary": "泰国粉丝围绕 BabyLOLO 在 Lotus’s Bang Yai 的周六市集活动集中发帖。数字是热词发帖量，不是到场人数。",
+      "post": "https://x.com/LOLOFanclub/status/2132447873274884419",
+      "primary": "https://xitter.cf/LOLOFanclub/status/2132447873274884419",
+      "preview": {
+        "text": "粉丝组织发帖公布市集地点和当天两次亮相安排。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-19/x-world-lolo.webp",
+        "imageSource": "https://pbs.twimg.com/media/HZf5UcYaEAAHe-_.jpg?name=orig",
+        "alt": "BabyLOLO 冬日市集应援登上快照：X 代表帖配图",
+        "imageLabel": "X 代表帖配图"
+      }
+    },
+    {
+      "posts": 21806,
+      "trend": "吉田麻也",
+      "headline": "吉田麻也与家乡球队长崎达成加盟基本协议",
+      "summary": "J 联赛球队长崎成功丸称，已就这名前日本国家队队长的永久转会达成基本协议。俱乐部公告与平台热词分别核实。",
+      "post": "https://x.com/v_varenstaff/status/2134136645897302177",
+      "primary": "https://www.v-varen.com/news/255698.html",
+      "preview": {
+        "text": "长崎成功丸官方原帖欢迎吉田麻也，并链接俱乐部公告。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "image": "2026-12-19/x-world-yoshi.webp",
+        "imageSource": "https://pbs.twimg.com/media/HZ35Wvea0AAY_D4.jpg?name=orig",
+        "alt": "吉田麻也与家乡球队长崎达成加盟基本协议：X 原帖配图",
+        "imageLabel": "X 原帖配图"
+      }
+    },
+    {
+      "posts": 17994,
+      "trend": "PHUWIN WITH ISUZU",
+      "headline": "Phuwin 清迈五十铃活动引发粉丝讨论",
+      "summary": "粉丝日程显示，泰国演员 Phuwin 的品牌活动安排在 Central Chiangmai Airport 商场。名称中的 Airport 是商场名的一部分。",
+      "post": "https://x.com/PhuwinOfficial/status/2132457071207731409",
+      "primary": "https://www.teapaw.org/PhuwinOfficial/status/2132457071207731409",
+      "preview": {
+        "text": "粉丝账号单独发帖列出本场清迈活动的日期与地点。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-19/x-world-phuwin.webp",
+        "imageSource": "https://pbs.twimg.com/media/HZgCZpbagAAUxk7.jpg?name=orig",
+        "alt": "Phuwin 清迈五十铃活动引发粉丝讨论：X 代表帖配图",
+        "imageLabel": "X 代表帖配图"
+      }
+    },
+    {
+      "posts": 17477,
+      "trend": "Vket",
+      "headline": "VketReal 冬季线下展在东京新宿举行",
+      "summary": "主办方把头像创作与 VR 技术展等内容带到新宿住友大厦。Vket 属于宽泛热词，不能把全部帖子等同于线下到场。",
+      "post": "https://x.com/VketReal/status/2122532822632309084",
+      "primary": "https://vket.com/lp/2026Winter_real/",
+      "preview": {
+        "text": "VketReal 官方原帖列出会期和地址，正文还说明部分区域需要票。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "image": "2026-12-19/x-world-vket.webp",
+        "imageSource": "https://pbs.twimg.com/media/HXS-EMkasAAV1GG.jpg?name=orig",
+        "alt": "VketReal 冬季线下展在东京新宿举行：X 原帖配图",
+        "imageLabel": "X 原帖配图"
+      }
+    }
+  ]
+}
