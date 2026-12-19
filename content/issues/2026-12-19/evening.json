@@ -1,0 +1,484 @@
+{
+  "issueDate": "2026-12-19",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "slot": "20:00",
+  "slotNote": "北京时间 12 月 19 日 20:00 档；取材自 12 月 17 日约 20:00，优先近 24 小时。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "本期 10 条、6 条主推，跟踪海外漫剧数据、演员数字授权、独立片发行、平台联合开发到可复用的单卡制作流程。播放口径均按出处标注；没有合适真实来源图的条目明示缺图。",
+  "showSendShortlist": true,
+  "updatedAt": "2026-12-19T20:00:56+08:00",
+  "retrievedThrough": "2026-12-19T20:00:56+08:00",
+  "stories": [
+    {
+      "id": "2026-12-19-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "ToonScroll",
+      "headline": "阅文海外漫剧平台半年内跑出 7 部破亿作品，热门前十中 7 部改编自起点国际",
+      "standfirst": "上海国际网文周披露海外漫剧成绩：用本土原创小说做改编，成了中国平台的分发路径之一。",
+      "paragraphs": [
+        "12 月 18 日，第五届上海国际网络文学周发布《2026 中国网络文学出海趋势报告》。报告披露，阅文今年 5 月推出面向海外的漫剧平台 ToonScroll，截至披露已有 7 部作品累计播放破亿、25 部过 5000 万、115 部过千万。热度最高的 10 部中，7 部来自起点国际原创小说，不只依赖中文小说出海。",
+        "会上也提到，《大秦：从战场捡属性开始变强长生》从中文网文改成漫剧后，在该平台历史题材中排名第一。两个来源不同的选题池，可以在同一个分发平台验证。"
+      ],
+      "whyItMatters": "对要做海外版的团队，值得先看目标市场已经在追什么小说，而不是只把做完的中文剧翻译出去。",
+      "figures": [
+        "7 部过亿；25 部过 5000 万；115 部过千万；均为报告披露的平台累计口径"
+      ],
+      "caveats": [
+        "播放量不是独立观众或收入，报告披露的 69.83 亿元指整个网络文学海外市场，不是漫剧收入。"
+      ],
+      "publishedAt": "2026-12-18T16:35:00+08:00",
+      "publishedAtNote": "中国作家网 12 月 18 日 16:35 发布；会上同日披露。",
+      "sources": [
+        {
+          "name": "中国作家网 · 现场原采",
+          "url": "https://www.chinawriter.com.cn/n1/2026/1218/c404023-40854040.html",
+          "role": "primary"
+        },
+        {
+          "name": "新华社经济参考报 · 现场原采",
+          "url": "https://www.jjckb.cn/20261218/ab491df2bb6c4247a825e533b194542e/c.html",
+          "role": "secondary"
+        },
+        {
+          "name": "新京报贝壳财经 · 现场原采",
+          "url": "https://www.bjnews.com.cn/detail/1797580209129291.html",
+          "role": "secondary"
+        },
+        {
+          "name": "上观新闻 · 现场原采",
+          "url": "https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1233054",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-19/evening-01.jpg",
+        "alt": "第五届上海国际网络文学周启动现场",
+        "credit": "中国作家网｜上海国际网络文学周开幕现场",
+        "sourcePage": "https://www.chinawriter.com.cn/n1/2026/1218/c404023-40854040.html",
+        "retrievedFrom": "https://www.chinawriter.com.cn/NMediaFile/2026/1218/MAIN17975825911705BQ8C30P4X.jpg",
+        "retrievedAt": "2026-12-19T12:00:56Z"
+      }
+    },
+    {
+      "id": "2026-12-19-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Shortical",
+      "headline": "授权 AI 盖博短剧已上线 20 集，家属审看声音和人物举止",
+      "standfirst": "《The King of Hollywood》已上线；这不是给老片补帧，而是给逝世演员的数字形象写一个新角色。",
+      "paragraphs": [
+        "Shortical 上线 20 集圣诞爱情短剧《The King of Hollywood》，让克拉克·盖博与贝蒂·佩奇的授权数字形象出现在新剧中，每集约 90 秒到两分钟。负责盖博相关权利管理的 CMG 披露，盖博家人不只同意使用样貌，也审看声音、行为和角色性格是否符合家属所熟悉的银幕形象。",
+        "《大西洋月刊》随后实看这部剧，将它与怀旧叙事及竖屏微短剧的发行方式放在一起讨论。家属的参与证明此案经过协商，并不能替代观众对成片表演好坏的判断。"
+      ],
+      "whyItMatters": "对处理真人授权的片方，这个案例把一个实际问题推到台前：合同管的不只是长相，还管数字角色被写成什么样。",
+      "figures": [
+        "首发 20 集；单集约 90 秒至 2 分钟"
+      ],
+      "caveats": [
+        "公开资料未披露授权费、合同中每个创作决定的最终批准权或平台播放数据。配图为历史照，不是本剧剧照。"
+      ],
+      "publishedAt": "2026-12-18T02:43:00+08:00",
+      "publishedAtNote": "CMG 12 月 17 日 18:43 UTC 发文，北京时间 18 日 02:43；《大西洋月刊》19 日 03:20 北京时间刊发实看报道。",
+      "sources": [
+        {
+          "name": "CMG Worldwide · 权利管理方",
+          "url": "https://www.cmgworldwide.com/2026/12/17/shortical-brings-an-ai-clark-gable-to-a-new-series-with-his-familys-approval/",
+          "role": "primary"
+        },
+        {
+          "name": "The Atlantic · 实看报道",
+          "url": "https://www.theatlantic.com/culture/2026/12/ai-clark-gable-king-of-hollywood/689859/",
+          "role": "secondary"
+        },
+        {
+          "name": "The Guardian · 独立报道",
+          "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
+          "role": "secondary"
+        },
+        {
+          "name": "Shortical · 首集入口",
+          "url": "https://shortical.com/player?deep_link_sub1=419&deep_link_sub2=1",
+          "role": "secondary"
+        },
+        {
+          "name": "Wikimedia Commons · 米高梅历史资料",
+          "url": "https://commons.wikimedia.org/wiki/File:Clark_Gable_and_Hedy_Lamarr_Publicity_Photo_for_Comrade_X_1940.jpg",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-19/evening-02.jpg",
+        "alt": "克拉克·盖博与海蒂·拉玛的 1940 年米高梅宣传照",
+        "credit": "资料图｜米高梅 · 1940 年宣传照，Wikimedia Commons 公共领域",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Clark_Gable_and_Hedy_Lamarr_Publicity_Photo_for_Comrade_X_1940.jpg",
+        "retrievedFrom": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Clark_Gable_and_Hedy_Lamarr_Publicity_Photo_for_Comrade_X_1940.jpg",
+        "retrievedAt": "2026-12-19T12:00:56Z"
+      }
+    },
+    {
+      "id": "2026-12-19-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Hongguo",
+      "headline": "美术老师独立制作的宋韵 AI 短剧累计超 15 亿，把婚礼拍成七八集",
+      "standfirst": "《卿本红尘却相宜》用十几分钟交代一场大婚，最慢的段落成了讨论最密集的桥段之一。",
+      "paragraphs": [
+        "12 月 19 日，金铭接受中新网采访时谈到《卿本红尘却相宜》的开篇：他用镜头跟着宾客进门，把婚俗、人物关系、入赘礼仪放进人物的对话与动作里，没有用一段旁白讲完。整场大婚长十几分钟，在红果拆成七八集。婚服的颜色也反复查资料、换同题材作品做参照。",
+        "据中新网，两季累计播放超过 15 亿，片子在红果收藏约 245.9 万。金铭原本是美术教师，从剧本、分镜到生成与剪辑，大部分环节由他独自完成。"
+      ],
+      "whyItMatters": "短剧能不能留住人，不只看反转来得多快。场面中的礼制、服装和人物间不断冒出的信息，也可以让观众一集一集看下去。",
+      "figures": [
+        "两季累计播放 15 亿以上；红果站内收藏约 245.9 万；站内评分 9.1"
+      ],
+      "caveats": [
+        "数字是中新网转述的红果站内累计口径，不是观影人数或盈利。舞台配图为电视盛典另行录制，非短剧片场。"
+      ],
+      "publishedAt": "2026-12-19T15:28:00+08:00",
+      "publishedAtNote": "中新网 12 月 19 日 15:28 原采；新京报 18 日报道舞台合作，不把活动写成今日发生。",
+      "sources": [
+        {
+          "name": "中国新闻网 · 主创原始采访",
+          "url": "https://www.chinanews.com/cul/2026/12-19/10751591.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "新京报 · 舞台合作原采",
+          "url": "https://www.bjnews.com.cn/detail/1797566360129066.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-19/evening-03.jpg",
+        "alt": "安徽卫视国剧盛典录制现场，舞台呈现该剧的婚礼画面",
+        "credit": "资料图｜《卿本红尘却相宜》与安徽卫视合作舞台，新京报刊载",
+        "sourcePage": "https://www.bjnews.com.cn/detail/1797566360129066.html",
+        "retrievedFrom": "https://media.bjnews.com.cn/xn/2026/12/18/6b24ad6ce687b1150046b24ad6ce6879.jpeg?x-oss-process=image/resize,m_lfit,w_800",
+        "retrievedAt": "2026-12-19T12:00:56Z"
+      }
+    },
+    {
+      "id": "2026-12-19-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Gods Dont Give Gifts",
+      "headline": "Gossip Goblin 的 AI 长片拟进北美数百家影院，制片称海外预售接近覆盖制作费",
+      "standfirst": "这次披露的是发行规模和一笔没有包含宣发的钱，不是重新宣布 1 月 22 日上映。",
+      "paragraphs": [
+        "Deadline 援引制片人 Edward Saatchi 称，《Gods Don’t Give Gifts》计划于 2027 年 1 月 22 日进入美国和加拿大数百家影院，具体数量仍在敲定。片方接受观众按影院提交放映请求，制片人称全球已收到接近 1 万份请求；片方将用这些地点数据协助判断哪里值得排片和投放。",
+        "海外版权销售由 AGC 操作。Saatchi 称，仅国际销售资金已接近覆盖制作预算，但不包括拷贝、发行材料和宣传费用。正式公映前的个别售罄场次也没有公开总票房。"
+      ],
+      "whyItMatters": "独立片可以拿观众愿意去哪里的信号去谈排片，用国际版权预售回收部分风险，不必只等公映首周的票房。",
+      "figures": [
+        "北美预计数百家影院；近 1 万份放映请求为制片人披露；2027 年 1 月 22 日公映计划"
+      ],
+      "caveats": [
+        "放映请求不是购票，海外销售额、制作预算和最终影院数都未披露，不能据此判断回本。"
+      ],
+      "publishedAt": "2026-12-19T04:12:00+08:00",
+      "publishedAtNote": "Deadline 12 月 18 日 20:12 UTC，北京时间 19 日 04:12；公映日期此前已公布。",
+      "sources": [
+        {
+          "name": "Deadline · 制片专访",
+          "url": "https://deadline.com/2026/12/gossip-goblin-ai-film-gods-dont-give-gifts-screenings-1237254240/",
+          "role": "primary"
+        },
+        {
+          "name": "影片官网 · 放映请求入口",
+          "url": "https://godsdontgivegifts.com/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-19/evening-04.jpg",
+        "alt": "洛杉矶放映现场，观众席和大银幕",
+        "credit": "资料图｜《Gods Don’t Give Gifts》洛杉矶放映，Deadline 刊载",
+        "sourcePage": "https://deadline.com/2026/12/gossip-goblin-ai-film-gods-dont-give-gifts-screenings-1237254240/",
+        "retrievedFrom": "https://deadline.com/wp-content/uploads/2026/12/Gods-Screening-LA.jpg?w=1024",
+        "retrievedAt": "2026-12-19T12:00:56Z"
+      }
+    },
+    {
+      "id": "2026-12-19-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "LibTV",
+      "headline": "LibTV 抓马剧场联合阅文、番茄等开发正版剧集，入选项目可谈制作费与分账",
+      "standfirst": "对小团队来说，重要的不只是能生成什么，还包括能用哪些故事、谁付制作费、哪里发行。",
+      "paragraphs": [
+        "12 月 18 日，LibTV 在火山引擎 FORCE 大会公布「抓马剧场」最新合作。参与方有火山方舟版权中心、番茄小说、阅文集团和点众科技，范围包括正版故事联合开发、AI 剧集制作和海内外发行；这是内容合作，不是把一批影视作品开放给所有用户自由改编。",
+        "按现场公布的方案，入选项目将获得算力和现金支持，平台计划同专业制作机构建立长期合作，并为一人公司匹配项目。界面核实，制作方除制作费外，还可按具体协议参与后续发行分账。"
+      ],
+      "whyItMatters": "做短剧的人谈预算时，应把改编授权、制作费和发行收益拆开问。平台提供算力，不等于拿到了可商用的故事。",
+      "figures": [
+        "与多家版权与平台方联合；算力、现金和按项目约定的发行分账"
+      ],
+      "caveats": [
+        "具体 IP、入选办法、金额、分账比例和成片发行日期均未公布，不是保底收益承诺。"
+      ],
+      "publishedAt": "2026-12-19T13:57:00+08:00",
+      "publishedAtNote": "界面新闻 12 月 19 日 13:57 原采，现场公布为 18 日。",
+      "sources": [
+        {
+          "name": "界面新闻 · 采访及现场复核",
+          "url": "https://www.jiemian.com/article/15466181.html",
+          "role": "primary"
+        },
+        {
+          "name": "投资界 · 合作方案及现场图",
+          "url": "https://news.pedaily.cn/202612/573443.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未取得可核验并可归档的相关原图，保留原始报道链接。"
+      }
+    },
+    {
+      "id": "2026-12-19-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Bilibili",
+      "headline": "独立 AI 动画《我家闹人了》登 B 站热门榜首，用一户“闹鬼”拍出两套视角",
+      "standfirst": "片子不是今天首发；今天的新信号是它以约 438 万累计播放登上 B 站热门榜首。",
+      "paragraphs": [
+        "12 月 19 日下午，两份公开榜单快照均把 Flicker2045 的《我家闹人了》列在 B 站热门榜第一，显示约 438 万次累计播放。这是《万妖城怪谈》第三话。创作者在影片页标注独立原创，并列出 LibTV 和可灵 4.5 Preview；原始播放页和合集显示首发为 12 月 17 日。",
+        "这部将近六分钟的动画把常见的闹鬼故事翻过来：人类的日常，成了妖怪眼中的怪事。片子再回到另一边补全缘由，让同一空间里不同时期发生的事互相解释。"
+      ],
+      "whyItMatters": "这不是只靠生成画面炫技的样片。把同一组事件交给两个角色解释，是小团队也能用来做悬念和翻转的叙事办法。",
+      "figures": [
+        "12 月 19 日 19:10 的公开快照：热门第 1、累计播放 438.0 万"
+      ],
+      "caveats": [
+        "热榜快照会随时间变化；两个查询都采 B 站数据，不是独立观众计数。播放量不是 24 小时新增。"
+      ],
+      "publishedAt": "2026-12-19T19:10:00+08:00",
+      "publishedAtNote": "12 月 19 日 16:36、19:10 的第三方公开快照都显示首位；作品 12 月 17 日 14:22 首发。",
+      "sources": [
+        {
+          "name": "哔哩哔哩 · 作者原片",
+          "url": "https://www.bilibili.com/video/BV1XAmRz1EQy",
+          "role": "primary"
+        },
+        {
+          "name": "哔哩哔哩 · 原始合集",
+          "url": "https://www.bilibili.com/list/ml79629350",
+          "role": "secondary"
+        },
+        {
+          "name": "热榜快照 · B 站 19:10",
+          "url": "https://soso.re/bilibili",
+          "role": "secondary"
+        },
+        {
+          "name": "热榜快照 · B 站 16:36",
+          "url": "https://hot.xhja.cn/board/bilibili",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "现有公开封面是生成式成片画面，未找到可信的现场或作者资料照片。"
+      }
+    },
+    {
+      "id": "2026-12-19-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "AppDirect",
+      "headline": "AppDirect 公布 AI 西部广告累计超 500 万播放，主要数字来自多条剪辑合计",
+      "standfirst": "90 秒主片没有实拍画面，但有真人乐手；统计不是主片单独跑出的自然流量。",
+      "paragraphs": [
+        "AppDirect 披露，和澳大利亚 AiCandy 联手制作的《The Wild West of AI》广告系列在 YouTube 累计超过 500 万播放。制作方为同一创意交付 90 秒主片、30 秒版与两个 15 秒版；画面没有动用实拍相机，配乐仍由真人乐手参与。Campaign Brief 取得的项目资料列出了投放版本和制作团队。",
+        "The Generated 核对四个公开计数，同时在广告透明度记录查到美国、加拿大投放。付费与自然流量各占多少仍不清楚，因此不能把整体播放写成一条视频的自然爆款。"
+      ],
+      "whyItMatters": "对短视频广告制作，值得看的是如何从一个叙事母版剪出多档长度，并给各条设独立指标，而不是把合计播放当作自然分发成绩。",
+      "figures": [
+        "90 秒主片、30 秒版与两个 15 秒版；四版合计超 500 万播放为企业披露"
+      ],
+      "caveats": [
+        "未公开投放金额、广告归因或可核验的制作成本；有投放记录不代表知道付费播放占比。"
+      ],
+      "publishedAt": "2026-12-17T22:05:00+08:00",
+      "publishedAtNote": "AppDirect 经 Business Wire 发布 12 月 17 日 09:05 EST，换算北京 22:05；随后出现独立复核。",
+      "sources": [
+        {
+          "name": "AppDirect · Business Wire 原始公告",
+          "url": "https://markets.financialcontent.com/startribune/article/bizwire-2026-12-17-devsai-launches-superagents-as-wild-west-ad-draws-more-than-5-million-views",
+          "role": "primary"
+        },
+        {
+          "name": "Campaign Brief · 制作与投放细节",
+          "url": "https://campaignbrief.co.nz/2026/12/18/devs-ai-turns-the-workplace-into-a-fully-ai-generated-wild-west-epic-via-aicandy-australia/",
+          "role": "secondary"
+        },
+        {
+          "name": "The Generated · 公开计数与投放复核",
+          "url": "https://thegenerated.com/stories/devs-ai-aicandy-youtube-views-20261217",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-19/evening-07.jpg",
+        "alt": "广告制作方 AiCandy 的 Marcus Tesoriero 资料肖像",
+        "credit": "资料图｜AiCandy Australia 提供，The Generated 刊载",
+        "sourcePage": "https://thegenerated.com/stories/devs-ai-aicandy-youtube-views-20261217",
+        "retrievedFrom": "https://media.thegenerated.com/88b8d455-4bf4-40b7-806f-5d11ba49446d.jpg",
+        "retrievedAt": "2026-12-19T12:00:56Z"
+      }
+    },
+    {
+      "id": "2026-12-19-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "First Shot",
+      "headline": "KaKa Creation 开播 AI 动画频道 FIRST SHOT，首日公开两部真人配音短片",
+      "standfirst": "这不是发一支模型样片：频道给独立作者配编辑、配音和声音后期，两部成片已可点开。",
+      "paragraphs": [
+        "日本 KaKa Creation 于 12 月 18 日在 YouTube 启动 FIRST SHOT，首批公开 ICO 的《DOPA!》和 NOBU 的《死神的野餐》。公司让独立作者保留作品的个人风格，同时由编辑参与打磨，并请真人声优及声音团队参与制作。两部片均有独立播放页。",
+        "发行上，制作方计划维持每周推新，而不是把作品只放在一次展映或比赛上。首批两部的角色和画风不同，观众可直接比较同一编辑体系如何处理不同创作者的表达。"
+      ],
+      "whyItMatters": "对想做发行厂牌的团队，这是一种比“每部都从空白做起”更容易复用的模式：作者带自己的故事，频道提供编辑、录音和发行。",
+      "figures": [
+        "12 月 18 日首发 2 部；每周发布为片方计划"
+      ],
+      "caveats": [
+        "后续作品数量、分润和制作成本暂未公布，不把计划当成已经兑现的更新频率。"
+      ],
+      "publishedAt": "2026-12-18T10:00:00+08:00",
+      "publishedAtNote": "制作方 12 月 18 日 11:00 JST 发布，两部同档公开，即北京时间 10:00。",
+      "sources": [
+        {
+          "name": "KaKa Creation · 官方制作公告",
+          "url": "https://prtimes.jp/main/html/rd/p/000000022.000132834.html",
+          "role": "primary"
+        },
+        {
+          "name": "FIRST SHOT · DOPA! 正片",
+          "url": "https://www.youtube.com/watch?v=YKqrJ5ByL_o",
+          "role": "secondary"
+        },
+        {
+          "name": "FIRST SHOT · 死神的野餐正片",
+          "url": "https://www.youtube.com/watch?v=IGTaw6AsaBY",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-19/evening-08.jpg",
+        "alt": "FIRST SHOT 编辑长饭塚直道肖像",
+        "credit": "资料图｜KaKa Creation · FIRST SHOT 编辑长饭塚直道",
+        "sourcePage": "https://prtimes.jp/main/html/rd/p/000000022.000132834.html",
+        "retrievedFrom": "https://prcdn.freetls.fastly.net/release_image/132834/22/132834-22-d4bc54d729fb3059da2524beb79bd1fa-1920x1080.png?width=1100",
+        "retrievedAt": "2026-12-19T12:00:56Z"
+      }
+    },
+    {
+      "id": "2026-12-19-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "OMNI Tokyo",
+      "headline": "《死亡笔记》导演金子修介公布六集 AI 剧《液体人间》，东京先映第一集",
+      "standfirst": "一部过去尝试拍成电影的故事，被金子修介改写成六集；第一集先在东京电影节见观众。",
+      "paragraphs": [
+        "12 月 19 日，日本电影导演金子修介确认，仍在制作的《液体人间》将先映第一集。东京 OMNI 电影节把它列入 2027 年 1 月 16 日的特别放映，地点是东京数字好莱坞大学骏河台大厅；这是特别节目，不是竞赛获奖或全剧发行。",
+        "片方介绍，项目来自他早年尝试电影化的故事。第一集从一位小提琴手失踪多年后疑似归来展开，而生成式制作让金子重新写了原来构想的世界，并把片长结构从电影转为六集。"
+      ],
+      "whyItMatters": "先用第一集见观众，是开发中的长故事拿反馈的一种方式。可留意的是老企划在换媒介后怎样改写，而非只比同一帧像不像实拍。",
+      "figures": [
+        "全剧 6 集；2027 年 1 月 16 日东京特别先映首集"
+      ],
+      "caveats": [
+        "全剧尚在制作；最终每集时长、其余集的档期及公开发行方式未定。"
+      ],
+      "publishedAt": "2026-12-19T10:05:00+08:00",
+      "publishedAtNote": "导演原帖 12 月 19 日 02:05 UTC，即北京时间 10:05；电影节官网确认排映。",
+      "sources": [
+        {
+          "name": "金子修介 · 发布原帖",
+          "url": "https://x.com/shusukekaneko/status/2134107786804089086",
+          "role": "primary"
+        },
+        {
+          "name": "OMNI TOKYO · 官方特别放映",
+          "url": "https://www.omnitokyo.com/2027/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-19/evening-09.jpg",
+        "alt": "日本导演金子修介的户外肖像",
+        "credit": "资料图｜OMNI TOKYO · 金子修介肖像",
+        "sourcePage": "https://www.omnitokyo.com/2027/",
+        "retrievedFrom": "https://www.omnitokyo.com/2027/assets/img/people/kaneko-shusuke.jpg",
+        "retrievedAt": "2026-12-19T12:00:56Z"
+      }
+    },
+    {
+      "id": "2026-12-19-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "STOWAWAY",
+      "headline": "独立科幻短片《STOWAWAY》公开 19 镜头制作账本，单张 RTX 3090 完成本地生成",
+      "standfirst": "19 个成片镜头背后是约 9 至 10 小时 GPU 运算。作者把成片、流程和重做案例一起公开。",
+      "paragraphs": [
+        "创作者 RegardV 开源了《STOWAWAY》的 H3 Film Kit，并公开 2 分 46 秒的科幻短片。流程先建角色、船舱等参考图，再以首帧写结构化镜头描述，最后在 ComfyUI 中用 MiniMax H3 同时生成画面、对白和音效，配乐在剪辑时另加。",
+        "作者记录了实际失败：有人物反应时机不对的镜头，换随机种子比重写提示词有效；舱内物件漂移时，固定首尾帧比只传参考图有效，但快速运动仍会出现拖影。成片有 19 个叙事镜头，留下的渲染版本有 29 个。"
+      ],
+      "whyItMatters": "预算可以先用真实重试与单镜头耗时估算。剧组可先测最容易变形的一个镜头，再决定是否把流程用到整片。",
+      "figures": [
+        "2 分 46 秒；19 个叙事镜头；单卡 GPU 时间约 9 至 10 小时，未计人工剪辑"
+      ],
+      "caveats": [
+        "GPU 时间为作者单机测量。开源代码和所用模型权重适用不同许可，不能把代码许可等同于全球商用权。"
+      ],
+      "publishedAt": "2026-12-17T23:34:00+08:00",
+      "publishedAtNote": "GitHub 首次提交为 12 月 17 日 15:34 UTC，北京时间 23:34；作者同日在 X 公开介绍。",
+      "sources": [
+        {
+          "name": "RegardV · 公开流程与账本",
+          "url": "https://github.com/RegardV/h3-film-kit",
+          "role": "primary"
+        },
+        {
+          "name": "GitHub · 首次提交时间",
+          "url": "https://api.github.com/repos/RegardV/h3-film-kit/commits/main",
+          "role": "secondary"
+        },
+        {
+          "name": "RegardV · 作者成片",
+          "url": "https://github.com/RegardV/h3-film-kit/blob/main/examples/stowaway/STOWAWAY_480p.mp4",
+          "role": "secondary"
+        },
+        {
+          "name": "AI Film HQ · 案例复核",
+          "url": "https://aifilmhq.com/entry/use-case-stowaway-h3-film-kit-local-short-film-rtx-3090-comfyui/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "仅有作者生成的作品画面；未找到实拍制作照片，原始成片可从出处打开。"
+      }
+    }
+  ]
+}
