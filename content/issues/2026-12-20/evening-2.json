@@ -1,0 +1,420 @@
+{
+  "issueDate": "2026-12-20",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "slot": "20:00",
+  "slotNote": "北京时间 12 月 20 日 20:00 档第二期；优先近 24 小时，最远不超过 48 小时。",
+  "title": "AI电影与视频速报",
+  "sequence": 2,
+  "editorsNote": "同日第一期电影晚报已上线，本期为第二期 20-2，按独立判断编排 10 条，6 条主推，涵盖 Timothée Chalamet 在 SNL 呼吁为 AI 加护栏、OpenAI 内部视频剪辑协作工具 Cutroom 曝光、导演许宏宇携首部 AI 混制短片《此刻》发声、Vidu 打破单模型围墙接入竞品模型、40 亿播放 AI 剧揭示行业同质化焦虑与 Xmax X2.2 实时视频编辑模型发布。",
+  "showSendShortlist": true,
+  "updatedAt": "2026-12-20T20:28:00+08:00",
+  "retrievedThrough": "2026-12-20T20:28:00+08:00",
+  "stories": [
+    {
+      "id": "2026-12-20-2-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "SNL Hollywood",
+      "headline": "Timothée Chalamet 在 SNL 圣诞特辑谢幕脱稿炮轰 AI：呼吁掌权者「装上护栏，因为我们不想全都死掉」",
+      "standfirst": "携《Dune: Part Three》主演登台全美直播收尾，把好莱坞与大众对 AI 失控的焦虑直接推上主流黄金档。",
+      "paragraphs": [
+        "Timothée Chalamet 主持 12 月 19 日晚播出的 NBC《Saturday Night Live》圣诞特辑，在谢幕环节与音乐嘉宾 Charli XCX 及《Dune: Part Three》搭档 Anya Taylor-Joy、Jason Momoa 同台时脱稿发声，直接向掌握 AI 权力的人喊话：「请听从专家的警告装上一些护栏，因为我们不想全都死掉。」"
+      ],
+      "whyItMatters": "当红一线影星在全美收视最高的新片宣发黄金舞台脱离脚本警告 AI 生存风险，标志着好莱坞对 AI 的抵触正从工会谈判升级为面向大众的文化表态。",
+      "figures": [
+        "12 月 19 日晚 NBC 圣诞档直播（美西时间 22:07 后由 Variety、The Hollywood Reporter、IndieWire 同步报道）；现场同台包括《Dune: Part Three》主演及客串嘉宾共 5 位核心明星，片段 12 小时内在 X 引发大范围讨论。"
+      ],
+      "caveats": [
+        "Chalamet 本人在发言中明确表示「我并非这方面的专家，也没有道德制高点」，相关表态属于个人即兴呼吁，未针对具体片厂或单一模型公司。"
+      ],
+      "publishedAt": "2026-12-20T14:07:00+08:00",
+      "publishedAtNote": "Variety 报道发布于美西时间 2026-12-19 22:07（北京时间 2026-12-20 14:07），THR 发布于 22:18 PT。",
+      "sources": [
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/",
+          "role": "primary"
+        },
+        {
+          "name": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-guardrails-ai-snl-1236780876/",
+          "role": "secondary"
+        },
+        {
+          "name": "IndieWire",
+          "url": "https://www.indiewire.com/news/general-news/timothee-chalamet-guardrails-ai-snl-1235238315/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/evening-2-01.jpg",
+        "alt": "Timothée Chalamet 在 SNL 圣诞特辑谢幕发言画面",
+        "credit": "NBC / Variety 报道配图｜SNL 圣诞特辑谢幕",
+        "sourcePage": "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/",
+        "retrievedFrom": "https://variety.com/wp-content/uploads/2026/12/Saturday-Night-Live-goodnights.jpg?w=1000&h=563&crop=1",
+        "retrievedAt": "2026-12-20T12:28:00Z"
+      }
+    },
+    {
+      "id": "2026-12-20-2-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "OpenAI Cutroom",
+      "headline": "OpenAI 首次公开内部 AI 视频剪辑协作工具 Cutroom：审片留批注、后台 Agent 几分钟自动重剪新版本",
+      "standfirst": "由 GPT-6.3 Astra 与 Dots 驱动，把多人审片、圈选画面和录屏意见直接回流给剪辑 Agent 自动出新版。",
+      "paragraphs": [
+        "OpenAI 开发者体验团队成员 Brent Schooley 在 X 首次公开自研内部工具 Cutroom，展示如何将团队视频剪辑改稿流程自动化。审片人可在同一链接里按时间轴留言、圈画画面或附加录屏，点击提交后由 GPT-6.3 Astra 与 Dots 驱动的后台 Agent 在几分钟内自动剪出新版本并挂回原链接。"
+      ],
+      "whyItMatters": "市面上多数 AI 视频工具仍停留在单人对话框抽卡，Cutroom 直接切中影视与宣发团队最耗时的「多人反复提意见—逐帧改稿」后期瓶颈。",
+      "figures": [
+        "Brent Schooley 发布的 5 分钟（322 秒）官方演示视频本身即通过 Cutroom 剪辑完成；OpenAI 内部自今年 6 月起已在多个团队投入使用，单次反馈重剪周期压缩至数分钟。"
+      ],
+      "caveats": [
+        "Cutroom 目前为 OpenAI 内部协作工具，官方尚未公布对外公测时间或商业化定价计划。"
+      ],
+      "publishedAt": "2026-12-19T09:28:00+08:00",
+      "publishedAtNote": "Brent Schooley 官宣演示帖发布于 2026-12-19 01:28 UTC（北京时间 09:28），同日获 Romain Huet 证实与 SiliconSnark 报道。",
+      "sources": [
+        {
+          "name": "Brent Schooley (X)",
+          "url": "https://x.com/chefbrent/status/2134098397699231957",
+          "role": "primary"
+        },
+        {
+          "name": "Romain Huet (X)",
+          "url": "https://x.com/romainhuet/status/2134121758345322595",
+          "role": "secondary"
+        },
+        {
+          "name": "SiliconSnark",
+          "url": "https://www.siliconsnark.com/what-is-cutroom-openai-ai-video-editor/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/evening-2-02.jpg",
+        "alt": "OpenAI Cutroom 官方演示视频静帧",
+        "credit": "@chefbrent 官方演示视频静帧｜OpenAI Cutroom",
+        "sourcePage": "https://x.com/chefbrent/status/2134098397699231957",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2134097841253396480/img/9GpESujLy72TOh_Z.jpg",
+        "retrievedAt": "2026-12-20T12:28:00Z"
+      }
+    },
+    {
+      "id": "2026-12-20-2-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Director Production",
+      "headline": "导演许宏宇携首部完整 AI 混制短片《此刻》发声：把视频模型当「全新摄影机」，直言「创作平权不等于审美平权」",
+      "standfirst": "《异人之下》导演首次全程调用 Seedance 2.6 完成短片实验，指出 AI 正把片场从线性推进改成非线性前置迭代。",
+      "paragraphs": [
+        "拥有十年剪辑经验、曾执导《一点就到家》《异人之下》的导演许宏宇，携基于 Seedance 2.6 完成的首部完整 AI 混制短片《此刻》接受《每日经济新闻》专访。他表示 AI 视频模型相当于「一台全新的摄影机」，让主创在早期就能前置看到画面并共享素材，但同时强调创作门槛下降并不等同于审美平权。"
+      ],
+      "whyItMatters": "随着 Draft 草稿模式降本与模型价格战加速，一线主流影视导演开始下场实测并给出清晰的人机边界判断，对国内剧组采纳 AI 工具具有风向标意义。",
+      "figures": [
+        "短片《此刻》于 2026 火山引擎 FORCE 原动力大会亮相；专访报道于北京时间 12 月 19 日 22:42 发布，聚焦 Seedance、HappyWan、可灵等模型落地片场后的流程重构。"
+      ],
+      "caveats": [
+        "《此刻》属于 AI 混制短片实验，传统院线长片全流程在工业化镜头调度与版权合规上仍需与实拍和后期特效配合。"
+      ],
+      "publishedAt": "2026-12-19T22:42:00+08:00",
+      "publishedAtNote": "《每日经济新闻》专访报道发布于北京时间 2026-12-19 22:42。",
+      "sources": [
+        {
+          "name": "每日经济新闻",
+          "url": "https://www.mrjjxw.com/articles/2026-12-19/4682526.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/evening-2-03.jpg",
+        "alt": "导演许宏宇 AI 混制短片《此刻》作品截图",
+        "credit": "《每日经济新闻》｜短片《此刻》作品截图",
+        "sourcePage": "https://www.mrjjxw.com/articles/2026-12-19/4682526.html",
+        "retrievedFrom": "https://image.mrjjxw.com/uploads/articles/thumbnails/1955956/open-uri20261219-38-mgw4sl.large_b.jpg",
+        "retrievedAt": "2026-12-20T12:28:00Z"
+      }
+    },
+    {
+      "id": "2026-12-20-2-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Vidu Workspace",
+      "headline": "生数科技 Vidu 打破单模型围墙：一站式接入竞品 Kling 4.5、Magi-2 与 PixVerse V7",
+      "standfirst": "头部自研视频模型厂商主动在自家工作台引入多家同业旗舰模型，按镜头场景自由切换。",
+      "paragraphs": [
+        "生数科技旗下 Vidu 官方宣布，已正式在 Vidu 创作工作台内上线快手 Kling 4.5 / 4.0、Magi-2 与爱诗科技 PixVerse V7，创作者可在图生视频、参考生视频等模式中与自家 Vidu Q4 / Q3 同台切换，无需再跨平台反复导素材。"
+      ],
+      "whyItMatters": "当国产一线自研视频模型厂开始主动兼容竞争对手旗舰模型，说明行业竞争重心正从「单模型参数比拼」转向「谁能留住创作者的默认制片工作台」。",
+      "figures": [
+        "同一工作台并行覆盖 4 大模型线：Kling 4.5 主打 45 秒高动态长镜头、Magi-2 主打 30 秒音画同步参考、PixVerse V7 支持最长 60 秒连续音画与 0.1 秒级节奏控制、Vidu Q4 支持 2K/4K 与东方美学。"
+      ],
+      "caveats": [
+        "跨模型调用的积分消耗、地区开放范围与商用授权条款以 Vidu 站内各模型说明为准。"
+      ],
+      "publishedAt": "2026-12-19T13:40:00+08:00",
+      "publishedAtNote": "@ViduAI_official 官方发布帖时间为 2026-12-19 05:40 UTC（北京时间 13:40）。",
+      "sources": [
+        {
+          "name": "Vidu Official (X)",
+          "url": "https://x.com/ViduAI_official/status/2134161835490410606",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/evening-2-04.jpg",
+        "alt": "Vidu 官方上线 Kling 4.5、Magi-2 与 PixVerse V7 宣传图",
+        "credit": "@ViduAI_official 官方发布配图｜Vidu 多模型工作台",
+        "sourcePage": "https://x.com/ViduAI_official/status/2134161835490410606",
+        "retrievedFrom": "https://pbs.twimg.com/media/HZ0sMXDaMAAxAIO.jpg",
+        "retrievedAt": "2026-12-20T12:28:00Z"
+      }
+    },
+    {
+      "id": "2026-12-20-2-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "AI Drama Market",
+      "headline": "40 亿播放 AI 剧《大明，李景隆的别样人生》披露产能真相：70 集周期从 45 天压至两周，50 万创作者直面观众同质化疲劳",
+      "standfirst": "制作效率翻倍提速后，头部创作者与平台一线运营直言「好故事和差异化 IP 反而更难做」。",
+      "paragraphs": [
+        "《界面新闻》12 月 19 日报道称，全网播放超 40 亿、收藏超 400 万的 AI 剧《大明，李景隆的别样人生》导演张明宏披露，团队最初制作 70 集（约 120 分钟）耗时 45 天，如今借助新一代视频模型仅需约两周；但越来越多观众因内容高度相似而减少观看，抖音娱乐剧情 AIGC 运营亦指出门槛降低正加剧注意力分散与 IP 突围难度。"
+      ],
+      "whyItMatters": "40 亿播放爆款的真实工期数据与「观众开始看腻」的一线反馈同时出现，预示 AI 短剧/漫剧正从拼产能的流量红利期进入拼叙事和 IP 的洗牌期。",
+      "figures": [
+        "代表作 70 集、总时长约 120 分钟，全网播放超 40 亿、收藏超 400 万，制作周期由 45 天压至约 14 天；DataEye 报告显示 2026 上半年国内 AI 剧/漫剧从业者与个人创作者合计已超 50 万。"
+      ],
+      "caveats": [
+        "45 天缩至两周为单个头部成熟团队在同类体量下的实测口径，并非全行业所有题材的平均成本与周期。"
+      ],
+      "publishedAt": "2026-12-19T13:57:00+08:00",
+      "publishedAtNote": "《界面新闻》原文经新浪财经发布于北京时间 2026-12-19 13:57。",
+      "sources": [
+        {
+          "name": "界面新闻 / 新浪财经",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkerwcs0308240.shtml",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/evening-2-05.jpg",
+        "alt": "AI 视频创作平台与 AI 剧行业报道配图",
+        "credit": "界面新闻 / 新浪财经｜AI 视频创作平台护城河报道配图",
+        "sourcePage": "https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkerwcs0308240.shtml",
+        "retrievedFrom": "https://n.sinaimg.cn/sinakd20261219s/298/w700h398/20261219/d678-fa7e3010d949864acff1572251a519fc.jpg",
+        "retrievedAt": "2026-12-20T12:28:00Z"
+      }
+    },
+    {
+      "id": "2026-12-20-2-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Real-Time Video",
+      "headline": "新加坡 Xmax AI 发布实时视频编辑模型 Xmax X2.2：约 200 毫秒延迟直接改写直播摄像头画面",
+      "standfirst": "不再等提示词渲染成片，而是对实时视频流做角色替换、全套换装、Logo 保真与口型眼神追踪。",
+      "paragraphs": [
+        "新加坡初创公司 Xmax AI 通过 PR Newswire 发布实时 AI 视频模型 Xmax X2.2。与主流离线文生视频不同，X2.2 直接在约 200 毫秒延迟内对实时摄像头画面进行编辑，重点攻克近景中服装印花 Logo 融化变形、发丝糊化及口型眼神脱节等痛点，瞄准直播电商、虚拟试穿与实时影视特效预览。"
+      ],
+      "whyItMatters": "把 AI 视频从「渲染等待」拉进 200 毫秒级的「实时流式改写」，直接打开直播间实时换景换装和片场实时预演的商业落地空间。",
+      "figures": [
+        "实时流式处理延迟约 200 毫秒；支持帽子、上衣、下装一次性整套替换，近景抬臂折叠时服装 Logo 仍保持清晰可读。"
+      ],
+      "caveats": [
+        "约 200 毫秒延迟与近景画质表现目前来自厂商官方新闻稿与演示样片，尚未有独立第三方大规模压测数据。"
+      ],
+      "publishedAt": "2026-12-19T08:00:00+08:00",
+      "publishedAtNote": "PR Newswire 官方稿发布于美东时间 2026-12-18 19:00（北京时间 2026-12-19 08:00），The Manila Times 与 Laotian Times 于 12 月 19 日跟进。",
+      "sources": [
+        {
+          "name": "PR Newswire (Xmax AI)",
+          "url": "https://www.prnewswire.com/news-releases/xmax-ai-launches-x2-2-real-time-ai-video-model-that-edits-reality-instead-of-generating-it-302971795.html",
+          "role": "primary"
+        },
+        {
+          "name": "The Manila Times",
+          "url": "https://www.manilatimes.net/2026/12/19/tmt-newswire/pr-newswire/xmax-ai-launches-x22-real-time-ai-video-model-that-edits-reality-instead-of-generating-it/2494673",
+          "role": "secondary"
+        },
+        {
+          "name": "Laotian Times",
+          "url": "https://laotiantimes.com/2026/12/19/xmax-ai-launches-x2-2-real-time-ai-video-model-that-edits-reality-instead-of-generating-it/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/evening-2-06.jpg",
+        "alt": "Xmax AI X2.2 实时视频编辑官方发布视频静帧",
+        "credit": "Xmax AI / PR Newswire 官方发布视频静帧",
+        "sourcePage": "https://www.prnewswire.com/news-releases/xmax-ai-launches-x2-2-real-time-ai-video-model-that-edits-reality-instead-of-generating-it-302971795.html",
+        "retrievedFrom": "https://mmx.prnewswire.com/media/MS2055776/20261217011057EST_video_1.mp4?id=OA3136514&p=thumbnail",
+        "retrievedAt": "2026-12-20T12:28:00Z"
+      }
+    },
+    {
+      "id": "2026-12-20-2-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Creator Viral",
+      "headline": "独行创作者凭 VeniceAI 制作 2 分钟科幻预告片《Nuremberg 1561》在 X 爆火，YouTube 强制 AI 自动配音同日遭炮轰",
+      "standfirst": "个人创作者在办公室手搓出 1561 年纽伦堡天象架空历史大片预告并宣布开发长片，引发好莱坞对比与明星撞脸争议。",
+      "paragraphs": [
+        "独立创作者 @tupacabra 使用 VeniceAI 打造的 2 分钟架空历史科幻预告片《Nuremberg 1561》于 12 月 19 日登上 X 娱乐热点，并透露完整长片正在开发中。影片一方面引发「个人能否抗衡好莱坞制片成本」的热议，另一方面也因多个角色神似现实演员引发肖像权质疑；同日作者还公开炮轰 YouTube 强制对其视频启用「假英语」自动配音且客服无法关闭。"
+      ],
+      "whyItMatters": "单人 AI 预告片冲上主流社交热榜的同时，肖像撞脸与平台强制 AI 配音两大现实摩擦也同步暴露，折射出独立 AI 导演当下的红利与阻力。",
+      "figures": [
+        "预告片时长约 2 分钟（116 秒）；作者吐槽 YouTube 强制自动配音的 X 原帖获超 1,330 赞，X Trending 专题于 12 月 19 日 14:59（北京时间）持续更新。"
+      ],
+      "caveats": [
+        "《Nuremberg 1561》目前仅为概念预告片，长片开发进度、资金与发行安排尚未公布。"
+      ],
+      "publishedAt": "2026-12-19T10:00:00+08:00",
+      "publishedAtNote": "@tupacabra 发文于 2026-12-19 00:58 UTC（北京时间 08:58），@MarioNawfal 转发评述于 02:00 UTC（10:00），X News 专题更新至 06:59 UTC（14:59）。",
+      "sources": [
+        {
+          "name": "X Trending News",
+          "url": "https://x.com/i/trending/2133950260255084892",
+          "role": "primary"
+        },
+        {
+          "name": "Mario Nawfal (X)",
+          "url": "https://x.com/MarioNawfal/status/2134106449605214381",
+          "role": "secondary"
+        },
+        {
+          "name": "TUPACABRA (X)",
+          "url": "https://x.com/tupacabra/status/2134090972304998769",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/evening-2-07.jpg",
+        "alt": "AI 预告片《Nuremberg 1561》视频静帧",
+        "credit": "TUPACABRA / VeniceAI 预告片静帧（经 @MarioNawfal 发布帖）",
+        "sourcePage": "https://x.com/MarioNawfal/status/2134106449605214381",
+        "retrievedFrom": "https://pbs.twimg.com/media/HZ1fry2bgAMBNy_.jpg",
+        "retrievedAt": "2026-12-20T12:28:00Z"
+      }
+    },
+    {
+      "id": "2026-12-20-2-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Kuaishou Youth",
+      "headline": "2026 快手·AI 未来创造者挑战赛落幕：817 所高校、11,518 支团队交出超万件作品，北电学生 AI 影像《琉璃未央》亮相",
+      "standfirst": "快手联合创始人杨远熙出席大连理工大学颁奖礼，青年创作者用 AI 复原南京大报恩寺琉璃塔影像引发关注。",
+      "paragraphs": [
+        "12 月 19 日，2026 快手·AI 未来创造者挑战赛颁奖典礼在大连理工大学举行，快手联合创始人杨远熙出席。赛事共吸引全国 817 所高校 11,518 支学生团队报名、征集超 1 万件作品；其中北京电影学院学生张博程团队以 AI 影像作品《琉璃未央》将历史版画里的南京大报恩寺琉璃塔转化为可「走进去」的镜头叙事。"
+      ],
+      "whyItMatters": "全国超八百所高校与影视院校学生大规模下场参赛，说明 AI 影像与产品创作正快速进入中国高校影视与内容人才培养主干道。",
+      "figures": [
+        "覆盖全国 817 所高校、11,518 个学生团队，收到超 10,000 件作品，120 支团队入围全国总决赛。"
+      ],
+      "caveats": [
+        "赛事包含「AI 场景创想」与「AI 产品实现」两大赛道，超万件作品覆盖影像表达、硬件终端及校园公共服务等多领域，并非全部为纯影视短片。"
+      ],
+      "publishedAt": "2026-12-20T17:41:00+08:00",
+      "publishedAtNote": "颁奖礼于 2026-12-19 举行，环球网 / 新浪财经报道发布于北京时间 2026-12-20 17:41。",
+      "sources": [
+        {
+          "name": "环球网 / 新浪财经",
+          "url": "https://finance.sina.com.cn/roll/2026-12-20/doc-inkeurzu3482176.shtml",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/evening-2-08.jpg",
+        "alt": "2026 快手·AI 未来创造者挑战赛颁奖礼现场",
+        "credit": "环球网 / 新浪财经｜2026 快手·AI 未来创造者挑战赛现场",
+        "sourcePage": "https://finance.sina.com.cn/roll/2026-12-20/doc-inkeurzu3482176.shtml",
+        "retrievedFrom": "https://n.sinaimg.cn/front20261220ac/300/w720h380/20261220/6c46-b861ca63cd98e1ed6bfa34aadc0fa65c.jpg",
+        "retrievedAt": "2026-12-20T12:28:00Z"
+      }
+    },
+    {
+      "id": "2026-12-20-2-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Beijing AIGC",
+      "headline": "2026 AIGC 视听产业人才新生态大会在京收官：首创郎园全年促成超创 OPC 商单约 616 万元，现场发 48 张直通与合作卡",
+      "standfirst": "15 组作品依据广电视听量化评价指南登台展演，13 家企业现场把评审结果直接转化为用人与项目合作意向。",
+      "paragraphs": [
+        "12 月 19 日下午，2026 AIGC 视听产业人才新生态大会在北京首创·郎园 Vintage 落幕。活动依据《人工智能合成生成广电视听内容量化评价指南》对参展作品进行客观测评与专家复核，15 组覆盖历史、奇幻、悬疑与交互类型的作品登台展演，13 家企业现场向 21 位创作者发放 48 张面试直通卡与项目合作卡。"
+      ],
+      "whyItMatters": "616 万元超创 OPC 商单与 67% 推荐就业转化率，为国内个人 AI 视听创作者（OPC）的商业接单与职业化路径提供了少见的量化样本。",
+      "figures": [
+        "15 组作品登台展演，13 家企业发出 48 张直通/合作卡、21 位创作者获卡；截至 2026 年底首创郎园累计促成 OPC 商单约 616 万元、提供高校岗位 533 个、实现就业 315 人（推荐转化率 67%）。"
+      ],
+      "caveats": [
+        "616 万元商单与 315 人就业为首创郎园生态全年累计口径，不代表全国 AIGC 视听接单市场均值。"
+      ],
+      "publishedAt": "2026-12-20T14:21:00+08:00",
+      "publishedAtNote": "大会于 2026-12-19 下午落幕，新京报 / 新浪财经报道发布于北京时间 2026-12-20 14:21。",
+      "sources": [
+        {
+          "name": "新京报 / 新浪财经",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeufmy3631698.shtml",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "原文转载页未附带活动现场照片，仅含媒体默认占位图标，按规范标为无存档图片。"
+      }
+    },
+    {
+      "id": "2026-12-20-2-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Post-Production APIs",
+      "headline": "Pixazo 同步上线四款音视频后期 API：接入 Lightricks LTX 2.5 AlphaGen V2 影视抠像、WayinVideo 自动切片与 DeepMind Lyria 4",
+      "standfirst": "一个 API Key 打通透明通道 ProRes 4444 视频抠像、长视频智能找镜头切片与 48 kHz 全曲配乐生成。",
+      "paragraphs": [
+        "API 聚合平台 Pixazo 于 12 月 19 日宣布同步上线四款音视频后期与配乐接口：包括 Lightricks 推出的 LTX 2.5 AlphaGen V2（一键输出灰度遮罩与带完整 Alpha 透明通道的 ProRes 4444 MOV 抠像文件）、WayinVideo Find Moments / AI Clipping 长视频自动剪辑工具，以及 Google DeepMind 的 Lyria 4（48 kHz 立体声人声歌曲生成）。"
+      ],
+      "whyItMatters": "原生输出 ProRes 4444 带透明通道抠像与自动长剪短 API 的整合，正在把 AI 视频能力从「生成素材」进一步推入专业后期合成与宣发切片管线。",
+      "figures": [
+        "单次更新上线 4 款音视频 API；LTX 2.5 AlphaGen V2 支持最多 5 帧粗略遮罩引导主体抠像并按秒计费，Lyria 4 支持 48 kHz 立体声整曲生成。"
+      ],
+      "caveats": [
+        "Pixazo 属于第三方聚合 API 入口，底层模型能力分别源自 Lightricks、WayinVideo 与 Google DeepMind，实际商用需遵守各上游模型许可。"
+      ],
+      "publishedAt": "2026-12-19T18:00:00+08:00",
+      "publishedAtNote": "ABNewswire 官方通稿发布于 2026-12-19。",
+      "sources": [
+        {
+          "name": "ABNewswire (Pixazo)",
+          "url": "https://www.abnewswire.com/pressreleases/pixazo-adds-ltx-25-alphagen-wayinvideo-find-moments-wayinvideo-ai-clipping-and-lyria-4-apis_856317.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/evening-2-10.jpg",
+        "alt": "Pixazo 上线 LTX 2.5 AlphaGen V2 等四款音视频 API 宣传图",
+        "credit": "Pixazo / ABNewswire 官方通稿配图",
+        "sourcePage": "https://www.abnewswire.com/pressreleases/pixazo-adds-ltx-25-alphagen-wayinvideo-find-moments-wayinvideo-ai-clipping-and-lyria-4-apis_856317.html",
+        "retrievedFrom": "https://www.abnewswire.com/upload/2025/11/1761972421.jpg",
+        "retrievedAt": "2026-12-20T12:28:00Z"
+      }
+    }
+  ]
+}
