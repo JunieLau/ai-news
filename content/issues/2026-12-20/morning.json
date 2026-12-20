@@ -1,0 +1,419 @@
+{
+  "issueDate": "2026-12-20",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-20T08:15:00+08:00",
+  "retrievedThrough": "2026-12-20T08:15:00+08:00",
+  "slot": "10:00",
+  "slotNote": "按北京时间约 08:00 早报档期编发。",
+  "title": "AI新闻速报",
+  "editorsNote": "2026 年 12 月 20 日早报，覆盖过去 24—48 小时国内外综合 AI 硬新闻，共 10 条。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-20-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "DeepMind Safety",
+      "headline": "Google DeepMind 可解释性负责人 Neel Nanda 辞职转投 METR，警告 AI 进展过快恐酿「AI 切尔诺贝利」",
+      "standfirst": "领导 DeepMind 可解释性团队三年的核心学者离职转投非营利安全评估机构 METR，呼吁放慢前沿 AI 研发步伐。",
+      "paragraphs": [
+        "Google DeepMind 可解释性负责人 Neel Nanda 宣布辞职并加入非营利评估机构 METR（Model Evaluation and Threat Research）。他在 X 发文表示，行业无法按时解决 AI 安全与可解释性难题，思维链监控正在失效，模型隐藏推理与隐蔽破坏能力持续上升。",
+        "他在接受《卫报》采访时警告，前沿实验室应警惕引发招致剧烈反噬的「AI 切尔诺贝利」事故，并重申自己转投非营利机构、未持有前沿实验室个股，此举意在全力降低 AI 生存风险。"
+      ],
+      "whyItMatters": "可解释性是当前检验大模型内部真实意图的核心防线，一线负责人的公开出走加剧了业界对「能力远快于安全」的集体焦虑。",
+      "caveats": [
+        "Neel Nanda 随后在 X 澄清，目前尚未出现「AI 切尔诺贝利」时刻，其表述意在警示未来重大安全事故可能引发仓促监管与行业反噬。"
+      ],
+      "figures": [
+        "在 Google DeepMind 负责可解释性团队 3 年；离职声明截至周六晨浏览量达 780 万次"
+      ],
+      "publishedAt": "2026-12-19T10:56:00+01:00",
+      "publishedAtNote": "X 声明发于美西 12 月 18 日晚，DailyAI 于欧洲中部时间 12 月 19 日 10:56 报道。",
+      "sources": [
+        {
+          "name": "Neel Nanda (X)",
+          "url": "https://x.com/NeelNanda5/status/2134317755100803489",
+          "role": "primary"
+        },
+        {
+          "name": "DailyAI",
+          "url": "https://dailyai.com/2026/12/deepmind-neel-nanda-quits-metr-ai-chernobyl/",
+          "role": "secondary"
+        },
+        {
+          "name": "Clash Report",
+          "url": "https://clashreport.com/world/articles/neel-nanda-quits-google-deepmind-warns-ai-is-going-too-fast-for-safety-osgc3n5f5d",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/morning-01.jpg",
+        "alt": "伦敦 6 Pancras Square 的 Google 与 DeepMind 办公楼入口",
+        "credit": "Gciriani / Wikimedia（经 Clash Report）",
+        "sourcePage": "https://clashreport.com/world/articles/neel-nanda-quits-google-deepmind-warns-ai-is-going-too-fast-for-safety-osgc3n5f5d",
+        "retrievedFrom": "https://imagedelivery.net/qIvImu8MgTZD-kGvW-i83w/production.gdh/uploads/news/e56c2283-347e-45eb-a627-18a8bcf5d78d.jpg/w=1200,h=630,fit=cover,gravity=auto,quality=85",
+        "retrievedAt": "2026-12-20T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-20-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Anthropic",
+      "headline": "Anthropic 宣布在下一代 Claude Opus 封锁 LLM 预训练研究辅助，遭开发者群批「借安全打压对手」",
+      "standfirst": "Anthropic 联合创始人 Sam McCandlish 证实将限制新模型协助预训练研发，引发 X、Hacker News 与 Reddit 一边倒反对。",
+      "paragraphs": [
+        "Anthropic 联合创始人 Sam McCandlish 宣布，下一代 Claude Opus 将封锁大语言模型预训练阶段的研究辅助，涵盖预训练数据、分词器、架构与优化器等方向。触发限制时系统会明确提示用户，并允许改用旧版模型继续工作。",
+        "McCandlish 称此举旨在将模型在 AI 研发上的助推力控制在 Claude Opus 5.5 附近，防止出现失控的智能爆炸，并避免模型协助中国缩小技术差距。该决定迅速引发反竞争质疑，AI 工程师 Tejas Kumar 统计三平台 374 条反馈中，291 条反对、仅 8 条支持。"
+      ],
+      "whyItMatters": "这是头部实验室首次公开用产品级护栏限制用户借助前沿模型研发竞争模型，将「AI 安全」与「商业护城河」的边界矛盾彻底推上台面。",
+      "caveats": [
+        "Anthropic 表示金融建模、反欺诈等非 LLM 预训练研究不在封锁目标内，但承认过滤机制存在误伤可能。"
+      ],
+      "figures": [
+        "三平台统计 374 条社区反馈中 291 条反对、仅 8 条支持；研发辅助能力拟限制在 Claude Opus 5.5 水平附近"
+      ],
+      "publishedAt": "2026-12-19T12:05:00-08:00",
+      "publishedAtNote": "TechCrunch 于美西时间 12 月 19 日 12:05（北京时间 12 月 20 日 04:05）报道。",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/morning-02.webp",
+        "alt": "Anthropic 标志与科技报道配图",
+        "credit": "Leon Neal / Getty Images（经 TechCrunch）",
+        "sourcePage": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+        "retrievedFrom": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
+        "retrievedAt": "2026-12-20T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-20-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "US Chip Export",
+      "headline": "美国商务部长 Howard Lutnick 披露拟立新规：要求芯片商植入「类 GPS」软件，流入中国即自动停机",
+      "standfirst": "在参议院银行委员会就英伟达高端芯片走私展开质询后，Lutnick 称强制追踪与远程锁死新规预计未来一个月内出台。",
+      "paragraphs": [
+        "美国商务部长 Howard Lutnick 在参议院银行委员会听证会回应议员质询时透露，商务部正在起草一项强制性规则，要求芯片企业在软件层面植入类似 GPS 的定位机制。",
+        "按 Lutnick 描述，一旦受出口管制的 AI 芯片流入中国，该软件将使其自动「变砖并停机（bricks and shuts down）」，相关规定预计将在未来一个月内正式亮相。"
+      ],
+      "whyItMatters": "美方对华芯片管制正从「名单审查与流向申报」升级为「硬件/软件级远程锁死」，若落地将深刻重塑全球算力供应链与跨境云租用合规成本。",
+      "caveats": [
+        "目前规则仍处于起草阶段，英伟达与美国商务部尚未就技术可行性及具体适用范围作出进一步回应。"
+      ],
+      "figures": [
+        "Lutnick 预计新规将在未来 1 个月内出台"
+      ],
+      "publishedAt": "2026-12-18T22:33:00Z",
+      "publishedAtNote": "Fortune / Yahoo News 于 UTC 时间 12 月 18 日 22:33（北京时间 12 月 19 日 06:33）更新。",
+      "sources": [
+        {
+          "name": "Fortune / Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/howard-lutnick-wants-nvidia-install-223312469.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/morning-03.jpg",
+        "alt": "美国商务部长 Howard Lutnick 现场照片",
+        "credit": "Fortune / Yahoo News",
+        "sourcePage": "https://www.yahoo.com/news/politics/articles/howard-lutnick-wants-nvidia-install-223312469.html",
+        "retrievedFrom": "https://s.yimg.com/lo/mysterio/api/e60ae1f4fe266c58769d1e4e25ece5cb9db5f15bbff460180043f34b670be909/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffortune_175%2F871fc5e0858417c24651f74b2b6f69d8.jpg",
+        "retrievedAt": "2026-12-20T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-20-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "WAICO Shanghai",
+      "headline": "世界人工智能合作组织（WAICO）在上海正式实体化运行，王毅呼吁共筑 AI 安全技术护栏、避免无节制竞争",
+      "standfirst": "首个 AI 领域政府间国际组织召开首届理事会全体会议，300 余名代表参会，聚焦开源生态共建与风险预警。",
+      "paragraphs": [
+        "12 月 19 日，外交部长王毅在上海出席世界人工智能合作组织（WAICO）理事会全体会议并致辞，宣布该组织正式投入实体化运行。创始成员国及相关国际组织代表 300 余人出席会议。",
+        "王毅指出全球 AI 治理碎片化问题突出，呼吁各方加强技术监测、风险预警与应急响应，共同构筑保障 AI 安全的政策框架与技术护栏，避免无节制的发展和竞争，并面向全球南方国家推进开源生态与能力建设。"
+      ],
+      "whyItMatters": "在中美分别推进多边治理框架的背景下，WAICO 在上海实体化运行标志着中国主导的国际 AI 治理与开源合作机制正式落地运作。",
+      "caveats": [
+        "外媒分析指出，该组织与美国推动的芯片及 AI 供应链倡议存在治理路线分化，具体跨国技术标准与风险监测细则仍有待后续推进。"
+      ],
+      "figures": [
+        "创始成员国及国际组织代表 300 余人出席；今年 7 月设立、12 月 19 日正式实体化运行"
+      ],
+      "publishedAt": "2026-12-19T19:29:00+08:00",
+      "publishedAtNote": "澎湃新闻转外交部网站于北京时间 12 月 19 日 19:29 发布，SCMP 于 21:49 跟进。",
+      "sources": [
+        {
+          "name": "澎湃新闻 / 外交部",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34742492",
+          "role": "primary"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378722/wang-yi-calls-joint-ai-guard-rails-china-led-body-holds-first-plenary-session",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/morning-04.jpg",
+        "alt": "王毅出席世界人工智能合作组织理事会全体会议报道配图",
+        "credit": "South China Morning Post",
+        "sourcePage": "https://www.scmp.com/news/china/diplomacy/article/3378722/wang-yi-calls-joint-ai-guard-rails-china-led-body-holds-first-plenary-session",
+        "retrievedFrom": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/19/84cfb995-f229-4fcf-8f72-8f96ede8bb96_e04e0fd3.jpg?itok=2IUaP54d&v=1797687740",
+        "retrievedAt": "2026-12-20T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-20-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "FAA Aviation AI",
+      "headline": "美国联邦航空局（FAA）吹哨人向国会举报：仓促推行 AI 航路工具 SMART 令空管员「困惑且沮丧」",
+      "standfirst": "一线空管员披露 SMART 系统多次与当地专家建议冲突，质疑 FAA 在高风险公共基础设施中过快推进 AI 替代。",
+      "paragraphs": [
+        "美国联邦航空局（FAA）空中交通管制员 Michael Rejent 向国会提交吹哨人举报，批评机构仓促上线名为 SMART 的 AI 辅助系统。举报披露，今秋多起事件中该系统给出的航路建议与当地资深专家判断相矛盾。",
+        "Rejent 的律师指出，尽管 SMART 具潜在价值，但当前仓促落地增加了现场空管员的困惑与额外负担，进而抬高公众飞行风险。与此同时，FAA 局长 Bryan Bedford 正推动让 AI 接管包括高空飞机监管在内的部分空管职责。"
+      ],
+      "whyItMatters": "航空管制属于零容错的关键基础设施，该举报直接拷问政府机构在缺乏充分人机协同验证前强推 AI 落地的公共安全底线。",
+      "caveats": [
+        "上月 FAA 曾实施全国性停飞导致数千航班延误取消，官方将其归因于例行维护，局长称无证据表明与 AI 有关。"
+      ],
+      "figures": [
+        "今秋多次出现系统建议与当地专家冲突；上月全国停飞波及数千架次航班（官方否认与 AI 相关）"
+      ],
+      "publishedAt": "2026-12-19T12:43:00-08:00",
+      "publishedAtNote": "TechCrunch 于美西时间 12 月 19 日 12:43（北京时间 12 月 20 日 04:43）报道。",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/morning-05.webp",
+        "alt": "民航客机飞行照片",
+        "credit": "Mike Campbell / NurPhoto / Getty Images（经 TechCrunch）",
+        "sourcePage": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+        "retrievedFrom": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
+        "retrievedAt": "2026-12-20T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-20-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Beijing Humanoid",
+      "headline": "北京人形机器人创新中心发布量产级「天轶 3.0」并启动 5 年 30 亿元「共生计划」，平均无故障达千小时级",
+      "standfirst": "新品瞄准工业制造与仓储物流连续作业，同步发布三项具身智能模型并投入千台本体与 10 万 GPU 小时扶持生态。",
+      "paragraphs": [
+        "12 月 19 日，北京人形机器人创新中心在「万物·生」全球生态伙伴大会发布量产级通用轮式人形机器人「天轶 3.0」。新品放弃纯动作炫技，主打单臂最高负载 11 公斤、2 米全空间作业范围及千小时级平均无故障运行，配套「开物」工具链降低进厂部署门槛。",
+        "现场同步公布 Pelican-VL 3.0（百 B 级参数）、TG-WGI 与 Pelican-Unify 2.0 三项具身智能技术，并宣布未来 5 年投入 30 亿元生态资源启动「共生计划」，覆盖千台本体学术共创、10 万 GPU 小时算力扶持及亿元级标杆项目。"
+      ],
+      "whyItMatters": "国内人形机器人竞争正从跑跳演示转向工业级可靠性与生态规模化，30 亿元资源投入有望加速高校、开发者与制造车间的闭环落地。",
+      "caveats": [
+        "30 亿元为未来 5 年综合生态资源总估值（含本体、算力与项目扶持），实际量产交付节奏仍取决于工业客户验收。"
+      ],
+      "figures": [
+        "未来 5 年投入 30 亿元生态资源；千台本体学术共创；10 万 GPU 小时算力；天轶 3.0 单臂负载 11 公斤、无故障运行千小时级"
+      ],
+      "publishedAt": "2026-12-19T10:55:00+08:00",
+      "publishedAtNote": "北京日报客户端 12 月 19 日 10:55 发布，新浪科技/快科技 12 月 19 日 23:41 补充产品参数。",
+      "sources": [
+        {
+          "name": "北京日报客户端",
+          "url": "https://news.bjd.com.cn/2026/12/19/12073409.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "新浪科技 / 快科技",
+          "url": "https://finance.sina.com.cn/tech/roll/2026-12-20/doc-inkesxre0070048.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/morning-06.jpg",
+        "alt": "2026 北京人形全球生态伙伴暨品牌焕新发布会现场",
+        "credit": "北京日报客户端",
+        "sourcePage": "https://news.bjd.com.cn/2026/12/19/12073409.shtml",
+        "retrievedFrom": "https://img1.bjd.com.cn/2026/12/19/77f9cd389d5d779139d612bf7512f11a6f718108.jpg",
+        "retrievedAt": "2026-12-20T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-20-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "NVIDIA Nemotron",
+      "headline": "NVIDIA 开源智能体编程模型 Nemotron-Labs Cascade-3：300 亿参数仅激活 30 亿，Terminal Bench 2.1 达 85.3 分",
+      "standfirst": "混合 Mamba-MoE 架构支持 100 万上下文窗口，基于近百万个代码与终端环境训练，开箱适配 Claude Code 等框架。",
+      "paragraphs": [
+        "NVIDIA Research 开源面向自主编程代理的 Nemotron-Labs Cascade-3（30B-A3B）。模型采用 52 层混合 Mamba-MoE 架构，总参数 315.8 亿但每 token 仅激活 30 亿，支持 1,048,576 上下文窗口。",
+        "团队在近 100 万个软件工程、终端操作、前端开发、网络安全与 3D 创作环境中，结合 Cascade RL 与多领域在线策略蒸馏完成训练，在 Terminal Bench 2.1 拿下 85.3 分，并原生兼容 Claude Code、OpenHands、OpenCode 与 mini-swe-agent。"
+      ],
+      "whyItMatters": "以 3B 激活参数撬动 85+ 终端编程成绩，使轻量级本地硬件运行长上下文自主开发代理成为更现实的选择。",
+      "caveats": [
+        "模型专攻工具调用与编程代理，评测显示其在无工具辅助的通用常识推理上存在明显回落，完整技术报告尚未发布。"
+      ],
+      "figures": [
+        "总参数 315.8 亿、激活 30 亿；1,048,576 上下文窗口；近 100 万训练环境；Terminal Bench 2.1 得分 85.3"
+      ],
+      "publishedAt": "2026-12-18T18:00:00-08:00",
+      "publishedAtNote": "NVIDIA Research 官方页标注 Dec 18, 2026，X News 于北京时间 12 月 19 日 11:57 推送。",
+      "sources": [
+        {
+          "name": "NVIDIA Research",
+          "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+          "role": "primary"
+        },
+        {
+          "name": "i10X News",
+          "url": "https://i10x.ai/news/nvidia-nemotron-cascade-3-30b-moe-coding-agent",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/morning-07.jpg",
+        "alt": "NVIDIA Nemotron Research 官方页面视觉图",
+        "credit": "NVIDIA Research",
+        "sourcePage": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+        "retrievedFrom": "https://research.nvidia.com/labs/nemotron/images/nvidia-ai.jpg",
+        "retrievedAt": "2026-12-20T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-20-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "OpenAI Enterprise",
+      "headline": "OpenAI 推出 ChatGPT for Marketing，内置打通 Adobe、Canva、Figma、HubSpot、Slack 等近 50 款营销工具",
+      "standfirst": "新插件将品牌资产库、客户访谈与投放分析接入统一对话界面，直接切入企业市场部核心工作流。",
+      "paragraphs": [
+        "OpenAI 正式上线 ChatGPT for Marketing 插件，帮助不同规模的市场团队将单一创意延展为完整营销活动。插件可读取企业在 Slack、Notion、Dropbox、Brandfolder 等工具中的品牌规范、产品素材与客户调研。",
+        "据官方及行业梳理，该工作空间共接入近 50 款营销与协作工具（涵盖 Adobe、Canva、Figma、HubSpot、Ahrefs 等），支持在同一界面完成受众洞察、内容产出与投放复盘。"
+      ],
+      "whyItMatters": "OpenAI 正加速从通用聊天入口向垂直企业部门工作台延伸，对传统营销 SaaS 套件的交互入口形成直接整合压力。",
+      "caveats": [
+        "具体第三方应用接入权限取决于企业自身订阅方案与团队权限配置。"
+      ],
+      "figures": [
+        "接入近 50 款营销与协作工具（含 4 款 Adobe 工具及 Canva、Figma、HubSpot、Slack 等）"
+      ],
+      "publishedAt": "2026-12-18T12:00:00-08:00",
+      "publishedAtNote": "OpenAI 官方博客标注 December 18, 2026，X News 于北京时间 12 月 20 日 03:38 持续热议。",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/market-beyond-your-means/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/morning-08.png",
+        "alt": "OpenAI ChatGPT for Marketing 官方发布主图",
+        "credit": "OpenAI",
+        "sourcePage": "https://openai.com/index/market-beyond-your-means/",
+        "retrievedFrom": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
+        "retrievedAt": "2026-12-20T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-20-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Tether QVAC Grid",
+      "headline": "Tether 旗下 QVAC 开源纯 C++ 本地 AI 推理引擎 Grid（Apache 2.0），8× B300 吞吐较 SGLang 高 68%",
+      "standfirst": "剔除 Python 调度瓶颈并降低显存占用，面向医院、律所与中小企业提供高性能私有化 GPU 推理方案。",
+      "paragraphs": [
+        "Tether AI Research 宣布以 Apache 2.0 协议免费开源本地推理引擎 QVAC Grid，将此前主打端侧设备的 QVAC 生态延伸至企业自有专用 GPU 服务器。与依赖 Python 协调请求的主流引擎不同，Grid 全链路采用原生 C++ 编写，消除高并发下的 CPU 调度开销。",
+        "官方在 DeepSeek-V4.1-Flash-1214（16K 输入、1,024 输出）基准测试中，64 并发下 8 张 NVIDIA H100 输出达 7,568 tokens/s（较 vLLM 高 24%、较 SGLang 高 39%），8 张 B300 达 14,672 tokens/s（较 vLLM 高 7%、较 SGLang 高 68%），单用户响应最高提速 2.6 倍。"
+      ],
+      "whyItMatters": "纯 C++ 开源引擎在私有化高并发推理上给出显著性能增量，为对数据隐私敏感的中小机构降低了自建算力门槛。",
+      "caveats": [
+        "当前吞吐与显存优势数据来自 Tether 官方自测，涵盖特定模型与 16K 上下文配置，第三方复现与多模型生态兼容性仍有待验证。"
+      ],
+      "figures": [
+        "Apache 2.0 开源；64 并发下 8× H100 达 7,568 tok/s、8× B300 达 14,672 tok/s（较 SGLang 高 68%）；单用户最高快 2.6 倍"
+      ],
+      "publishedAt": "2026-12-18T14:00:00Z",
+      "publishedAtNote": "Tether 官方新闻稿标注 December 18, 2026，X News 于北京时间 12 月 19 日 08:33 推送。",
+      "sources": [
+        {
+          "name": "Tether",
+          "url": "https://tether.io/news/tether-introduces-qvac-grid-the-fastest-inference-engine-for-on-prem-ai/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/morning-09.png",
+        "alt": "Tether QVAC Grid 官方发布主图",
+        "credit": "Tether",
+        "sourcePage": "https://tether.io/news/tether-introduces-qvac-grid-the-fastest-inference-engine-for-on-prem-ai/",
+        "retrievedFrom": "https://tether.io/wp-content/uploads/2026/12/QVAC-Grid.png",
+        "retrievedAt": "2026-12-20T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-20-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "SZSE Financial AI",
+      "headline": "深交所主办大湾区交易所科技大会，联合多家头部券商集中发布「行业法规大模型 2.0」等 8 项金融 AI 成果",
+      "standfirst": "覆盖监管合规、投行、投研与财富管理核心业务链，头部金融机构加速推进私有化算力与智能体规模化落地。",
+      "paragraphs": [
+        "12 月 18 日，深交所主办、港交所与广期所协办的 2026 年大湾区交易所科技大会在深圳召开，连续第十年聚焦行业数智技术，本届主题为「AI 赋能与治理」，现场集中发布 8 项金融 AI 成果。",
+        "深交所推出「行业法规大模型 2.0」，支持硬件加密图谱部署保障内规数据不出域及上市公司信披指引审查；国泰海通、广发、申万宏源、银河、中信、招商证券与博时基金同步发布 7 项成果，包括 260 余个核心业务场景底座、60 余个数字员工及 48 个 Skills 与 69 个 Agent 协同驱动的投行平台。"
+      ],
+      "whyItMatters": "资本市场对合规与数据不出域要求极高，交易所与头部券商的集中交卷表明国内金融 AI 已跨过试点期，进入私有化全链路生产阶段。",
+      "caveats": [
+        "目前多数成果聚焦头部机构私有化部署，中小券商在算力底座与治理成本上的普及节奏仍有差距。"
+      ],
+      "figures": [
+        "集中发布 8 项金融 AI 成果；国泰海通覆盖 9 大领域 260+ 场景；中信上线 60+ 数字员工、千余项技能；广发集成 48 个 Skills 与 69 个 Agent"
+      ],
+      "publishedAt": "2026-12-19T16:25:00+08:00",
+      "publishedAtNote": "大会于 12 月 18 日召开，证券时报 12 月 19 日 07:55、21世纪经济报道 12 月 19 日 16:25 详细报道。",
+      "sources": [
+        {
+          "name": "21世纪经济报道",
+          "url": "https://m.21jingji.com/article/20261219/herald/2e54fe317268cb3c83dbe240a73eabb5.html",
+          "role": "primary"
+        },
+        {
+          "name": "证券时报",
+          "url": "https://stcn.com/article/detail/4388024.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "所引用权威媒体页面仅提供站点通用 Logo 或订阅横幅，无合格活动现场或成果实拍图。"
+      }
+    }
+  ]
+}
