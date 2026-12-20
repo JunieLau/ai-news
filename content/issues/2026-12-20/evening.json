@@ -1,0 +1,439 @@
+{
+  "issueDate": "2026-12-20",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "slot": "20:00",
+  "slotNote": "北京时间 12 月 20 日 20:00 档；实际截稿 20:04。聚焦 24–48 小时内的发布、榜单与当日节点。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "首版，10 条：国内与海外各 5 条，6 条主推，6 条有源图，余项标明缺图。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-20-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "AI Action",
+      "headline": "阿里云 AI 影像赛进入开幕日，18 家平台同步征片",
+      "standfirst": "18 家平台并行收片，同一届赛事不只有一个投稿入口。",
+      "paragraphs": [
+        "优酷、万兴剧厂的官方公告都把 AI Action 阿里云 AI 影像创作大赛的开幕式安排在 12 月 20 日。公告称活动面向全球创作者、设置百万级赛事奖金。平台合作的成片要求需分开看：例如 Flova 同期公布的阿里云与 HappyWan 合作赛要求成片至少两分钟，且至少七成成片时长用平台内的 HappyWan 生成。"
+      ],
+      "whyItMatters": "先选适合自己的赛道，再决定剪多长；同一个构想做成短片或连续剧，未必要投同一个入口。",
+      "figures": [],
+      "caveats": [
+        "百万级指赛事奖金，并非每部片的制作费。合作方提到柏林展映，尚未核实属于柏林电影节官方单元，不将其写为正式入围。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 20 日为公告中的开幕日；优酷和万兴剧厂在会前发出公告。",
+      "sources": [
+        {
+          "name": "优酷官方微博",
+          "url": "https://weibo.com/2/detail/5377828436838430",
+          "role": "primary"
+        },
+        {
+          "name": "万兴剧厂官方微博",
+          "url": "https://m.weibo.cn/2/detail/5377403955710679",
+          "role": "secondary"
+        },
+        {
+          "name": "Flova 参赛规则",
+          "url": "https://www.flova.ai/en/activity/flova-happywan-aliyun-video-creation/",
+          "role": "secondary"
+        },
+        {
+          "name": "OPC 中国",
+          "url": "https://opczhongguo.com/daily/2026-12-19/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/evening-01.webp",
+        "alt": "AI Action 阿里云 AI 影像创作大赛开幕式官方物料",
+        "credit": "万兴剧厂官方微博｜AI Action 开幕公告配图",
+        "sourcePage": "https://m.weibo.cn/2/detail/5377403955710679",
+        "retrievedFrom": "https://wx2.sinaimg.cn/cmw960/009Y4GVcgy1ik4rdx2a41j31hc1z4kjn.jpg",
+        "retrievedAt": "2026-12-20T12:04:04Z"
+      }
+    },
+    {
+      "id": "2026-12-20-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Citroen and BETC",
+      "headline": "雪铁龙把圣诞广告改拍成六集法语 AI 动画短剧",
+      "standfirst": "雪铁龙不只做了节日广告，而是在 TikTok 连载一部恋爱喜剧。",
+      "paragraphs": [
+        "雪铁龙和 BETC Fullsix 公布《Christmas with friends》，用日漫式动画讲嫉妒、暧昧和节日闹剧，拟人化的小车 Amilie 回家过节，意外卷入一段三角恋。品牌公告把发布分在 12 月 18 日与 22 日两批，前几集可从公告给出的法国官方 TikTok 入口打开。制作方称从试播集到整季用了一个多月，并采用内部 AI 制作工具 Vermeer。"
+      ],
+      "whyItMatters": "产品不用在第一秒解释功能；这里直接把它写成会恋爱、会吃醋的角色。这比把传统广告分割成六段更值得看。",
+      "figures": [],
+      "caveats": [
+        "一个多月为制作方口径，未披露成本、完播率或销售转化；第二批不是已经上线。"
+      ],
+      "publishedAt": "2026-12-18T22:30:00+08:00",
+      "publishedAtNote": "官方页面元数据：12 月 18 日 15:30 法国时间，即北京时间 22:30。",
+      "sources": [
+        {
+          "name": "Stellantis／雪铁龙官方公告",
+          "url": "https://www.media.stellantis.com/em-en/citroen/press/citroen-and-betc-fullsix-launch-a-christmas-romcom-micro-drama-for-citroen-ami",
+          "role": "primary"
+        },
+        {
+          "name": "雪铁龙法国 TikTok 正片",
+          "url": "https://www.tiktok.com/@citroen_fr/video/7720643660311760167",
+          "role": "secondary"
+        },
+        {
+          "name": "B&T",
+          "url": "https://www.bandt.com.au/citroen-launches-epic-manga-inspired-microdrama/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/evening-02.webp",
+        "alt": "两辆拟人化的雪铁龙 Ami 出现在节日街景",
+        "credit": "雪铁龙官方媒体图｜《Christmas with friends》",
+        "sourcePage": "https://www.media.stellantis.com/em-en/citroen/press/citroen-and-betc-fullsix-launch-a-christmas-romcom-micro-drama-for-citroen-ami",
+        "retrievedFrom": "https://www.media.stellantis.com/cache/6/9/d/7/4/69d74e2affb3129c5beb531477c528b55267a5c9.png",
+        "retrievedAt": "2026-12-20T12:04:04Z"
+      }
+    },
+    {
+      "id": "2026-12-20-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "TapTap Play",
+      "headline": "TapTap Play 把短视频推荐流改成可当场接手的游戏",
+      "standfirst": "屏幕上滑是切换作品，点一下就交给观众操作。",
+      "paragraphs": [
+        "心动 CEO、TapTap 联合创始人黄一孟公布 TapTap Play。页面把网页游戏放在类似短视频的推荐流里，观众浏览片段时可以直接接手试玩，不用先跳到另一个下载页。黄一孟称首批有数百款 AI 创作的游戏，平台和初始内容在不到一周内搭起；媒体查阅他的公开主页时，看到其个人作品页列有 124 款。"
+      ],
+      "whyItMatters": "对做互动影像的人，值得注意的是观看和操作被放到了同一个入口。观众无需先承诺玩完一局，创作者也能用开场几秒争取一次接手。",
+      "figures": [],
+      "caveats": [
+        "数量与制作速度是创始人自述，个人主页条目数不是平台总量，也不是独立检验过的品质或制作成本。"
+      ],
+      "publishedAt": "2026-12-18T20:30:00+08:00",
+      "publishedAtNote": "创始人发布帖为北京时间 12 月 18 日 20:30；官方产品页仍可查。",
+      "sources": [
+        {
+          "name": "TapTap Play 官方产品",
+          "url": "https://play.taptap.com/",
+          "role": "primary"
+        },
+        {
+          "name": "黄一孟发布帖",
+          "url": "https://x.com/DashHuang/status/2133902698764509516",
+          "role": "secondary"
+        },
+        {
+          "name": "Press The Game",
+          "url": "https://pressthegame.com/zh/news/taptap-play-ai-games-feed-2026",
+          "role": "secondary"
+        },
+        {
+          "name": "Google Play 官方应用页",
+          "url": "https://play.google.com/store/apps/details?id=com.taptap.play",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "产品页可核对互动入口，未取得可归档且足以说明该入口的官方媒体图。"
+      }
+    },
+    {
+      "id": "2026-12-20-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "M.AI Cagliari",
+      "headline": "撒丁岛首届 M.AI 从 2,896 件投稿中安排入围短片展映",
+      "standfirst": "意大利首届 M.AI 的最后一天，有入围展映，也有艺术家带作品到场。",
+      "paragraphs": [
+        "主办方称，首届 M.AI 收到来自 104 个国家和地区的 2,896 件投稿，合计超过 439 小时。卡利亚里 12 月 20 日的节目单安排入围短片放映，也列出弗兰切斯卡·菲尼的四件作品及阿莱桑德罗·巴瓦里与萨拉·阿利肖尼的《Artefatti》等特别场。另有六项奖，涵盖动画、叙事、实验与声音。"
+      ],
+      "whyItMatters": "这种分法让观众能把声音、表演和叙事拿出来分别看，不必把所有作品放在同一条写实程度的尺上。",
+      "figures": [],
+      "caveats": [
+        "颁奖排在当地 20 日 18:00，即北京时间 21 日 01:00；本期不抢报获奖者。投稿数量不是入围数量。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "以主办方 12 月 20 日当地节目单为据，未将未来颁奖视为已发生。",
+      "sources": [
+        {
+          "name": "M.AI 官方节目与奖项",
+          "url": "https://www.maifestival.org/",
+          "role": "primary"
+        },
+        {
+          "name": "FilmFreeway 主办方介绍",
+          "url": "https://filmfreeway.com/MAIINTERNATIONALAISHORTFILMFESTIVAL",
+          "role": "secondary"
+        },
+        {
+          "name": "Slop TV News",
+          "url": "https://sloptvnews.com/mai-ai-short-film-festival-cagliari-2026/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/evening-04.webp",
+        "alt": "表演者以白手套举起场记板，身后有人站在展厅内",
+        "credit": "M.AI 官方特映节目图｜Francesca Fini《SIMUL/ACTION #1》",
+        "sourcePage": "https://www.maifestival.org/",
+        "retrievedFrom": "https://www.maifestival.org/images/guest-sessions/francesca-fini-simul-action-1.webp",
+        "retrievedAt": "2026-12-20T12:04:04Z"
+      }
+    },
+    {
+      "id": "2026-12-20-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Flicker2045",
+      "headline": "黄鼠狼讨封拍成五分钟短片，《你看我像啥》破五百万播放",
+      "standfirst": "《万妖城怪谈》第四话，把一句客套话变成了满城财神。",
+      "paragraphs": [
+        "Flicker2045 的《你看我像啥》于 12 月 18 日发布，创作者在简介里标注作品使用 LibTV 制作。黄鼠狼被张大宝封成财神，三天后雷公下凡才发现多了四百个同行。飞瓜的 12 月 19 日 B 站日榜将它排在全站第二；12 月 20 日第三方采样记录约 507 万累计播放。"
+      ],
+      "whyItMatters": "这条片的招数不是单靠视觉奇观：一句话带出规则，再把同一条规则推到荒诞的规模，观众不用补课就看得懂这个世界。",
+      "figures": [],
+      "caveats": [
+        "500 万是第三方采样的 B 站累计值；飞瓜的日新增、抖音点赞不能与之相加。"
+      ],
+      "publishedAt": "2026-12-18T14:50:35+08:00",
+      "publishedAtNote": "原片北京时间 12 月 18 日 14:50；本条跟踪 19 日榜单和 20 日累计播放。",
+      "sources": [
+        {
+          "name": "Flicker2045 B站原片",
+          "url": "https://www.bilibili.com/video/BV1SzUaz1EgB",
+          "role": "primary"
+        },
+        {
+          "name": "B站站内作品页",
+          "url": "https://www.bilibili.com/list/ml117261596",
+          "role": "secondary"
+        },
+        {
+          "name": "飞瓜 B 站日榜",
+          "url": "https://bz.feigua.cn/ranking/DailyHotVideoV2/20261219/1/0.html",
+          "role": "secondary"
+        },
+        {
+          "name": "12 月 20 日第三方播放快照",
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-20/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/evening-05.webp",
+        "alt": "《你看我像啥》片名与黄鼠狼角色",
+        "credit": "Flicker2045 B站首发封面｜公开采样留存原 CDN",
+        "sourcePage": "https://lab.ytdeepsea.com/radar/2026-12-20/",
+        "retrievedFrom": "https://i1.hdslb.com/bfs/archive/67bb11708c8fb3a03497803faa3246fec5eba902.jpg",
+        "retrievedAt": "2026-12-20T12:04:04Z"
+      }
+    },
+    {
+      "id": "2026-12-20-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Chinese Poetry AI",
+      "headline": "苏轼与辛弃疾在短片里以词斗法，登 B 站热榜第二",
+      "standfirst": "一条三百万级的 AI 动画，把两位词人的诗句变成可见的动作。",
+      "paragraphs": [
+        "时命AIGC 的《苏轼×辛弃疾》以两位词人会友为起点，让词句在画面里变成异象。作者在随片说明中标注使用 Seko 生成。12 月 19 日 18:15 的 B 站榜单公开镜像将它列为第二，显示约 298 万累计播放；12 月 20 日另一个采样记录约 340 万。两次采样不能当作平台公布的日播放增量。"
+      ],
+      "whyItMatters": "它把古典文本变成观众能立刻看懂的画面规则，和直接把人物换成古装打斗不是一回事。想做跨画风动作，先让每次风格变化对应一句词或一个动作。",
+      "figures": [],
+      "caveats": [
+        "数字来自公开榜单采样，随平台刷新变化；作者未公开制作成本或完整逐镜提示词。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 19 日 18:15 榜单镜像，及 12 月 20 日后续快照；不是上传时间。",
+      "sources": [
+        {
+          "name": "时命AIGC B站原片",
+          "url": "https://www.bilibili.com/video/BV1oxmZz4EPL",
+          "role": "primary"
+        },
+        {
+          "name": "12 月 19 日榜单镜像",
+          "url": "https://ai2022.vip/?post=4674",
+          "role": "secondary"
+        },
+        {
+          "name": "12 月 20 日第三方播放快照",
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-20/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/evening-06.webp",
+        "alt": "两位古装词人相对，画面中央写有豪放",
+        "credit": "时命AIGC B站作品封面｜公开采样留存原 CDN",
+        "sourcePage": "https://lab.ytdeepsea.com/radar/2026-12-20/",
+        "retrievedFrom": "https://i2.hdslb.com/bfs/archive/c6bf33efb58eb9059707176b305e711d96709739.jpg",
+        "retrievedAt": "2026-12-20T12:04:04Z"
+      }
+    },
+    {
+      "id": "2026-12-20-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Sapporo AI Film",
+      "headline": "札幌 AI 电影节更新征片规则，已公开的混合制作影片也可投",
+      "standfirst": "札幌把门槛定在用了生成画面，而不是全片都得由 AI 做。",
+      "paragraphs": [
+        "札幌国际 AI 电影节 12 月 19 日修订的章程，接受 3 至 15 分钟、16:9、至少 1080p 的作品。实拍和电脑动画可以与生成画面混用，既有公开放映不影响资格；只用 AI 辅助剪辑或做微小修正未必符合。每片报名费 10 美元，奖项不设现金，获奖作品将由主办方在官方 YouTube 等渠道完整公开。"
+      ],
+      "whyItMatters": "做过公开发行的混合制作短片不必为了首映资格重新做一版，但应先确认自己的音乐、影像和发行授权也覆盖官方网络放映。",
+      "figures": [],
+      "caveats": [
+        "有对白须按语种规则准备日英字幕；无对白片另有豁免。部分页面仍有征片前措辞，递交时以日文规则和 FilmFreeway 为准。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "官方修订日期 12 月 19 日（日本当地），无确切钟点。",
+      "sources": [
+        {
+          "name": "札幌电影节官方章程",
+          "url": "https://www.sapporo-ai.com/en/guideline.html",
+          "role": "primary"
+        },
+        {
+          "name": "FilmFreeway 征片",
+          "url": "https://filmfreeway.com/SapporoAIFilmFestival",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "报名规则可查，未取得对应改版或本届展映的可归档官方图。"
+      }
+    },
+    {
+      "id": "2026-12-20-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "LibTV and VOGUE",
+      "headline": "VOGUE 与 LibTV 竖屏影像赛收件到最后一天，参赛需公开制作画布",
+      "standfirst": "这场竖屏竞赛不只收成片，也要求让评委看见制作步骤。",
+      "paragraphs": [
+        "LibTV 的官方活动页显示，VOGUE × LibTV 影像合伙人计划排定 12 月 20 日结束。赛事资料列出想象世界、人物造型与东方新叙事三个方向，要求至少 30 秒、9:16 的成片，并在提交时公开包含剧本、角色、分镜和视频步骤的画布。资料所列现金总奖池为 10 万元，含多个奖项，并非冠军独得。"
+      ],
+      "whyItMatters": "公开画布是有意把制作过程变成参赛内容。若已有合作方素材或还不能公开的角色设定，不应先把原项目整个公开。",
+      "figures": [],
+      "caveats": [
+        "官方页可核实结束日期，细化的时刻和奖项来自规则追踪，具体上传与素材权利要求请以活动页当时显示为准。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "北京时间 12 月 20 日为官方活动页安排的最后一天。",
+      "sources": [
+        {
+          "name": "LibTV 官方活动",
+          "url": "https://www.libtv.com/activity/78",
+          "role": "primary"
+        },
+        {
+          "name": "赛事规则追踪",
+          "url": "https://aicontest.info/contest/libtv-vogue-2026/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "活动和截稿日期可查，未取得可归档的官方活动配图。"
+      }
+    },
+    {
+      "id": "2026-12-20-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Santa Short Film",
+      "headline": "圣诞短片发布三十秒一镜生成复盘，片尾仍由团队重做",
+      "standfirst": "一条长生成可以撑起主体，但不是让导演和剪辑消失。",
+      "paragraphs": [
+        "Thorsten Meyer 公布《Santa Works From Home》及制作复盘。据作者，38 秒成片的前 30 秒来自同一次 Seedance 2.5 生成：用八张参考图固定人物和空间，把愿望清单、精灵、鹿角、热可可、时钟与起飞拆成六个动作节拍。团队检查了实际画面，发现窗帘没有如提示打开，起飞处也像跳剪，最后另做片尾。"
+      ],
+      "whyItMatters": "要做相似的一镜叙事，先把每一拍的动作写出来，再选哪些道具或动作必须在剪辑里接上。公开复盘把失败点也留了下来，便于比较。",
+      "figures": [],
+      "caveats": [
+        "30 秒指单次生成素材，不能把 38 秒成片称为完全无后期；未公布尝试次数与成本。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "作者原文标 12 月 18 日当地日期；报道的是公开复盘，而非当日生成素材。",
+      "sources": [
+        {
+          "name": "Thorsten Meyer 成片与制作复盘",
+          "url": "https://thorstenmeyerai.com/ai-work/santa-works-from-home-christmas-short-2026/",
+          "role": "primary"
+        },
+        {
+          "name": "作者发布的视频",
+          "url": "https://www.youtube-nocookie.com/embed/2phSiKpz_pc",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/evening-09.webp",
+        "alt": "圣诞老人拿着清单，缩略图标注《Santa Works From Home》",
+        "credit": "Thorsten Meyer 官方制作视频封面",
+        "sourcePage": "https://www.youtube-nocookie.com/embed/2phSiKpz_pc",
+        "retrievedFrom": "https://i.ytimg.com/vi/2phSiKpz_pc/hqdefault.jpg",
+        "retrievedAt": "2026-12-20T12:04:04Z"
+      }
+    },
+    {
+      "id": "2026-12-20-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "AKOOL Film Challenge",
+      "headline": "AKOOL 影像赛进入截稿日，官方已开放三类参赛片试看",
+      "standfirst": "没有拍成长片的世界，也可以先通过预告片接受观众检验。",
+      "paragraphs": [
+        "AKOOL 把 12 月 20 日列为收件截止日，分为虚构电影预告、完整 AI 短片、以及表现现实不可能场面的作品三类。虚构预告要求 30 至 90 秒，官方页面已列出《The Last Doctor》《The Conductor》等参赛样片及创作者入口。奖项预计在 2027 年 1 月 15 日公布。"
+      ],
+      "whyItMatters": "对只有世界设定、还没准备拍长片的创作者，预告片是一种独立交付：用不到两分钟交代谁在什么世界、为什么值得看下去。",
+      "figures": [],
+      "caveats": [
+        "官方的 50 万美元是面向创作者的整体奖励口径，不是短片冠军奖金；资格、有效投稿及奖励上限另有条件。精选参赛片不等于入围或获奖。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "官方截止日期为 12 月 20 日，未在赛事主页面确认时区与精确钟点。",
+      "sources": [
+        {
+          "name": "AKOOL 官方赛事与参赛片",
+          "url": "https://www.akool.com/aifilmchallenge?hsLang=en",
+          "role": "primary"
+        },
+        {
+          "name": "官方投稿规则",
+          "url": "https://info.akool.com/film-challenge-application",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "赛事展示作品的原帖链接可查，未找到适于归档的赛事官方图或授权剧照。"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-20T20:04:04+08:00",
+  "retrievedThrough": "2026-12-20T20:04:04+08:00"
+}
