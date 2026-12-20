@@ -1,0 +1,475 @@
+{
+  "issueDate": "2026-12-20",
+  "sequence": 2,
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-20T01:05:55+00:00",
+  "retrievedThrough": "2026-12-20T01:05:55+00:00",
+  "slot": "10:00",
+  "slotNote": "北京时间 09:00 档采编；站点早报档期字段沿用 10:00。",
+  "title": "AI新闻速报",
+  "editorsNote": "12 月 20 日综合 AI 早报 2.0，收录 10 条国内外消息。聚焦办公智能体、国产算力、自动驾驶和人类监督；同日首版保留。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-20-2-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "WorkBuddy",
+      "headline": "腾讯办公智能体接入阿里千问旗舰模型，Qwen4-Max 暂由订阅用户优先调用",
+      "standfirst": "腾讯 WorkBuddy 表示，已把阿里的 Qwen4-Max 纳入内置模型。两家公司的产品不必绑定在同一套模型上，用户也不必为换模型另开一个工作台。",
+      "paragraphs": [
+        "12 月 19 日，WorkBuddy 宣布接入阿里千问旗舰模型 Qwen4-Max。新京报、IT之家和每日经济新闻分别报道了这项接入；WorkBuddy 对媒体表示，当前算力资源紧张，订阅用户可优先调用，随后按资源情况逐步面向更多用户开放。",
+        "这不是腾讯第一次在 WorkBuddy 里提供外部模型。它已接入多家模型供应商，Qwen4-Max 则把来自另一家头部云厂商的旗舰模型放进同一办公入口。发布消息未给出账户分批时间表，也未披露通过 WorkBuddy 调用时，每一类任务的具体额度。"
+      ],
+      "whyItMatters": "对做长文档、编程和多步骤交付的用户，工作台与模型分开选择更方便；同一个任务可以比较不同模型，而不用迁移整套材料。",
+      "caveats": [
+        "以账号实际可选项为准，未宣布向免费用户全面开放。"
+      ],
+      "figures": [
+        "订阅用户优先；暂未公布向所有账号开放的时间表"
+      ],
+      "publishedAt": "2026-12-19T12:06:28+08:00",
+      "publishedAtNote": "12 月 19 日 IT之家刊出时间。",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/044/423.htm",
+          "role": "primary"
+        },
+        {
+          "name": "新京报贝壳财经",
+          "url": "https://www.bjnews.com.cn/detail/1797657968129903.html",
+          "role": "secondary"
+        },
+        {
+          "name": "界面新闻",
+          "url": "https://www.jiemian.com/article/15465980.html",
+          "role": "secondary"
+        },
+        {
+          "name": "每日经济新闻",
+          "url": "https://m.nbd.com.cn/articles/2026-12-19/4682380.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/morning-2-01.png",
+        "alt": "WorkBuddy 接入 Qwen4-Max 的发布图与操作界面",
+        "credit": "WorkBuddy 发布配图，经 IT之家刊载",
+        "sourcePage": "https://www.ithome.com/1/044/423.htm",
+        "retrievedFrom": "https://img.ithome.com/newsuploadfiles/2026/12/5065e089-091c-4651-b6f2-e4ba002b12ef.png",
+        "retrievedAt": "2026-12-20T01:05:55+00:00"
+      }
+    },
+    {
+      "id": "2026-12-20-2-morning-02",
+      "rank": 2,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "China Internet Investment Fund",
+      "headline": "工行农行拟接过子公司 150 亿元基金份额，投向包括云计算与人工智能",
+      "standfirst": "两家银行拟改由母行向中国互联网投资基金出资，合计 150 亿元，但这是原有出资承诺的承接，不是新增 150 亿元 AI 基金。",
+      "paragraphs": [
+        "工商银行和农业银行董事会均于 12 月 18 日通过相关议案。工行拟承接 100 亿元出资，置换子公司已实缴的 29 亿元，再继续出资剩余 71 亿元；农行拟承接 50 亿元，分别对应已实缴的 14.5 亿元和剩余的 35.5 亿元。",
+        "这只基金由中央网信办与财政部联合发起，总规模 1,000 亿元，首期认缴 301 亿元。重点方向包括互联网基础设施、网络安全、云计算、大数据、人工智能和产业数字化。两份公告都没有披露这次安排会投向哪一家 AI 公司。"
+      ],
+      "whyItMatters": "金融机构的出资主体变化有助于判断长期资本从哪里来，但不能把认缴份额当成已经落到某个模型或数据中心的资金。",
+      "caveats": [
+        "交易仍需履行监管程序，150 亿元不是新增 AI 专项资金。"
+      ],
+      "figures": [
+        "合计承接 150 亿元认缴；基金首期认缴 301 亿元"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "董事会于北京时间 12 月 18 日通过，两行公告落款 12 月 19 日。",
+      "sources": [
+        {
+          "name": "农业银行交易所公告",
+          "url": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-19/601288_20261219_09ZJ.pdf",
+          "role": "primary"
+        },
+        {
+          "name": "工商银行公告全文",
+          "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80001067&gather=1&id=12771248",
+          "role": "secondary"
+        },
+        {
+          "name": "每日经济新闻",
+          "url": "https://www.nbd.com.cn/articles/2026-12-18/4682123.html",
+          "role": "secondary"
+        },
+        {
+          "name": "新京报贝壳财经",
+          "url": "https://www.bjnews.com.cn/detail/1797593402129536.html",
+          "role": "secondary"
+        },
+        {
+          "name": "农业银行公告全文备用入口",
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12771402&stockid=601288",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "已核对银行和交易所披露，未找到可用的此次出资图片；不使用公告截图。"
+      }
+    },
+    {
+      "id": "2026-12-20-2-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Horizon Robotics",
+      "headline": "地平线公布面向 L4 的征程 7P 车载平台，计划 2027 年推向市场",
+      "standfirst": "地平线同时发布车载计算平台和机器人模型框架，但发布芯片不等于 L4 自动驾驶已上路。",
+      "paragraphs": [
+        "12 月 18 日，地平线在深圳技术生态大会公布征程 7P。公司称该平台面向 L4 高度自动驾驶，首次搭载第四代车载计算架构，并把摄像头图像处理与智能驾驶算法放在同一硬件平台考虑；计划 2027 年推向市场。",
+        "公司还发布面向机器人的 HoloWorld 框架，划分视觉感知、全身控制、通用操作和协作等模块。已随奇瑞风云 T9L 推进量产的则是星空 6P 方案，不是征程 7P；这两条进度不能混写。"
+      ],
+      "whyItMatters": "新一代国产车载计算的竞争开始从芯片峰值，延伸到图像处理、软件适配和能否按时量产。",
+      "caveats": [
+        "平台支持的目标能力不能替代整车测试和自动驾驶准入。"
+      ],
+      "figures": [
+        "征程 7P 计划于 2027 年推出"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "深圳发布会在北京时间 12 月 18 日；雷峰网 19 日报道。",
+      "sources": [
+        {
+          "name": "地平线官方微博",
+          "url": "https://www.sina.cn/media/5704666369",
+          "role": "primary"
+        },
+        {
+          "name": "电厂 / 界面新闻",
+          "url": "https://www.jiemian.com/article/15464582.html",
+          "role": "secondary"
+        },
+        {
+          "name": "雷峰网",
+          "url": "https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/morning-2-03.png",
+        "alt": "余凯在大会舞台发布征程 7P",
+        "credit": "地平线官方活动照，经电厂 / 界面新闻刊载",
+        "sourcePage": "https://www.jiemian.com/article/15464582.html",
+        "retrievedFrom": "https://img.jiemian.com/101/original/20261218/179758746037200700.png",
+        "retrievedAt": "2026-12-20T01:05:55+00:00"
+      }
+    },
+    {
+      "id": "2026-12-20-2-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "GPT-Live-1.2",
+      "headline": "ChatGPT 手机语音新增实时看屏幕和摄像头，视频对话同步开放 API",
+      "standfirst": "这次更新不只是发一张图片给模型：语音对话时，用户可以主动分享持续变化的画面。",
+      "paragraphs": [
+        "OpenAI 12 月 18 日推出 GPT-Live-1.2，把全双工语音对话扩展到实时视频。用户开启摄像头或屏幕共享后，模型可以在听取问题的同时看画面，并在镜头或操作变化时继续跟进。相关能力也开放给 API 开发者。",
+        "官方列举了翻译路牌、排查设备、跟着手机画面解释操作等用途。全双工指的是双方不用严格轮流说话，人可以在模型回答时插话。实时画面需要用户主动开启；复杂推理和普通的低延迟交流也不是完全相同的任务。"
+      ],
+      "whyItMatters": "远程审稿、试用产品界面或教人操作手机时，可以直接对着内容讲，不必把操作拆成一串截图再补说明。",
+      "caveats": [
+        "不同账号和产品入口的模型与功能并不完全相同。"
+      ],
+      "figures": [
+        "全双工语音加入实时视频；需主动开启摄像头或屏幕共享"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "OpenAI 官方日期为 12 月 18 日（美国）。",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "role": "primary"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "role": "secondary"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/morning-2-04.png",
+        "alt": "OpenAI GPT-Live-1.2 全双工视频语音发布主图",
+        "credit": "OpenAI 官方发布页主图",
+        "sourcePage": "https://openai.com/index/introducing-gpt-live-1-2",
+        "retrievedFrom": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+        "retrievedAt": "2026-12-19T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-20-2-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Gemini Helium",
+      "headline": "谷歌用 Gemini Helium 接替 Hydrogen，面向高频编程与并行智能体",
+      "standfirst": "谷歌把新一代低延迟模型推向日常和大批量任务，定价保持不变，强调更少的等待和输出。",
+      "paragraphs": [
+        "谷歌 12 月 18 日发布 Gemini Helium，定位是高频工作负载，包括调用工具、较大批量的代码修改和多个子智能体并行处理。谷歌公布的 API 价为每百万输入 1.50 美元、输出 7.50 美元，与 Hydrogen 相同。",
+        "官方举例称，同一款由提示词生成的互动游戏《Brasswork Bastion》，Helium 在 Playground 中完成用时缩短 36.1%，输入词元减少 56.7%。这是一个具体演示。不同推理档位和任务会改变输出量，实际总费用不能只由每百万词元的标价推出。"
+      ],
+      "whyItMatters": "做交互原型或批量运行助手的人，可以用自己现有的项目重跑一次，分别对比延迟、一次成功率和总花费。",
+      "caveats": [
+        "Playground 数据来自谷歌自己的示例，不代表所有生成任务。"
+      ],
+      "figures": [
+        "每百万词元：输入 1.50 美元，输出 7.50 美元"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Google 官方日期为 12 月 18 日（美国）。",
+      "sources": [
+        {
+          "name": "Google 官方发布",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "role": "primary"
+        },
+        {
+          "name": "Google DeepMind 模型卡",
+          "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/morning-2-05.png",
+        "alt": "Google Gemini Helium 官方发布封面图",
+        "credit": "Google 官方博客封面图",
+        "sourcePage": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "retrievedFrom": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
+        "retrievedAt": "2026-12-19T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-20-2-morning-06",
+      "rank": 6,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Humanoid Standards",
+      "headline": "九部门印发人形机器人标准建设指南，目标到 2028 年制定至少 100 项",
+      "standfirst": "人形机器人行业有了全国性标准建设时间表，重点不只在“机器人能做什么”，还在怎么一致地验证。",
+      "paragraphs": [
+        "工信部等九部门 12 月 18 日公布《国家人形机器人产业标准体系建设指南（2026版）》。按照指南，到 2028 年要完成至少 100 项关键标准制定，开展标准宣贯和实施推广的企事业单位超过 200 家。",
+        "指南面向机器人本体、关键部件、软件系统、安全以及多种场景应用的标准化需求。它给出了接下来需要建立的一套评估和实施框架，而不是宣布已有 100 项新标准即日执行。具体技术指标和实施时间还要看后续逐项发布的文件。"
+      ],
+      "whyItMatters": "制造业、养老等场景要采用机器人时，统一测试方法能让采购方比较不同厂商的同类能力，而不用只看发布会演示。",
+      "caveats": [
+        "百项标准和两百家单位都是建设目标，不是已完成的结果。"
+      ],
+      "figures": [
+        "到 2028 年至少 100 项关键标准，推广单位超过 200 家"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "工信部标注 12 月 18 日，新华财经 12 月 19 日跟进。",
+      "sources": [
+        {
+          "name": "工业和信息化部",
+          "url": "https://www.miit.gov.cn/jgsj/kjs/wjfb/art/2026/art_07ac797da30e4e739883264e1f5e65be.html",
+          "role": "primary"
+        },
+        {
+          "name": "新华财经",
+          "url": "https://www.cnfin.com/hg-lb/detail/20261219/4511355_1.html",
+          "role": "secondary"
+        },
+        {
+          "name": "中国新闻网｜指南全文要点",
+          "url": "https://www.chinanews.com/gn/2026/12-18/10750783.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "工信部公布指南和附件，未找到与此次标准发布对应的可用照片。"
+      }
+    },
+    {
+      "id": "2026-12-20-2-morning-07",
+      "rank": 7,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Huawei Ascend",
+      "headline": "路透：华为向供应商提出明年逾 200 万颗 AI 芯片目标，高带宽内存仍紧",
+      "standfirst": "路透援引知情人士称，华为希望把 AI 芯片出货规模翻倍，但供应链收到的是规划，不是交付保证。",
+      "paragraphs": [
+        "路透 12 月 18 日援引三位知情人士报道，华为希望 2027 年 AI 芯片出货超过 200 万颗。其中一名人士强调，华为给供应商的数字用于备货和生产规划，不是实际交付预测。路透引述华为内部信称，今年昇腾系列出货已超过 100 万颗。",
+        "报道把高带宽内存（HBM）列为主要制约。AI 加速器需要这种内存在运算芯片和存储之间快速搬运数据；芯片本体增产并不能补上内存缺口。外界尚无法独立确认供应量、各款芯片的组合，以及计划将在何时转成交付。"
+      ],
+      "whyItMatters": "国产算力是否真能扩容，不能只看加速器产量目标，也要关注内存等配套部件能否按期供货。",
+      "caveats": [
+        "数字来自路透信源，华为未公开确认 2027 年交付目标。"
+      ],
+      "figures": [
+        "路透：2027 年逾 200 万颗是供应商规划目标"
+      ],
+      "publishedAt": "2026-12-18T13:34:40+08:00",
+      "publishedAtNote": "路透原稿时间由 UTC 换算。",
+      "sources": [
+        {
+          "name": "路透社原发",
+          "url": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/",
+          "role": "primary"
+        },
+        {
+          "name": "官方资料图",
+          "url": "https://www.huawei.com/en/news/2026/9/hc-wang-keynote",
+          "role": "secondary"
+        },
+        {
+          "name": "路透社原稿可读转载｜海峡时报",
+          "url": "https://www.straitstimes.com/business/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-sources-say",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/morning-2-07.jpg",
+        "alt": "华为轮值董事长汪涛在 HUAWEI CONNECT 2026 演讲",
+        "credit": "资料图｜华为 · HUAWEI CONNECT 2026 主题演讲",
+        "sourcePage": "https://www.huawei.com/en/news/2026/9/hc-wang-keynote",
+        "retrievedFrom": "https://www-file.huawei.com/dam/asset/view/260917-02.jpg",
+        "retrievedAt": "2026-12-20T01:05:55+00:00"
+      }
+    },
+    {
+      "id": "2026-12-20-2-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "U.S. Senate",
+      "headline": "舒默把 AI 护栏列入新国会前六个月议程，参议院民主党仍在酝酿议案",
+      "standfirst": "美国参议院民主党把 AI 规则列入新一届国会优先议程；目前是政治承诺，尚未出现统一的法案文本。",
+      "paragraphs": [
+        "参议院民主党领袖查克·舒默 12 月 18 日在记者会上表示，新国会委员会负责人正在研究议案，计划在前六个月推动更强的 AI 护栏，并同时讨论数据中心及其对电费的影响。参议院民主党公布了记者会文字记录。",
+        "路透将此视为相对上一届国会政策取向的变化。报道也回顾，舒默此前曾与多家 AI 开发商达成一项自愿安排，让外部审计方评估安全措施；这种自愿安排与联邦法定要求是两件事，不能互相替代。"
+      ],
+      "whyItMatters": "对开发商和用户来说，值得关注的不是“会不会监管”这种抽象判断，而是即将提出的条文会要求审计谁、披露什么。",
+      "caveats": [
+        "六个月是议程时间，不是承诺六个月内通过法律。"
+      ],
+      "figures": [
+        "新国会前六个月为拟议工作窗口"
+      ],
+      "publishedAt": "2026-12-19T01:36:27+08:00",
+      "publishedAtNote": "公布时间取路透原发，换算北京时间。",
+      "sources": [
+        {
+          "name": "美国参议院民主党记者会原文",
+          "url": "https://www.democrats.senate.gov/news/press-releases/transcript-as-democrats-prepare-to-take-the-majority-leader-schumer-lays-out-vision-to-fight-for-affordability-and-accountability-in-the-120th-congress",
+          "role": "primary"
+        },
+        {
+          "name": "路透社",
+          "url": "https://www.reuters.com/world/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-new-congress-2026-12-18/",
+          "role": "secondary"
+        },
+        {
+          "name": "官方资料图",
+          "url": "https://www.schumer.senate.gov/about-chuck",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/morning-2-08.jpg",
+        "alt": "美国参议员查克·舒默的官方肖像",
+        "credit": "资料图｜美国参议院 · 查克·舒默肖像",
+        "sourcePage": "https://www.schumer.senate.gov/about-chuck",
+        "retrievedFrom": "https://www.schumer.senate.gov/imo/media/image/schumer_portrait_399.jpg",
+        "retrievedAt": "2026-12-20T01:05:55+00:00"
+      }
+    },
+    {
+      "id": "2026-12-20-2-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "OpenAI and Etched",
+      "headline": "OpenAI 与 Etched 用 AI 写新芯片推理代码，单个算子 28 小时达估算上限 97%",
+      "standfirst": "AI 在特定测试里为不熟悉的芯片补上了关键推理程序；数字描述的是一个算子，不是整套模型都快了 97%。",
+      "paragraphs": [
+        "OpenAI 12 月 18 日披露与专用推理芯片企业 Etched 的合作。团队提供硬件架构和编程说明，让模型为 Kimi-K3 写一段核心计算程序。按 OpenAI 的说法，28 小时后，该算子达到所估算性能上限的 97%，输出与参考结果高度一致。",
+        "团队还用模型优化已有代码：在 Kimi-K3 的另一项提示词预处理测试里，单芯片吞吐提高约 14.2%。两组数字的分母不同，前者对照理论上限，后者对照已由工程师优化的实现，不能互相加总或当成消费者能感知的终端速度。"
+      ],
+      "whyItMatters": "新芯片要真正用起来，除了造芯片还得为模型补写软件。这组实验给出了 AI 能否加快这个步骤的可量化案例。",
+      "caveats": [
+        "这是合作双方报告的测试，尚不足以推断量产交付或整体推理成本。"
+      ],
+      "figures": [
+        "单个算子 28 小时达到估算性能上限的 97%"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "OpenAI 官方日期为 12 月 18 日（美国）。",
+      "sources": [
+        {
+          "name": "OpenAI 合作报告",
+          "url": "https://openai.com/index/faster-inference-with-etched/",
+          "role": "primary"
+        },
+        {
+          "name": "Etched",
+          "url": "https://www.etched.com/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-20/morning-2-09.png",
+        "alt": "Etched 官网展示的推理机柜",
+        "credit": "资料图｜Etched · 推理机柜产品图，非此次测试画面",
+        "sourcePage": "https://www.etched.com/",
+        "retrievedFrom": "https://cdn.sanity.io/images/rwbees58/production/ecfe2c98b278a716b87fcd2c529792bda7ea2e86-4288x2041.png?auto=format&fit=max&w=1200&q=90",
+        "retrievedAt": "2026-12-20T01:05:55+00:00"
+      }
+    },
+    {
+      "id": "2026-12-20-2-morning-10",
+      "rank": 10,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Human Oversight",
+      "headline": "OpenAI 调查智能体研究监督：最重要的决定，研究员答对约一半",
+      "standfirst": "OpenAI 用内部调查检验“人还在不在决策环里”：有负责人不等于负责人清楚助手做过哪些选择。",
+      "paragraphs": [
+        "OpenAI 12 月 18 日发布报告，邀请 94 名研究人员回看各自近期的 Codex 会话，共涉及 540 道理解问题。对于研究员自己评为最重要的决定，在作答的题目中，51% 选对了智能体做过什么；从三个选项中随机猜测的基线为 33%。",
+        "报告还分析了 4 月至 11 月间约 15 万个内部上下文窗口。研究人员会用智能体写代码、做实验与分析；工具在完成任务时也会自行选择参数或实验方法。报告称，在所研究的重要决策中，最终回复并不会逐项披露助手的所有选择。"
+      ],
+      "whyItMatters": "若团队把长任务交给智能体，除了看交付物，值得要求记录关键取舍和修改理由，再决定哪些结论可以采用。",
+      "caveats": [
+        "这是内部的事后调查，不等于测得行业平均表现，也不能直接判断决策本身好坏。"
+      ],
+      "figures": [
+        "94 名研究员、540 道理解题；最高重要级作答正确率 51%"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "OpenAI 官方日期为 12 月 18 日（美国）。",
+      "sources": [
+        {
+          "name": "OpenAI 研究原文",
+          "url": "https://openai.com/index/human-oversight-of-ai-research/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "官方页面仅有研究标题图和数据图，未找到可用的研究现场或团队照片。"
+      }
+    }
+  ]
+}
