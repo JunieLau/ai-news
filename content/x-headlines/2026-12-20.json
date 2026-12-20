@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-20",
+  "note": "本期核实 9 条，不限 AI。12 月 20 日约 18:47（上海）采集 XTrends Worldwide 同一快照，来源标示更新于 Dec 20, 9:52 AM，未明示时区。按 Tweets 栏整数降序；来源的近 24 小时追踪窗口不等于单个热词的完整计数窗口。所列是快照发帖量，不是观看量、人数或 X 官方全站榜。只收能核实事件及代表帖的话题，同一事项不叠加热词。",
+  "measurement": "https://www.xtrends.today/en/?by=posts",
+  "metricLabel": "帖 · 同一快照",
+  "stories": [
+    {
+      "posts": 245668,
+      "trend": "REBORN",
+      "headline": "《家庭教师 REBORN!》确认制作新动画",
+      "summary": "动画官方于 12 月 20 日确认新项目启动，并发布特报影片。官方还没公布播出日期，也未说明是续作还是重制。与日文热词「リボーン」合并，不叠加。",
+      "post": "https://x.com/khreborn_anime/status/2134485542234689681",
+      "primary": "https://khreborn-anime.jp/news/",
+      "preview": {
+        "text": "官方原帖发布天野明新绘插图和手写留言。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "image": "2026-12-20/x-world-khreborn.webp",
+        "imageSource": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/HZ82Vvkb0AANfuI.jpg",
+        "alt": "《家庭教师 REBORN!》确认制作新动画：电ファミ采访报道配图",
+        "imageLabel": "电ファミ采访报道配图"
+      }
+    },
+    {
+      "posts": 137481,
+      "trend": "#TeeTeeGraduationCelebration",
+      "headline": "泰国艺人 TeeTee 举办毕业庆祝活动",
+      "summary": "Domundi 公布活动在曼谷 Union Mall 的 Union Hall 2 举行。相关品牌标签及粉丝口号未叠加。",
+      "post": "https://x.com/DomundiTV/status/2133014634072568295",
+      "primary": "https://xitter.gq/DomundiTV/status/2133014634072568295",
+      "preview": {
+        "text": "经纪方原帖说明粉丝应援摊位登记和活动地点。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖"
+      }
+    },
+    {
+      "posts": 114488,
+      "trend": "Davido",
+      "headline": "Davido 在拉各斯演出《ORIADÉ》",
+      "summary": "Channels Television 报道了拉各斯驻演及现场嘉宾。Davido 属于人名热词，发帖计数并非专门统计演唱会讨论。",
+      "post": "https://x.com/davido/status/2133618229826248981",
+      "primary": "https://www.teapawt.net/davido/status/2133618229826248981",
+      "preview": {
+        "text": "Davido 本人原帖预告连续三晚的驻演。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖"
+      }
+    },
+    {
+      "posts": 95459,
+      "trend": "OHAE WINTER MARKET",
+      "headline": "OhAe 亮相泰国 Bang Yai 冬日市集",
+      "summary": "Domundi 的活动日程将 OhAe 的亮相安排在 Lotus’s Bang Yai。它与前一天的 BabyLOLO 场次是不同节目。",
+      "post": "https://x.com/DomundiTV/status/2134544922451796149",
+      "primary": "https://mythai.online/en/events/winter-market/",
+      "preview": {
+        "text": "经纪方发帖介绍 OhAe 在冬日市集的亮相。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "image": "2026-12-20/x-world-ohae.webp",
+        "imageSource": "https://pbs.twimg.com/media/HZ6n63xa0AAHxRf.jpg",
+        "alt": "OhAe 亮相泰国 Bang Yai 冬日市集：Domundi 当日活动日程图",
+        "imageLabel": "Domundi 当日活动日程图"
+      }
+    },
+    {
+      "posts": 72341,
+      "trend": "JUNIORMARK SUNNYMOON 4EVER",
+      "headline": "JuniorMark 澳门粉丝演唱会加场",
+      "summary": "澳门百老汇舞台日程列出 12 月 19 日首场和 20 日加场。",
+      "post": "https://x.com/GMMTV/status/2118667572426264970",
+      "primary": "https://www.broadwaymacau.com.mo/event/juniormark-sunnymoon-fancon-macau/",
+      "preview": {
+        "text": "GMMTV 原帖确认首场售罄后增加周日场。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖"
+      }
+    },
+    {
+      "posts": 39184,
+      "trend": "#UllaveeConcertLIVED1",
+      "headline": "Ullavee 演唱会展开宣传行程",
+      "summary": "GMMTV 安排 12 月 20–21 日进行媒体宣传；正式演唱会是 2027 年 2 月 27–28 日，并非今天。Perth 的同一宣传行程热词不重复计数。",
+      "post": "https://x.com/GMMTV/status/2133479815378247973",
+      "primary": "https://www.thaiticketmajor.com/concert/ullavee-love-beyond-time-concert.html",
+      "preview": {
+        "text": "GMMTV 原帖区分宣传档期、正式演出及开票安排。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "image": "2026-12-20/x-world-ullavee.webp",
+        "imageSource": "https://www.thaiticketmajor.com/img_poster/prefix_1/0980/6980/ullavee-love-beyond-time-concert-6b21240d515f7-l.jpg",
+        "alt": "Ullavee 演唱会展开宣传行程：官方票务海报",
+        "imageLabel": "官方票务海报"
+      }
+    },
+    {
+      "posts": 38756,
+      "trend": "LENAMIU MAGIC IN HK",
+      "headline": "LenaMiu 香港首场见面会系列增开周日场",
+      "summary": "主办方称 12 月 19 日场售罄后，在香港 TIDES 加开 12 月 20 日演出。",
+      "post": "https://x.com/legendentmt/status/2123989891327336872",
+      "primary": "https://asiangl.com/event/lenamiu-hong-kong-fan-meeting-additional-show-tides-december-20-2026/",
+      "preview": {
+        "text": "主办方原帖以中英文公布加场地点及售票信息。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖"
+      }
+    },
+    {
+      "posts": 36742,
+      "trend": "真空ジェシカ",
+      "headline": "日本 M-1 漫才大赛进入决赛日",
+      "summary": "朝日电视台节目表列出当晚决赛及选手真空ジェシカ。复活赛、选手名和决赛相关热词不叠加。",
+      "post": "https://x.com/M1GRANDPRIX/status/2134578111094436254",
+      "primary": "https://abc-magazine.asahi.co.jp/post-92976/",
+      "preview": {
+        "text": "赛事代表帖公布败者复活赛分组晋级名单，并非决赛结果。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-20/x-world-m1.webp",
+        "imageSource": "https://abc-magazine.asahi.co.jp/wp-content/uploads/2026/11/92a6c4d15d3fb26d4f4c5130e45f10d5-2.png",
+        "alt": "日本 M-1 漫才大赛进入决赛日：ABC 电视台赛事主视觉",
+        "imageLabel": "ABC 电视台赛事主视觉"
+      }
+    },
+    {
+      "posts": 33006,
+      "trend": "#にじきみ_Prism",
+      "headline": "彩虹社 Girls Idol Festival 举行大阪 Prism 场",
+      "summary": "第二天的 Prism Stage 在大阪 INTEX 5 号馆开演，阵容与前一天 Iris Stage 不同。",
+      "post": "https://x.com/nijisanji_app/status/2134521721441169881",
+      "primary": "https://www.nijisanji.jp/events/nijikimi/",
+      "preview": {
+        "text": "彩虹社官方代表帖发布 Prism Stage 演前准备，并附活动页。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-20/x-world-prism.webp",
+        "imageSource": "https://www.nijisanji.jp/events/nijikimi/assets/images/common/ogp-image.png",
+        "alt": "彩虹社 Girls Idol Festival 举行大阪 Prism 场：彩虹社官方活动主视觉",
+        "imageLabel": "彩虹社官方活动主视觉"
+      }
+    }
+  ]
+}
