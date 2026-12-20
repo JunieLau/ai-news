@@ -105,6 +105,11 @@
           "name": "新京报贝壳财经",
           "url": "https://www.bjnews.com.cn/detail/1797593402129536.html",
           "role": "secondary"
+        },
+        {
+          "name": "农业银行公告全文备用入口",
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12771402&stockid=601288",
+          "role": "secondary"
         }
       ],
       "image": {
@@ -282,6 +287,11 @@
           "name": "新华财经",
           "url": "https://www.cnfin.com/hg-lb/detail/20261219/4511355_1.html",
           "role": "secondary"
+        },
+        {
+          "name": "中国新闻网｜指南全文要点",
+          "url": "https://www.chinanews.com/gn/2026/12-18/10750783.shtml",
+          "role": "secondary"
         }
       ],
       "image": {
@@ -319,6 +329,11 @@
         {
           "name": "官方资料图",
           "url": "https://www.huawei.com/en/news/2026/9/hc-wang-keynote",
+          "role": "secondary"
+        },
+        {
+          "name": "路透社原稿可读转载｜海峡时报",
+          "url": "https://www.straitstimes.com/business/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-sources-say",
           "role": "secondary"
         }
       ],
