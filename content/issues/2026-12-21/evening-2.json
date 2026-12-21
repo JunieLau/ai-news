@@ -1,0 +1,425 @@
+{
+  "issueDate": "2026-12-21",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "slot": "20:00",
+  "slotNote": "北京时间 12 月 21 日 20:00 档第二期；优先近 24 小时，最远不超过 48 小时。",
+  "title": "AI电影与视频速报",
+  "sequence": 2,
+  "editorsNote": "同日第一期电影晚报已上线，本期为第二期 21-2，按独立判断编排 10 条（6 条主推、4 条备选），涵盖 Timothée Chalamet 的 SNL 反 AI 发言获美国国会政要力挺、Denis Villeneuve 确认《Dune: Part Three》全片零 AI、字节跳动全面开放 Seedance 2.6 API 并取消 480p 草稿模式、Higgsfield 发布 Anime Studio、PJ Accetturo 公开 1.95 万美元 Seedance 2.6 短片账单与脚本，以及澎湃新闻披露国产视频模型年末 69% 份额与 200 亿融资格局。",
+  "showSendShortlist": true,
+  "updatedAt": "2026-12-21T20:26:00+08:00",
+  "retrievedThrough": "2026-12-21T20:26:00+08:00",
+  "stories": [
+    {
+      "id": "2026-12-21-2-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Hollywood & Congress",
+      "headline": "Timothée Chalamet 的 SNL 反 AI 发言破圈华盛顿：Elizabeth Warren、Chuck Schumer 等美国政要公开力挺「100% 正确」",
+      "standfirst": "影星在全美直播收尾的即兴呼吁 24 小时内发酵为美国国会 AI 护栏立法的公开造势。",
+      "paragraphs": [
+        "Timothée Chalamet 在 NBC《Saturday Night Live》圣诞特辑谢幕脱稿呼吁为 AI「装上护栏」后，美国参议员 Elizabeth Warren、参议院民主党领袖 Chuck Schumer 及加州众议员 Sara Jacobs 于 12 月 20 日相继在社媒公开发声力挺。Schumer 称 Chalamet「100% 正确」，并表示新国会将把强有力且持久的 AI 护栏立法列为优先事项；Jacobs 借机推销其两党提案 SAFE AI Act。"
+      ],
+      "whyItMatters": "一线好莱坞明星的即兴反 AI 表态迅速被华盛顿核心立法者接棒放大，意味着影视圈的 AI 焦虑正直接转化为美国联邦层面的监管政治筹码。",
+      "figures": [
+        "Variety 于美西时间 12 月 20 日 12:17（北京时间 12 月 21 日 04:17）报道；Elizabeth Warren、Chuck Schumer、Sara Jacobs 三位联邦议员在节目播出后 24 小时内公开呼应。"
+      ],
+      "caveats": [
+        "相关表态目前停留在议员社媒公开喊话阶段，SAFE AI Act 等法案尚未进入新一届国会正式表决日程。"
+      ],
+      "publishedAt": "2026-12-21T04:17:00+08:00",
+      "publishedAtNote": "Variety 报道发布于美西时间 2026-12-20 12:17（北京时间 2026-12-21 04:17），Deadline 同日跟进。",
+      "sources": [
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/tv/news/timothee-chalamets-ai-snl-speech-praised-elizabeth-warren-1236980724/",
+          "role": "primary"
+        },
+        {
+          "name": "Deadline",
+          "url": "https://deadline.com/2026/12/timothee-chalamet-snl-ai-guardrails-praise-1237255339/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-21/evening-2-01.jpg",
+        "alt": "Timothée Chalamet 出席公开活动照片（Variety 报道配图）",
+        "credit": "WireImage / Variety 报道配图",
+        "sourcePage": "https://variety.com/2026/tv/news/timothee-chalamets-ai-snl-speech-praised-elizabeth-warren-1236980724/",
+        "retrievedFrom": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2309344349.jpg?w=1000&h=563&crop=1",
+        "retrievedAt": "2026-12-21T12:26:00Z"
+      }
+    },
+    {
+      "id": "2026-12-21-2-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Dune Part Three",
+      "headline": "《Dune: Part Three》导演 Denis Villeneuve 明确表态「全片零 AI」，但不评判使用 AI 的同行",
+      "standfirst": "在圣诞档宣发高峰划清 CGI 与生成式 AI 边界：「作为人类创造力的延伸可以，取代人类则有问题」。",
+      "paragraphs": [
+        "《Dune: Part Three》导演 Denis Villeneuve 在接受《Los Angeles Times》专访时明确表示，影片使用了大量传统 CGI，但「全片没有任何生成式 AI」。同时他采取了比多数好莱坞名导更克制的态度，称不会评判使用 AI 的电影人，「只要它是工具、是人类创造力的延伸就可以；但如果它取代人类创造力，那就是问题」。"
+      ],
+      "whyItMatters": "顶级院线商业大片导演在主力宣发期主动区分「传统 CGI」与「生成式 AI」，为好莱坞大片确立了新的制作透明度标尺，也展现了主流创作者群体内部对 AI 的务实分化。",
+      "figures": [
+        "Variety 于美西时间 12 月 19 日 17:08（北京时间 12 月 20 日 09:08）发布报道，TechCrunch、The Hollywood Reporter、IGN 于 12 月 20 日同步跟进。"
+      ],
+      "caveats": [
+        "Villeneuve 强调零 AI 是其个人创作方法论选择，并未呼吁行业封禁或代表片厂提出强制规范。"
+      ],
+      "publishedAt": "2026-12-20T09:08:00+08:00",
+      "publishedAtNote": "Variety 报道发布于美西时间 2026-12-19 17:08（北京时间 2026-12-20 09:08），TechCrunch 与 THR 于 12 月 20 日跟进。",
+      "sources": [
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/film/news/denis-villeneuve-dune-3-uses-no-ai-1236980286/",
+          "role": "primary"
+        },
+        {
+          "name": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-no-ai-dune-3-doesnt-judge-filmmakers-1236780988/",
+          "role": "secondary"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-21/evening-2-02.jpg",
+        "alt": "导演 Denis Villeneuve 肖像照（Variety 报道配图）",
+        "credit": "WireImage / Variety 报道配图",
+        "sourcePage": "https://variety.com/2026/film/news/denis-villeneuve-dune-3-uses-no-ai-1236980286/",
+        "retrievedFrom": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2308463175.jpg?w=1000&h=563&crop=1",
+        "retrievedAt": "2026-12-21T12:26:00Z"
+      }
+    },
+    {
+      "id": "2026-12-21-2-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Seedance 2.6 API",
+      "headline": "字节跳动全面开放 Seedance 2.6 API：取消 480p 与草稿模式，2.6 Flash 720p 定价下调近 40% 至 0.60 元/秒",
+      "standfirst": "国内火山方舟与海外 BytePlus 同步开放标准版调用，直接抬高商业化起步画质并拉低轻量版单价。",
+      "paragraphs": [
+        "字节跳动已通过国内火山引擎方舟（Volcano Ark）与海外 BytePlus 正式向开发者开放 Seedance 2.6 标准版 API，单次请求支持生成 4 至 30 秒视频、最多 50 个全模态参考素材（30 图、10 视频、10 音频），输出覆盖 720p、1080p 与 4K（4K 支持 10-bit 色深与 MOV 格式）。新系列全面取消了 2.5 时代的 480p 选项与低清草稿模式；轻量版 Seedance 2.6 Flash API 预计一周内上线，720p 标价降至 0.60 元/秒，降幅近 40%。"
+      ],
+      "whyItMatters": "砍掉 480p 草稿档位、用低价 Flash 承接试片与批量需求，标志着国产头部视频模型正用更精细的「高质标准版 + 低价走量版」分层策略锁定 B 端影视与短剧工作流。",
+      "figures": [
+        "单次生成 4–30 秒，最多 50 个参考素材；Seedance 2.6 Flash 720p 标价 0.60 元/秒，较前代下调近 40%。"
+      ],
+      "caveats": [
+        "截至 12 月 21 日，Seedance 2.6 Flash 在火山方舟页面的在线体验与 API 调用仍显示即将开放，海外 BytePlus 预计一周内上线。"
+      ],
+      "publishedAt": "2026-12-21T09:00:00+08:00",
+      "publishedAtNote": "Pandaily 于 2026-12-20 报道，TechNode 于 2026-12-21 跟进发布。",
+      "sources": [
+        {
+          "name": "Pandaily",
+          "url": "https://pandaily.com/bytedance-seedance-2-6-api-launch-flash-pricing-cut",
+          "role": "primary"
+        },
+        {
+          "name": "TechNode",
+          "url": "https://technode.com/2026/12/21/bytedance-opens-seedance-2-6-api-to-developers-drops-low-resolution-draft-mode/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-21/evening-2-03.png",
+        "alt": "ByteDance 开放 Seedance 2.6 API 报道配图",
+        "credit": "Pandaily 报道配图",
+        "sourcePage": "https://pandaily.com/bytedance-seedance-2-6-api-launch-flash-pricing-cut",
+        "retrievedFrom": "https://cms-image.pandaily.com/1/hero5_seedance_api_50e153688f.png",
+        "retrievedAt": "2026-12-21T12:26:00Z"
+      }
+    },
+    {
+      "id": "2026-12-21-2-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Higgsfield Anime",
+      "headline": "Higgsfield 推出 AI 动画制片工具 Anime Studio：支持最长 45 秒 1080p 镜头、30+ 画风并接入 Claude MCP",
+      "standfirst": "直击 AI 番剧角色崩坏与赛璐璐闪烁痛点，官方发布帖在 X 斩获近 7,000 点赞并引发动画原创性激辩。",
+      "paragraphs": [
+        "AI 影视创作平台 Higgsfield 正式发布 Anime Studio，主打从剧本、角色设定到分镜导演的一体化 AI 动画制作流程，支持单次生成最长 45 秒 1080p 动画片段、最多 10 张参考图、30 多种原创动画画风及固定角色阵容，并同步开放 Claude 端的 Higgsfield MCP 接入。上线后，创作者在 X 晒出《Game of Thrones》动画改编等爆款案例，也同步引发「独立创作平权」与「同质化 AI 垃圾」的激烈争论。"
+      ],
+      "whyItMatters": "45 秒长镜头叠加多参考图与 Claude MCP 编排，让个人创作者首次能以接近番剧集数的结构批量出片，直接把 AI 视频战火烧向传统二维动画与漫剧腹地。",
+      "figures": [
+        "最长 45 秒 1080p 输出、最多 10 张参考图、30+ 原创动画画风；@higgsfield 官方发布帖获 6,950+ 点赞，@higgsfield_ai 案例演示帖获 724+ 点赞。"
+      ],
+      "caveats": [
+        "「修复 AI 动画瑕疵」为官方宣传口径，社区实测中对动作连贯性与画风原创度的评价仍明显分化。"
+      ],
+      "publishedAt": "2026-12-19T22:03:00+08:00",
+      "publishedAtNote": "@higgsfield 官方发布于 2026-12-19T14:03:32Z（北京时间 22:03），@higgsfield_ai 于 12 月 20 日 08:18 释出实拍演示。",
+      "sources": [
+        {
+          "name": "X (@higgsfield)",
+          "url": "https://x.com/higgsfield/status/2134288526623588441",
+          "role": "primary"
+        },
+        {
+          "name": "X (@higgsfield_ai)",
+          "url": "https://x.com/higgsfield_ai/status/2134443319132397868",
+          "role": "secondary"
+        },
+        {
+          "name": "AIPostHub",
+          "url": "https://www.aiposthub.com/en/higgsfield-anime-studio-claude-mcp-en-9fd5ef/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-21/evening-2-04.jpg",
+        "alt": "Higgsfield Anime Studio 官方发布宣传视频静帧",
+        "credit": "Higgsfield 官方 X 视频静帧",
+        "sourcePage": "https://x.com/higgsfield/status/2134288526623588441",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2134287436653973504/img/ecTfHulfx81hdV6V.jpg",
+        "retrievedAt": "2026-12-21T12:26:00Z"
+      }
+    },
+    {
+      "id": "2026-12-21-2-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Creator Premiere",
+      "headline": "创作者 PJ Accetturo 豪掷 1.95 万美元用 Seedance 2.6 拍出 5 分钟暗黑魔法动作短片，X 爆火并开源全套提示词与 `.md` 自动化脚本",
+      "standfirst": "当《Harry Potter》遇上《John Wick》，一部高成本独立 AI 短片再次揭开顶级抽卡账单的真实门槛。",
+      "paragraphs": [
+        "知名 AI 影视创作者 PJ Accetturo 在 X 首映了一部长约 5 分 19 秒的暗黑魔法动作短片（设定为「当《Harry Potter》遇上《John Wick》，主角 Malfoid」），称团队在 Higgsfield 上将 Seedance 2.6 推至极限，总生成花费超过 1.95 万美元。他在长帖中同步公开了全套分镜提示词与用于自动化管线的 `.md` 技能文件，引发海外 AI 电影圈热议。"
+      ],
+      "whyItMatters": "一方面证明 Seedance 2.6 已能撑起 5 分钟级高强度动作戏，另一方面也用 1.95 万美元的真实账单打破了「AI 拍电影几乎零成本」的大众误解。",
+      "figures": [
+        "片长 5 分 19 秒（319 秒），总制作花费超 19,500 美元（折合约每分钟 3,900 美元）；X 原帖获 2,956+ 点赞与 325+ 转发。"
+      ],
+      "caveats": [
+        "1.95 万美元花费为创作者自报口径，未拆分算力抽卡、订阅与后期人工明细；短片属于同人风格实验作品，非商业院线发行项目。"
+      ],
+      "publishedAt": "2026-12-19T23:22:00+08:00",
+      "publishedAtNote": "@PJaccetturo 原帖发布于 2026-12-19T15:22:42Z（北京时间 23:22）。",
+      "sources": [
+        {
+          "name": "X (@PJaccetturo)",
+          "url": "https://x.com/PJaccetturo/status/2134308450759024821",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-21/evening-2-05.jpg",
+        "alt": "PJ Accetturo 制作的 5 分钟 Seedance 2.6 暗黑魔法动作短片静帧",
+        "credit": "PJ Accetturo 官方 X 视频静帧",
+        "sourcePage": "https://x.com/PJaccetturo/status/2134308450759024821",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2134297613864460288/img/8GUe1CTIDXKt7XwM.jpg",
+        "retrievedAt": "2026-12-21T12:26:00Z"
+      }
+    },
+    {
+      "id": "2026-12-21-2-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "China Video Models",
+      "headline": "澎湃新闻披露国产视频模型年末混战底牌：Seedance 预计占今年国内 AI 剧/漫剧模型收入约 69%，可灵完成近 200 亿元独立融资贴身围攻",
+      "standfirst": "半年新增 22.19 万部 AI 剧、全年 400 亿元大盘下，字节、快手、阿里与爱诗科技在 8 天内密集亮剑。",
+      "paragraphs": [
+        "澎湃新闻 12 月 21 日刊发深度调查，复盘 12 月 8 日至 16 日阿里 HappyWan、快手 Kling 4.5 Preview、爱诗科技 PixVerse V7 与字节 Seedance 2.6 接连出牌的年末混战。报道援引 DataEye 研究院数据称，今年上半年仅抖音端新增 AI 剧、漫剧即达 22.19 万部，全年国内市场规模预计达 400 亿元，其中 Seedance 系列预计拿下国内 AI 剧/漫剧视频模型收入约 69%；同时快手可灵已完成近 200 亿元独立融资，且 Seedance 超半数收入、可灵一季度近八成收入均已来自海外。"
+      ],
+      "whyItMatters": "这组首次集中拼齐的行业财务与份额数据说明，AI 视频模型早已走出技术秀肌肉阶段，正在国内 400 亿漫剧盘子与海外 B 端市场同时进入高强度资本与价格消耗战。",
+      "figures": [
+        "上半年抖音端新增 AI 剧/漫剧 22.19 万部；2026 年国内市场预计 400 亿元；Seedance 预计占国内该领域模型收入约 69%；可灵完成近 200 亿元独立融资；北京广播电视台 9 月以 300 万元采购 Seedance 调用服务。"
+      ],
+      "caveats": [
+        "69% 份额与 400 亿元市场规模均为第三方机构 DataEye 研究院预测值，非厂商经审计财报披露数据。"
+      ],
+      "publishedAt": "2026-12-21T15:58:00+08:00",
+      "publishedAtNote": "澎湃新闻·澎湃号·湃客发布于 2026-12-21 15:58（北京时间）。",
+      "sources": [
+        {
+          "name": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34751492",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-21/evening-2-06.png",
+        "alt": "澎湃新闻《视频模型，还没有安全区》报道配图",
+        "credit": "澎湃新闻·湃客报道配图",
+        "sourcePage": "https://www.thepaper.cn/newsDetail_forward_34751492",
+        "retrievedFrom": "https://imgpai.thepaper.cn/pph/newpai/image/1797818646686_rfHHhJ_1797818646913.png",
+        "retrievedAt": "2026-12-21T12:26:00Z"
+      }
+    },
+    {
+      "id": "2026-12-21-2-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "SAG-AFTRA & G20",
+      "headline": "SAG-AFTRA 劳工政策首席官 Rebecca Damon 携 AFL-CIO 赴迈阿密 G20 会晤巴西总统 Lula，推动跨国 AI 劳工保护",
+      "standfirst": "美国演员工会将 AI 时代演艺与创作者权益游说直接带到 G20 国际外交场合。",
+      "paragraphs": [
+        "美国演员工会 SAG-AFTRA 于 12 月 20 日披露，其首席劳工政策官 Rebecca Damon 已随 AFL-CIO 工会领袖在迈阿密 G20 峰会期间会晤巴西总统 Lula，重点围绕 AI 时代的跨国劳工与演艺从业者权益保护展开交流。"
+      ],
+      "whyItMatters": "好莱坞工会正把 AI 肖像权与就业保护战线从美国本土合同谈判外溢至国际劳工外交，试图阻止片厂通过跨境制作绕开本土 AI 限制。",
+      "figures": [
+        "@sagaftra 官方账号 12 月 20 日发布现场会晤照，获 1,072+ 点赞与 162+ 转发。"
+      ],
+      "caveats": [
+        "官方贴文未公布双方是否签署具体备忘录或立法合作时间表，目前属高层倡导性会晤。"
+      ],
+      "publishedAt": "2026-12-20T09:00:00+08:00",
+      "publishedAtNote": "@sagaftra 官方发布于 2026-12-20T01:00:12Z（北京时间 09:00）。",
+      "sources": [
+        {
+          "name": "X (@sagaftra)",
+          "url": "https://x.com/sagaftra/status/2134453782436024684",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-21/evening-2-07.jpg",
+        "alt": "SAG-AFTRA 与 AFL-CIO 代表在迈阿密 G20 会晤巴西总统 Lula",
+        "credit": "SAG-AFTRA 官方 X 照片",
+        "sourcePage": "https://x.com/sagaftra/status/2134453782436024684",
+        "retrievedFrom": "https://pbs.twimg.com/media/HZ8aZ2xXoAAMIUe.jpg",
+        "retrievedAt": "2026-12-21T12:26:00Z"
+      }
+    },
+    {
+      "id": "2026-12-21-2-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Open Source Video",
+      "headline": "开源动态图形 Agent Skill 项目 Cinetic 星标飙升至近 8,000：用 Claude Code / Codex 写代码直接生成 1080p60 产品发布片",
+      "standfirst": "MIT 协议开源项目 48 小时内星标翻近一倍，将「写代码拍片」推上 GitHub 热榜前列。",
+      "paragraphs": [
+        "开源项目 Cinetic（`Leonxlnx/cinetic`，MIT 协议）在 12 月 20 日至 21 日持续冲上 GitHub 热门榜单，星标数从 12 月 19 日的约 4,080 颗迅速攀升至 7,952 颗（517 次 Fork）。该项目将动态图形制作封装为适配 Claude Code 与 Codex CLI 的 Agent Skill，可根据简报自动完成写脚本、动画编排、配乐剪辑与质检，直接输出 1080p60 产品发布片及可二次修改的源码。"
+      ],
+      "whyItMatters": "不同于容易出现物理与文字畸变的像素级视频扩散模型，「代码生成动态影像 + 编程 Agent」正在成为科技发布片与信息图形短片的新一代可控替代方案。",
+      "figures": [
+        "截至 12 月 21 日 GitHub 星标 7,952 颗、Fork 517 次；官方演示发布片累计播放量达 66.9 万次。"
+      ],
+      "caveats": [
+        "Virtual Uncle 实测指出，Cinetic 自身的盲测日志结果褒贬不一，擅长 UI 与图形化发布片，但并不适用于写实人物表演类叙事影片。"
+      ],
+      "publishedAt": "2026-12-20T05:40:00+08:00",
+      "publishedAtNote": "GitHub 仓库最近一次推送为 2026-12-19T21:40:49Z（北京时间 12 月 20 日 05:40），12 月 21 日星标突破 7,950。",
+      "sources": [
+        {
+          "name": "GitHub (Leonxlnx/cinetic)",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "role": "primary"
+        },
+        {
+          "name": "Virtual Uncle",
+          "url": "https://virtualuncle.com/cinetic-motion-design-claude-code/",
+          "role": "secondary"
+        },
+        {
+          "name": "GH-Proxy Blog",
+          "url": "https://gh-proxy.com/en/blog/cinetic",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-21/evening-2-08.webp",
+        "alt": "Cinetic 动态图形 Agent Skill 报道配图",
+        "credit": "Virtual Uncle 报道配图",
+        "sourcePage": "https://virtualuncle.com/cinetic-motion-design-claude-code/",
+        "retrievedFrom": "https://virtualuncle.com/wp-content/uploads/2026/12/cinetic-motion-design-featured.webp",
+        "retrievedAt": "2026-12-21T12:26:00Z"
+      }
+    },
+    {
+      "id": "2026-12-21-2-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Indie AI Short",
+      "headline": "数字艺术家 GLUMLOT 发布 2 分 25 秒复古科幻 AI 短片《Elsewhere》，扩展《The Fold》系列宇宙",
+      "standfirst": "融合 AI 影像、真人动作捕捉与上世纪 60–80 年代怪核科幻美学，在 YouTube 与 X 引发世界观解谜热潮。",
+      "paragraphs": [
+        "数字艺术家 GLUMLOT（Dev Walker）于 YouTube 上线 2 分 25 秒新作《Elsewhere》，延续其标志性的复古未来主义 AI 短片系列《The Fold》。作品结合高精度 AI 图像生成、真人动作捕捉及原创配乐《Monolith》《Strayth》，以低语独白和异质空间场景构建出强烈作者风格，上线后迅速登上 X 娱乐热点并引发粉丝逐帧考据。"
+      ],
+      "whyItMatters": "在海量同质化 AI 预告片充斥社媒之际，GLUMLOT 用强风格化的系列世界观和「AI + 动捕 + 原创配乐」混制手法，证明独立 AI 电影仍能靠作者辨识度建立忠实受众。",
+      "figures": [
+        "片长 2 分 25 秒，12 月 19 日晚登陆 YouTube，北京时间 12 月 20 日 04:40 登上 X 新闻聚合话题。"
+      ],
+      "caveats": [
+        "创作者未在视频说明中披露本次《Elsewhere》具体使用的底层视频模型版本与生成成本。"
+      ],
+      "publishedAt": "2026-12-20T04:40:00+08:00",
+      "publishedAtNote": "YouTube 发布日期为 2026-12-19，X News 热点聚合更新于 2026-12-19T20:40:47Z（北京时间 12 月 20 日 04:40）。",
+      "sources": [
+        {
+          "name": "YouTube (GLUMLOT)",
+          "url": "https://www.youtube.com/watch?v=sraAaykAUhI",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-21/evening-2-09.jpg",
+        "alt": "GLUMLOT AI 短片《Elsewhere》官方视频画面静帧",
+        "credit": "GLUMLOT / YouTube 官方视频静帧",
+        "sourcePage": "https://www.youtube.com/watch?v=sraAaykAUhI",
+        "retrievedFrom": "https://i.ytimg.com/vi/sraAaykAUhI/sddefault.jpg",
+        "retrievedAt": "2026-12-21T12:26:00Z"
+      }
+    },
+    {
+      "id": "2026-12-21-2-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Dreamina CLI",
+      "headline": "字节 Dreamina 推出 CLI 接入 GPT-6.3 Astra 与 Codex：限时给出 Seedance 2.6 每秒 0.053 美元定价并赠送 HappyWan 额度",
+      "standfirst": "海外视频创作入口同步向命令行与编程 Agent 延伸，并以限时低价和跨模型赠额抢夺开发者。",
+      "paragraphs": [
+        "字节跳动海外创作平台 Dreamina 正式发布 Dreamina CLI，支持开发者在 Codex 中通过 GPT-6.3 Astra 直接调用旗下 AI 视频模型。官方同步推出限时优惠：Seedance 2.6 低至 0.053 美元/秒并附带最高 14 天不限量生成方案，Seedance 2.6 Flash 同步上线且低至 0.018 美元/秒，同时额外赠送最高 80 次阿里 HappyWan 视频生成额度。"
+      ],
+      "whyItMatters": "继 API 开放后，主流视频平台开始直接把 CLI 塞进编程 Agent 工作流，并罕见以赠送竞品模型额度的方式争夺自动化视频流水线开发者。",
+      "figures": [
+        "Seedance 2.6 限时 0.053 美元/秒起（最高 14 天不限量）；Seedance 2.6 Flash 0.018 美元/秒起；最高赠送 80 次 HappyWan 生成。"
+      ],
+      "caveats": [
+        "0.053 美元/秒与不限量方案均为官方标注的限时促销价，活动截止日期与具体分辨率限制以 Dreamina 官网条款为准。"
+      ],
+      "publishedAt": "2026-12-20T00:00:00+08:00",
+      "publishedAtNote": "@dreamina_ai 官方发布于 2026-12-19T16:00:01Z（北京时间 12 月 20 日 00:00）。",
+      "sources": [
+        {
+          "name": "X (@dreamina_ai)",
+          "url": "https://x.com/dreamina_ai/status/2134317842090586416",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-21/evening-2-10.jpg",
+        "alt": "Dreamina CLI 接入 GPT-6.3 Astra 与 Codex 官方宣传视频静帧",
+        "credit": "Dreamina 官方 X 视频静帧",
+        "sourcePage": "https://x.com/dreamina_ai/status/2134317842090586416",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2133941301800501249/img/NBQ4OF_vklpEsNTa.jpg",
+        "retrievedAt": "2026-12-21T12:26:00Z"
+      }
+    }
+  ]
+}
