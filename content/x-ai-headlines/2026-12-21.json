@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-21",
+  "note": "本期收录 10 条。取 toolhype 公布的 12 月 21 日 09:22 HKT（上海同一时间）快照，按各公开关键词的近 24 小时发帖数降序，不用 Buzz Score。查询排除转发；部分关键词覆盖整个产品，代表帖只是阅读入口，不等于该事件的发帖数。各项可能交叉，不叠加，不是独立人数，也不是 X 官方全站榜。",
+  "measurement": "https://toolhype.dev/buzz",
+  "metricLabel": "帖 · 24h",
+  "stories": [
+    {
+      "posts": 45640,
+      "trend": "Grok",
+      "headline": "Grok 模型资料更新，X 上继续讨论版本命名",
+      "summary": "公开训练内容说明将版本标为 Grok 121626。发帖数是 Grok 产品关键词，不是这一份文件或特定版本的讨论数。",
+      "post": "https://x.com/techdevnotes/status/2134056445981401177",
+      "primary": "https://media.x.ai/v1/website/public-summary-of-training-content-for-grok-121626-c15c42d5.pdf",
+      "preview": {
+        "text": "代表帖指出公开文件中的版本名发生变化。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-21/x-ai-grok.webp",
+        "imageSource": "https://pbs.twimg.com/media/HZ2w26_XcAASpy8.jpg",
+        "alt": "代表帖附公开文件截图",
+        "imageLabel": "代表帖附公开文件截图"
+      }
+    },
+    {
+      "posts": 43622,
+      "trend": "ChatGPT",
+      "headline": "ChatGPT 手机实时视频与屏幕共享仍受关注",
+      "summary": "OpenAI 12 月 18 日公布 GPT-Live-1.2，展示在语音对话中加入实时画面和手机屏幕共享。这里统计 ChatGPT 产品关键词，不是这一功能单独的讨论数。",
+      "post": "https://x.com/OpenAI/status/2133960979360985268",
+      "primary": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "preview": {
+        "text": "OpenAI 原帖列出实时视频、手机屏幕共享和新增声音选项。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "image": "2026-12-21/x-ai-live.webp",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2133954462444339200/img/yT7FOc2xrEOLB1Er.jpg",
+        "alt": "OpenAI 原帖视频封面",
+        "imageLabel": "OpenAI 原帖视频封面"
+      }
+    },
+    {
+      "posts": 11577,
+      "trend": "GPT-6.3 Astra",
+      "headline": "GPT‑6.3 Astra 的长任务能力持续被讨论",
+      "summary": "12 月 11 日发布的模型继续上榜。长任务和音视频输入是此次模型定位，不是 21 日的新版本。",
+      "post": "https://x.com/OpenAI/status/2131466959531442389",
+      "primary": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "preview": {
+        "text": "OpenAI 原发布帖介绍模型及上线安排。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "image": "2026-12-21/x-ai-astra.webp",
+        "imageSource": "https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg",
+        "alt": "OpenAI 原帖发布影片封面",
+        "imageLabel": "OpenAI 原帖发布影片封面"
+      }
+    },
+    {
+      "posts": 11337,
+      "trend": "Claude Code",
+      "headline": "Claude Code 被用于装置艺术的布料预演",
+      "summary": "艺术家 Boris Acket 在 EINDER 项目中，用 Claude Code 做 3D 模拟，在布料真正悬挂前预看它在风中的运动。统计的是 Claude Code 整体关键词，不是装置项目的单独热度。",
+      "post": "https://x.com/claudeai/status/2133949120301912506",
+      "primary": "https://teapawt.org/claudeai/status/2133949120301912506",
+      "preview": {
+        "text": "Claude 官方分享 Acket 的装置及预演过程视频。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "image": "2026-12-21/x-ai-acket.webp",
+        "imageSource": "https://pbs.twimg.com/media/HZ1PfZSWQAA1jwk.jpg",
+        "alt": "Claude 原帖里的 EINDER 装置视频封面",
+        "imageLabel": "Claude 原帖里的 EINDER 装置视频封面"
+      }
+    },
+    {
+      "posts": 9184,
+      "trend": "Higgsfield",
+      "headline": "Higgsfield 发布 Anime Studio 动画工具",
+      "summary": "平台介绍了人物设定、风格选项和镜头制作，标称最长 45 秒、1080p、最多 10 个参考。发帖数涵盖 Higgsfield 整体讨论，不是 Anime Studio 单项数据。",
+      "post": "https://x.com/higgsfield/status/2134288526623588441",
+      "primary": "https://higgsfield.ai/blog/meet-higgsfield-anime-studio",
+      "preview": {
+        "text": "官方原帖介绍 Anime Studio，并列出支持的参数与使用入口。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "image": "2026-12-21/x-ai-higgs.webp",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2134287436653973504/img/ecTfHulfx81hdV6V.jpg",
+        "alt": "Higgsfield 原帖演示封面",
+        "imageLabel": "Higgsfield 原帖演示封面"
+      }
+    },
+    {
+      "posts": 4190,
+      "trend": "Gemini",
+      "headline": "Gemini Agent 继续向符合条件的用户提供",
+      "summary": "Google 在公告中列出美国、加拿大、澳大利亚和韩国的符合条件用户及支持的设备。这里是 Gemini 产品词的热度，不是该功能专属计数。",
+      "post": "https://x.com/GeminiApp/status/2133298338791645281",
+      "primary": "https://gemini.google/release-notes/",
+      "preview": {
+        "text": "Gemini 原帖介绍 Agent 将聊天和多步任务放到同一入口。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "image": "2026-12-21/x-ai-gemini.webp",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2133292166965604352/img/l7xGIYrzXFstXKPU.jpg",
+        "alt": "Google Gemini 原帖视频封面",
+        "imageLabel": "Google Gemini 原帖视频封面"
+      }
+    },
+    {
+      "posts": 3464,
+      "trend": "Suno",
+      "headline": "Suno Spin 把音乐生成变成边听边调",
+      "summary": "Suno 在移动端推出 Spin，可以从曲风、情绪或歌曲入手，再改变音乐的风格。记录的是 Suno 整体发帖量。",
+      "post": "https://x.com/suno/status/2134399112758137285",
+      "primary": "https://suno.com/release-notes/spin",
+      "preview": {
+        "text": "Suno 原帖展示从一个音乐起点出发，边听边换元素。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "image": "2026-12-21/x-ai-suno.webp",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2134397860775137280/img/fmEVCMyQYHqttVss.jpg",
+        "alt": "Suno 原帖演示封面",
+        "imageLabel": "Suno 原帖演示封面"
+      }
+    },
+    {
+      "posts": 3445,
+      "trend": "Kling 4.5 Preview",
+      "headline": "可灵 4.5 预览版的长视频工作流仍受关注",
+      "summary": "官方预览版支持最长 45 秒，并介绍先做低清草稿、再输出高清的流程。不是新的正式版发布。",
+      "post": "https://x.com/Kling_ai/status/2132489260481613928",
+      "primary": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+      "preview": {
+        "text": "可灵原发布帖介绍预览版的片长和草稿流程。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "image": "2026-12-21/x-ai-kling.webp",
+        "imageSource": "https://pbs.twimg.com/media/HZgxnqUaIAAe56k.jpg",
+        "alt": "可灵原帖视频封面",
+        "imageLabel": "可灵原帖视频封面"
+      }
+    },
+    {
+      "posts": 3276,
+      "trend": "Skydive",
+      "headline": "OpenAI 的 Skydive 已扩至 Windows",
+      "summary": "OpenAI 在原公告补记，12 月 18 日起 Windows 桌面版也提供 Skydive；它与手机实时视频不是同一项功能。",
+      "post": "https://x.com/OpenAI/status/2132557293476823050",
+      "primary": "https://openai.com/index/meet-skydive/",
+      "preview": {
+        "text": "原发布帖演示的是 Mac；Windows 扩展见官方公告更新，不是这条原帖宣布的。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "image": "2026-12-21/x-ai-skydive.webp",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2132548944655994880/img/61J4cAP6Bx3GVPUa.jpg",
+        "alt": "OpenAI 原发布的 Mac 演示封面",
+        "imageLabel": "OpenAI 原发布的 Mac 演示封面"
+      }
+    },
+    {
+      "posts": 2619,
+      "trend": "Google Antigravity",
+      "headline": "Google Antigravity 回顾最近上线的界面改动",
+      "summary": "工具团队列出对话分支与工作树、浏览器元素选择和 HTML 产物加入对话等五项改动。这是近期功能回顾，不是全部在今天推出。",
+      "post": "https://x.com/antigravity/status/2134741051776565532",
+      "primary": "https://antigravity.google/docs/changelog/",
+      "preview": {
+        "text": "Antigravity 官方帖逐项介绍近期界面改动。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "image": "2026-12-21/x-ai-anti.webp",
+        "imageSource": "https://pbs.twimg.com/media/HaAfrEcWoAEfguy.jpg",
+        "alt": "Antigravity 原帖功能演示封面",
+        "imageLabel": "Antigravity 原帖功能演示封面"
+      }
+    }
+  ]
+}

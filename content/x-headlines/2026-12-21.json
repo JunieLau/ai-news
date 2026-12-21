@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-21",
+  "note": "本期收录 7 条，不限 AI。12 月 21 日约 18:39（上海）采集 XTrends Worldwide 同一快照；页面标示更新于 12 月 21 日 9:14 AM，未明示时区。按 Tweets 栏整数降序；该站追踪近 24 小时趋势，但未注明每个热词的完整发帖统计窗口。数字不是参与人数、播放量或 X 官方全站榜。不叠加同题词；缺发帖数或无法核实代表帖的不列。",
+  "measurement": "https://www.xtrends.today/en/?by=posts",
+  "metricLabel": "帖 · 同一快照",
+  "stories": [
+    {
+      "posts": 182554,
+      "trend": "HAPPY BIRTHDAY JEO",
+      "headline": "Jeo Ong 粉丝为他庆祝 19 岁生日",
+      "summary": "粉丝团发帖祝贺菲律宾创作者 Jeo Ong，并回顾 12 月 13 日的线下庆祝。「JEO THE NATIONS STANDARD」是同一波应援，不叠加。",
+      "post": "https://x.com/teamjeoofc/status/2134688721056456750",
+      "primary": "https://teapawt.net/teamjeoofc/status/2134688721056456750",
+      "preview": {
+        "text": "粉丝团发布 12 月 13 日活动的回顾视频，不是当天的新演出。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-21/x-world-jeo.webp",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2134688624172310528/img/dpSV8rrSyCP5y6Xk.jpg",
+        "alt": "粉丝团回顾视频封面",
+        "imageLabel": "粉丝团回顾视频封面"
+      }
+    },
+    {
+      "posts": 87488,
+      "trend": "CDTV",
+      "headline": "TBS 圣诞音乐特别节目播出",
+      "summary": "12 月 21 日，日本 TBS 播出《CDTV ライブ！ライブ！》圣诞年度榜特辑，节目表列出 BoA、SixTONES、TOMORROW X TOGETHER 等艺人。",
+      "post": "https://x.com/TBSCDTV/status/2134166848014782694",
+      "primary": "https://www.tbs.co.jp/tv/20261221_CA61.html",
+      "preview": {
+        "text": "节目官方预告圣诞年度榜特辑，并点名樱坂46。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "image": "2026-12-21/x-world-tbs.webp",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2132738380282875904/img/tIhCuUWfR70Io4qH.jpg",
+        "alt": "TBS 节目原帖预告封面",
+        "imageLabel": "TBS 节目原帖预告封面"
+      }
+    },
+    {
+      "posts": 49766,
+      "trend": "グラブル",
+      "headline": "《碧蓝幻想》结束长期维护并恢复运营",
+      "summary": "Cygames 公布恢复后的活动安排，官方账号确认长期维护结束及补偿处理。该热词也含其他游戏讨论。",
+      "post": "https://x.com/granbluefantasy/status/2134908792299196592",
+      "primary": "https://granbluefantasy.com/ja/news/9816/",
+      "preview": {
+        "text": "游戏官方发布角色群像插画，感谢玩家在维护期间的等待。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-21/x-world-gran.webp",
+        "imageSource": "https://pbs.twimg.com/media/HaC2SYGa8AAteEK.jpg",
+        "alt": "游戏官方原帖的角色群像插画",
+        "imageLabel": "游戏官方原帖的角色群像插画"
+      }
+    },
+    {
+      "posts": 36113,
+      "trend": "Lance Henriksen",
+      "headline": "《异形2》演员兰斯·亨利克森去世",
+      "summary": "美联社向其伴侣核实，亨利克森终年 86 岁。他曾在《异形2》饰演生化人 Bishop，并主演剧集《千年追凶》。",
+      "post": "https://x.com/DEADLINE/status/2134850757438701602",
+      "primary": "https://apnews.com/article/96060ef51a419e57e4de773aa76499e0",
+      "preview": {
+        "text": "Deadline 在 X 报道他的死讯，并提及《异形2》《千年追凶》等作品。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-21/x-world-lance.webp",
+        "imageSource": "https://pbs.twimg.com/card_img/2134851866072670208/3yEAnfaj?format=png&name=800x419",
+        "alt": "Deadline 代表帖链接卡配图",
+        "imageLabel": "Deadline 代表帖链接卡配图"
+      }
+    },
+    {
+      "posts": 22176,
+      "trend": "Frankie Valli",
+      "headline": "The Four Seasons 主唱 Frankie Valli 去世",
+      "summary": "家属与乐队方面宣布 Frankie Valli 去世，终年 92 岁。他的经历是百老汇音乐剧《泽西男孩》的原型之一。「Four Seasons」不与人名热词叠加。",
+      "post": "https://x.com/people/status/2134861473587347674",
+      "primary": "https://apnews.com/article/244894932d3d7a257e99e58f7b7415e8",
+      "preview": {
+        "text": "People 的代表帖报道死讯，并提到他与《泽西男孩》的关系。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-21/x-world-valli.webp",
+        "imageSource": "https://pbs.twimg.com/card_img/2134861474510065664/8wJuPY_3?format=jpg&name=800x419",
+        "alt": "People 代表帖链接卡配图",
+        "imageLabel": "People 代表帖链接卡配图"
+      }
+    },
+    {
+      "posts": 19931,
+      "trend": "党首討論",
+      "headline": "日本国会围绕议席削减案的审议时间出现分歧",
+      "summary": "围绕众议院比例代表议席削减方案，与野党就参议院审议及党首辩论安排展开磋商；原拟 21 日启动的审议未按原计划推进。这个热词也包含其他党首辩论讨论。",
+      "post": "https://x.com/jijicom/status/2133761211737231624",
+      "primary": "https://news.livedoor.com/article/detail/33102510/",
+      "preview": {
+        "text": "时事通信发帖报道较早的 21 日审议提案及立宪民主党的不同要求，不是表决结果。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-21/x-world-japan.webp",
+        "imageSource": "https://pbs.twimg.com/card_img/2133848805783248896/oCSmp415?format=jpg&name=800x419",
+        "alt": "时事通信代表帖链接卡配图",
+        "imageLabel": "时事通信代表帖链接卡配图"
+      }
+    },
+    {
+      "posts": 10202,
+      "trend": "BOYCOTT RIGGED SHOW",
+      "headline": "《Bigg Boss 20》决赛结果引发粉丝争论",
+      "summary": "Rapper Yung DSA 赢得冠军，Qazi Touqeer 为亚军。部分观众质疑结果；该热词是粉丝口号，不代表有证据证明投票被操纵。",
+      "post": "https://x.com/HotstarReality/status/2134723210872783181",
+      "primary": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-winner-is-yung-dsa-qazi-touqeer-is-runner-up-11013348/",
+      "preview": {
+        "text": "播出平台 JioHotstar 的官方帖公布冠军为 Yung DSA。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "image": "2026-12-21/x-world-dsa.webp",
+        "imageSource": "https://pbs.twimg.com/media/HaAPcMGaoAAKSVF.jpg",
+        "alt": "JioHotstar 官方冠军图",
+        "imageLabel": "JioHotstar 官方冠军图"
+      }
+    }
+  ]
+}
