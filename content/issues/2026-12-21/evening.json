@@ -1,0 +1,457 @@
+{
+  "issueDate": "2026-12-21",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-21T20:03:49+08:00",
+  "retrievedThrough": "2026-12-21T20:03:49+08:00",
+  "slot": "20:00",
+  "slotNote": "北京时间 20:00 档，实际核验截稿 20:03。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "12 月 21 日电影晚报，10 条：6 条主推，9 条配有可核验图片；其余明示缺图。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-21-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "SNL",
+      "headline": "《沙丘3》主演在《周六夜现场》谢幕时呼吁为 AI 设安全边界",
+      "standfirst": "一位当红演员把 AI 风险带进了黄金档娱乐节目，但没有提出具体的影视用工规则。",
+      "paragraphs": [
+        "美国当地 12 月 19 日，Timothée Chalamet 主持当年最后一期《周六夜现场》。节目结尾，他在向音乐嘉宾和《沙丘3》同事致谢之后，转而请有决策权的人认真听取 AI 专家的安全建议。他也说自己不是这一领域的专家，没有把这段发言包装成技术结论。节目官方账号发布了当晚的谢幕片段。",
+        "行业媒体 TheWrap 报道了现场发言，TV Insider 同时刊出节目画面。两者与节目片段指向同一件事，不拆成三条。这个时点有意思：演员不在政策专访里说这件事，而是在一档面对大众的娱乐直播临收场时，把它说给平时不一定跟进 AI 新闻的观众听。"
+      ],
+      "whyItMatters": "影视从业者谈 AI 不再只发生在工会或行业会议上；明星也能把议题推向普通观众。",
+      "caveats": [
+        "这是演员的公开呼吁，不是新的监管措施，也没有提出一套针对电影制作的规则。"
+      ],
+      "figures": [
+        "节目当地时间：12 月 19 日；官方谢幕帖：上海时间 12 月 20 日。"
+      ],
+      "publishedAt": "2026-12-20T15:48:48+08:00",
+      "publishedAtNote": "时间取节目官方 X 谢幕帖；发言发生在美国当地 12 月 19 日的节目。",
+      "sources": [
+        {
+          "name": "TheWrap 现场报道",
+          "url": "https://www.thewrap.com/creative-content/tv-shows/timothee-chalamet-f-bomb-snl-impassioned-plea-guardrails-ai/",
+          "role": "primary"
+        },
+        {
+          "name": "《周六夜现场》官方谢幕视频",
+          "url": "https://x.com/nbcsnl/status/2134556608193503507",
+          "role": "secondary"
+        },
+        {
+          "name": "TV Insider／NBC 画面",
+          "url": "https://www.tvinsider.com/1344757/saturday-night-live-timothee-chalamet-f-bomb-artificial-intelligence/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-21/evening-01.webp",
+        "alt": "Timothée Chalamet 在当期《周六夜现场》的画面",
+        "credit": "NBC／TV Insider",
+        "sourcePage": "https://www.tvinsider.com/1344757/saturday-night-live-timothee-chalamet-f-bomb-artificial-intelligence/",
+        "retrievedFrom": "https://www.tvinsider.com/wp-content/uploads/2026/12/saturday-night-live-timothee-chalamet-1420x798.jpg",
+        "retrievedAt": "2026-12-21T12:03:49Z"
+      }
+    },
+    {
+      "id": "2026-12-21-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "M.AI FESTIVAL",
+      "headline": "撒丁岛 M.AI 影展揭晓六奖，中国导演 Leo Liu 获最佳 AI 动画",
+      "standfirst": "《JUMP》获最佳 AI 动画；20 分钟的《HISTORIA SERAPHINIANA》获最高奖。",
+      "paragraphs": [
+        "意大利卡利亚里的 M.AI 国际 AI 短片节在 12 月 20 日晚举行颁奖，官网意大利语版已公布结果。Maurizio Temporin 的《HISTORIA SERAPHINIANA》获得最高奖；中国导演 Leo Liu 的 5 分 30 秒短片《JUMP》获得最佳 AI 动画。《They came when We left》获得最佳叙事，另有实验与视觉创新、声音与音乐、青年三个奖项。",
+        "主办方公布本届收到来自 104 个国家和地区的 2,896 份报名。评审把动画、叙事、视听实验分开讨论，因此可以把《JUMP》和最高奖放在一起看：不同长度、不同创作取向的影片，不必只用模型效果或画面真实程度衡量。"
+      ],
+      "whyItMatters": "有了正式奖单，创作者可以按动画、叙事与视听实验三条线去补作品，不必只记一个总冠军。",
+      "caveats": [
+        "主办方称 MATEX.TV 周二当地时间 10:00 起提供影展回看；不等于获奖正片已可免费看。"
+      ],
+      "figures": [
+        "6 个奖项；2,896 份报名；104 个国家和地区。",
+        "《JUMP》5 分 30 秒；最高奖影片 20 分钟。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "官网确认奖单，但未标奖单发布时分。颁奖为 12 月 20 日 18:00 CET，即上海 12 月 21 日 01:00。",
+      "sources": [
+        {
+          "name": "M.AI 官网意大利语版奖单",
+          "url": "https://www.maifestival.org/it/",
+          "role": "primary"
+        },
+        {
+          "name": "L’Unione Sarda 卡利亚里现场报道",
+          "url": "https://www.unionesarda.it/multimedia/cultura/cagliari-il-cinema-incontra-lintelligenza-artificiale-successo-per-il-mai-festival-esc47vsg",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-21/evening-02.webp",
+        "alt": "卡利亚里 M.AI 影展开幕报道的配图，非颁奖现场",
+        "credit": "L’Unione Sarda · 同届影展开幕报道图",
+        "sourcePage": "https://www.unionesarda.it/multimedia/cultura/cagliari-il-cinema-incontra-lintelligenza-artificiale-successo-per-il-mai-festival-esc47vsg",
+        "retrievedFrom": "https://immagini.unionesarda.it/version/c:MTFkMzhhMTItN2E4Zi00:YjAzOTYxNDEtZDY1Mi00/image.jpg?w=1200&f=16%3A9&q=0.85",
+        "retrievedAt": "2026-12-21T12:03:49Z"
+      }
+    },
+    {
+      "id": "2026-12-21-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "HONGGUO DRAMA",
+      "headline": "红果两个短剧榜首都在追长连载，两部续季各达约亿级站内热度",
+      "standfirst": "一季 210 集、一季 142 集，两部续作分别拿到综合热播榜和 AI 剧热播榜第一。",
+      "paragraphs": [
+        "红果短剧平台的详情页显示，《万妖图录传》第十六季有 210 集，位列综合热播榜第一；《持械入宋》第十二季有 142 集，位列 AI 剧热播榜第一。两季上线日期均标为 12 月 19 日。本期报道的是 12 月 21 日复核到的榜位与热度，不是把首播重新算成今天。",
+        "本期复查时，两部作品的页面热度分别为 10,669 万和 9,973 万，数值会随平台页面更新。它们的共同点不是同一种题材，而是都有十季以上连载：一部靠玄幻升级的连续追看，一部用古装谋略继续组织悬念。读榜时，应该把平台的分发成绩和制作方法分开看。"
+      ],
+      "whyItMatters": "连载世界、人物延续和追更习惯也能形成分发优势，不能只用某一条片段的转发来判断市场。",
+      "caveats": [
+        "站内热度不是播放量、独立观众、付费人数或收入；两个榜单分开，不将两条榜位合并。"
+      ],
+      "figures": [
+        "平台即时快照：10,669 万／9,973 万热度。",
+        "片单：210 集／142 集。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 21 日在官网核对当前榜位；作品页标 12 月 19 日上线，榜单未注明本次刷新时分。",
+      "sources": [
+        {
+          "name": "红果《万妖图录传》第十六季",
+          "url": "https://hongguoduanju.com/detail?series_id=7719756167643155480",
+          "role": "primary"
+        },
+        {
+          "name": "红果《持械入宋》第十二季",
+          "url": "https://hongguoduanju.com/detail?series_id=7720137581140118552",
+          "role": "secondary"
+        },
+        {
+          "name": "短剧雷达榜单比较",
+          "url": "https://duanjuradar.com/boards/compare",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-21/evening-03.webp",
+        "alt": "《万妖图录传》第十六季官方封面",
+        "credit": "红果短剧 · 剧集官方封面",
+        "sourcePage": "https://hongguoduanju.com/detail?series_id=7719756167643155480",
+        "retrievedFrom": "https://p3-reading-sign.fqnovelpic.com/novel-pic/bc7dd0c73318556f14e0a0337bebfe96~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803034953&x-signature=c45KZC3I13pkigfuKCvsH1Z2Vns%3D",
+        "retrievedAt": "2026-12-21T12:03:49Z"
+      }
+    },
+    {
+      "id": "2026-12-21-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "AI AD DISCLOSURE",
+      "headline": "宾州 AI 广告法生效：会误导商品真伪等信息的合成内容须显著披露",
+      "standfirst": "披露发生在消费者第一次接触相关内容时，而不是看完视频再到说明页里找。",
+      "paragraphs": [
+        "美国宾夕法尼亚州第 99 号法案于 12 月 21 日生效，管的是会使消费者误判所广告商品或服务的性质、来源或真实性的合成内容。若广告符合这一条件，广告方必须清楚注明相关内容经 AI 生成或修改；披露须在首次呈现时出现，并使用与该合成内容相同的媒介。",
+        "法条还要求，在技术可行时，披露应当长期保留在内容中或很难移除。显而易见的虚构、戏仿、讽刺、评论或批评，以及纯文本内容有例外。这不是一条要求所有 AI 广告统一贴标的法律。是否触发披露，要看广告怎样让消费者理解它声称展示的商品。"
+      ],
+      "whyItMatters": "对广告片团队来说，关键不只是有没有用 AI，而是一个合成镜头会不会被观众当成产品的真实证据。",
+      "caveats": [
+        "这是宾州州法，不是美国联邦统一规定；具体素材是否落入条文须看完整事实。"
+      ],
+      "figures": [
+        "第 99 号法案；12 月 21 日生效。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "生效日期由正式法案的 60 天条款和法律事务所的日期说明核对，未给具体钟点。",
+      "sources": [
+        {
+          "name": "宾州议会正式法案",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/2026/0/0099..HTM",
+          "role": "primary"
+        },
+        {
+          "name": "Davis+Gilbert 生效说明",
+          "url": "https://www.dglaw.com/pennsylvanias-ai-advertising-disclosure-law-takes-effect-december-21-2026/",
+          "role": "secondary"
+        },
+        {
+          "name": "McDermott 条款说明",
+          "url": "https://www.mcdermottlaw.com/insights/pennsylvanias-ai-advertising-disclosure-law-what-advertisers-need-to-know/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "官方来源为法律正文，没有可核实的同事件新闻图；不以法律文件截图或律所头像代替。"
+      }
+    },
+    {
+      "id": "2026-12-21-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "SA MERE",
+      "headline": "85 分钟意大利 AI 长片《Sa Mère》上线，导演开放正片和中文字幕",
+      "standfirst": "一部黑白 4:3 长片讲肖像被品牌盗用，观众可以直接从导演网站看正片。",
+      "paragraphs": [
+        "Giorgio Sancristoforo 的《Sa Mère》于 12 月 20 日线上首映，导演官网已开放 85 分钟正片入口并列出中文字幕。故事设在 1972 年的巴黎：一名考古学生的影像在未经同意的情况下被用于香水广告，她不得不重新夺回对自身形象的控制。影片采用黑白画面，原始比例为 4:3。",
+        "导演将它称为软件电影，官网仍把编剧和导演明确署名为他本人。随片开放的还有试镜片段、音乐视频、主创访谈等额外视频。这让观众可以比对正片里的角色与世界，和幕后材料怎样解释那些选择，而不只看到一段展示画质的预告。"
+      ],
+      "whyItMatters": "长片与配套材料一起公开，让人能直接判断角色和叙事在 85 分钟里是否成立。",
+      "caveats": [
+        "官网列出正片播放器和字幕选项；不等于已上映院线或有公开观影数据。"
+      ],
+      "figures": [
+        "85 分钟；黑白 4:3；21 条额外视频。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "上线日来自首映报道与当前作品官网，未提供具体首映时分。",
+      "sources": [
+        {
+          "name": "导演官网正片与资料",
+          "url": "https://samerefilm.giorgiosancristoforo.net/",
+          "role": "primary"
+        },
+        {
+          "name": "Synthtopia 首映报道",
+          "url": "https://www.synthtopia.com/content/2026/12/14/giorgio-sancristoforo-synthesizes-cinema-with-sa-mere/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-21/evening-05.webp",
+        "alt": "黑白片《Sa Mère》里，一名抱书的女子和一名拿录音设备的男子站在街上",
+        "credit": "Giorgio Sancristoforo · 影片官网剧照",
+        "sourcePage": "https://samerefilm.giorgiosancristoforo.net/",
+        "retrievedFrom": "https://samerefilm.giorgiosancristoforo.net/assets/gallery/still-64b76800597a-full.webp",
+        "retrievedAt": "2026-12-21T12:03:49Z"
+      }
+    },
+    {
+      "id": "2026-12-21-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "THE STRAYS",
+      "headline": "《THE STRAYS》公布样片：观众先选规则，八名角色再摸索求解",
+      "standfirst": "导演把动作和画风分开做，也把观众参与放在每集制作之前，而不是播放途中。",
+      "paragraphs": [
+        "加拿大创作组合 Julien Vallée 与 Eve Duhamel 公开了开发中剧集《THE STRAYS》的样片。设定是八名戴面具的陌生人被放进不同处境，观众在每一集制作前决定规则，角色不知道规则，需要从行动中摸索。现在公开的是概念样片和制作解说，不是已经完成的互动剧。",
+        "主创先用写实生成确定走位、表演和摄影，满意后以每秒 24 帧抽取画面，再用图像模型调整笔触和色彩。一些段落隔帧处理，接近传统动画每张画面停两帧的节奏，再合回原动作。这样既能保留表演的动势，也允许片段在需要时变成不完整的记忆。"
+      ],
+      "whyItMatters": "玩法和制作方法都可拆开：先让观众决定世界规则，再让导演决定如何用镜头把后果讲清楚。",
+      "caveats": [
+        "观众定规则是剧集设计；目前未核实可参与的入口、上线日期或完整剧集。"
+      ],
+      "figures": [
+        "8 名角色；原始动作以 24 fps 拆帧。"
+      ],
+      "publishedAt": "2026-12-20T21:06:41+08:00",
+      "publishedAtNote": "时间为 Stash 主创采访页面的出版元数据。",
+      "sources": [
+        {
+          "name": "Stash 主创采访及样片",
+          "url": "https://www.stashmedia.tv/heres-a-peek-at-vallee-duhamels-new-series-the-strays/",
+          "role": "primary"
+        },
+        {
+          "name": "主创公开样片播放器",
+          "url": "https://player.vimeo.com/video/1256829201",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-21/evening-06.webp",
+        "alt": "《THE STRAYS》样片中从上方看去的环形场地与人物",
+        "credit": "Vallée Duhamel／Stash · 样片剧照",
+        "sourcePage": "https://www.stashmedia.tv/heres-a-peek-at-vallee-duhamels-new-series-the-strays/",
+        "retrievedFrom": "https://www.stashmedia.tv/wp-content/uploads/Preview-of-New-Series-THE-STRAYS-by-Vallee-Duhamel-STASH-MAGAZINE7-1920x1080.jpg",
+        "retrievedAt": "2026-12-21T12:03:49Z"
+      }
+    },
+    {
+      "id": "2026-12-21-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "FRONTIERCUTBENCH",
+      "headline": "225 道真实剪辑题对照 13 套 AI：不同任务的短板比总榜更有用",
+      "standfirst": "Manus 和 Codex 配置总分只差 0.03；选择工具时更值得看任务类型。",
+      "paragraphs": [
+        "Einsia 项目团队公开 FrontierCutBench，把视频剪辑拆为 9 类共 225 项任务，给 13 套系统同一份任务说明和只读原始素材。项目涵盖采访精剪、音乐卡点、多机位导播、长片段摘要等，让 AI 输出实际可审看的作品，而不只是说出下一步该怎么剪。原始素材包含远长于成片的片段。",
+        "Manus 2.0 的九类均分为 56.82，Codex 中运行的 GPT‑6.3 Astra 为 56.79。榜首几乎没有拉开；项目表格显示，同一套系统在不同子任务上的分数差异却很明显。剪辑团队可以用本身的素材先查最重要的一项，再决定哪些工作能交给工具，哪些仍需要人审。"
+      ],
+      "whyItMatters": "实际可交付的剪辑任务比一个泛能力总分更接近工作现场，也能帮助挑选局部自动化而不是整体替代。",
+      "caveats": [
+        "这是项目方的特定评分与工具配置，不是对所有影片类型或独立系统能力的定论。"
+      ],
+      "figures": [
+        "225 项任务；9 类；13 套系统。",
+        "项目总表前两名：56.82／56.79，满分 100。"
+      ],
+      "publishedAt": "2026-12-19T22:30:00+08:00",
+      "publishedAtNote": "以项目官方公开帖的时间为准；网页 Verified 日期为 12 月 18 日，不混成上线时间。",
+      "sources": [
+        {
+          "name": "FrontierCutBench 项目与任务表",
+          "url": "https://lab.einsia.ai/frontiercutbench/",
+          "role": "primary"
+        },
+        {
+          "name": "项目发布帖",
+          "url": "https://x.com/EinsiaAI/status/2134295186049990940",
+          "role": "secondary"
+        },
+        {
+          "name": "公开项目仓库",
+          "url": "https://github.com/Einsia/FrontierCutBench",
+          "role": "secondary"
+        },
+        {
+          "name": "研究论文",
+          "url": "https://arxiv.org/abs/2612.29424",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-21/evening-07.webp",
+        "alt": "FrontierCutBench 官网并列展示采访素材和相应的模型精剪样例",
+        "credit": "Einsia · 官方采访剪辑样例",
+        "sourcePage": "https://lab.einsia.ai/frontiercutbench/",
+        "retrievedFrom": "https://lab.einsia.ai/videocutbench/examples/T05.webp",
+        "retrievedAt": "2026-12-21T12:03:49Z"
+      }
+    },
+    {
+      "id": "2026-12-21-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "SHANGHAI JINGAN",
+      "headline": "上海静安公开六部 AI 短视频，从八仙漫游到四代人的同一条街",
+      "standfirst": "同一个城区交给六组创作者，成片没都做成同一种城市宣传片。",
+      "paragraphs": [
+        "12 月 20 日，澎湃新闻放出“看静安·见未来”AI 短视频创作大赛机构组的六部优秀作品。主办活动自 9 月启动，共收到一百余件作品，经过网络投票与专家评审后选出机构组作品。这次的新节点是观众可直接在同一报道里观看这一组短片，并非六部作品都在当天完成。",
+        "《八仙游静安》把神仙带到静安寺、张园和苏州河，用游客的路线串起当代生活；《追光者·静安》让同一街区承接四代人的日常，把百年跨度折进一天；另有作品用背相机的小猫、外星旅客作为视角。片子都谈城市，但“谁在看这个地方”决定了不同叙事。"
+      ],
+      "whyItMatters": "给城市项目找切入点时，这六部现成作品比对工具参数更直观：地点不变，视角一换，故事就变了。",
+      "caveats": [
+        "一百余件是整届活动收件数，六部是机构组优秀作品；没有把展映等同于播放量或票房。"
+      ],
+      "figures": [
+        "一百余件征集作品；本次公开 6 部机构组作品。"
+      ],
+      "publishedAt": "2026-12-20T11:38:23+08:00",
+      "publishedAtNote": "以报道的正文与原始页面出版时间为准。",
+      "sources": [
+        {
+          "name": "澎湃新闻机构组作品展映页",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34746588",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-21/evening-08.webp",
+        "alt": "静安 AI 短视频展映片《八仙游静安》的视频封面",
+        "credit": "澎湃新闻刊登的展映视频封面",
+        "sourcePage": "https://www.thepaper.cn/newsDetail_forward_34746588",
+        "retrievedFrom": "https://imgpai.thepaper.cn/newpai/image/media/1797734577721_yQ74Kh_1797734577850.jpg",
+        "retrievedAt": "2026-12-21T12:03:49Z"
+      }
+    },
+    {
+      "id": "2026-12-21-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "V THE VAMPIRE",
+      "headline": "独立创作者公开 104 分钟吸血鬼动画，正片上架而非只发预告",
+      "standfirst": "Samuel DenHartog 把一部长片放到自己的频道，并披露了剧本和制作所用工具。",
+      "paragraphs": [
+        "独立创作者 Samuel DenHartog 已在 YouTube 公开《V the Vampire’s Guide to Life: An Eternity of Trouble》完整动画。频道页面把它标为 Full Animated Movie，时长约 104 分钟。创作者同时发布制作说明，称他个人用了约 40 天完成这一版本。",
+        "按创作者介绍，ChatGPT 协助拆故事、剧本、对白与场景，Google Flow 用于设计、角色、动画、声音等环节。这说明他没有把所有工作交给一次生成，而是在不同制作阶段调用工具。不过没有完整工时、预算对账或第三方制作记录，不能用它代表所有独立长片的制作周期。"
+      ],
+      "whyItMatters": "完整上线让观众能自己判断长片叙事是否撑得住，比仅有片长或成本的宣传更可检验。",
+      "caveats": [
+        "40 天为作者自述，未核实全职工时、现金成本、商业发行或收益。"
+      ],
+      "figures": [
+        "正片约 104 分钟；作者称制作约 40 天。"
+      ],
+      "publishedAt": "2026-12-21T02:06:18+08:00",
+      "publishedAtNote": "YouTube 正片元数据 12 月 20 日 10:06:18 PST，换算上海为次日 02:06:18。",
+      "sources": [
+        {
+          "name": "Samuel DenHartog 官方完整影片",
+          "url": "https://www.youtube.com/watch?v=s9fEwQ9m_Wc",
+          "role": "primary"
+        },
+        {
+          "name": "创作者公开发布说明",
+          "url": "https://www.newproductsdigest.com/article/963938952-independent-creator-samuel-denhartog-announces-feature-length-animated-film-v-the-vampire-s-guide-to-life",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-21/evening-09.webp",
+        "alt": "《V the Vampire’s Guide to Life》正片官方封面",
+        "credit": "Samuel DenHartog · 正片视频封面",
+        "sourcePage": "https://www.youtube.com/watch?v=s9fEwQ9m_Wc",
+        "retrievedFrom": "https://i.ytimg.com/vi/s9fEwQ9m_Wc/hqdefault.jpg",
+        "retrievedAt": "2026-12-21T12:03:49Z"
+      }
+    },
+    {
+      "id": "2026-12-21-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "MAKER EVAN",
+      "headline": "韩国创作者用灰盒先排葬礼戏，再用 AI 生成两版短剧和分镜",
+      "standfirst": "先排走位和取景，再决定人物与服装长什么样，比把所有要求塞进一条提示词更可复查。",
+      "paragraphs": [
+        "韩国创作者 Maker Evan 在 12 月 20 日公开两段葬礼戏的成片和制作拆解。第一步不是出最终画面，而是让 Claude Code 用 C++ 生成低细节的动作和镜头预演，先钉住角色走位、机位、视线和剪辑顺序；然后将这个视频和人物、场景参考输入 Seedance 2.6。",
+        "作者在视频说明里公开一段 30 秒分镜提示词，写明十个镜头各自的时间、景别和角色行动。可以把灰盒、提示词和成片放在一起看：出错时先判断是空间动线没有排对，还是成片阶段把已确定的动作改坏。这比只看最终镜头更容易复用。"
+      ],
+      "whyItMatters": "低精度预演和正式画面分开，适合先解决多人对戏的视线、空间与节拍，再考虑风格。",
+      "caveats": [
+        "创作者标明视频含付费推广，成本和生成成功率不能从单一案例外推。"
+      ],
+      "figures": [
+        "30 秒分镜样例含 10 个镜头，原提示词在创作者说明栏。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "创作者 YouTube 视频标 12 月 20 日；不把页面相对时间换算为未核实的具体钟点。",
+      "sources": [
+        {
+          "name": "Maker Evan 成片、拆解及提示词",
+          "url": "https://www.youtube.com/watch?v=kiZ12EMFHaI",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-21/evening-10.webp",
+        "alt": "Maker Evan 葬礼短片和制作拆解的官方封面",
+        "credit": "Maker Evan · 创作者视频封面",
+        "sourcePage": "https://www.youtube.com/watch?v=kiZ12EMFHaI",
+        "retrievedFrom": "https://i.ytimg.com/vi/kiZ12EMFHaI/hqdefault.jpg",
+        "retrievedAt": "2026-12-21T12:03:49Z"
+      }
+    }
+  ]
+}
