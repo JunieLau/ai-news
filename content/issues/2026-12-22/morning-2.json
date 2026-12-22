@@ -1,0 +1,465 @@
+{
+  "issueDate": "2026-12-22",
+  "sequence": 2,
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-22T09:04:54+08:00",
+  "retrievedThrough": "2026-12-22T09:04:54+08:00",
+  "slot": "10:00",
+  "slotNote": "北京时间 09:00 档启动；同日 2.0，原版保留。",
+  "title": "AI新闻速报",
+  "editorsNote": "12 月 22 日综合早报 2.0；原版保留。10 条、6 条主推、7 张配图，缺图明示。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-22-2-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "OpenAI Voyager",
+      "headline": "OpenAI 启动 Voyager，让受邀团队试用未公开模型 GPT-Ada",
+      "standfirst": "OpenAI 向受邀机构开放 GPT-Ada，不是 ChatGPT 全量上新。",
+      "paragraphs": [
+        "OpenAI 12 月 21 日宣布 Voyager，首个开放给合作方的模型是 GPT-Ada。AMD、Shopify、Higgsfield、Epic Games 和 Diode Computers 都出现在官方项目介绍中。官方列出芯片设计、工业工程、软件开发以及游戏和动画等方向。机构可以表达兴趣，能否加入仍由项目方决定。",
+        "在一项 64 位 RISC-V 处理器内核的内部模拟中，OpenAI 称，通过全部要求的设计平均估算吞吐量是参考设计的 5 倍。这个数字针对通过测试的设计，不是已量产芯片的速度，也不能外推到所有工作。"
+      ],
+      "whyItMatters": "企业开始能围绕自家任务试用仍未公开的模型，个人订阅用户不会随之获得同一入口。",
+      "caveats": [
+        "官方未公布公开自助入口、统一价格或正式上市日期。"
+      ],
+      "figures": [
+        "官方举例的通过组模拟吞吐量平均为参考设计的 5.0 倍。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "官方公告日期 12 月 21 日；无独立核实的公告时刻。",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/voyager/",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/",
+          "role": "secondary"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models",
+          "role": "secondary"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-22/morning-2-01.webp",
+        "sourcePage": "https://openai.com/index/voyager/",
+        "retrievedFrom": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+        "alt": "OpenAI Voyager 发布页头图，白底绿色网格与抽象曲面，左下角写有 OpenAI Voyager",
+        "credit": "OpenAI｜Voyager 官方发布图",
+        "retrievedAt": "2026-12-22T01:04:55+00:00"
+      }
+    },
+    {
+      "id": "2026-12-22-2-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Claude 5.6",
+      "headline": "Anthropic 同发 Claude 5.6 双模型，免费版改用 Sonnet",
+      "standfirst": "Opus 与 Sonnet 同时升级，免费用户默认使用 Sonnet 5.6。",
+      "paragraphs": [
+        "Anthropic 12 月 21 日推出 Claude Opus 5.6 和 Claude Sonnet 5.6，两款维持各自上一代的 API 单价。Sonnet 5.6 成为 Claude 网页免费方案的默认模型；部分付费账户在假期获得最高两倍使用上限，活动至 1 月 3 日。",
+        "这次更新还带来 3D Builds：用户可在 Claude 里通过指令生成、调整三维对象，再导出到单独的设计软件。公司强调两款模型在读复杂图表、做可视化和空间推理方面都有改进。实际交付仍需检查几何、比例与导出结果。"
+      ],
+      "whyItMatters": "免费层默认模型变强；做原型的人还能把三维草稿带到其他软件继续工作。",
+      "caveats": [
+        "假期加量仅适用于符合条件的账户；官方测评不代表每项工作表现。"
+      ],
+      "figures": [
+        "两款 API 单价均维持不变；符合条件的假期上限最高 2 倍。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "官方公告日期 12 月 21 日；未核实具体钟点。",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/",
+          "role": "secondary"
+        },
+        {
+          "name": "Anthropic 管理团队",
+          "url": "https://www.anthropic.com/company/leadership",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-22/morning-2-02.webp",
+        "sourcePage": "https://www.anthropic.com/company/leadership",
+        "retrievedFrom": "https://assets.claude.com/755f591386038c5c00102aee16ac2f9245ba5d1e.jpg?fit=max&fm=webp&q=70&w=2560",
+        "alt": "Anthropic 联合创始人 Dario Amodei 肖像",
+        "credit": "资料图｜Anthropic · 联合创始人 Dario Amodei",
+        "retrievedAt": "2026-12-22T01:04:55+00:00"
+      }
+    },
+    {
+      "id": "2026-12-22-2-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "micro1 OpenHands",
+      "headline": "micro1 签协议拟逾亿美元收购 OpenHands，数据分享仍须自选",
+      "standfirst": "开源智能体平台与人类训练数据公司达成收购协议。",
+      "paragraphs": [
+        "micro1 于 12 月 21 日宣布已签协议，拟收购开源平台 OpenHands。公司给出的交易价值超过 1 亿美元，含留任安排，不能把整笔数字视为直接付给原股东的现金。OpenHands 用于在实际项目里运行智能体，约 28 人的团队预计随交易加入。",
+        "双方说开源项目会继续，已有的自选模型方式也不会强制打开数据分享。新计划之一是让主动同意提供脱敏轨迹的用户领取部分模型额度，以积累真实工作过程中的运行数据。协议公布不等于交割完成。"
+      ],
+      "whyItMatters": "开源工具的所有权变化，也会影响用户是否愿意用自己的工作轨迹换算力额度。",
+      "caveats": [
+        "交易金额由公司披露；未来免费额度、数据用途和具体隐私流程不能仅凭公告推定。"
+      ],
+      "figures": [
+        "拟交易价值超过 1 亿美元，含留任安排。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "双方公告日期 12 月 21 日；未核实具体钟点。",
+      "sources": [
+        {
+          "name": "micro1",
+          "url": "https://www.micro1.ai/blog/micro1-acquires-openhands",
+          "role": "primary"
+        },
+        {
+          "name": "OpenHands",
+          "url": "https://www.openhands.dev/blog/openhands-joins-micro1",
+          "role": "secondary"
+        },
+        {
+          "name": "Business Insider",
+          "url": "https://www.businessinsider.com/micro1-buys-coding-company-openhands-for-100-million-2026-12",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-22/morning-2-03.webp",
+        "sourcePage": "https://www.micro1.ai/blog/micro1-acquires-openhands",
+        "retrievedFrom": "https://www.micro1.ai/blog/images/micro1-acquires-openhands/cover.jpg",
+        "alt": "micro1 与 OpenHands 双方标识",
+        "credit": "micro1｜官方并购公告品牌图",
+        "retrievedAt": "2026-12-22T01:04:55+00:00"
+      }
+    },
+    {
+      "id": "2026-12-22-2-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Italy AI Subscriptions",
+      "headline": "意大利对谷歌 AI 订阅启动调查，焦点是额度和变更告知",
+      "standfirst": "监管方调查谷歌是否清楚说明 AI 付费服务的额度限制。",
+      "paragraphs": [
+        "意大利竞争管理局 12 月 21 日公布针对 Google 和 Microsoft 的两项独立程序。Google 案涉及其数字订阅的单方面改动，以及人工智能服务用量上限能否让消费者在付费前合理预见。监管部门关注的不是模型聪不聪明，而是用户能不能看懂自己付钱买到了什么。",
+        "Microsoft 案主要针对 Xbox 数字订阅，不是同一项 AI 调查。两项均处于调查阶段。对订阅者来说，真正要看的是产品写明哪些额度、额度是否动态变化，以及条款变动时平台是否主动提示。"
+      ],
+      "whyItMatters": "当用户拿模型额度安排工作时，付费页面有没有写清楚限制，比「高用量」宣传更有用。",
+      "caveats": [
+        "立案不等于认定违法、罚款或已经改变全球产品条款。"
+      ],
+      "figures": [
+        "意大利竞争管理局启动两项独立程序，其中 Google 案涉及 AI 配额。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "意大利主管部门公告日期 12 月 21 日；未核实具体钟点。",
+      "sources": [
+        {
+          "name": "意大利竞争管理局",
+          "url": "https://agcm.it/media/comunicati-stampa/2026/12/PS13224-PS13238",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/italy-competition-authority-opens-probes-into-google-microsoft-2026-12-21/",
+          "role": "secondary"
+        },
+        {
+          "name": "Google Bay View",
+          "url": "https://blog.google/company-news/inside-google/life-at-google/bay-view-campus-grand-opening/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-22/morning-2-04.webp",
+        "sourcePage": "https://blog.google/company-news/inside-google/life-at-google/bay-view-campus-grand-opening/",
+        "retrievedFrom": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Bay_View_22-02_BIG_THA_022.width-200.format-webp.webp",
+        "alt": "谷歌 Bay View 园区航拍",
+        "credit": "资料图｜Google · Bay View 园区，非调查现场",
+        "retrievedAt": "2026-12-22T01:04:55+00:00"
+      }
+    },
+    {
+      "id": "2026-12-22-2-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Tianyang GPU Disclosure",
+      "headline": "天阳科技因两万张 GPU 披露被拟罚，公司和两名高管共四百万元",
+      "standfirst": "监管方称合同属实，但公开信息未披露风险和具体用途。",
+      "paragraphs": [
+        "天阳科技公告称，12 月 21 日收到中国证监会西藏监管局的行政处罚事先告知书。起因是公司 10 月通过公众号披露采购 2 万张 NVIDIA RTX PRO 5500 Blackwell。告知书认定采购合同属实，但该信息未说明用途、经营影响及相关风险，标题和内容又突出市场关注的概念。",
+        "监管局拟对公司罚款 200 万元，对董事长和董事会秘书各罚 100 万元，并分别给予警告。公司后来发布公告补充了合同情况。此次披露的是拟处罚决定；当事方仍享有陈述、申辩及要求听证的权利。"
+      ],
+      "whyItMatters": "GPU 有采购协议，不等于芯片已经到货或转化成收入。这个案例给看算力合作新闻的人一个具体的核对标准。",
+      "caveats": [
+        "最终结果以监管局正式处罚决定书为准，不能称合同造假。"
+      ],
+      "figures": [
+        "公司 200 万元，两名责任人各 100 万元，拟罚合计 400 万元。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 21 日收悉并落款；巨潮归档日期为 12 月 22 日。",
+      "sources": [
+        {
+          "name": "天阳科技公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737465.PDF",
+          "role": "primary"
+        },
+        {
+          "name": "澎湃新闻",
+          "url": "https://www.thepaper.cn/expressNews/2026-12-21",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "未找到与告知书或所涉采购直接相关、可核实的现场照片；不用公告截图。"
+      }
+    },
+    {
+      "id": "2026-12-22-2-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Earendil Pi Roam",
+      "headline": "Earendil 披露两千五百万美元种子融资，开放团队智能体测试",
+      "standfirst": "开源 Pi 团队推出 Roam，把个人的智能体工作流搬到共享空间。",
+      "paragraphs": [
+        "总部在维也纳的 Earendil 于 12 月 21 日披露了 2,500 万美元种子融资，并推出 Pi Roam 的公开早期测试。与个人独自使用智能体不同，Roam 要解决的是团队成员怎样在同一空间建立、分享和运行工作流程，避免把经验留在各自的账户里。",
+        "领投方之一 Balderton 公布了投资说明，Union Square Ventures 则说明投资轮此前已经参与。这次可以确认的是本周对外披露与早期产品上架，并不意味着全部资金在 12 月 21 日交割，也不表示功能已经达到成熟商用水平。"
+      ],
+      "whyItMatters": "团队能开始试用可共享的智能体工作区，不必把每套流程交给同事从头搭一遍。",
+      "caveats": [
+        "属于公开早期测试，团队权限、稳定性和长期托管条件尚不宜从融资金额推断。"
+      ],
+      "figures": [
+        "披露种子轮融资 2,500 万美元。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "公司公告日期 12 月 21 日；未核实具体钟点。",
+      "sources": [
+        {
+          "name": "Earendil",
+          "url": "https://earendil.com/posts/announcing-roam-and-seed/",
+          "role": "primary"
+        },
+        {
+          "name": "Balderton",
+          "url": "https://www.balderton.com/news/earendil-raises-25m-in-seed-funding-to-give-people-more-agency-over-ai/",
+          "role": "secondary"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-22/morning-2-06.webp",
+        "sourcePage": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+        "retrievedFrom": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?w=1024",
+        "alt": "Earendil 三名团队成员合影",
+        "credit": "Daniel Koller / Earendil，经 TechCrunch 刊载",
+        "retrievedAt": "2026-12-22T01:04:55+00:00"
+      }
+    },
+    {
+      "id": "2026-12-22-2-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "China Data Infrastructure",
+      "headline": "国家数据局公布基础设施征求意见稿，拟两阶段推进至二〇三〇年",
+      "standfirst": "国家数据基础设施行动计划开始公开征求意见。",
+      "paragraphs": [
+        "国家数据局公布《国家数据基础设施建设行动计划》征求意见稿。草案提出先到 2028 年开展试点、完善标准并验证应用，再到 2030 年建设功能更完整的国家数据基础设施体系。人工智能相关方向包括推动训练、推理等环节获得和使用数据。",
+        "这不是新建某一个大模型。要解决的是跨机构数据如何合规接入、流通和复用，让企业或研究团队不必在每个项目里重新打通底层。两阶段是征求意见稿里的安排，距离真实可用的数据源仍取决于执行规则和试点结果。"
+      ],
+      "whyItMatters": "国内训练数据建设不仅看算力，也要看数据能否按统一规则跨机构流动。",
+      "caveats": [
+        "目前是征求意见稿，不是已生效政策；不能据此认定特定数据会开放。"
+      ],
+      "figures": [
+        "阶段节点：2028 年开展试点、完善标准；2030 年建设基础设施体系。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 20 日开始公开征求意见，新华财经 12 月 21 日报道。",
+      "sources": [
+        {
+          "name": "国家数据局",
+          "url": "https://www.nda.gov.cn/sjj/hdjl/yjzq/yjzqform/list/index_pc.html?code=ff808081-a22a1167-01a2-91ce04d0-5e1f",
+          "role": "primary"
+        },
+        {
+          "name": "新华财经",
+          "url": "https://www.cnfin.com/zs-lb/detail/20261221/4511563_1.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "公开征求意见未附可用现场照片；不用文件页面截图。"
+      }
+    },
+    {
+      "id": "2026-12-22-2-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "AIVA ME7 Doubao",
+      "headline": "AIVA ME7 开启预订，二十五至三十五万元区间首搭豆包双擎座舱",
+      "standfirst": "赛豆科技公开首款量产车型，豆包同时用上云端和车端模型。",
+      "paragraphs": [
+        "赛豆科技 12 月 21 日发布 AIVA ME7 并开启预订，公布的价格区间为 25 万至 35 万元。厂商介绍，这款车采用豆包座舱助手双擎版：云端连接 Seed 模型和知识库，车端则有本地多模态处理，能在车内处理部分感知数据。",
+        "现场演示关注的不只是发语音指令，还包括调节座椅、让观影进入休息模式、调用车内娱乐功能。厂商表示敏感数据原则上留在车内。实际车端和云端的分工、网络不佳时能用哪些功能，还要等车主实测。"
+      ],
+      "whyItMatters": "车载 AI 从问答走向调节实体设备，值得看离线时还有多少功能可用。",
+      "caveats": [
+        "为预订和预售价格区间，不是正式成交、已交付数量或独立隐私验证。"
+      ],
+      "figures": [
+        "预售价 25 万至 35 万元；12 月展车到店为厂商口径。"
+      ],
+      "publishedAt": "2026-12-21T15:53:00+08:00",
+      "publishedAtNote": "按公开来源时间换算为北京时间。",
+      "sources": [
+        {
+          "name": "IT之家发布会报道",
+          "url": "https://m.ithome.com/html/1045159.htm",
+          "role": "primary"
+        },
+        {
+          "name": "汽车之家",
+          "url": "https://www.autohome.com.cn/article?id=RuCe2Rs3KBc%3D",
+          "role": "secondary"
+        },
+        {
+          "name": "汽车之家发布会回放",
+          "url": "https://live.m.autohome.com.cn/live/975103/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-22/morning-2-08.webp",
+        "sourcePage": "https://www.autohome.com.cn/article?id=RuCe2Rs3KBc%3D",
+        "retrievedFrom": "https://www2.autoimg.cn/chejiahaodfs/g36/M09/1B/3A/620x0_1_autohomecar__pIYBAGso3ACAd-bxAAPC9atBqhs077.jpg",
+        "alt": "AIVA 发布会大屏介绍 MEEVO AI 原生架构",
+        "credit": "汽车之家｜AIVA 发布现场",
+        "retrievedAt": "2026-12-22T01:04:55+00:00"
+      }
+    },
+    {
+      "id": "2026-12-22-2-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Beijing AI Safety Park",
+      "headline": "北京朝阳启用人工智能安全产业园，模型测试与验证成为专门方向",
+      "standfirst": "北京首个聚焦人工智能安全的产业园在朝阳启用。",
+      "paragraphs": [
+        "北京朝阳人工智能安全产业园 12 月 20 日启用，当地报道把它称为北京首个聚焦人工智能安全的专业产业园。公开报道将电子城列为运营方，并称 360 参与技术支撑。园区的任务包括汇聚安全平台、应用方和相关企业，而不是只出租办公空间。",
+        "落地节点是园区启用和活动签约。产业园提出为模型和应用提供安全测试、评估及场景对接，但具体项目的准入、收费和服务开放程度仍需要分开核实，不能把签约名单等同于独立测评已经交付。"
+      ],
+      "whyItMatters": "做模型与应用的团队开始有了围绕测试、评估和具体场景协作的线下节点。",
+      "caveats": [
+        "「北京首个」为地方报道口径；未见公开测试绩效。"
+      ],
+      "figures": [
+        "12 月 20 日启用；12 月 21 日多方发布报道。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12 月 20 日启用；北京市科委站点于 12 月 21 日发布报道。",
+      "sources": [
+        {
+          "name": "北京市科委",
+          "url": "https://kw.beijing.gov.cn/xwdt/kcyx/xwdtyqqy/202612/t20261221_5006788.html",
+          "role": "primary"
+        },
+        {
+          "name": "京报网",
+          "url": "https://news.bjd.com.cn/2026/12/20/12074605.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com/cj/2026/12-21/10752316.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-22/morning-2-09.webp",
+        "sourcePage": "https://www.chinanews.com/cj/2026/12-21/10752316.shtml",
+        "retrievedFrom": "https://www.chinanews.com/cr/2026/1221/905246213.JPG",
+        "alt": "朝阳人工智能安全产业园活动签约环节",
+        "credit": "中国新闻网｜活动现场",
+        "retrievedAt": "2026-12-22T01:04:55+00:00"
+      }
+    },
+    {
+      "id": "2026-12-22-2-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Suzhou Robotics SDK",
+      "headline": "苏州启用具身机器人二次开发中心，先把抓取做到真机验证",
+      "standfirst": "银河通用与苏州恒泰围绕真机应用搭建二次开发支持。",
+      "paragraphs": [
+        "苏州工业园区消息显示，12 月 20 日银河通用机器人与苏州恒泰推动具身机器人二次开发中心亮相。当天以真实物体抓取为任务，串联数据采集、模型微调、部署到实体机器人及端侧优化。现场展示了不同形态的设备和实际操作。",
+        "中心的开发方向包括控制、视觉、力觉、任务管理和数据等接口。开发者想做新任务，往往需要这些能力组合使用，单看模型是否会抓一个物体无法判断能不能支持自己的场景。公开消息未给出所有接口的统一开放日。"
+      ],
+      "whyItMatters": "机器人从演示台进入生产场景，仍要经过在真实设备上反复调整的那一步。",
+      "caveats": [
+        "中心亮相不等于所有 SDK 已开放，也不代表试点效果可以外推。"
+      ],
+      "figures": [
+        "12 月 20 日活动，现场围绕真实物体抓取跑通开发环节。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "苏州政府网记录活动于 12 月 20 日举行；未核实具体钟点。",
+      "sources": [
+        {
+          "name": "苏州市政府",
+          "url": "https://www.suzhou.gov.cn/szsrmzf/qxkx/202612/fea36f8d47d845929bb2eb44c06694f6.shtml",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "政府原文没有可归档配图；未找到能证实为本次二次开发中心活动的源图。"
+      }
+    }
+  ]
+}
