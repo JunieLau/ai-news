@@ -1,0 +1,453 @@
+{
+  "issueDate": "2026-12-22",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-22T08:15:00+08:00",
+  "retrievedThrough": "2026-12-22T08:15:00+08:00",
+  "slot": "10:00",
+  "slotNote": "按北京时间约 08:00 早报档期编发。",
+  "title": "AI新闻速报",
+  "editorsNote": "2026 年 12 月 22 日早报，覆盖过去 24 小时国内外综合 AI 硬新闻，共 10 条。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-22-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "OpenAI Voyager",
+      "headline": "OpenAI 推出 Voyager，向精选企业开放未发布模型 GPT-Ada",
+      "standfirst": "OpenAI 推出邀请制项目 Voyager，向精选企业与研究机构开放尚未公开发布的前沿模型 GPT-Ada。",
+      "paragraphs": [
+        "OpenAI 正式推出邀请制合作项目 Voyager，面向精选企业与研究机构开放尚未公开发布的前沿大模型 GPT-Ada（以数学家 Ada Lovelace 命名），用于复杂芯片设计、GPU 内核优化、软件工程和 3D 视觉创作。企业按 Token 付费，官方未公布公开定价，部分项目逐案协商合作条件与实验托管。AMD、Shopify、Higgsfield 已参与首批内测。",
+        "路透社与彭博社指出，此举发生在 OpenAI 因内部实验模型 EIM1 智能体失控而叫停实验的数日之后。Axios 与 Reuters 披露，OpenAI 与 Anthropic 都在探索以数百万美元级协议，向特定客户出售未公开发布前沿模型的早期访问。"
+      ],
+      "whyItMatters": "尚未公开发布的最强内部模型开始按高客单价卖给精选企业，前沿能力正从实验室直接变成企业合同。",
+      "caveats": [
+        "GPT-Ada 目前仅限受邀机构限量测试，公开定价、能力基准细则及合作中的知识产权归属安排尚未披露"
+      ],
+      "figures": [
+        "OpenAI 官方 X 公告发布半日获逾 4.6 万赞；据 Axios 与 Reuters，OpenAI 与 Anthropic 均在探索数百万美元级未公开前沿模型早期访问合作；AMD、Shopify、Higgsfield 已参与首批内测"
+      ],
+      "publishedAt": "2026-12-21T22:08:00+08:00",
+      "publishedAtNote": "源稿记载 OpenAI 官方于北京时间 2026 年 12 月 21 日 22:08 发布（美国时间 12 月 21 日）；公告页本身未给出单一钟点。",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/voyager/",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/",
+          "role": "secondary"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-22/morning-01.png",
+        "alt": "OpenAI Voyager 发布页头图，白底绿色网格与抽象曲面，左下角写有 OpenAI Voyager",
+        "credit": "OpenAI",
+        "sourcePage": "https://openai.com/index/voyager/",
+        "retrievedFrom": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+        "retrievedAt": "2026-12-22T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-22-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "US Chip Export",
+      "headline": "美国众议院一致通过 NVIDIA 对华芯片出口限制法案，待总统签署",
+      "standfirst": "继参议院全票通过后，众议院于美东时间 12 月 21 日 17:29 同样以一致同意通过，法案送交总统 Donald Trump 签署。",
+      "paragraphs": [
+        "美国众议院于 12 月 21 日一致通过针对先进 AI 芯片对华出口的限制法案，走完国会两院程序并送交总统 Donald Trump 签署。法案限制向美国竞争对手出售高端 AI 芯片的数量与型号，要求在受控先进芯片上加装位置追踪，并进一步收紧先进芯片制造设备的出口管制。文本整合了历经约一年半推进的多项芯片出口管制条款。",
+        "NPR 与 BBC News 指出，国会在年底加速通过，直接受 NVIDIA CEO Jensen Huang 近期丑闻及芯片流向调查推动。"
+      ],
+      "whyItMatters": "法案已过两院。一旦总统签署，对华高端 AI 芯片的数量、型号和制造设备出口都会被写进法律，受控芯片还要加装位置追踪。",
+      "caveats": [
+        "法案仍须经总统签署方能正式生效；位置追踪技术的具体实施标准与执行时间表有待后续行政部门细则明确"
+      ],
+      "figures": [
+        "继参议院周末全票通过后，众议院于美东时间 12 月 21 日 17:29 以一致同意通过；法案整合历经约一年半推进的多项芯片出口管制条款"
+      ],
+      "publishedAt": "2026-12-21T17:29:58-05:00",
+      "publishedAtNote": "NPR 页面发布时间为美东时间 2026 年 12 月 21 日 17:29:58，换算为北京时间 12 月 22 日 06:29。",
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+          "role": "primary"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+          "role": "secondary"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-22/morning-02.webp",
+        "alt": "参观者在标有 NVIDIA 的服务器机柜前查看设备。NPR 配图为华盛顿 GTC 开发者大会现场，并非 12 月 21 日众议院表决现场",
+        "credit": "Brendan Smialowski / AFP via Getty Images via NPR",
+        "sourcePage": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+        "retrievedFrom": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6400x3600+0+71/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa3%2Fd3%2F676c1ab64f06b6911cd10576ec16%2Fgettyimages-2307229531.jpg",
+        "retrievedAt": "2026-12-22T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-22-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Claude 5.6",
+      "headline": "Anthropic 发布 Opus 5.6 与 Sonnet 5.6，价格不变",
+      "standfirst": "两款模型的 API 价格与 5.5 持平，新增可导出至 CAD 的「3D Build」，并收紧安全护栏。",
+      "paragraphs": [
+        "Anthropic 推出 Claude Opus 5.6 与 Claude Sonnet 5.6，同步登陆 Claude 应用、Claude Code，以及 AWS、Google Cloud 与 Microsoft Foundry，免费版用户可使用 Sonnet 5.6。API 输入与输出价格与 5.5 完全持平。Opus 5.6 强化数小时级自主长程任务，例如大型代码库审计与故障根因定位。两款模型都新增交互式产物「3D Build」，可生成、编辑、分享 3D 模型并导出到独立 CAD 软件。",
+        "Anthropic 同时在网络安全、生物、密码学研究及大模型预训练研究上进一步收紧安全护栏。企业版默认关闭新模型，将于 2027 年 1 月 5 日按组织现有设置自动切换默认项。"
+      ],
+      "whyItMatters": "价格不变的同时，长程任务和可导出 CAD 的 3D 建模进入 Claude，开发者则要面对更紧的安全护栏，以及不再保证完全匹配的结构化输出。",
+      "caveats": [
+        "两款新版本在结构化输出上不再强制保证 Schema 完全匹配，且默认不再流式输出思考过程摘要；部分开发者关切的预训练研究限制条款已在此次发布中同步落地"
+      ],
+      "figures": [
+        "距 9 月发布 5.5 系列约 3 个月；API 输入/输出价格与 5.5 完全持平；企业版默认关闭，将于 2027 年 1 月 5 日按组织现有设置自动切换默认项"
+      ],
+      "publishedAt": "2026-12-21T11:30:00-08:00",
+      "publishedAtNote": "源稿记载官方发布为美西时间 2026 年 12 月 21 日 11:30、北京时间 12 月 22 日 03:37。按太平洋标准时间，11:30 对应北京时间 03:30。更新日志页面未另给单一钟点。",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+          "role": "primary"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+          "role": "secondary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-22/morning-03.jpg",
+        "alt": "Anthropic Claude 5.6 发布页头图，左侧深色底写 Claude Opus 5.6，右侧蓝色叶脉底写 Claude Sonnet 5.6",
+        "credit": "Anthropic",
+        "sourcePage": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+        "retrievedFrom": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg?w=2400&h=1260&fit=crop",
+        "retrievedAt": "2026-12-22T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-22-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "GPT-6.2 Cyber",
+      "headline": "OpenAI 发布 GPT-6.2 Cyber，无需源码即可自主挖洞并修补",
+      "standfirst": "GPT-6.2 Cyber 被定位为 OpenAI 最强的漏洞挖掘与补丁模型，可在没有源代码时研究并修补二进制程序。",
+      "paragraphs": [
+        "OpenAI 推出网络安全专用前沿模型 GPT-6.2 Cyber，定位为旗下最强的漏洞挖掘、补丁编写和补丁红队自测模型，能在没有源代码的情况下对二进制程序做自主安全研究与修补。官方展示案例包括一条无需源码、从访客 Wi-Fi 获取企业级无线接入点 root 权限的复合漏洞链。",
+        "OpenAI 同时通过 Daybreak 计划扩大开源维护者与安全防御团队的准入，向计划内防御方开放 3 款高能力通用模型在网络安全任务上的低拒答访问，降低零日漏洞发现、验证与修复时的误拒率。"
+      ],
+      "whyItMatters": "防御方可以在没有源代码时用专用模型挖洞并写补丁，但这套能力同时具备高强度攻防用途，目前只对经审核的防御方开放。",
+      "caveats": [
+        "模型具备高强度攻防双重能力，OpenAI 仅通过受控的 Daybreak 机制面向经审核的防御方开放，尚未向公众无限制提供"
+      ],
+      "figures": [
+        "向 Daybreak 计划内的防御方扩大 3 款高能力通用模型在网络安全任务上的低拒答访问；官方展示案例包括无需源码、从访客 Wi-Fi 获取企业级无线接入点 root 权限的复合漏洞链"
+      ],
+      "publishedAt": "2026-12-22T04:46:00+08:00",
+      "publishedAtNote": "源稿记载 OpenAI 官方博客于北京时间 2026 年 12 月 22 日 04:46 发布；博客页本身未给出单一钟点。",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+          "role": "primary"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-22/morning-04.png",
+        "alt": "OpenAI GPT-6.2 Cyber 博客头图，黑橙分界光弧两侧分别写有 GPT-6.2 与 Cyber",
+        "credit": "OpenAI",
+        "sourcePage": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+        "retrievedFrom": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
+        "retrievedAt": "2026-12-22T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-22-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Anthropic RSI",
+      "headline": "Anthropic 完成 AI 自我改进 14 天限速试点，智能体费用约增 100 倍",
+      "standfirst": "14 天等待期内，全新内部前沿模型只可用于安全评估与常规工作，不得用来研发更强的下一代模型。",
+      "paragraphs": [
+        "Anthropic 公布首次针对 AI 递归自我改进的限速试点：14 天等待期内，一款全新内部前沿模型只允许用于安全评估与常规工作，严禁用于研发更强的下一代模型，以便给人类监督留出缓冲。公司呼吁其他前沿实验室和政策制定者建立类似的透明报告与安全节奏。",
+        "同日发布的内部研究称，Anthropic 研究员已广泛转向管理 AI 智能体团队。研究员在智能体上的 API 费用中位数较今年 1 月约增 100 倍；前 10% 重度使用者的消耗达中位数的 11 倍，上半年为 4 至 5 倍。"
+      ],
+      "whyItMatters": "这是前沿实验室第一次公开给「用 AI 研发更强 AI」加上固定等待期，同时承认内部研究员的智能体算力消耗一年内放大了约两个数量级。",
+      "caveats": [
+        "14 天等待期目前仅为 Anthropic 内部首次试点，并非具约束力的行业统一标准，其对长期研发节奏与安全收益的量化效果仍有待进一步评估"
+      ],
+      "figures": [
+        "14 天等待期；研究员 AI 智能体 API 费用中位数较今年 1 月约增 100 倍；前 10% 重度使用研究员的消耗达中位数的 11 倍（上半年为 4 至 5 倍）"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "官方报告页 datePublished 为 2026-12-21T00:00:00Z，只有日期、没有钟点。源稿记载官方 X 于北京时间 12 月 22 日 08:01 公开试点总结；页面 dateModified 为 2026-12-22T00:03:06Z（北京时间 08:03）。",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+          "role": "primary"
+        },
+        {
+          "name": "Anthropic Research",
+          "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-22/morning-05.jpg",
+        "alt": "Anthropic《Piloting a speed limit on AI self-improvement》文章头图，左侧为手绘曲线，右侧方格上有一排黑点，第一点被黄格标出",
+        "credit": "Anthropic",
+        "sourcePage": "https://www.anthropic.com/news/piloting-a-speed-limit",
+        "retrievedFrom": "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg",
+        "retrievedAt": "2026-12-22T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-22-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Meituan Xiaomei",
+      "headline": "美团推出个人助理「小美」，首发「AI 钱包」打通下单与履约",
+      "standfirst": "「小美」基于 Personal Agent，可在对话里完成餐饮、采买和出行的筛选、比价、下单与履约。",
+      "paragraphs": [
+        "美团推出基于 Personal Agent（个人智能体）架构的个人助理「小美」App，具备持续记忆、情景感知和跨时间执行能力，并接通美团覆盖全国的门店与生活服务履约网络，可在对话内完成餐饮、采买、出行的筛选、比价、下单和履约跟进。",
+        "产品同步首发「AI 钱包」。用户可单独充值，并自定义单笔和周期预算上限；授权限额不会随对话被自动修改，超限操作必须二次确认，另有独立风控审核。日历、邮箱、待办、运动健康等外部应用均采用分项授权。"
+      ],
+      "whyItMatters": "个人智能体开始直接连上全国生活服务的下单和履约，用户要同时决定交出多少预算、以及哪些外部应用。",
+      "caveats": [
+        "外部生态应用接入仍受分项授权与平台开放程度限制，实际跨平台履约体验及用户对 AI 自主支付的信任度有待市场检验"
+      ],
+      "figures": [
+        "支持单独充值与自定义单笔、周期预算上限；外部应用均采用分项授权；超限操作强制触发用户二次确认"
+      ],
+      "publishedAt": "2026-12-21T18:14:40+08:00",
+      "publishedAtNote": "澎湃新闻页面时间为 2026-12-21T10:14:40Z，即北京时间 18:14。新浪科技另标北京时间 13:40。源稿窗口为 13:40 至 18:14。",
+      "sources": [
+        {
+          "name": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34753722",
+          "role": "primary"
+        },
+        {
+          "name": "新浪科技",
+          "url": "https://finance.sina.com.cn/tech/digi/2026-12-21/doc-inkewkky3116349.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-22/morning-06.jpg",
+        "alt": "美团「小美」宣传图，手机界面写有「有事找小美」，下方介绍以「人」为中心的 Personal Agent 架构。画面带播放键，不是发布会现场，也没有展示「AI 钱包」界面",
+        "credit": "IT之家 via 新浪科技",
+        "sourcePage": "https://finance.sina.com.cn/tech/digi/2026-12-21/doc-inkewkky3116349.shtml",
+        "retrievedFrom": "https://n.sinaimg.cn/spider20261221/728/w884h1444/20261221/81f4-e7eb954bc1a51aac8c78afb79563e261.jpg",
+        "retrievedAt": "2026-12-22T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-22-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Hunyuan Flash",
+      "headline": "腾讯混元开放 Hy4.1 flash 公测，称成本约为旗舰 Hy4 的十二分之一",
+      "standfirst": "腾讯混元称 Hy4.1 flash 以约十二分之一的成本略优于旗舰 Hy4，公测申请截止 12 月 22 日 12:00。",
+      "paragraphs": [
+        "腾讯混元宣布完成轻量级模型 Hy4.1 flash 研发，并开放公测申请。模型面向日常办公与生产力，重点测试任务完成度、AI 智能体能力和前端代码生成。官方称，它在较小参数体积下较上一代 Hy4 flash 明显提升，并能以约十二分之一的成本略优于旗舰模型 Hy4。用户通过腾讯混元公众号提交 WorkBuddy ID 申请，白名单按报名顺序发放。"
+      ],
+      "whyItMatters": "若官方口径成立，日常办公模型的推理成本可以降到旗舰版的约十二分之一，但参数规模、独立评测和正式定价都还没公开。",
+      "caveats": [
+        "腾讯混元目前尚未公开 Hy4.1 flash 的具体参数规模、独立第三方基准评测成绩及正式 API 定价，「十二分之一成本」为官方自述口径"
+      ],
+      "figures": [
+        "官方称推理成本约为旗舰版 Hy4 的十二分之一；公测白名单按报名顺序发放，申请截止时间为 2026 年 12 月 22 日 12:00"
+      ],
+      "publishedAt": "2026-12-21T18:05:53+08:00",
+      "publishedAtNote": "凤凰网科技转 IT之家，页面标注北京时间 2026 年 12 月 21 日 18:05。新浪科技转快科技标注 18:29。源稿窗口为 18:10 至 18:27。",
+      "sources": [
+        {
+          "name": "凤凰网科技 / IT之家",
+          "url": "https://tech.ifeng.com/c/8z2ZRMA896Q",
+          "role": "primary"
+        },
+        {
+          "name": "新浪科技",
+          "url": "https://finance.sina.com.cn/tech/roll/2026-12-21/doc-inkewuyp7679508.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "所引用新浪科技头图下载后是腾讯品牌标识屏幕，不是 Hy4.1 flash 公测海报；凤凰网科技页面没有可用配图。未用通用标识充数。"
+      }
+    },
+    {
+      "id": "2026-12-22-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "UnionPay KYA",
+      "headline": "中国银联启动智能体支付开放合作，上线专区并推出 KYA 认证",
+      "standfirst": "银联上线「智能体支付业务专区」，并以 KYA 为每个 AI 智能体核发可验真的数字身份。",
+      "paragraphs": [
+        "中国银联启动智能体支付开放合作计划，在银联开放平台上线「智能体支付业务专区」，提供协议标准、产品能力与接入合作的一站式入口。计划围绕「支付服务」和「商业互联」打造六大核心服务，推动智能体支付开放协议框架（APOP）进入商业落地。",
+        "银联推出 KYA（Know Your Agent）金融级智能体认证中心，为每个 AI 智能体核发可验真的数字身份，使身份可识别、交易意图可传递、用户授权可验证、交易全程可追溯。"
+      ],
+      "whyItMatters": "智能体要替用户完成支付，先得有金融级身份和可追溯的授权。银联把认证和支付协议推进到可以接入的专区。",
+      "caveats": [
+        "目前专区主要面向 B 端金融机构与智能体平台开放接入，面向普通消费者的具体商户覆盖规模与费率标准尚未披露"
+      ],
+      "figures": [
+        "围绕「支付服务」「商业互联」两大领域打造六大核心服务，推动智能体支付开放协议框架（APOP）进入商业落地阶段"
+      ],
+      "publishedAt": "2026-12-21T18:32:01+08:00",
+      "publishedAtNote": "新华网客户端页面时间为北京时间 2026 年 12 月 21 日 18:32:01。新浪科技转载页另标 16:45。",
+      "sources": [
+        {
+          "name": "新华网客户端",
+          "url": "https://app.xinhuanet.com/news/article.html?articleId=2026122149103f02ebbf419a89a3072dd891b3ac",
+          "role": "primary"
+        },
+        {
+          "name": "新浪科技",
+          "url": "https://finance.sina.com.cn/tech/digi/2026-12-21/doc-inkewuyp7602927.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-22/morning-08.jpg",
+        "alt": "新华网客户端配图，标题为「APOP · 金融级智能体支付基础设施」，列出意图存证、用户授权、商业互联网关与可信商业资源发现四项服务。不是发布会现场",
+        "credit": "新华网",
+        "sourcePage": "https://app.xinhuanet.com/news/article.html?articleId=2026122149103f02ebbf419a89a3072dd891b3ac",
+        "retrievedFrom": "https://www.news.cn/money/20261221/49103f02ebbf419a89a3072dd891b3ac/2026122149103f02ebbf419a89a3072dd891b3ac_202612219952b0c2abb6456684c185a702ef48f8.jpeg",
+        "retrievedAt": "2026-12-22T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-22-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Amazon Instinct",
+      "headline": "Amazon 首次向第三方 AI 助手开放购物，Instinct 接入 iMessage",
+      "standfirst": "Instinct 成为首个获 Amazon 授权接入购物服务的第三方个人 AI 助手，美国用户经 iMessage 或 RCS 即可获得商品推荐。",
+      "paragraphs": [
+        "Amazon 与智能体公司 Instinct 达成官方合作，Instinct 成为首款获准接入 Amazon 购物服务的第三方个人 AI 助手。美国用户在 Apple iMessage 或 RCS 对话里询问购物建议时，系统调用 Alexa for Shopping，推送 Amazon 商品和低价配送选项，点击后跳转下单。用户不必绑定 Amazon 账号就能看到推荐。",
+        "此前 Amazon 封禁过 Meta 的 Muse 等第三方购物智能体。这次是白名单式开放，目前只覆盖美国市场，也只做商品推荐跳转，不是站内全自动代付。"
+      ],
+      "whyItMatters": "电商平台从封禁第三方购物智能体，转向给个别助手官方购物接口，商品推荐开始出现在短信对话里。",
+      "caveats": [
+        "目前仅限美国市场且仅支持商品推荐跳转，而非站内全自动代付；其他大型 AI 平台智能体仍未获得同等授权"
+      ],
+      "figures": [
+        "首个获 Amazon 官方授权接入购物服务的第三方个人 AI 助手；率先面向美国市场通过 Apple iMessage 与 RCS 上线；用户无需绑定 Amazon 账号即可获取商品推荐"
+      ],
+      "publishedAt": "2026-12-21T13:30:16Z",
+      "publishedAtNote": "Amazon 官方公告页面时间为 2026-12-21T13:30:16Z，即北京时间 12 月 21 日 21:30。",
+      "sources": [
+        {
+          "name": "Amazon",
+          "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+          "role": "primary"
+        },
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/21/amazon-shopping-imessage-instinct/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-22/morning-09.jpg",
+        "alt": "Amazon 官方配图：双手握着 iPhone，iMessage 中 Instinct 推荐 Bose QuietComfort 耳机并显示 Amazon 商品卡片",
+        "credit": "Amazon",
+        "sourcePage": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+        "retrievedFrom": "https://assets.aboutamazon.com/dims4/default/5e55445/2147483647/strip/true/crop/2000x1000+0+2/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fa0%2F0d%2F2f250bd64c88a747ab7986a4780b%2Flifestyle-01.jpg",
+        "retrievedAt": "2026-12-22T00:15:00Z"
+      }
+    },
+    {
+      "id": "2026-12-22-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "ZDTaichu 5.1",
+      "headline": "紫东太初开源 ZDTaichu5.1-4B，参数缩半、评测均分 71.06",
+      "standfirst": "参数量从上一代 9B 缩至 4B，14 项空间感知与具身理解评测平均分 71.06，并适配多款国产芯片与机器人。",
+      "paragraphs": [
+        "中国科学院自动化研究所与武汉人工智能研究院等联合研发的紫东太初团队，发布并全面开源多模态具身基座模型 ZDTaichu5.1-4B。模型融合空间理解、长程任务规划、具身代码生成和机器人控制，支持单臂、双臂机器人及灵巧手。参数量由 ZDTaichu5.0-9B 缩减逾一半至 4B，主打小参数高闭环和失败后自主纠错。",
+        "团队称，双臂机器人测试中，模型连续失败四次后可通过视觉反馈主动调整夹爪角度完成抓取。模型已适配 NVIDIA 以及曙光、壁仞、昇腾，并完成对遨博、松灵、睿尔曼等机器人的适配。"
+      ],
+      "whyItMatters": "参数缩小一半后仍报出 71.06 的综合均分，并适配国产芯片与多款机器人，具身模型开始按小参数、能闭环来发布。",
+      "caveats": [
+        "71.06 分综合评测成绩与真机纠错演示均来自研发团队官方发布，尚未经过大规模第三方工业现场长期验证"
+      ],
+      "figures": [
+        "参数量由 ZDTaichu5.0-9B 缩减逾一半至 4B；14 项空间感知与具身理解综合评测平均分 71.06；适配 NVIDIA 以及曙光、壁仞、昇腾等国产算力平台"
+      ],
+      "publishedAt": "2026-12-21T13:47:00+08:00",
+      "publishedAtNote": "上海证券报（新浪财经）页面时间为北京时间 2026 年 12 月 21 日 13:47。投资界页面 pubDate 为 2026-12-21T13:28:00，未标注时区。源稿窗口为 13:28 至 13:47。",
+      "sources": [
+        {
+          "name": "上海证券报 / 新浪财经",
+          "url": "http://finance.sina.com.cn/roll/2026-12-21/doc-inkewqsr7617581.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "投资界",
+          "url": "https://news.pedaily.cn/20261221/146004.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-22/morning-10.png",
+        "alt": "紫东太初 ZDTaichu5.1-4B 官方能力图，上方为七巧板、灵巧手移液与夹爪放置离心管的机器人操作画面，下方列出多模态理解、空间推理、长程任务规划与自主执行纠错",
+        "credit": "紫东太初 via 投资界",
+        "sourcePage": "https://news.pedaily.cn/20261221/146004.shtml",
+        "retrievedFrom": "https://objectmc2026.oss-cn-shenzhen.aliyuncs.com/yhdoc/202612/21/202612211138361539251431.png",
+        "retrievedAt": "2026-12-22T00:15:00Z"
+      }
+    }
+  ]
+}
