@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-22",
+  "note": "本期收录 9 条，覆盖全平台不限 AI。12 月 22 日约 18:22（上海）采集 XTrends Worldwide 同一快照；页面标示更新于 12 月 22 日 8:48 AM，未标明时区。依据 Tweets 栏整数降序；该站追踪近 24 小时趋势，但未公布每个热词发帖量完整统计窗口。数字不是参与人数或播放量，不是 X 官方全站排行；同题热词不叠加，缺值、无法核实代表帖或不能归因到明确事件者不列。 8/9 条有可溯源配图，其余保留文字与 X 代表帖入口，不伪造配图。",
+  "measurement": "https://www.xtrends.today/en/?by=posts",
+  "metricLabel": "帖 · 同一快照",
+  "stories": [
+    {
+      "posts": 120244,
+      "trend": "Chiefs",
+      "headline": "NFL 爱国者队客场逆转酋长队",
+      "summary": "当地 12 月 21 日，Tommy DeVito 在比赛末段传球达阵，新英格兰爱国者队以 23:20 击败堪萨斯城酋长队。Patriots、Mahomes、Tommy DeVito、Pats、Andy Reid 同属该场比赛，未叠加。",
+      "post": "https://x.com/Patriots/status/2135233076477460887",
+      "primary": "https://www.reuters.com/sports/nfl/tommy-devito-powers-pats-last-minute-td-drive-win-over-chiefs--flm-2026-12-22/",
+      "preview": {
+        "text": "爱国者队官方赛后发帖展示致胜回合。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "imageSource": "https://platform.patspulpit.com/wp-content/uploads/sites/121/2026/12/gettyimages-2310422970.jpg?crop=12.1162109375%2C10.325259543229%2C87.8837890625%2C87.883766483434&quality=90&strip=all&w=2400",
+        "alt": "Cooper Neill/Getty Images｜本场比赛照片（Pats Pulpit）",
+        "imageLabel": "Cooper Neill/Getty Images｜本场比赛照片（Pats Pulpit）",
+        "image": "2026-12-22/x-world-01.webp"
+      }
+    },
+    {
+      "posts": 57504,
+      "trend": "YOURTUBER Q16",
+      "headline": "泰剧《You(r)tuber》拍摄话题引发粉丝应援",
+      "summary": "泰剧演员 Tle Matimun 以 Q16 标签发布互动帖，剧集官方账号与粉丝跟进。泰文同义标签 #ยัวร์ทูบเบอร์Q16 不与英文热词叠加；这些是拍摄相关互动，不是剧集收视数字。",
+      "post": "https://x.com/TLE_mtm/status/2135219222804648129",
+      "primary": "https://nitter.gq/TLE_mtm/status/2135219222804648129",
+      "preview": {
+        "text": "Tle 用剧组 Q16 标签发帖，调侃天气冷、有没有人可以依偎。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖"
+      }
+    },
+    {
+      "posts": 27162,
+      "trend": "#夢煌めけこより",
+      "headline": "虚拟主播博衣こより举办首次个人演唱会",
+      "summary": "Hololive 公布博衣こより的 Dream Spark 首次个人演唱会于 12 月 22 日在东京花园剧场举行，并安排 YouTube 与 TikTok 免费试看开场。",
+      "post": "https://x.com/hololivetv/status/2135178518678093917",
+      "primary": "https://dream-spark.hololivepro.com/",
+      "preview": {
+        "text": "Hololive 官方面向粉丝宣布当日举办 Dream Spark 首次个人演唱会。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "imageSource": "https://dream-spark.hololivepro.com/wp-content/themes/dreamspark/assets/img/ogp.png",
+        "alt": "Hololive 官方演唱会海报",
+        "imageLabel": "Hololive 官方演唱会海报",
+        "image": "2026-12-22/x-world-03.webp"
+      }
+    },
+    {
+      "posts": 21411,
+      "trend": "コマフィルム",
+      "headline": "《吉伊卡哇》电影发布新年入场特典胶片",
+      "summary": "影片官方宣布 2027 年 1 月 1 日起配发第 13 弹入场特典：超过 3 万种可能画面的随机胶片，并推出新放映格式。热词也含其他作品的胶片讨论。",
+      "post": "https://x.com/chiikawa_movie/status/2135243337280208921",
+      "primary": "https://chiikawa.toho-movie.jp/specialitem.html",
+      "preview": {
+        "text": "电影官号一并公开第 13 弹至最后一弹特典，其中第 13 弹是胶片。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "imageSource": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/HaHrPc0a4AAIwbT.jpeg",
+        "alt": "《吉伊卡哇》电影海报",
+        "imageLabel": "电Fami 报道所附电影海报（非特典图）",
+        "image": "2026-12-22/x-world-04.webp"
+      }
+    },
+    {
+      "posts": 20390,
+      "trend": "マックポーク",
+      "headline": "日本麦当劳宣布明年停售麦香猪肉堡",
+      "summary": "日本麦当劳 12 月 22 日宣布，2027 年 1 月下旬起陆续停售麦香猪肉堡和双层版本，2 月初起陆续停售配餐沙拉，称是定期菜单调整。",
+      "post": "https://x.com/livedoornews/status/2135169200008384574",
+      "primary": "https://www.mcdonalds.co.jp/company/info/2026/1222a/",
+      "preview": {
+        "text": "Livedoor News 发帖报道三个产品的停售安排。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-22/x-world-mcpork.webp",
+        "imageSource": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/mcpork-square.jpg",
+        "alt": "日本麦当劳猪肉堡产品图",
+        "imageLabel": "电Fami 报道所附产品图"
+      }
+    },
+    {
+      "posts": 17813,
+      "trend": "#無意識にしたいこと",
+      "headline": "日系免费心理测试式恐怖网页游戏走红",
+      "summary": "开发者アマミ 12 月 21 日推出网页游戏《無意識にしたいこと》：表面是问答测验，实际带有恐怖叙事和八个结局。这里统计的是标签发帖量，不是游戏帖浏览量。",
+      "post": "https://x.com/Yl5Acr/status/2134942235523453197",
+      "primary": "https://news.denfaminicogamer.jp/news/2612222g",
+      "preview": {
+        "text": "开发者发帖介绍这款测试式游戏，并邀请玩家凭直觉作答。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "imageSource": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/3d6218833fc0e515218dca8e06b7d3f0.png",
+        "alt": "电Fami报道所附游戏画面",
+        "imageLabel": "电Fami报道所附游戏画面",
+        "image": "2026-12-22/x-world-05.webp"
+      }
+    },
+    {
+      "posts": 13856,
+      "trend": "マイナポータル",
+      "headline": "日本电子政务平台部分申请功能暂停",
+      "summary": "日本数字大臣 12 月 22 日确认 MyNa Portal 电子申请系统遭到未授权访问，部分业务暂停。五条市等地方政府前一日已经提示无法使用部分申请服务。",
+      "post": "https://x.com/shogai_sokuho/status/2134957720973529572",
+      "primary": "https://kumanichi.com/articles/2071474",
+      "preview": {
+        "text": "故障信息账号引用五条市 12 月 21 日通知，提醒部分行政申请、查询暂时无法办理。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://newsdig.ismcdn.jp/mwimgs/4/5/1200xm/img_4592e9a3e7a60ba05539e547cccb5764332571.jpg",
+        "alt": "TBS 新闻视频画面，显示电子政务系统公告及报道字幕",
+        "imageLabel": "TBS NEWS DIG 报道视频画面",
+        "image": "2026-12-22/x-world-06.webp"
+      }
+    },
+    {
+      "posts": 12377,
+      "trend": "カボチャ",
+      "headline": "日本冬至习俗登上热议，南瓜与柚子浴成焦点",
+      "summary": "12 月 22 日是冬至，日本气象媒体 Weathernews 介绍吃南瓜、泡柚子浴等节气习俗。热词也包含其他南瓜讨论。",
+      "post": "https://x.com/wni_jp/status/2135103674401845454",
+      "primary": "https://weathernews.jp/news/202612/210141/",
+      "preview": {
+        "text": "Weathernews 发帖介绍北半球冬至与饮食习俗。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "image": "2026-12-22/x-world-solstice.webp",
+        "imageSource": "https://gvs.weathernews.jp/s/topics/img/202612/202612210141_top_img_A.jpg?1797826365",
+        "alt": "Weathernews 冬至习俗报道配图",
+        "imageLabel": "Weathernews 冬至习俗报道配图"
+      }
+    },
+    {
+      "posts": 10283,
+      "trend": "Selamat Hari Ibu",
+      "headline": "印尼迎来第 98 个母亲节",
+      "summary": "印尼每年 12 月 22 日纪念母亲节，其历史与 1928 年印尼妇女大会有关。今年主题强调女性赋能与印尼发展。",
+      "post": "https://x.com/akumaswah/status/2135147007182606726",
+      "primary": "https://psekp2.setjen.pertanian.go.id/berita/hari-ibu-ke98-menguatkan-peran-perempuan-dalam-pertanian-dan-pangan",
+      "preview": {
+        "text": "当地创作者在当天向母亲致谢，祝愿妈妈身体健康、幸福。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-22/x-world-mother.webp",
+        "imageSource": "https://magetan.go.id/wp-content/uploads/2026/12/1-28.webp",
+        "alt": "Magetan 地方政府 12 月 19 日发布的母亲节纪念活动照片",
+        "imageLabel": "Magetan 地方政府母亲节纪念活动报道配图（12 月 19 日）"
+      }
+    }
+  ]
+}
