@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-22",
+  "note": "本期收录 7 条。12 月 22 日约 18:24（上海）采集 TechTwitter 监测技术社群的 24h 主题快照；同站趋势页标示更新于 12 月 22 日 02:00 PT（上海 18:00），主题页本身未显示更新时间。按样本主题发帖数降序，不是 X 全站发帖量或独立人数，也不是每条事件的精确发帖数。广义热词可关联多事件，各词统计可能重叠，不叠加同义词；Toolhype 仍显示 12 月 21 日旧数据，未混用。 6/7 条有可溯源配图，其余保留文字与 X 代表帖入口，不伪造配图。",
+  "measurement": "https://www.techtwitter.com/topics",
+  "metricLabel": "样本帖 · 24h",
+  "stories": [
+    {
+      "posts": 98,
+      "trend": "Opus 5.6",
+      "headline": "Claude Opus 5.6 与 Sonnet 5.6 发布",
+      "summary": "两款新模型加强代码、分析及视觉空间任务，API 价格沿用前代，Sonnet 5.6 成为免费用户默认模型。",
+      "post": "https://x.com/claudeai/status/2135097185549070631",
+      "primary": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "preview": {
+        "text": "官方帖介绍两款模型及高风险领域防护。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "imageSource": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/og.png",
+        "alt": "Claude 官方 Opus 5.6 使用指南封面",
+        "imageLabel": "Claude 官方 Opus 5.6 使用指南封面",
+        "image": "2026-12-22/x-ai-01.webp"
+      }
+    },
+    {
+      "posts": 40,
+      "trend": "Anthropic",
+      "headline": "Anthropic 公开对齐训练与评估方法",
+      "summary": "两份技术报告分别讨论训练阶段的干预及部署前后的行为评估，仍存在隐蔽或罕见行为的检测盲点。Anthropic 是广义热词，计数并不只属于这两份报告。",
+      "post": "https://x.com/AnthropicAI/status/2135070130212159638",
+      "primary": "https://www.anthropic.com/research/aligning-claude",
+      "preview": {
+        "text": "原帖介绍两份技术概览。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "imageSource": "https://assets.claude.com/bcaa4caef7560368cafe3252c551fc1718bad475.jpg?fit=max&fm=webp&q=70&w=2560",
+        "alt": "Anthropic 技术报告发布图",
+        "imageLabel": "Anthropic 技术报告发布图",
+        "image": "2026-12-22/x-ai-02.webp"
+      }
+    },
+    {
+      "posts": 23,
+      "trend": "GPT-Ada",
+      "headline": "OpenAI Voyager 开放前沿模型合作申请",
+      "summary": "首个模型 GPT-Ada 通过机构合作计划提供；官方展示芯片设计、可编辑三维场景等探索，并非面向全体 ChatGPT 用户的正式上线。",
+      "post": "https://x.com/OpenAI/status/2135014448427565210",
+      "primary": "https://openai.com/index/voyager/",
+      "preview": {
+        "text": "原帖介绍合作计划、初步测试领域与未来迭代。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "imageSource": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+        "alt": "OpenAI Voyager 发布页头图，白底绿色网格与抽象曲面，左下角写有 OpenAI Voyager",
+        "imageLabel": "OpenAI｜Voyager 官方发布图",
+        "image": "2026-12-22/x-ai-03.webp"
+      }
+    },
+    {
+      "posts": 22,
+      "trend": "GPT-6.3 Astra",
+      "headline": "OpenAI 开发者展示 Astra 的 3D 与代码工作流",
+      "summary": "Romain Huet 的演示涉及代码质量、持续模式、三维场景、前端和原生音视频理解；是 12 月 11 日模型的使用案例，并非新模型发布。",
+      "post": "https://x.com/OpenAIDevs/status/2135097340235219289",
+      "primary": "https://www.techtwitter.com/tweet/30c73232-e168-49f8-9451-c7bd09431d1f",
+      "preview": {
+        "text": "官方开发者帖介绍演示。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "image": "2026-12-21/x-ai-astra.webp",
+        "imageSource": "https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg",
+        "alt": "GPT-6.3 Astra 12月11日模型发布图",
+        "imageLabel": "OpenAI 12月11日模型发布图（非本次演示帖）"
+      }
+    },
+    {
+      "posts": 13,
+      "trend": "Muse",
+      "headline": "Meta 推出 Muse Network 连接私人 AI 助手",
+      "summary": "经双方同意，两个 Muse 可以协调日程、任务及共享空间；数据交换按各连接分享规则处理，官方称消息在双方虚拟机之间端到端加密。",
+      "post": "https://x.com/alexandr_wang/status/2135107362432143592",
+      "primary": "https://muse.ai/blog/how-we-built-muse-network",
+      "preview": {
+        "text": "Wang 介绍由用户选择连接对象及共享权限。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "imageSource": "https://muse.ai/_next/image?q=75&url=%2F_next%2Fstatic%2Fimmutable%2Fmedia%2Fhero.1zl4068xzecfe.jpg&w=3840",
+        "alt": "Muse Network 官方发布图",
+        "imageLabel": "Muse Network 官方发布图",
+        "image": "2026-12-22/x-ai-05.webp"
+      }
+    },
+    {
+      "posts": 12,
+      "trend": "ChatGPT",
+      "headline": "美国用户可购买 ChatGPT 礼品卡",
+      "summary": "OpenAI 在节日推广中介绍面向美国市场的礼品卡，可为符合条件的订阅付款；不代表其他地区上线。ChatGPT 为广义热词。",
+      "post": "https://x.com/ChatGPT/status/2135179943328043466",
+      "primary": "https://help.openai.com/en/articles/20001491-buying-and-redeeming-openai-gift-cards",
+      "preview": {
+        "text": "ChatGPT 官方帖介绍美国礼品卡入口。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "imageSource": "https://target.scene7.com/is/image/Target/GUEST_af8db10d-2fdb-47c9-a179-53e62937d353",
+        "alt": "Target 商品页面的 ChatGPT 电子礼品卡图片",
+        "imageLabel": "Target 商品页面的 ChatGPT 电子礼品卡图片",
+        "image": "2026-12-22/x-ai-06.webp"
+      }
+    },
+    {
+      "posts": 11,
+      "trend": "Claude Code",
+      "headline": "Claude 节日期间为符合条件的付费计划提高用量",
+      "summary": "最高为平时两倍，截止美国太平洋时间 2027 年 1 月 3 日 16:00，是否适用须按账户建立时间及条款。Claude Code 为广义热词，非此活动专属发帖量。",
+      "post": "https://x.com/ClaudeDevs/status/2135099285721289000",
+      "primary": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "preview": {
+        "text": "官方开发者帖介绍节日额度与适用计划。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖"
+      }
+    }
+  ]
+}
