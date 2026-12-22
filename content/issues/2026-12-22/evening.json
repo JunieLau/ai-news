@@ -1,0 +1,492 @@
+{
+  "issueDate": "2026-12-22",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-22T20:03:48+08:00",
+  "retrievedThrough": "2026-12-22T20:03:48+08:00",
+  "slot": "20:00",
+  "slotNote": "北京时间20:00档，实际核验截稿 20:03。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "12月22日电影晚报：10条，6条主推。关注混合拍摄、AI长片、可复用导演流程、影视发行和广告披露。所有报道区分作品发布、制作资料公开和此前发生的事件；缺图如实标注。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-22-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "NETFLIX",
+      "headline": "本·阿弗莱克披露《Animals》上映前两周被要求重新加入 AI 后期",
+      "standfirst": "同一部电影在谈收购时要求去掉 AI，收购后却要求加回来。",
+      "paragraphs": [
+        "导演本·阿弗莱克在接受《大西洋月刊》Nicholas Thompson 访谈时回顾 Netflix 犯罪片《Animals》的制作过程：谈判收购其 AI 后期公司 InterPositive 时，律师要求移除片中 AI 内容；等交易完成，距离电影发行仅两周，Netflix 又要求制作方恢复部分使用。",
+        "他解释影片并不高度依赖视觉特效，因此当初可以撤掉这些镜头。影片10月9日上线后，部分观众把不喜欢的镜头误认成 AI；阿弗莱克称真正用了 AI 的镜头反而没有被指出。"
+      ],
+      "whyItMatters": "对真实拍摄与 AI 后期的混合制作而言，观众能否看出来和影片有没有使用 AI 是两件事。",
+      "caveats": [
+        "上述说法来自导演访谈；Variety 发稿时 Netflix 未回应。收购不是本周新交易。"
+      ],
+      "figures": [
+        "收购报道金额：5.87 亿美元",
+        "恢复 AI：上线前约两周"
+      ],
+      "publishedAt": "2026-12-22T02:46:00+08:00",
+      "publishedAtNote": "Variety 美国版 12月21日18:46 UTC；澳洲版次日刊载。",
+      "sources": [
+        {
+          "name": "Variety 原采访报道",
+          "url": "https://au.variety.com/2026/film/news/ben-affleck-netflix-ai-animals-interpositive-deal-43911/",
+          "role": "primary"
+        },
+        {
+          "name": "The Atlantic 完整访谈",
+          "url": "https://www.youtube.com/watch?v=ILLlsADWyK0",
+          "role": "secondary"
+        },
+        {
+          "name": "Netflix Tudum 影片资料",
+          "url": "https://www.netflix.com/tudum/articles/animals-ben-affleck-release-date-photos-news",
+          "role": "secondary"
+        },
+        {
+          "name": "ComingSoon 独立报道",
+          "url": "https://www.comingsoon.net/movies/news/2249732-ben-affleck-animals-ai-controversy-587-million-netflix-deal",
+          "role": "secondary"
+        },
+        {
+          "name": "Screen Realm 报道",
+          "url": "https://screenrealm.com/ben-affleck-animals-netflix-ai-backlash/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-22/evening-01.webp",
+        "alt": "《Animals》中本·阿弗莱克和 Kerry Washington 对戏的剧照",
+        "credit": "Netflix Tudum｜官方剧照，非本次采访现场",
+        "sourcePage": "https://www.netflix.com/tudum/articles/animals-ben-affleck-release-date-photos-news",
+        "retrievedFrom": "https://dnm.nflximg.net/api/v6/s0XAg4q_jvYbSSbLvySyUsliNSg/AAAAQbNpg0DG_nxvY8vlpWlWCqRwolTWH_iA_7ZT2TDOAGyuAgHjnQoHGnkPRk_t1iYVbfd67javZn5M9oDtC8eU068fLRSS2u07Smgcm8v3W4ds-RR5BMPWS6FlicGroM5rRaBkpElwJrvxahbEM6nx3nrc3Wc.jpg?r=1e8",
+        "retrievedAt": "2026-12-22T12:03:48+00:00"
+      }
+    },
+    {
+      "id": "2026-12-22-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "NIELSEN",
+      "headline": "尼尔森推出按场景识别影视内容的 AI 平台，LG 将先试短片导流",
+      "standfirst": "电影和剧集可以按具体场景被检索，而不是只有标题与简介。",
+      "paragraphs": [
+        "12月21日，尼尔森旗下 Jascent 与 Gracenote 公布 Video Intelligence 平台：多模态 AI 对画面、声音等信息进行分析，并把现有节目元数据细化至场景和瞬间。首个产品 Jascent Clip Stream 计划让观众先浏览短片，再进入对应完整节目。",
+        "LG Channels 成为首个合作伙伴，将开展概念验证。其免费广告支持流媒体服务覆盖38个国家、超过5000个频道，但这些数字描述的是现有服务范围，并非新功能的上线规模。"
+      ],
+      "whyItMatters": "从短视频进入长片的观看方式将影响剧集剪辑、预告片和内容发行。",
+      "caveats": [
+        "目前是计划中的概念验证，未公布上线国家、效果指标或分账机制。"
+      ],
+      "figures": [
+        "LG Channels：38个国家、5000多个频道"
+      ],
+      "publishedAt": "2026-12-22T01:30:00+08:00",
+      "publishedAtNote": "尼尔森公告标12月21日12:30 ET。",
+      "sources": [
+        {
+          "name": "尼尔森原始公告",
+          "url": "https://www.prnewswire.com/news-releases/gracenote-and-jascent-introduce-ai-powered-video-intelligence-platform-naming-lg-channels-as-first-partner-302972873.html",
+          "role": "primary"
+        },
+        {
+          "name": "Variety 独立报道",
+          "url": "https://variety.com/2026/biz/news/nielsens-ai-division-strikes-deal-lg-clip-stream-platform-1236981235/",
+          "role": "secondary"
+        },
+        {
+          "name": "The Desk 报道",
+          "url": "https://thedesk.net/2026/12/lg-gracenote-jascent-video-discovery-platform/",
+          "role": "secondary"
+        },
+        {
+          "name": "Advanced Television 报道",
+          "url": "https://www.advanced-television.com/2026/12/22/nielsens-ai-units-launching-clip-stream-with-lg-channels/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-22/evening-02.webp",
+        "alt": "Jascent 蓝色品牌字标",
+        "credit": "资料图｜尼尔森旗下 Jascent 官方品牌图",
+        "sourcePage": "https://www.prnewswire.com/news-releases/gracenote-and-jascent-introduce-ai-powered-video-intelligence-platform-naming-lg-channels-as-first-partner-302972873.html",
+        "retrievedFrom": "https://mmx.prnewswire.com/media/MS2056751/Jascent_Color.jpg?id=OA3139134",
+        "retrievedAt": "2026-12-22T12:03:48+00:00"
+      }
+    },
+    {
+      "id": "2026-12-22-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "YOUKU",
+      "headline": "阿里云优酷 AI 影像激励披露：奖金之外，优秀作品获发行与分账扶持",
+      "standfirst": "AI 影像比赛开始把获奖后的发行渠道和收益安排纳入激励。",
+      "paragraphs": [
+        "扬子晚报12月21日报道，20日在北京举行的 AI Action 开幕活动上，优酷副总裁关旭公布阿里云与优酷 AI 影像激励计划。面向本次参赛及未来潜力作品，阿里云提供算力补贴，优酷 AI 专区给予优质内容推荐，并提供剧集和电影品类的 AI 分账优惠。",
+        "赛事面向剧情、科幻、人文、公益和品牌宣传等五类题材，鼓励以 HappyWan 为主要视频生成工具，兼用其他 AI 和传统制作手段。赛事奖金总额120万元，其中20万元属于4K专项。"
+      ],
+      "whyItMatters": "创作者除了比较模型，还应关注内容能不能进入真正的发行渠道。",
+      "caveats": [
+        "开幕为12月20日，本文依据21日报道的激励细节；柏林展映不等于柏林电影节主竞赛入围，具体分账规则未披露。"
+      ],
+      "figures": [
+        "奖金总额120万元，4K特别奖20万元",
+        "征集至2027年1月14日"
+      ],
+      "publishedAt": "2026-12-21T18:24:00+08:00",
+      "publishedAtNote": "扬子晚报12月21日刊发对20日开幕与激励细节的报道。",
+      "sources": [
+        {
+          "name": "扬子晚报现场报道",
+          "url": "https://www.yzwb.net/news/ch/202612/t20261221_424602.html",
+          "role": "primary"
+        },
+        {
+          "name": "LibTV 赛事报名页",
+          "url": "https://www.libtv.com/activity/83",
+          "role": "secondary"
+        },
+        {
+          "name": "证券时报报道",
+          "url": "https://finance.eastmoney.com/a/202612213960257569.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-22/evening-03.webp",
+        "alt": "AI Action 开幕活动台上嘉宾及背景评委宣传图",
+        "credit": "扬子晚报｜12月20日活动现场图",
+        "sourcePage": "https://www.yzwb.net/news/ch/202612/t20261221_424602.html",
+        "retrievedFrom": "https://imgcdn.yzwb.net/fcapp_634126d6-8a3e-4613-9858-b843739b84f0_1797841612399",
+        "retrievedAt": "2026-12-22T12:03:48+00:00"
+      }
+    },
+    {
+      "id": "2026-12-22-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "SHANGMEI",
+      "headline": "上美影披露动画 AI 制作流程：用前一镜最后四秒延续下一组镜头",
+      "standfirst": "上美影把连续性和导演职责放在大规模生成之前。",
+      "paragraphs": [
+        "火山引擎12月21日更新即梦专场会议材料，其中《朝阳南路精怪故事集》制片人李晓骊介绍了阶段测试的方法：先把动态分镜剪成一段可检验的戏，定表演和叙事节奏，然后再集中生成。团队将前镜结尾四秒作为下一组生成参考，让动作、风格、人物情绪更连续。",
+        "多人协作时，与其按镜头数量分给不同导演，他们更倾向于由一位导演负责一整场戏，统一使用视觉资产和制作规范，再交给剪辑检查。同期《她能看见》导演六娃也谈到导演本人写提示词和负责剪辑，把演员行动目的而非抽象情绪写进提示。"
+      ],
+      "whyItMatters": "这比孤立追求单镜头效果更适用于有角色、对白和连续动作的动画正片。",
+      "caveats": [
+        "项目仍是阶段性创作测试；会议于12月18日举行，21日是官方材料更新时间，不是影片上映日。"
+      ],
+      "figures": [
+        "前镜末尾4秒作为生成参考"
+      ],
+      "publishedAt": "2026-12-21T11:39:20+08:00",
+      "publishedAtNote": "火山引擎官方文字资料最近更新时间。",
+      "sources": [
+        {
+          "name": "火山引擎即梦专场公开材料",
+          "url": "https://docs.volcengine.com/docs/force/dreamina-enterprise-creation?lang=zh",
+          "role": "primary"
+        },
+        {
+          "name": "扬子晚报大会报道",
+          "url": "https://www.yangtse.com/news/txs/202612/t20261219_424054.html",
+          "role": "secondary"
+        },
+        {
+          "name": "同届大会现场图片",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkepxnk6018481.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-19/evening-2-04.jpg",
+        "alt": "2026 火山引擎 FORCE 原动力大会 GenMedia 论坛现场",
+        "credit": "资料图｜扬子晚报/新浪财经，同届 FORCE GenMedia 论坛现场，非上美影演讲画面",
+        "sourcePage": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkepxnk6018481.shtml",
+        "retrievedFrom": "https://n.sinaimg.cn/front20261218ac/300/w720h380/20261218/6b40-9ea996e98f8870890979d4a5151da18b.jpg",
+        "retrievedAt": "2026-12-19T12:25:00Z"
+      }
+    },
+    {
+      "id": "2026-12-22-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "PIXVERSE",
+      "headline": "《DANTE’S INFERNO》上线两小时正片，公开片尾 AI 制作过程",
+      "standfirst": "这次不只是生成一段预告，PixVerse 合作方交出了完整长片。",
+      "paragraphs": [
+        "12月21日，PixVerse 官方宣布与 Epic AI Films 再次合作，推出以但丁地狱为灵感的《DANTE’S INFERNO》。YouTube 官方频道列出片长2小时3分1秒，影片面向观众开放，标题标注4K。故事围绕一个男人深入九层地狱寻找妻子展开。",
+        "官方表示使用 PixVerse V7 制作，并邀请观众看到片尾的幕后内容。对比此前两方的《Age of Kingdoms》，这是第二次合作。长片发布提供了比模型宣传样片更长的观察窗口，观众可以自行观察造型一致性、叙事、声音和连续镜头。"
+      ],
+      "whyItMatters": "AI 长片的成败最终应以完整影片来衡量，而不是以几十秒最佳镜头来推断。",
+      "caveats": [
+        "2小时3分是公开视频时长，含片尾内容；4K为发布标注，未证实所有镜头原生4K或一次生成。"
+      ],
+      "figures": [
+        "2:03:01 完整上传视频",
+        "第二次合作"
+      ],
+      "publishedAt": "2026-12-21T21:04:00+08:00",
+      "publishedAtNote": "PixVerse 官方 X 发帖时间；YouTube 官方频道确认片长。",
+      "sources": [
+        {
+          "name": "Epic AI Films × PixVerse 完整影片",
+          "url": "https://www.youtube.com/watch?v=Sz3mpE6Yof4",
+          "role": "primary"
+        },
+        {
+          "name": "PixVerse 官方发布",
+          "url": "https://x.com/PixVerse/status/2134998448302911567",
+          "role": "secondary"
+        },
+        {
+          "name": "PixVerse 官方频道",
+          "url": "https://www.youtube.com/channel/UCJoeb3B-z9P-co-XVpFmMaQ",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-22/evening-05.webp",
+        "alt": "《DANTE’S INFERNO》长片封面",
+        "credit": "Epic AI Films × PixVerse｜官方视频封面",
+        "sourcePage": "https://www.youtube.com/watch?v=Sz3mpE6Yof4",
+        "retrievedFrom": "https://i.ytimg.com/vi/Sz3mpE6Yof4/hqdefault.jpg",
+        "retrievedAt": "2026-12-22T12:03:48+00:00"
+      }
+    },
+    {
+      "id": "2026-12-22-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "JOMA TECH",
+      "headline": "真人片场拍摄再用 AI 变形，Joma Tech 公布《JACKED》预告",
+      "standfirst": "保留真人拍摄的表演、灯光和场景，同时让角色身体变化超出现实。",
+      "paragraphs": [
+        "Joma Tech 发布短片《JACKED》的官方预告，并在 X 上公开演员和幕后团队名单。影片设定是一名想要练出强壮身体的男人，把生活交给优化自己的 AI 后发生失控。导演说明 AI 画面由 Higgsfield 上的 Seedance 2.6 制作。",
+        "演员、导演、摄影、美术、道具、造型与原创音乐等仍有明确人员署名；AI 并没有替代整条现场拍摄流程。创作者把生成能力用于身体变形这类实际制作需求，而并非简单把一张静帧变成短视频。"
+      ],
+      "whyItMatters": "这对需要真人表演与大幅造型变化的导演更有参考价值：现场表演和 AI 特效可以作为两道独立工序。",
+      "caveats": [
+        "本期已核验预告，不宣称正片已上线；作者预告12月22日发布，具体首映时刻未确认。"
+      ],
+      "figures": [
+        "作者计划12月22日发布正片"
+      ],
+      "publishedAt": "2026-12-20T22:52:00+08:00",
+      "publishedAtNote": "YouTube 预告公开时间见频道时间索引，创作者原帖同日。",
+      "sources": [
+        {
+          "name": "Joma Tech 官方预告",
+          "url": "https://www.youtube.com/watch?v=TX9AaA3u6eU",
+          "role": "primary"
+        },
+        {
+          "name": "导演 X 发布与主创名单",
+          "url": "https://x.com/jomatech/status/2134664294012964911",
+          "role": "secondary"
+        },
+        {
+          "name": "频道时间索引",
+          "url": "https://www.chronotube.com/channels/UCV0qA-eDDICsRR9rPcnG7tw",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-22/evening-06.webp",
+        "alt": "JACKED 预告封面：年轻男子的肌肉化造型",
+        "credit": "Joma Tech｜官方预告封面",
+        "sourcePage": "https://www.youtube.com/watch?v=TX9AaA3u6eU",
+        "retrievedFrom": "https://i.ytimg.com/vi/TX9AaA3u6eU/hqdefault.jpg",
+        "retrievedAt": "2026-12-22T12:03:48+00:00"
+      }
+    },
+    {
+      "id": "2026-12-22-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "LAST TRAIN",
+      "headline": "《LAST TRAIN》公开提示词和制作账本：257次生成换来2分15秒",
+      "standfirst": "主创公布了全片的试错数量，不是把成片包装成一次成功。",
+      "paragraphs": [
+        "Higgsfield 的新制作指南公开了第一人称动画短片《LAST TRAIN》的制作过程。按官方记录，一名导演与 GPT-Ada 在约30小时内完成257次生成，合计59分钟生成视频，最后剪成2分15秒。导演确定叙事、选择画风，对草稿和剪辑给反馈；智能体编写提示、执行生成并辅助剪辑。",
+        "制作先用同一动作尝试四种画风，选择一帧作为后续统一参考，逐场搭建角色和环境资产；最后通过接镜、补帧、剪辑处理瑕疵。官方指南还提供原始提示词及修改步骤。"
+      ],
+      "whyItMatters": "这种公开的生成素材与成片比例有助于评估时间预算，不只比较模型最长能生成多少秒。",
+      "caveats": [
+        "数据为厂商自己的项目复盘；并非独立实测，也不是无人工干预的整片一键生成。"
+      ],
+      "figures": [
+        "约30小时；257次生成；59分钟生成视频；最终2:15"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "检索索引标12月21日公开的官方指南，正文没有明确发布时分。",
+      "sources": [
+        {
+          "name": "Higgsfield 官方公开指南及正片",
+          "url": "https://higgsfield.ai/guides/last-train?agent=chatgpt",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-22/evening-07.webp",
+        "alt": "《LAST TRAIN》制作指南中的动画剧照",
+        "credit": "Higgsfield｜官方指南剧照",
+        "sourcePage": "https://higgsfield.ai/guides/last-train?agent=chatgpt",
+        "retrievedFrom": "https://static.higgsfield.ai/anime-studio/guides/last-train-15526a5c/s01_end.webp",
+        "retrievedAt": "2026-12-22T12:03:48+00:00"
+      }
+    },
+    {
+      "id": "2026-12-22-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "ZOOMIES",
+      "headline": "《ZOOMIES》新幕后：52秒13镜头的连续场面怎样被制作",
+      "standfirst": "创作者公开从角色和外星环境设计到连续镜头生成的过程。",
+      "paragraphs": [
+        "12月21日晚，PixVerse 发布 Michael Heina 的《ZOOMIES – A Space Urbex Short》制作幕后，介绍 Mimi 角色开发、外星世界搭建以及在 PixVerse Canvas 中安排多镜头段落的方法。官方展示一次生成最长52秒、最多13个镜头的实例，重点是场景内部的连续调度，而非孤立的预告式镜头。",
+        "早前公开的短片约6分钟，属于 Space Urbex 系列。幕后提供新的工作流资料：用参考图建立人物与世界，安排镜头，再对生成的素材完成完整短片。"
+      ],
+      "whyItMatters": "导演可以关注一段完整场次的动作、节奏和布景，而不是把每次生成都当作互不相干的单镜头。",
+      "caveats": [
+        "52秒和13镜头是厂商展示的具体案例，不能据此推断任何提示词都能稳定输出同等质量。"
+      ],
+      "figures": [
+        "单次生成案例52秒、13镜头"
+      ],
+      "publishedAt": "2026-12-21T22:16:00+08:00",
+      "publishedAtNote": "PixVerse 发布幕后原帖的时间；正片先前已公开。",
+      "sources": [
+        {
+          "name": "PixVerse 官方幕后视频",
+          "url": "https://www.youtube.com/watch?v=3eMGd80SpzI",
+          "role": "primary"
+        },
+        {
+          "name": "官方 X 幕后发布",
+          "url": "https://x.com/PixVerse/status/2135016578882371648",
+          "role": "secondary"
+        },
+        {
+          "name": "Latent Matinee 作品资料",
+          "url": "https://latentmatinee.com/films/zoomies/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-22/evening-08.webp",
+        "alt": "《ZOOMIES》幕后视频封面，含外星飞行物与分镜图",
+        "credit": "PixVerse × Michael Heina｜官方幕后封面",
+        "sourcePage": "https://www.youtube.com/watch?v=3eMGd80SpzI",
+        "retrievedFrom": "https://i.ytimg.com/vi/3eMGd80SpzI/hqdefault.jpg",
+        "retrievedAt": "2026-12-22T12:03:48+00:00"
+      }
+    },
+    {
+      "id": "2026-12-22-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "PENNSYLVANIA",
+      "headline": "宾州 AI 广告法生效：会误导商品真伪等信息的合成内容须显著披露",
+      "standfirst": "披露发生在消费者第一次接触相关内容时，而不是看完视频再到说明页里找。",
+      "paragraphs": [
+        "美国宾夕法尼亚州第 99 号法案于 12 月 21 日生效，管的是会使消费者误判所广告商品或服务的性质、来源或真实性的合成内容。若广告符合这一条件，广告方必须清楚注明相关内容经 AI 生成或修改；披露须在首次呈现时出现，并使用与该合成内容相同的媒介。",
+        "法条还要求，在技术可行时，披露应当长期保留在内容中或很难移除。显而易见的虚构、戏仿、讽刺、评论或批评，以及纯文本内容有例外。这不是一条要求所有 AI 广告统一贴标的法律。是否触发披露，要看广告怎样让消费者理解它声称展示的商品。"
+      ],
+      "whyItMatters": "对广告片团队来说，关键不只是有没有用 AI，而是一个合成镜头会不会被观众当成产品的真实证据。",
+      "caveats": [
+        "这是宾州州法，不是美国联邦统一规定；具体素材是否落入条文须看完整事实。"
+      ],
+      "figures": [
+        "第 99 号法案；12 月 21 日生效。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "生效日期由正式法案的 60 天条款和法律事务所的日期说明核对，未给具体钟点。",
+      "sources": [
+        {
+          "name": "宾州议会正式法案",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/2026/0/0099..HTM",
+          "role": "primary"
+        },
+        {
+          "name": "Davis+Gilbert 生效说明",
+          "url": "https://www.dglaw.com/pennsylvanias-ai-advertising-disclosure-law-takes-effect-december-21-2026/",
+          "role": "secondary"
+        },
+        {
+          "name": "McDermott 条款说明",
+          "url": "https://www.mcdermottlaw.com/insights/pennsylvanias-ai-advertising-disclosure-law-what-advertisers-need-to-know/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "官方来源为法律正文，没有可核实的同事件新闻图；不以法律文件截图或律所头像代替。"
+      }
+    },
+    {
+      "id": "2026-12-22-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "THE STRAYS",
+      "headline": "《THE STRAYS》公布样片：观众先选规则，八名角色再摸索求解",
+      "standfirst": "导演把动作和画风分开做，也把观众参与放在每集制作之前，而不是播放途中。",
+      "paragraphs": [
+        "加拿大创作组合 Julien Vallée 与 Eve Duhamel 公开了开发中剧集《THE STRAYS》的样片。设定是八名戴面具的陌生人被放进不同处境，观众在每一集制作前决定规则，角色不知道规则，需要从行动中摸索。现在公开的是概念样片和制作解说，不是已经完成的互动剧。",
+        "主创先用写实生成确定走位、表演和摄影，满意后以每秒 24 帧抽取画面，再用图像模型调整笔触和色彩。一些段落隔帧处理，接近传统动画每张画面停两帧的节奏，再合回原动作。这样既能保留表演的动势，也允许片段在需要时变成不完整的记忆。"
+      ],
+      "whyItMatters": "玩法和制作方法都可拆开：先让观众决定世界规则，再让导演决定如何用镜头把后果讲清楚。",
+      "caveats": [
+        "观众定规则是剧集设计；目前未核实可参与的入口、上线日期或完整剧集。"
+      ],
+      "figures": [
+        "8 名角色；原始动作以 24 fps 拆帧。"
+      ],
+      "publishedAt": "2026-12-20T21:06:41+08:00",
+      "publishedAtNote": "时间为 Stash 主创采访页面的出版元数据。",
+      "sources": [
+        {
+          "name": "Stash 主创采访及样片",
+          "url": "https://www.stashmedia.tv/heres-a-peek-at-vallee-duhamels-new-series-the-strays/",
+          "role": "primary"
+        },
+        {
+          "name": "主创公开样片播放器",
+          "url": "https://player.vimeo.com/video/1256829201",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-21/evening-06.webp",
+        "alt": "《THE STRAYS》样片中从上方看去的环形场地与人物",
+        "credit": "Vallée Duhamel／Stash · 样片剧照",
+        "sourcePage": "https://www.stashmedia.tv/heres-a-peek-at-vallee-duhamels-new-series-the-strays/",
+        "retrievedFrom": "https://www.stashmedia.tv/wp-content/uploads/Preview-of-New-Series-THE-STRAYS-by-Vallee-Duhamel-STASH-MAGAZINE7-1920x1080.jpg",
+        "retrievedAt": "2026-12-21T12:03:49Z"
+      }
+    }
+  ]
+}
