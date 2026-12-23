@@ -1,0 +1,493 @@
+{
+  "issueDate": "2026-12-23",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-23T20:03:59+08:00",
+  "retrievedThrough": "2026-12-23T20:03:59+08:00",
+  "slot": "20:00",
+  "slotNote": "北京时间20:00档，实际取材截稿 20:03。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "12月23日电影晚报：10条、6条主推；3条国内、7条海外。重视受众研究、影视行业商业化与可复用创作流程，区分旧事实与新披露。图片缺口如实标注。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-23-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "MICRODRAMA",
+      "headline": "CNNIC新报告：中国微短剧用户达7.7亿，九个月净增1.06亿",
+      "standfirst": "微短剧是本轮调查中用户增长最快的互联网应用。",
+      "paragraphs": [
+        "12月23日发布的第58次《中国互联网络发展状况统计报告》显示，截至2026年9月，中国微短剧用户已有7.7亿，比2025年12月底多1.06亿。新京报与央视新闻报道同时指出，生成式AI已经进入影视制作和多语种发行环节。",
+        "央视报道提到，字幕翻译、声线匹配与音画合成可以集中在6至7小时内完成；海外微短剧应用已超过300款，全年出海规模预计为60亿至90亿美元。这些是行业预测及生产流程描述，不是AI短剧单独的营收统计。"
+      ],
+      "whyItMatters": "观众规模增长与自动化译制结合，使出海机会扩大；但播放总量不等于每个制作团队都能盈利。",
+      "caveats": [
+        "7.7亿包含真人及AI等全部微短剧观众；并非AI剧独立用户数，海外规模为预测。"
+      ],
+      "figures": [
+        "7.7亿用户",
+        "净增1.06亿",
+        "出海规模预计60亿至90亿美元"
+      ],
+      "publishedAt": "2026-12-23T15:55:00+08:00",
+      "publishedAtNote": "新京报现场报道12月23日15:55；报告数据截止9月。",
+      "sources": [
+        {
+          "name": "新京报现场报道",
+          "url": "https://www.bjnews.com.cn/detail/1798004710129021.html",
+          "role": "primary"
+        },
+        {
+          "name": "央视新闻经新华报业网刊载",
+          "url": "https://www.xhby.net/content/s6b2b7213e4b08ab734a4aa3b.html",
+          "role": "secondary"
+        },
+        {
+          "name": "澎湃新闻原创报道，经东方财富转载",
+          "url": "https://finance.eastmoney.com/a/202612233962367738.html",
+          "role": "secondary"
+        },
+        {
+          "name": "CNNIC第57次发布会资料",
+          "url": "https://www.cnnic.net.cn/n4/2026/0209/c326-11544.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-23/evening-01.webp",
+        "alt": "中国互联网络信息中心第57次统计报告发布会现场",
+        "credit": "资料图｜CNNIC第57次报告发布会，非第58次活动",
+        "sourcePage": "https://www.cnnic.net.cn/n4/2026/0209/c326-11544.html",
+        "retrievedFrom": "https://www.cnnic.net.cn/NMediaFile/2026/0209/MAIN1770625488595HBQXN4E3RT.jpg",
+        "retrievedAt": "2026-12-23T12:03:59+00:00"
+      }
+    },
+    {
+      "id": "2026-12-23-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "AUDIENCES",
+      "headline": "贝恩调查：美国18至24岁受访者拒绝AI内容比例升至53%",
+      "standfirst": "年轻人对AI内容的态度，比一年前更加两极分化。",
+      "paragraphs": [
+        "贝恩12月21日公布媒体消费调查，12月22日《好莱坞报道者》及Variety集中报道。美国18至24岁受访者中，表示完全不愿接触AI生成内容的比例由上一年的43%上升至53%。",
+        "调查也发现不同制作环节的接受度不同：美国受访者对核心创作环节使用AI表现出较强抵触，平均约50%；对构思、研究与制作辅助的抵触约30%。研究将媒体机构维持创作质量、透明说明技术用途视为建立信任的关键。"
+      ],
+      "whyItMatters": "对电影与短剧而言，观众可能并不以同样标准判断幕后辅助与替代创作核心；作品的独特性和可信度值得优先投入。",
+      "caveats": [
+        "这是自报态度而非实测观看行为；2026年6月美国、英国各调查1000人，不能外推所有国家或所有年轻人。"
+      ],
+      "figures": [
+        "43%→53%：美国18–24岁",
+        "美英各1000名受访者"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "贝恩原报告日期12月21日，未列具体时刻；THR 12月22日09:15 UTC、Variety同日12:59 UTC报道。",
+      "sources": [
+        {
+          "name": "贝恩研究原文",
+          "url": "https://www.bain.com/insights/you-can-trust-us-established-medias-edge-in-the-ai-age/",
+          "role": "primary"
+        },
+        {
+          "name": "The Hollywood Reporter 原报道",
+          "url": "https://www.hollywoodreporter.com/business/business-news/ai-slop-gen-z-backlash-artificial-intelligence-content-bain-1236782014/",
+          "role": "secondary"
+        },
+        {
+          "name": "Variety 原报道",
+          "url": "https://variety.com/2026/biz/news/majority-of-gen-z-anti-ai-content-baiin-survey-finds-1236982471",
+          "role": "secondary"
+        },
+        {
+          "name": "贝恩作者官方资料",
+          "url": "https://www.bain.com/our-team/nicole-magoon/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-23/evening-02.webp",
+        "alt": "报告合著者 Nicole Magoon 官方肖像",
+        "credit": "资料图｜Bain & Company，报告合著者 Nicole Magoon",
+        "sourcePage": "https://www.bain.com/our-team/nicole-magoon/",
+        "retrievedFrom": "https://www.bain.com/contentassets/131fa49856df4b97a660ada29fe7db41/magoon-nicole-3_1.jpg?width=1950&height=650&rmode=crop&rsampler=bicubic&compand=true",
+        "retrievedAt": "2026-12-23T12:03:59+00:00"
+      }
+    },
+    {
+      "id": "2026-12-23-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "VISUAL DUBBING",
+      "headline": "融资1亿美元的Flawless关闭前，曾为《Michael》修改约24个镜头",
+      "standfirst": "AI后期已进入票房大片，却没有保证技术公司的商业生存。",
+      "paragraphs": [
+        "Deadline于12月22日披露，迈克尔·杰克逊传记电影《Michael》为了配合重拍后的第三幕，曾由Flawless协助更改前两幕约两打镜头的对白与口型。报道指演员同意相关处理，影片全球票房超过10亿美元；狮门拒绝置评。",
+        "调查也回顾了Flawless在10月进入英国破产管理程序的过程。它累计获得约1亿美元投入，技术资产已出售；据报道，2026年上半年收入190万美元而亏损1220万美元。创始人与大投资方对于出售过程存在不同说法。"
+      ],
+      "whyItMatters": "影视AI公司的壁垒不仅是影像效果，也在于客户信任、授权流程、收入规模和资本结构。",
+      "caveats": [
+        "镜头修改发生于电影制作期间，关闭发生在10月；本次新增事实来自12月22日调查报道。未将影片票房归因于AI。"
+      ],
+      "figures": [
+        "累计投入约1亿美元",
+        "约两打镜头",
+        "2026年上半年收入190万美元、亏损1220万美元"
+      ],
+      "publishedAt": "2026-12-22T21:00:00+08:00",
+      "publishedAtNote": "Deadline 12月22日13:00 UTC独家调查。",
+      "sources": [
+        {
+          "name": "Deadline 原调查",
+          "url": "https://deadline.com/2026/12/inside-flawless-ai-folding-michael-1237253057/",
+          "role": "primary"
+        },
+        {
+          "name": "Deadline 全文阅读镜像，便于复核",
+          "url": "https://kiosknews.app/article/c572e1c9ff96802e",
+          "role": "secondary"
+        },
+        {
+          "name": "Variety 独立跟进（含创始人回应）",
+          "url": "https://kiosknews.app/article/125cbf3e2861bd2a",
+          "role": "secondary"
+        },
+        {
+          "role": "secondary",
+          "name": "Variety 原报道（独立跟进）",
+          "url": "https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-23/evening-03.webp",
+        "alt": "Jaafar Jackson 在电影《Michael》中的表演剧照",
+        "credit": "Deadline／Lionsgate｜《Michael》剧照，非AI改对白镜头的证据",
+        "sourcePage": "https://deadline.com/2026/12/inside-flawless-ai-folding-michael-1237253057/",
+        "retrievedFrom": "https://deadline.com/wp-content/uploads/2026/12/MCDMICH_LG034-e1776796403574-edited.jpg?resize=1024,576",
+        "retrievedAt": "2026-12-23T12:03:59+00:00"
+      }
+    },
+    {
+      "id": "2026-12-23-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "SHORT DRAMA",
+      "headline": "AI短剧单周新增播放1010亿次，头部婚恋剧独占17.2亿",
+      "standfirst": "行业监测显示，一部剧可以贡献发行方几乎全部新增播放。",
+      "paragraphs": [
+        "12月22日，短剧自习室作者陈航在流媒体网发布12月14日至20日抖音集团端原生AI短剧数据：本周播放增量约1010亿次，环比回落16.4%，新剧7444部。第三方统计把《七年错付，我不再等了》列为首位，周新增播放约17.2亿。",
+        "宣百文化在该报告中的周增量约17.3亿，头部作品贡献99.4%；进入前50名的内容中，45部是AI拟真人短剧，5部是AI漫剧。榜首剧通过反复失约与限时领证安排冲突，婚恋情感和年代生活题材在榜单前部较突出。"
+      ],
+      "whyItMatters": "爆款分布高度集中，制作产能很高也未必形成稳定回报；应区分单剧、系列和发行方的风险。",
+      "caveats": [
+        "第三方监测播放增量，不是官方独立观众、收入、完播率或红果站内热度。"
+      ],
+      "figures": [
+        "周播放增量1010亿次",
+        "新增7444部",
+        "榜首17.2亿次；占发行方99.4%"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "流媒体网标12月22日，未公布精确钟点；观测窗口12月14–20日。",
+      "sources": [
+        {
+          "name": "短剧自习室署名报告（流媒体网）",
+          "url": "https://lmtw.com/mzw/content/detail/id/261269/keyword_id/-1",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-23/evening-04.webp",
+        "alt": "榜首短剧《七年错付，我不再等了》男女角色画面",
+        "credit": "短剧自习室／流媒体网｜报道所附作品画面，非统计图",
+        "sourcePage": "https://lmtw.com/mzw/content/detail/id/261269/keyword_id/-1",
+        "retrievedFrom": "https://img.lmtw.com/m/d/file/home/%E5%BE%AE%E7%9F%AD%E5%89%A7/data1/20261222/4f2d76b026d4a2176367fbccbcafa6b0.jpg",
+        "retrievedAt": "2026-12-23T12:03:59+00:00"
+      }
+    },
+    {
+      "id": "2026-12-23-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "CGI PIPELINE",
+      "headline": "导演通过聊天完成12镜头4K追车片，Higgsfield公开Houdini与UE流程",
+      "standfirst": "《Tokyo Night》提供了可检查的三维工程工作流，而非只生成最终像素。",
+      "paragraphs": [
+        "Higgsfield 12月22日公开了《Tokyo Night》制作拆解。导演VANSY与Codex中的GPT-Ada协作四天，复用先前制作的车辆和东京街道资产，在Houdini制作车辆动画和场景破坏模拟，随后用Unreal Engine及云端GPU渲染。",
+        "完成片长22.17秒，共12个镜头、532帧，3840×2160、24fps。官方同时发布同节奏的灰模版与29秒分层效果拆解，说明哪些镜头需要重渲染，并附两条真实生产任务及简化练习。导演仍负责审看、剪辑和声音。"
+      ],
+      "whyItMatters": "AI代理能参与传统可编辑三维管线，导演可以先检查空间、动作和机位，再判断最终材质和光影。",
+      "caveats": [
+        "这是厂商公布的个案；GPT-Ada通过Voyager提供早期访问，不能据此保证其他模型或团队四天交付。"
+      ],
+      "figures": [
+        "4天",
+        "12镜头／532帧",
+        "22.17秒，4K 24fps"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Higgsfield指南标12月22日，未公开精确钟点。",
+      "sources": [
+        {
+          "name": "Higgsfield成片、灰模及工作流",
+          "url": "https://higgsfield.ai/guides/tokyo-night?agent=chatgpt",
+          "role": "primary"
+        },
+        {
+          "name": "OpenAI Voyager 官方说明",
+          "url": "https://openai.com/index/voyager/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-23/evening-05.webp",
+        "alt": "《Tokyo Night》紫色轿跑腾空的最终渲染画面",
+        "credit": "Higgsfield｜官方CGI成片静帧，不是实拍现场",
+        "sourcePage": "https://higgsfield.ai/guides/tokyo-night?agent=chatgpt",
+        "retrievedFrom": "https://static.higgsfield.ai/mcp/guides/tokyo-night-99c4ce26/n-k23.webp",
+        "retrievedAt": "2026-12-23T12:03:59+00:00"
+      }
+    },
+    {
+      "id": "2026-12-23-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "SYNTHETIC ACTOR",
+      "headline": "虚拟演员Tilly Norwood公开一年仍未登上电影，首部作品计划2027年",
+      "standfirst": "AI演员的持续曝光与真正完成电影表演之间仍有明显距离。",
+      "paragraphs": [
+        "法新社12月23日报道，Particle6打造的虚拟角色Tilly Norwood尚未出演已公开发行的电影。创作者Eline van der Velden称，计划由Tilly主演的全AI长片《Misaligned》将于2027年推出；采访中，她把这一角色描述为技术预警与研究项目。",
+        "她还透露角色形象经历约2000次面部迭代，并依靠15页设定维持人物特征；法新社现场观看了三次视频生成尝试，均出现表演或声音问题。英国演员工会Equity代表则强调人类演员的授权与工作的价值。"
+      ],
+      "whyItMatters": "从虚拟代言、社交曝光到电影中的可信连续表演，需要长期角色资产、导演控制和真实作品。",
+      "caveats": [
+        "尚无确认上映日，2000次迭代是创作者自述；不能据此断言所有合成角色都没有影视工作机会。"
+      ],
+      "figures": [
+        "面部约2000次迭代（自述）",
+        "《Misaligned》计划2027年"
+      ],
+      "publishedAt": "2026-12-23T12:04:00+08:00",
+      "publishedAtNote": "Malay Mail 法新社稿12月23日12:04 MYT（UTC+8）。",
+      "sources": [
+        {
+          "name": "法新社原采访（Malay Mail）",
+          "url": "https://www.malaymail.com/news/showbiz/2026/12/23/like-a-warning-light-with-a-good-haircut-ai-actor-tilly-norwood-still-awaits-film-debut-a-year-after-uproar/248188",
+          "role": "primary"
+        },
+        {
+          "name": "法新社全文授权刊载（Newswav）",
+          "url": "https://newswav.com/article/like-a-warning-light-with-a-good-haircut-ai-actor-tilly-norwood-still-await-A2612_6SQqO5",
+          "role": "secondary"
+        },
+        {
+          "name": "NAMPA 法新社原稿入口",
+          "url": "https://www.nampa.org/text/23096909",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-23/evening-06.webp",
+        "alt": "电脑屏幕上的Tilly Norwood与采访者",
+        "credit": "AFP／Malay Mail｜12月21日伦敦访谈现场；屏幕内为虚拟角色",
+        "sourcePage": "https://www.malaymail.com/news/showbiz/2026/12/23/like-a-warning-light-with-a-good-haircut-ai-actor-tilly-norwood-still-awaits-film-debut-a-year-after-uproar/248188",
+        "retrievedFrom": "https://www.malaymail.com/malaymail/uploads/images/2026/12/23/381088.webp",
+        "retrievedAt": "2026-12-23T12:03:59+00:00"
+      }
+    },
+    {
+      "id": "2026-12-23-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "STUDIO ECONOMICS",
+      "headline": "北京一家短剧基地200部真人剧合作暂停，转向AI漫剧和一人公司",
+      "standfirst": "AI短剧产业变化已传导至提供片场、置景与配套的实体园区。",
+      "paragraphs": [
+        "12月22日，北京市政府门户刊载北京青年报对朝阳醉影场、门头沟京西剧谷、怀柔中国影都的走访。醉影场负责人介绍，平台补贴政策改变后，签约的200部法治真人短剧合作暂停，传统剧组进场量减少。",
+        "醉影场10月成立一人公司社区，首批10家企业均涉及AI短剧，并组建漫剧制作团队；门头沟京西剧谷把AI视听创作、数据资产、实拍和后期纳入园区服务。怀柔则将AI漫剧列入新的招商方向。"
+      ],
+      "whyItMatters": "传统影视园区的价值正在从出租场地转向提供跨工种、人力与算力服务；项目制团队也有更灵活的合作方式。",
+      "caveats": [
+        "200部是该园区的签约合作，并非全国停拍项目；下滑还与补贴、市场需求和行业周期有关。"
+      ],
+      "figures": [
+        "200部合作搁置",
+        "首批10家AI相关企业"
+      ],
+      "publishedAt": "2026-12-22T16:44:18+08:00",
+      "publishedAtNote": "北京政府门户刊载时间，原采访来源北京青年报。",
+      "sources": [
+        {
+          "name": "北京青年报走访／北京市政府门户",
+          "url": "https://www.beijing.gov.cn/fuwu/lqfw/gggs/202612/t20261222_5010328.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-23/evening-07.webp",
+        "alt": "影视园区从业人员在电脑前制作内容",
+        "credit": "北京青年报／北京市政府门户｜报道现场工作图",
+        "sourcePage": "https://www.beijing.gov.cn/fuwu/lqfw/gggs/202612/t20261222_5010328.html",
+        "retrievedFrom": "https://www.beijing.gov.cn/fuwu/lqfw/gggs/202612/W020261222604431275755_ORIGIN.jpg",
+        "retrievedAt": "2026-12-23T12:03:59+00:00"
+      }
+    },
+    {
+      "id": "2026-12-23-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "HYBRID SHORT",
+      "headline": "Joma Tech发布《JACKED》正片，真人表演结合AI肌肉变形后期",
+      "standfirst": "预告之后，创作者公开完整作品及演员和后期团队署名。",
+      "paragraphs": [
+        "12月22日，Joma Tech将短片《JACKED》在其YouTube频道发布。故事从男主角交出生活控制权、让AI优化身体的愿望展开，展示人物最终不得不面对的代价。平台检索快照显示正片累计约3.15万播放、4704个赞。",
+        "创作者此前透露，2024年已有剧本，当时制作公司对实拍加CGI的估算至少8万美元；此次仍使用实际场景与演员拍摄，再以Higgsfield上的Seedance 2.6处理部分镜头，包括身体外形效果。正片的说明列有导演、演员、美术、摄影、剪辑、声音等岗位。"
+      ],
+      "whyItMatters": "混合制作可以将预算集中在演员和场景，把特定高难度效果交给AI后期。",
+      "caveats": [
+        "8万美元为此前找制作公司得到的估算，不是本片实际花费；播放量是检索时累计值。"
+      ],
+      "figures": [
+        "累计31,473次播放、4704赞",
+        "传统报价至少8万美元（作者自述）"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "YouTube正片显示12月22日发布，未列精确时刻。",
+      "sources": [
+        {
+          "name": "Joma Tech正片",
+          "url": "https://www.youtube.com/watch?v=_DrNFrrr_vk",
+          "role": "primary"
+        },
+        {
+          "name": "官方预告片",
+          "url": "https://www.youtube.com/watch?v=TX9AaA3u6eU",
+          "role": "secondary"
+        },
+        {
+          "name": "导演原帖（12月20日预告）",
+          "url": "https://x.com/jomatech/status/2134664294012964911",
+          "role": "secondary"
+        },
+        {
+          "name": "导演原帖可读备份",
+          "url": "https://www.xitter.cf/jomatech/status/2134664294012964911",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-23/evening-08.webp",
+        "alt": "《JACKED》主角与电影标题",
+        "credit": "Joma Tech｜正片官方YouTube封面",
+        "sourcePage": "https://www.youtube.com/watch?v=_DrNFrrr_vk",
+        "retrievedFrom": "https://i.ytimg.com/vi/_DrNFrrr_vk/maxresdefault.jpg",
+        "retrievedAt": "2026-12-23T12:03:59+00:00"
+      }
+    },
+    {
+      "id": "2026-12-23-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "MUSIC VIDEO",
+      "headline": "Flipbook开放逐帧随鼓点改变画风的代码，8秒示例约4.8美元",
+      "standfirst": "演示工具用音频分析改变每一帧的提示，而不是直接生成完整MV。",
+      "paragraphs": [
+        "Krea于美西时间12月21日发布Flipbook演示，创作者Max Mitchell已公开MIT许可项目。程序把用户导入的视频拆成帧，用Krea 3 Fast逐张处理，并让提示中的词随节拍、鼓点与音量变化。",
+        "项目文档给出1K逐帧编辑约0.05美元的示例，8秒、每秒12帧需要96次编辑，约4.8美元。程序在本地浏览器保存素材与配置，通过小型本地代理调用API，仅送出待编辑的帧，要求使用者配置自己的API令牌。"
+      ],
+      "whyItMatters": "音乐影像创作可以把音频节奏直接转为可编程的视觉参数；逐帧计费也让预算与帧率直接相关。",
+      "caveats": [
+        "这是示例程序而非成熟MV编辑器；价格为文档估算，未证明高帧率画面稳定、无闪烁或适用所有影片。"
+      ],
+      "figures": [
+        "MIT源代码",
+        "96帧约4.8美元"
+      ],
+      "publishedAt": "2026-12-22T04:15:04+08:00",
+      "publishedAtNote": "Krea原帖ID时间戳为12月21日20:15:04 UTC。",
+      "sources": [
+        {
+          "name": "Flipbook创作者原始代码和说明",
+          "url": "https://github.com/maxemitchell/flipbook",
+          "role": "primary"
+        },
+        {
+          "name": "Krea官方演示原帖",
+          "url": "https://x.com/krea_ai/status/2135106801616216534",
+          "role": "secondary"
+        },
+        {
+          "name": "Krea官方帖文可读页",
+          "url": "https://teapawt.org/krea_ai",
+          "role": "secondary"
+        },
+        {
+          "name": "Krea官方API入口",
+          "url": "https://www.krea.ai/app/api",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-23/evening-09.webp",
+        "alt": "Krea官方API入口品牌图，中心是白色Krea标志",
+        "credit": "资料图｜Krea官方API入口品牌图，非Flipbook作品画面",
+        "sourcePage": "https://www.krea.ai/app/api",
+        "retrievedFrom": "https://s.krea.ai/og/og-default-v2.webp",
+        "retrievedAt": "2026-12-23T12:04:44+00:00"
+      }
+    },
+    {
+      "id": "2026-12-23-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "CONTINUITY",
+      "headline": "三分钟圣诞短片管理14名角色与9处场景，作者自建连续性工具",
+      "standfirst": "《Worth Noticing》公开的制作方法把角色、位置和生成失败原因结构化记录。",
+      "paragraphs": [
+        "独立创作者AIvisuals_nl在12月22日发布无对白圣诞短片《Worth Noticing》，并介绍自建的项目管理程序。片中约45个镜头涉及14名角色与9处场景，使用Seedream 5.5生图、HappyWan视频、ElevenLabs配乐，并在DaVinci Resolve完成剪辑与声音。",
+        "作者为每场戏制作锚定参考图，固定人物站位及光线，再让Claude结合不同模型的规则生成提示词，程序自动选取相应参考素材。未通过的镜头也保存失败原因，作为下一次生成的条件；较难连续的多镜头输出则改成单镜头方案。"
+      ],
+      "whyItMatters": "可复用的资产与失败记录能使AI短片制作更接近具备延续性的独立制片工作，而非把镜头孤立抽卡。",
+      "caveats": [
+        "工作流和效果为创作者自述，应用尚未公开完成；原帖正文可经检索核验，但部分网络环境访问Reddit可能受限。"
+      ],
+      "figures": [
+        "约3分钟",
+        "14角色、9场景、约45镜头"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Reddit原作者帖标2026年12月22日；具体时刻未核。",
+      "sources": [
+        {
+          "name": "创作者成片和工作流原帖",
+          "url": "https://www.reddit.com/r/aivideos/comments/1yr4d44/worth_noticing_a_3minute_christmas_short_and_the/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "作者帖可读，但原始视频预览图片下载返回403，未以其他影片图片替代。"
+      }
+    }
+  ]
+}
