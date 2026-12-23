@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { issueKey, loadIssues, streamIssues } from "./lib.mjs";
+import { frontierStream, loadFrontier, renderFrontier } from "./cognitive-frontier.mjs";
 import {
   buildManifest,
   buildSearchIndex,
@@ -34,6 +35,7 @@ function writeFile(file, contents) {
 
 export function buildSite({ contentDir, outDir, base = "/ai-news" }) {
   const { issues, errors } = loadIssues(contentDir);
+  const frontier = loadFrontier(contentDir);
   if (errors.length) {
     const error = new Error(errors.map((item) => item.message).join("\n"));
     error.errors = errors;
@@ -105,10 +107,16 @@ export function buildSite({ contentDir, outDir, base = "/ai-news" }) {
     xUrls.push(`${xEdition}/`, ...xDates.map(date => `${xEdition}/${date}/`));
   }
 
+  writeFile(path.join(outDir, frontierStream, "index.html"), renderFrontier({ article: frontier[0], articles: frontier, base, latest: true }));
+  for (const article of frontier) {
+    writeFile(path.join(outDir, frontierStream, article.date, "index.html"), renderFrontier({ article, articles: frontier, base, latest: false }));
+  }
+
   writeFile(path.join(outDir, "search", "index.html"), renderSearchPage({ base }));
   writeFile(path.join(outDir, "404.html"), renderNotFound({ base }));
   writeFile(path.join(outDir, "search-index.json"), `${JSON.stringify(buildSearchIndex(issues, base))}\n`);
   const manifest = buildManifest(issues, base);
+  manifest.streams[frontierStream] = { latest: frontier[0]?.date ?? null, dates: frontier.map(a => a.date) };
   writeFile(path.join(outDir, "manifest.json"), `${JSON.stringify(manifest, null, 2)}\n`);
 
   const urls = [""];
@@ -116,7 +124,7 @@ export function buildSite({ contentDir, outDir, base = "/ai-news" }) {
     urls.push(`${edition}/`);
     for (const issue of streams[edition]) urls.push(`${edition}/${issueKey(issue)}/`);
   }
-  urls.push(...xUrls, "search/");
+  urls.push(...xUrls, `${frontierStream}/`, ...frontier.map(a => `${frontierStream}/${a.date}/`), "search/");
   const body = urls.map((rel) => {
     const loc = rel ? `${base.replace(/\/$/, "")}/${rel}` : `${base.replace(/\/$/, "")}/`;
     return `  <url><loc>${loc}</loc></url>`;

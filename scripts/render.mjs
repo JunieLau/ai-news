@@ -115,7 +115,7 @@ function archiveList(stream, currentKey, base) {
   }).join("");
 }
 
-function pageShell({
+export function pageShell({
   base,
   title,
   description,
@@ -145,7 +145,7 @@ function pageShell({
   <meta name="description" content="${escapeHtml(description)}">
   <link rel="canonical" href="${escapeHtml(canonical)}">
   <link rel="icon" href="${escapeHtml(joinBase(base, "favicon.svg"))}" type="image/svg+xml">
-  <link rel="stylesheet" href="${escapeHtml(joinBase(base, "assets/styles.css"))}">
+  <link rel="stylesheet" href="${escapeHtml(joinBase(base, "assets/styles.css?v=frontier-1"))}">
 </head>
 <body data-page-role="${escapeHtml(role)}" data-edition="${escapeHtml(edition)}" data-issue-date="${escapeHtml(issueDate)}" data-latest="${latest ? "true" : "false"}" data-stream-latest="${escapeHtml(streamLatest)}">
   <a class="skip" href="#main">进入正文</a>
@@ -167,6 +167,7 @@ function pageShell({
         <nav class="nav" aria-label="版面">
           <a href="${escapeHtml(morningHref)}"${current("morning")}>${escapeHtml(EDITIONS.morning.nav)}</a>
           <a href="${escapeHtml(eveningHref)}"${current("evening")}>${escapeHtml(EDITIONS.evening.nav)}</a>
+          <a href="${escapeHtml(joinBase(base, "cognitive-frontier/"))}"${current("cognitive-frontier")}>每日认知边界</a>
           <a href="${escapeHtml(joinBase(base, "x-ai-headlines/"))}"${current("x-ai-headlines")}>X AI 热议头条</a>
           <a href="${escapeHtml(joinBase(base, "x-headlines/"))}"${current("x-headlines")}>X 热议头条</a>
           <a href="${escapeHtml(searchHref)}"${role === "search" ? ` aria-current="page"` : ""}>检索</a>
