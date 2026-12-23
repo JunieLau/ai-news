@@ -199,3 +199,11 @@ X 有两条独立的每日流：
 - 仅 AI：`/x-ai-headlines/`，源稿 `content/x-ai-headlines/YYYY-MM-DD.json`。
 
 两栏各自保留日期归档和排行，不混用不同统计来源的发帖数。只有已核实、可公开访问的来源图才可作为远程备选，优先用归档图。
+
+## 每日认知边界
+
+独立于新闻流的长文学习栏目，导航「每日认知边界」打开最新一期 `/cognitive-frontier/`，历史可直接访问 `/cognitive-frontier/YYYY-MM-DD/`。首页仍是最新新闻早报。每期有独立学习编号、主题、正文、真实文献链接、反问和三道封闭题；答案、个人作答与难度评估不公开，保留在私人学习记录中。
+
+- 每天仅追加一份 `content/cognitive-frontier/YYYY-MM-DD.json`，参考首篇结构。日期、编号唯一；每节的 `sourceIds` 必须对应文末 `sources`；所有外部链接使用 HTTPS；`questions` 恰好三题，各题 2–5 个不同选项，不写答案字段。
+- 在公开版中文章使用公开案例及去个人化的假想场景，不写未公开项目、身份隐私、个人答题记录或公司内部信息。
+- 新增稿件后执行 `npm test` 和 `npm run build`。构建时会校验该栏目 JSON、生成最新页、日期归档、manifest 和 sitemap。不要覆盖其他栏目或以前的稿件。合并 main 后验证线上栏目和新一期的固定链接。
