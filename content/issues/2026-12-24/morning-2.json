@@ -1,0 +1,529 @@
+{
+  "issueDate": "2026-12-24",
+  "edition": "morning",
+  "sequence": 2,
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-24T09:01:56+08:00",
+  "retrievedThrough": "2026-12-24T09:01:56+08:00",
+  "slot": "10:00",
+  "slotNote": "北京时间09:00档启动；同日2.0版，实际截稿见 retrievedThrough。",
+  "title": "AI新闻速报",
+  "editorsNote": "12月24日综合早报2.0，保留08:15首版。10条不同事件（国内4、海外6），6条主推；配图标明官方发布图或资料图。部分重要国际事件与首版重合，明确区分发布、拟议及交割。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-24-2-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Cybersecurity M&A",
+      "headline": "Palo Alto拟收购AI安全初创Terra，媒体估计交易约5.5亿美元",
+      "standfirst": "网络安全巨头将持续安全测试纳入AI驱动的防御平台。",
+      "paragraphs": [
+        "美国网络安全公司Palo Alto Networks于12月23日宣布计划收购以色列初创公司Terra Security。公司未披露价款；以色列财经媒体Calcalist报道估值约5.5亿美元，另一家媒体Globes估计约5亿美元。Terra成立于2024年，专注智能体驱动的持续安全测试和风险验证。",
+        "Palo Alto计划在交易完成后将Terra接入Cortex安全运营平台，相关能力已可通过其Unit 42服务提供。随着企业更广泛地部署AI智能体，企业安全从定期检查逐渐转向持续监测和验证。"
+      ],
+      "whyItMatters": "AI不仅带来新的安全风险，也正在改变企业购买安全服务及验证防护效果的方式。",
+      "caveats": [
+        "交易尚未完成，预计2027财年第三季度交割，媒体所报的交易金额并未获双方正式确认。"
+      ],
+      "figures": [
+        "媒体估计5亿至5.5亿美元",
+        "预计2027财年第三季度交割"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "公司公告标2026年12月23日。",
+      "sources": [
+        {
+          "name": "Palo Alto官方公告",
+          "url": "https://www2.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders",
+          "role": "primary"
+        },
+        {
+          "name": "Calcalist / CTech",
+          "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
+          "role": "secondary"
+        },
+        {
+          "name": "Globes",
+          "url": "https://en.globes.co.il/en/article-palo-alto-networks-buys-israels-terra-security-for-500m-1001568780",
+          "role": "secondary"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+          "role": "secondary"
+        },
+        {
+          "name": "CyberScoop",
+          "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/morning-2-01.webp",
+        "alt": "Terra两位联合创始人资料肖像",
+        "credit": "资料图｜Tammy Montag / Calcalist",
+        "sourcePage": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
+        "retrievedFrom": "https://pic1.calcalist.co.il/picserver3/crop_images/2025/09/15/r1eqlIrsxx/r1eqlIrsxx_1_31_2000_1126_0_large.jpg",
+        "retrievedAt": "2026-12-24T09:01:56+08:00"
+      }
+    },
+    {
+      "id": "2026-12-24-2-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "AI Adoption",
+      "headline": "中国生成式AI用户达7.11亿，人口普及率达到50.6%",
+      "standfirst": "CNNIC第58次报告显示，中国超过半数人口已使用生成式AI。",
+      "paragraphs": [
+        "12月23日，中国互联网络信息中心在北京发布第58次《中国互联网络发展状况统计报告》。截至2026年9月，我国生成式人工智能用户达到7.11亿人，较2025年12月增加1.09亿，增长18.1%；在总人口中普及率为50.6%。同期全国网民规模为11.34亿。",
+        "报告同时观察到AI进入工业生产、办公编程等应用领域。全国已累计建设757家卓越级智能工厂，规模以上制造企业重点场景应用也在扩大。用户数字反映AI由部分技术及内容人群使用逐步扩散至大众。"
+      ],
+      "whyItMatters": "对于面向普通用户的AI产品，竞争的关键不再只有尝鲜吸引力，还包括用户能否在真实生活中持续使用。",
+      "caveats": [
+        "这是截至9月的统计，不是12月23日的实时用户数，也不等同于日活或付费人数。"
+      ],
+      "figures": [
+        "7.11亿用户",
+        "净增1.09亿",
+        "50.6%总人口普及率"
+      ],
+      "publishedAt": "2026-12-23T21:34:20+08:00",
+      "publishedAtNote": "新华社12月23日21:34报道，数据截至9月。",
+      "sources": [
+        {
+          "name": "新华社",
+          "url": "https://www3.xinhuanet.com/20261223/629e2d8047bc456daab27b289d3bc0bc/c.html",
+          "role": "primary"
+        },
+        {
+          "name": "新京报",
+          "url": "https://www.bjnews.com.cn/detail/1798004710129021.html",
+          "role": "secondary"
+        },
+        {
+          "name": "中国青年网",
+          "url": "https://news.youth.cn/jsxw/202612/t20261223_17029867.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/046/234.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "配图原始出处",
+          "url": "https://www.cnnic.net.cn/n4/2026/0209/c326-11544.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/morning-2-02.webp",
+        "alt": "中国互联网络信息中心第57次统计报告发布会现场",
+        "credit": "资料图｜CNNIC第57次报告发布会，非第58次活动",
+        "sourcePage": "https://www.cnnic.net.cn/n4/2026/0209/c326-11544.html",
+        "retrievedFrom": "https://www.cnnic.net.cn/NMediaFile/2026/0209/MAIN1770625488595HBQXN4E3RT.jpg",
+        "retrievedAt": "2026-12-23T12:03:59+00:00"
+      }
+    },
+    {
+      "id": "2026-12-24-2-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "AI Governance",
+      "headline": "Sam Altman主张设立美国联邦AI监管机构，未来对模型智能设定上限",
+      "standfirst": "OpenAI负责人将监管重点指向具有灾难性风险的最前沿系统。",
+      "paragraphs": [
+        "12月23日，OpenAI首席执行官Sam Altman发表关于美国AI监管的建议。他认为部分模型能力已超过人类，需要联邦政府关注；建议由专门机构监管少数开发最强模型的实验室，而非让每个AI应用承担相同负担。",
+        "他的构想包括共同能力限制和安全论证：实验室若要跨越约定界线，需要拿出相应安全证据。他亦表示，随着人类能力提高，相对智能上限可以调整。OpenAI称近期已主动放缓模型能力增长，安全承诺并不取决于立法。"
+      ],
+      "whyItMatters": "AI厂商开始讨论限制能力发展的制度，而不仅是事后处理内容风险；规则将如何影响研究与开放访问值得关注。",
+      "caveats": [
+        "这是Altman的政策提议，不是美国已设立新机构或已经实施的能力上限。"
+      ],
+      "figures": [
+        "监管对象为少数最前沿实验室；未给出量化上限。"
+      ],
+      "publishedAt": "2026-12-24T06:19:00+08:00",
+      "publishedAtNote": "TechCrunch美西12月23日14:19报道；Altman原帖为此前发布。",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "role": "primary"
+        },
+        {
+          "name": "Sam Altman 原帖",
+          "url": "https://x.com/sama/status/2135841878721589325",
+          "role": "secondary"
+        },
+        {
+          "name": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/tech-and-telecom-law/altman-says-industry-would-benefit-from-federal-direction",
+          "role": "secondary"
+        },
+        {
+          "name": "Unite.AI",
+          "url": "https://www.unite.ai/sam-altman-proposes-federal-ai-agency-with-capability-limits/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/morning-2-03.webp",
+        "alt": "OpenAI CEO Sam Altman 资料肖像",
+        "credit": "资料图｜TechCrunch / Getty Images",
+        "sourcePage": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "retrievedFrom": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
+        "retrievedAt": "2026-12-24T00:15:03.959Z"
+      }
+    },
+    {
+      "id": "2026-12-24-2-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "SK hynix Fund",
+      "headline": "SK海力士拟2027年投入100亿美元基金，扩大AI与半导体产业投资",
+      "standfirst": "内存芯片厂将资本进一步投向AI产业机会。",
+      "paragraphs": [
+        "韩国SK海力士12月24日披露，计划在2027年通过管理型基金投资约100亿美元，关注人工智能和半导体行业的机会。路透社报道，该公司表示此举为提升企业价值，其股东回报政策保持不变。",
+        "在AI数据中心推动高性能内存需求的背景下，芯片企业也开始围绕自身核心业务之外的产业链配置资本。基金可以面向AI相关项目，但具体投资公司、分配比例和支出节奏尚未公布。"
+      ],
+      "whyItMatters": "供应商不仅竞争芯片订单，也开始通过投资参与AI产业未来增长；这些投资与直接建设工厂不能混为一谈。",
+      "caveats": [
+        "100亿美元是拟投资规模，不代表已经支出或已投资具体机器人、模型公司。"
+      ],
+      "figures": [
+        "100亿美元；2027年投资计划"
+      ],
+      "publishedAt": "2026-12-24T06:48:59+08:00",
+      "publishedAtNote": "路透12月23日22:48 UTC，韩国12月24日披露。",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/",
+          "role": "primary"
+        },
+        {
+          "name": "韩联社",
+          "url": "https://en.yna.co.kr/view/AEN20261224000800320",
+          "role": "secondary"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/morning-2-04.webp",
+        "alt": "SK Hynix 公司标志资料图",
+        "credit": "资料图｜Yonhap News Agency",
+        "sourcePage": "https://en.yna.co.kr/view/AEN20261224000800320",
+        "retrievedFrom": "https://img8.yna.co.kr/photo/cms/2023/02/27/92/PCM20230227000092990_P4.jpg",
+        "retrievedAt": "2026-12-24T00:15:03.959Z"
+      }
+    },
+    {
+      "id": "2026-12-24-2-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "GLM Open Weights",
+      "headline": "智谱公开GLM-5.4权重，780GB模型下载及新版商用许可同步发布",
+      "standfirst": "旗舰模型从托管使用扩展至可自行部署，但商业授权仍有条件。",
+      "paragraphs": [
+        "12月23日，智谱在Hugging Face公开GLM-5.4模型文件，官方仓库显示MXFP8权重约780GB，分为282个文件。该模型11月23日已对外介绍，本次新增的是可下载权重，而不是模型首次发布。它复用部分网络层进行多轮计算，以增加推理深度，并支持长上下文。",
+        "仓库当日更新的许可证允许在遵守条款的前提下使用、修改及商业部署；向第三方提供模型推理或微调服务且关联方合计连续12个月收入超过10亿美元的主体，商业使用前须通过智谱的安全审查。"
+      ],
+      "whyItMatters": "开放权重使研究团队可独立验证和部署旗舰模型，减少对单一API的依赖，但算力和许可证仍是实质门槛。",
+      "caveats": [
+        "780GB是公开下载文件体积，非最低推理显存；不能把此许可等同于无限制的开源。"
+      ],
+      "figures": [
+        "约780GB",
+        "282份权重文件",
+        "10亿美元MaaS安全审查门槛"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "权重发布日12月23日；仓库许可证以截稿时版本为准。",
+      "sources": [
+        {
+          "name": "智谱 Hugging Face 权重仓库",
+          "url": "https://huggingface.co/zai-org/GLM-5.4/tree/main",
+          "role": "primary"
+        },
+        {
+          "name": "GLM-5.4 许可",
+          "url": "https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE",
+          "role": "secondary"
+        },
+        {
+          "name": "智谱 GLM-5.4 原始发布",
+          "url": "https://z.ai/blog/glm-5.4?lang=en",
+          "role": "secondary"
+        },
+        {
+          "name": "GPUJournal",
+          "url": "https://gpujournal.ai/story/z-ai-glm-5-4-open-weights-dec-23",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/morning-2-05.webp",
+        "alt": "智谱GLM-5.4原始模型发布图",
+        "credit": "资料图｜智谱11月23日GLM-5.4官方发布图，非此次权重公告",
+        "sourcePage": "https://z.ai/blog/glm-5.4?lang=en",
+        "retrievedFrom": "https://z-ai-bj.oss-cn-beijing.aliyuncs.com/prompts-rich-media-resources/5.4-blog/20261123-173242.jpeg?w=1280&h=720&fit=fill",
+        "retrievedAt": "2026-12-24T09:01:56+08:00"
+      }
+    },
+    {
+      "id": "2026-12-24-2-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Chip Export Controls",
+      "headline": "特朗普尚未决定签署先进AI芯片出口管制法案，对扩大限制表达疑虑",
+      "standfirst": "美国国会通过的出口管制法案进入总统决策阶段，尚未成为法律。",
+      "paragraphs": [
+        "路透社12月23日报道，美国众议院和参议院通过先进芯片出口管制法案后，特朗普还未宣布签署或否决。美国众议院21日以331票对0通过该法案。特朗普22日面对记者询问时未作最终承诺；据《华尔街日报》采访，他担心更广泛限制影响美国芯片业及中美关系。",
+        "法案针对先进AI芯片出口许可、芯片位置核验及国会监督等方面。若正式生效，行政部门的出口政策将面临进一步的法定限制；若未签署，则需按国会程序和总统决定判断其后续。"
+      ],
+      "whyItMatters": "算力供应的不确定性正来自立法与行政部门的分歧，企业不能把国会表决直接等同于出口规则立即变化。",
+      "caveats": [
+        "截至截稿尚未核实总统签署；现行出口限制与拟议法案是两个不同层次。"
+      ],
+      "figures": [
+        "众议院331票对0"
+      ],
+      "publishedAt": "2026-12-24T01:47:15+08:00",
+      "publishedAtNote": "路透社12月23日17:47 UTC。",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/",
+          "role": "primary"
+        },
+        {
+          "name": "美国众议院书记官",
+          "url": "https://clerk.house.gov/Votes/2026382",
+          "role": "secondary"
+        },
+        {
+          "name": "众议院外交委员会",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026",
+          "role": "secondary"
+        },
+        {
+          "name": "配图原始出处",
+          "url": "https://foreignaffairs.house.gov/about/membership",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/morning-2-06.webp",
+        "alt": "美国众议院外交委员会主席Brian Mast官方肖像，非本次表决现场",
+        "credit": "资料图｜美国众议院外交委员会 · Brian Mast",
+        "sourcePage": "https://foreignaffairs.house.gov/about/membership",
+        "retrievedFrom": "https://foreignaffairs.house.gov/sites/evo-subsites/republicans-foreignaffairs.house.gov/files/evo-media-image/1-brian-mast.jpg",
+        "retrievedAt": "2026-12-23T01:07:33.578Z"
+      }
+    },
+    {
+      "id": "2026-12-24-2-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Interactive World Model",
+      "headline": "阿里百炼上线HappyOyster 1.5 Adventure，互动世界最长延至10分钟",
+      "standfirst": "此前发布的世界模型进入API服务，支持720p和实时文字控制。",
+      "paragraphs": [
+        "阿里云百炼12月22日更新模型上架记录，开放HappyOyster 1.5 Adventure，允许以图像与文字创建实时互动世界。新版本支持480p或720p分辨率，增加挥手、拍手、拾取物品等动作，以及用自然语言即时改变场景或角色行为。单次会话上限从2分钟增至10分钟。",
+        "官方定价页面显示，北京区域每次创建世界0.05元，480p每秒0.2元，720p每秒0.3元，按实际输出视频时长计费。用户操作并非只选择预先剪好的镜头，而是可以在生成过程持续改变接下来的画面。"
+      ],
+      "whyItMatters": "对交互叙事及原型开发者而言，实时生成式世界从技术演示迈向可调用服务，测试成本也有了公开口径。",
+      "caveats": [
+        "模型输出为视频流，不是可编辑3D游戏资产；此为12月22日API上架，1.5模型在12月16日前已有公开介绍。"
+      ],
+      "figures": [
+        "480p/720p",
+        "最长10分钟",
+        "北京720p 0.3元/秒"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "百炼模型上架记录12月22日。",
+      "sources": [
+        {
+          "name": "阿里云上架记录",
+          "url": "https://www.alibabacloud.com/help/zh/model-studio/newly-released-models",
+          "role": "primary"
+        },
+        {
+          "name": "阿里云模型详情与计费",
+          "url": "https://help.aliyun.com/zh/model-studio/happyoyster-1-5-adventure",
+          "role": "secondary"
+        },
+        {
+          "name": "阿里云12月16日模型介绍",
+          "url": "https://www.alibabacloud.com/blog/alibaba-unveils-happyoyster-1-5-world-model-and-qwen-audio-3-1-live-voice-model_603892",
+          "role": "secondary"
+        },
+        {
+          "name": "官方介绍视频",
+          "url": "https://www.youtube.com/watch?v=Cm9Igi9_xog",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/morning-2-07.webp",
+        "alt": "HappyOyster 1.5官方模型介绍视频封面中的超现实海岸场景",
+        "credit": "资料图｜阿里云12月16日官方模型介绍视频缩略图，非API上线现场",
+        "sourcePage": "https://www.youtube.com/watch?v=Cm9Igi9_xog",
+        "retrievedFrom": "https://i.ytimg.com/vi/Cm9Igi9_xog/hqdefault.jpg",
+        "retrievedAt": "2026-12-24T09:01:56+08:00"
+      }
+    },
+    {
+      "id": "2026-12-24-2-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Robotaxi",
+      "headline": "小鹏YOYO在广州指定区域开放公众预约，内测已累计超1万次行程",
+      "standfirst": "小鹏L4级Robotaxi从受邀用户测试跨入面向公众的示范运营。",
+      "paragraphs": [
+        "小鹏汽车12月22日宣布，YOYO Robotaxi在广州市指定区域向公众开放。乘客可通过微信小程序预约，不再仅限员工和收到邀请的人。官方披露自7月内部测试开始以来，服务人数超过5000，累计测试行程超过1万次。",
+        "车辆使用小鹏自研视觉语言动作模型和车辆控制技术，企业称其与目前AI汽车共用部分技术基础。此次面向公众是从内部验证迈向真实城市反馈的一步；小鹏也称正与多个海外出行平台讨论合作模式。"
+      ],
+      "whyItMatters": "面向实际乘客提供预约服务比封闭演示更接近自动驾驶商业化，可积累真实乘车需求与运营经验。",
+      "caveats": [
+        "仅限获准区域及条件，当前仍有安全员在驾驶座，不代表广州全域无人运营或海外已落地。"
+      ],
+      "figures": [
+        "5000余名内测用户",
+        "1万余次测试行程"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "小鹏公司12月22日公告；具体时刻未公开。",
+      "sources": [
+        {
+          "name": "小鹏官网",
+          "url": "https://www.xpeng.com/news/yoyo-robotaxi-service",
+          "role": "primary"
+        },
+        {
+          "name": "澎湃新闻",
+          "url": "https://m.thepaper.cn/expressNews?contId=34673574&startTime=1797928706027",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/morning-2-08.webp",
+        "alt": "广州街头小鹏YOYO Robotaxi车队",
+        "credit": "小鹏官网｜本次开放公告配图",
+        "sourcePage": "https://www.xpeng.com/news/yoyo-robotaxi-service",
+        "retrievedFrom": "https://s-cdn.xpeng.com/commoncms/prod/2026-12-22/ac45d21467ec4cb6ad649de25c2112db.PNG",
+        "retrievedAt": "2026-12-24T09:01:56+08:00"
+      }
+    },
+    {
+      "id": "2026-12-24-2-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Financial AI",
+      "headline": "OpenAI金融版接入GPT-6.3 Astra，新增公司筛选与财报录音跳转",
+      "standfirst": "ChatGPT金融服务更新，把搜索、行业数据和工作文档连接得更紧密。",
+      "paragraphs": [
+        "OpenAI于12月22日发布ChatGPT for Financial Services更新，以GPT-6.3 Astra为核心，加入公司筛选器、金融文档索引，并新增LSEG I/B/E/S分析师一致预期以及Grata私营企业资料。用户还可以从财报电话会议文字稿跳转至相应录音片段，以核对管理层表述。",
+        "官方披露，在56项内部投资银行任务中，Astra平均得分50.9%，对照Claude Fable 5.2为46.8%，每项任务成本约低70%。该测试提供完成任务所需信息；另有两项外部基准评估新金融索引的改善。"
+      ],
+      "whyItMatters": "企业AI正在从通用问答发展为可在数据、研究、文档和实际工作流之间切换的垂直工具。",
+      "caveats": [
+        "结果来自OpenAI测试，非独立审计；金融版面向符合条件的机构，不等于个人ChatGPT均含付费数据。"
+      ],
+      "figures": [
+        "56项内部任务；50.9% vs 46.8%",
+        "官方估算每项任务成本约低70%"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "OpenAI 12月22日官方更新。",
+      "sources": [
+        {
+          "name": "OpenAI发布页",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+          "role": "primary"
+        },
+        {
+          "name": "OpenAI帮助中心",
+          "url": "https://help.openai.com/en/articles/20001517-chatgpt-for-financial-services",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/morning-2-09.webp",
+        "alt": "ChatGPT for Financial Services Astra更新官方标题图",
+        "credit": "OpenAI｜本次发布的官方封面图",
+        "sourcePage": "https://openai.com/index/chatgpt-financial-services-updates/",
+        "retrievedFrom": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
+        "retrievedAt": "2026-12-24T09:01:56+08:00"
+      }
+    },
+    {
+      "id": "2026-12-24-2-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "AI for Science",
+      "headline": "Mistral宣布成立Discovery科学研究团队，12名科研人员探索前沿开放模型",
+      "standfirst": "法国模型厂商将物理模拟与数学推理列为专门研究方向。",
+      "paragraphs": [
+        "12月22日，Mistral宣布Mistral Discovery专门科学研究团队，现有约12名科学家，团队实际上已运作数月。其研究目标既包括与外部科研人员共同解决科学问题，也包括以这些困难问题推动开放模型与计算工具发展。",
+        "团队聚焦量子物质、材料和分子模拟，以及面向科研的语言模型流程。Mistral称将公开支撑部分研究成果的计算方法、数据及推理记录，并与法国科研机构及数学研究人员合作建设开放数据集。官方还展示了已有物理模拟预印本及交互可视化案例。"
+      ],
+      "whyItMatters": "科学领域的AI竞争除了模型得分，也取决于研究成果能否复现，以及研究人员是否能够负担并控制所需工具。",
+      "caveats": [
+        "团队成立公告不等于已完成全部开放承诺，部分研究结果仍为预印本或厂商自述。"
+      ],
+      "figures": [
+        "约12名科学家；12月22日公布"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Mistral官方文章12月22日。",
+      "sources": [
+        {
+          "name": "Mistral官方公告",
+          "url": "https://mistral.ai/news/mistral-discovery/",
+          "role": "primary"
+        },
+        {
+          "name": "Mistral研究页",
+          "url": "https://mistral.ai/research/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/morning-2-10.webp",
+        "alt": "Mistral Discovery科学研究官方发布插画",
+        "credit": "Mistral｜本次团队发布官方封面，非实拍新闻图",
+        "sourcePage": "https://mistral.ai/news/mistral-discovery/",
+        "retrievedFrom": "https://mistral.ai/cms-media/api/media/file/Social%20post.png",
+        "retrievedAt": "2026-12-24T09:01:56+08:00"
+      }
+    }
+  ]
+}
