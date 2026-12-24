@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-24",
+  "note": "本期收录10条。12月24日约18:52（上海）采集 Toolhype 页面标记12月24日09:32 HKT的24h发帖计数。同一来源、同一时间窗口，按24h数字降序（不按Buzz Score）。各产品热词查询口径不同，排除陈旧详情页与涵盖大量非AI内容的宽泛品牌词（如 Canva、CapCut）；关键词可能互相重叠、未相加，数字并非单条事件的发帖量或独立人数。原帖中部分是12月22日发布的延续讨论，逐条标明；新帖于当天采集。配图 8/10，缺图不伪造。",
+  "measurement": "https://toolhype.dev/buzz",
+  "metricLabel": "帖 · 24h",
+  "stories": [
+    {
+      "posts": 58196,
+      "trend": "Grok",
+      "headline": "Grok Bot 提升主动发现任务能力",
+      "summary": "12月23日官方宣布，Bot 可在已连接服务中寻找可协助事项，并在行动前询问用户。排名用 Grok 广义热词，不等同于该更新的发帖数。",
+      "post": "https://x.com/bot/status/2135787538702860373",
+      "primary": "https://grok.com/product/bot",
+      "preview": {
+        "text": "Grok Bot 官方介绍从连接工具主动识别任务的更新。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "imageSource": "https://pbs.twimg.com/media/HaPW3YUWgAE9xsu.jpg?name=orig",
+        "imageLabel": "bot｜X 原帖图片",
+        "alt": "Grok Bot 提升主动发现任务能力，X 原帖图片",
+        "image": "2026-12-24/x-ai-01.webp"
+      }
+    },
+    {
+      "posts": 41825,
+      "trend": "ChatGPT",
+      "headline": "ChatGPT 节日礼品卡引发产品讨论",
+      "summary": "官方于12月22日发布美国地区新礼品卡入口，支持向他人赠送 Plus 或 Pro 订阅额度。今日为广义 ChatGPT 话题的热度延续，不是全球上线。",
+      "post": "https://x.com/ChatGPT/status/2135179943328043466",
+      "primary": "https://teapawt.net/ChatGPT/status/2135179943328043466",
+      "preview": {
+        "text": "ChatGPT 原帖介绍美国地区的节日礼品卡。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2135179850667483136/img/bRidtFTf4DrP1LQb.jpg",
+        "imageLabel": "ChatGPT｜X 原帖视频封面（静态）",
+        "alt": "ChatGPT 节日礼品卡引发产品讨论，X 原帖视频封面（静态）",
+        "image": "2026-12-24/x-ai-02.webp"
+      }
+    },
+    {
+      "posts": 15255,
+      "trend": "Claude",
+      "headline": "Claude 移动端小组件增加风格配置",
+      "summary": "官方在12月23日分享 iPhone 和 Android 上的小组件更新：可用 Opus 5.6 生成指定风格，也可调整城市或温标等设置，iPhone 支持更多入口。",
+      "post": "https://x.com/claudeai/status/2135828725987987575",
+      "primary": "https://www.nitter.gq/claudeai/status/2135828725987987575",
+      "preview": {
+        "text": "Claude 官方介绍移动端小组件的新选项。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖"
+      }
+    },
+    {
+      "posts": 12614,
+      "trend": "Claude Code",
+      "headline": "Claude Code Projects 可以跨项目传递消息",
+      "summary": "每个项目保留自己的上下文，需要其他项目的资料时，Claude 可以发消息并把答案带回。官方称 Pro、Max 和 Ultra 可用，首条消息默认展示给用户确认。",
+      "post": "https://x.com/ClaudeDevs/status/2135828462955081861",
+      "primary": "https://www.nitter.gq/ClaudeDevs/status/2135828462955081861",
+      "preview": {
+        "text": "ClaudeDevs 介绍不同 Projects 之间的消息功能。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2135828359309672448/img/GkTIcG5gXDeL6FKG.jpg",
+        "imageLabel": "ClaudeDevs｜X 原帖视频封面（静态）",
+        "alt": "Claude Code Projects 可以跨项目传递消息，X 原帖视频封面（静态）",
+        "image": "2026-12-24/x-ai-04.webp"
+      }
+    },
+    {
+      "posts": 7408,
+      "trend": "GPT-6.3 Astra",
+      "headline": "GPT-6.3 Astra 金融研究工具升级后的讨论",
+      "summary": "12月22日 OpenAI 公布面向金融专业人员的更新，加入企业筛选、更精确的金融搜索与数据功能。过去24小时模型词汇仍受关注；不是全体用户的新订阅权益或投资建议。",
+      "post": "https://x.com/OpenAI/status/2135466129850249397",
+      "primary": "https://teapawt.net/OpenAI/status/2135466129850249397",
+      "preview": {
+        "text": "OpenAI 原帖介绍金融研究中使用 Astra 与公司筛选工具。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2135466045414731776/img/iKkuAukdqBciQkEv.jpg",
+        "imageLabel": "OpenAI｜X 原帖视频封面（静态）",
+        "alt": "GPT-6.3 Astra 金融研究工具升级后的讨论，X 原帖视频封面（静态）",
+        "image": "2026-12-24/x-ai-05.webp"
+      }
+    },
+    {
+      "posts": 4990,
+      "trend": "Higgsfield",
+      "headline": "Higgsfield 展示用代码生成三维拉力赛",
+      "summary": "12月24日，Higgsfield 官方发布 Claude Opus 5.6 配合 Higgsfield MCP 制作的拉力赛短片案例。演示属于代码辅助的三维动画流程，不是一次文生视频的独立测试。",
+      "post": "https://x.com/higgsfield_ai/status/2135909378222158031",
+      "primary": "https://www.nitter.gq/higgsfield_ai/status/2135909378222158031",
+      "preview": {
+        "text": "官方原帖展示用代码和 Higgsfield MCP 构建的拉力赛片段。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2135909229722497024/img/fj5VBjYJ1VvcZRxl.jpg",
+        "imageLabel": "higgsfield_ai｜X 原帖视频封面（静态）",
+        "alt": "Higgsfield 展示用代码生成三维拉力赛，X 原帖视频封面（静态）",
+        "image": "2026-12-24/x-ai-06.webp"
+      }
+    },
+    {
+      "posts": 3196,
+      "trend": "Suno",
+      "headline": "Suno 网页整合多款视频模型",
+      "summary": "12月22日官方宣布网页端已提供 HappyWan、Seedance 2.5/2.6、Kling 4.5 及 Muse Video 2。延续讨论：音乐创作工具开始扩展为视听创意工作流。",
+      "post": "https://x.com/suno/status/2135434314229919990",
+      "primary": "https://www.nitter.gq/suno/status/2135434314229919990",
+      "preview": {
+        "text": "Suno 官方说明网页版可调用的新视频模型。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2135434096981491712/img/_z0dWqDQ8rsO0E-6.jpg",
+        "imageLabel": "suno｜X 原帖视频封面（静态）",
+        "alt": "Suno 网页整合多款视频模型，X 原帖视频封面（静态）",
+        "image": "2026-12-24/x-ai-07.webp"
+      }
+    },
+    {
+      "posts": 2437,
+      "trend": "Gemini 4 Neon",
+      "headline": "开发者分享复杂优化任务的模型局限",
+      "summary": "开发者 Theo 12月24日称，在其特定空间优化任务中，Opus、Astra 与 Neon 提出的方案约节省30%空间且伴随取舍。他通过分析、验证和测试达到更高目标。此为个案，不是标准化横评。",
+      "post": "https://x.com/theo/status/2135899342976512427",
+      "primary": "https://www.techtwitter.com/pulse/gemini-4-neon?window=7d",
+      "preview": {
+        "text": "Theo 原帖说明几款模型的方案未满足该任务预期，并指出人工验证的重要性。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖"
+      }
+    },
+    {
+      "posts": 2126,
+      "trend": "DeepSeek V4.1 Flash 1214",
+      "headline": "Artificial Analysis 更新评测方法后，DeepSeek 分数变化",
+      "summary": "12月24日评测方公布 Intelligence Index v5.1.1，增加上下文压缩并调整部分评分。DeepSeek V4.1 Flash 1214（max）的 Terminal-Bench Science 结果从30.5%改为41.4%。变化来自评测方法，不能当作模型自身升级。",
+      "post": "https://x.com/ArtificialAnlys/status/2135920927972237477",
+      "primary": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
+      "preview": {
+        "text": "评测机构原帖说明本次方法调整及 DeepSeek 等多个模型的得分变化。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://pbs.twimg.com/media/HaRPkBzbAAAEVGm.jpg?name=orig",
+        "imageLabel": "ArtificialAnlys｜X 原帖图片",
+        "alt": "Artificial Analysis 更新评测方法后，DeepSeek 分数变化，X 原帖图片",
+        "image": "2026-12-24/x-ai-11.webp"
+      }
+    },
+    {
+      "posts": 1783,
+      "trend": "Kling 4.5 Preview",
+      "headline": "可灵4.5动画打斗案例继续引发创作者讨论",
+      "summary": "12月23日 NACHOS2D_ 分享使用可灵4.5制作的三代佐助同场打斗动画；这是创作者的同人案例，并非官方动画，也没有公开原提示词。当天可灵4.5预览模型热词发帖量来自 Toolhype，不是作品本身的指标。",
+      "post": "https://x.com/NACHOS2D_/status/2135676795579982147",
+      "primary": "https://www.evalcases.com/cases/three-generations-of-sasuke-battle-kling-4-5",
+      "preview": {
+        "text": "作者原帖说明作品由可灵4.5制作，三代佐助展开同一场战斗。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2135570788082225152/img/B9QSJa7urgZLkspm.jpg",
+        "imageLabel": "NACHOS2D_｜X 原帖视频封面（静态）",
+        "alt": "可灵4.5动画打斗案例继续引发创作者讨论，X 原帖视频封面（静态）",
+        "image": "2026-12-24/x-ai-09.webp"
+      }
+    }
+  ]
+}
