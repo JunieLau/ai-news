@@ -1,0 +1,516 @@
+{
+  "issueDate": "2026-12-24",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-24T20:01:27+08:00",
+  "retrievedThrough": "2026-12-24T20:01:27+08:00",
+  "slot": "20:00",
+  "slotNote": "北京时间20:00档，实际截稿 20:01；优先近24小时，完整核查近48小时。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "12月24日电影晚报：10条、6条主推；4条国内、6条海外。区别影片首发、近期新报道、研究预览与后续计划；缺图如实标注。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-24-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "FILM FINANCE",
+      "headline": "华谊联手《持械入宋》主创拟拍AI电影，项目预算1500万至2000万",
+      "standfirst": "爆款AI短剧的制作团队开始承接传统电影IP。",
+      "paragraphs": [
+        "12月23日华谊兄弟公告，子公司华谊电影与张汉生、挖金客签署片单合作协议，拟依据《狄仁杰》系列开发AI电影《狄仁杰之持械入唐》（暂定名）。挖金客24日同步披露，项目总计预算1500万至2000万元。",
+        "协议分工是华谊负责IP授权、审核和发行，张汉生收到剧本及算力预付款后负责策划制作交付，挖金客提供工具、算力和运营商、大屏、社媒及出海分发。张汉生不承担本协议下投资费用。"
+      ],
+      "whyItMatters": "传统电影版权方正在把制作、版权和渠道拆分给不同合作方；AI短剧团队的IP改编经验获得商业验证。",
+      "caveats": [
+        "协议有效三个月，仅为合作意向，预算不是已到账投资；正式制作协议、分账和上映渠道仍待确定。"
+      ],
+      "figures": [
+        "1500万至2000万元项目预算",
+        "3个月意向协议"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "华谊23日晚披露；挖金客24日公告；澎湃24日09:22。",
+      "sources": [
+        {
+          "name": "挖金客正式公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225742056.PDF",
+          "role": "primary"
+        },
+        {
+          "name": "华谊正式公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-23/1225741922.PDF",
+          "role": "secondary"
+        },
+        {
+          "name": "澎湃新闻原创报道",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34774166",
+          "role": "secondary"
+        },
+        {
+          "name": "证券时报",
+          "url": "https://www.stcn.com/article/detail/4393727.html",
+          "role": "secondary"
+        },
+        {
+          "name": "21世纪经济报道",
+          "url": "https://m.21jingji.com/article/20261224/herald/3e183ac8be8eca4f039e172d5a65178c.html",
+          "role": "secondary"
+        },
+        {
+          "name": "天津日报张汉生采访",
+          "url": "https://epaper.tianjinwe.com/tjrb/html/2026-12/22/content_143096_4133542.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/evening-01.webp",
+        "alt": "张汉生肖像",
+        "credit": "资料图｜天津日报，张汉生肖像",
+        "sourcePage": "https://epaper.tianjinwe.com/tjrb/html/2026-12/22/content_143096_4133542.htm",
+        "retrievedFrom": "https://epaper.tianjinwe.com/tjrb/resfile/2026-12-22/10/p1_b.jpg",
+        "retrievedAt": "2026-12-24T12:01:27+00:00"
+      }
+    },
+    {
+      "id": "2026-12-24-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "AI FILM AUDIENCE",
+      "headline": "巴基斯坦AI奇幻片原版超1.14亿次播放，导演谈1800美元制作",
+      "standfirst": "原版YouTube计数支持破亿，数十亿全网传言仍未获独立证实。",
+      "paragraphs": [
+        "《The Mother’s Monster》由Zahid Iqbal创作，讲述母亲保护龙形孩子的故事。官方频道9月14日发布28分30秒版本；12月24日检索到原版累计约1.1446亿次观看、60.1万点赞。导演近期受访称用笔记本电脑、一周及约1800美元制作。",
+        "他表示先生成低分辨率画面再精修、用数日剪辑；部分新闻把跨平台传播直接写成YouTube十亿播放，和公开原版计数不符。其工作室及个人网站也给出不同区间的全网自报数字。"
+      ],
+      "whyItMatters": "原创角色与跨文化情感线可在不依赖传统院线的情况下积累大量观众；但数字须按单片、平台和时间区分。",
+      "caveats": [
+        "1800美元是导演自述，未核实全部团队劳动与成本；印度媒体的收入计算只是估算，不能认定实际收入。"
+      ],
+      "figures": [
+        "原版约1.1446亿累计观看",
+        "28分30秒",
+        "导演自述约1800美元"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12月23–24日新报道与原版计数，片子9月首发，并非新上映。",
+      "sources": [
+        {
+          "name": "India Today 12月24日报道",
+          "url": "https://www.indiatoday.in/technology/news/story/pakistani-man-makes-28-minute-ai-film-likely-earns-above-rs-50-lakh-or-as-high-as-rs-11-crore-from-it-3068136-2026-12-24",
+          "role": "primary"
+        },
+        {
+          "name": "MYTHRA原版影片（计数检索）",
+          "url": "https://www.youtube.com/watch?v=dqCGNrQ6N_o",
+          "role": "secondary"
+        },
+        {
+          "name": "导演官网",
+          "url": "https://zahidiqbal.me/",
+          "role": "secondary"
+        },
+        {
+          "name": "MediaBites转述BBC Urdu访谈",
+          "url": "https://mediabites.com.pk/1-laptop-1800-and-a-mothers-love-moved-millions/",
+          "role": "secondary"
+        },
+        {
+          "name": "DESIblitz报道",
+          "url": "https://www.desiblitz.com/content/pakistani-filmmaker-zahid-iqbals-ai-film-crosses-1-billion",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/evening-02.webp",
+        "alt": "该片早前在法国影院放映的照片",
+        "credit": "资料图｜Zahid Iqbal官网，10月法国Eden Théâtre放映",
+        "sourcePage": "https://zahidiqbal.me/",
+        "retrievedFrom": "https://zahidiqbal.me/img/eden.jpg",
+        "retrievedAt": "2026-12-24T12:01:25+00:00"
+      }
+    },
+    {
+      "id": "2026-12-24-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "EDITABLE ANIMATION",
+      "headline": "OpenAI展示GPT-Ada动画工作流，可独立编辑三维角色、灯光与运镜",
+      "standfirst": "AI动画不再只交付视频像素，还可生成可修改的场景资产。",
+      "paragraphs": [
+        "OpenAI于当地12月23日发布《Animating worlds》，展示Voyager研究预览模型GPT-Ada如何编写代码并操作专业三维工具。动画制作人员可重新布置镜头、改变角色造型、调整灯光或手工修改网格，避免一处修正就从头生成整段视频。",
+        "官方展示水下场景以约900万个网格单元模拟水流，叶面水珠案例的模拟尺度细至0.14毫米；恐龙场景在同一基础空间更换天气、形态与构图。该能力还可与可玩场景复用，区别于固定分支视频。"
+      ],
+      "whyItMatters": "可编辑资产有利于维护角色一致性、镜头连续性和导演控制权，也给电影与游戏共享世界资产提供了新的路径。",
+      "caveats": [
+        "演示由OpenAI提供，制作成本和用时未披露；GPT-Ada仍仅向选定合作方预览，非普通账户正式上线。"
+      ],
+      "figures": [
+        "900万网格单元",
+        "0.14毫米模拟尺度",
+        "邀请制研究预览"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "OpenAI当地12月23日；财联社北京时间24日03:10报道。",
+      "sources": [
+        {
+          "name": "OpenAI动画研究原文",
+          "url": "https://openai.com/index/animating-worlds/",
+          "role": "primary"
+        },
+        {
+          "name": "财联社",
+          "url": "https://www.cls.cn/detail/2571033",
+          "role": "secondary"
+        },
+        {
+          "name": "OpenAI游戏研究原文（背景）",
+          "url": "https://openai.com/index/next-generation-game-development/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/evening-03.webp",
+        "alt": "官方动画研究中的角色与场景",
+        "credit": "OpenAI｜官方动画研究作品静帧（生成内容）",
+        "sourcePage": "https://openai.com/index/animating-worlds/",
+        "retrievedFrom": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/3a1e2178-5f82-4a1b-98ce-776c5028645c.webp",
+        "retrievedAt": "2026-12-24T12:01:21+00:00"
+      }
+    },
+    {
+      "id": "2026-12-24-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "ORIGINAL SERIES",
+      "headline": "Magnific续订Kavan的AI奇幻剧两季，创作者保留100%原创IP",
+      "standfirst": "技术平台出资，创作者继续掌握角色与改编权益。",
+      "paragraphs": [
+        "Forbes 12月23日采访披露，Magnific续订Kavan Cardoza的《The Chronicles of Bone》第二、三季，第二季十集计划从2027年2月开始每月更新。首季30分钟大结局在十天内获得约190万YouTube播放。",
+        "Cardoza称合同允许他保留全部IP权益，但限制其与竞争AI平台合作，并提供无限生成额度。他分享的频道后台数据显示，截至12月21日的28天，电视屏观看时长占57.2%，手机31.5%。他还表示正在洽谈两个好莱坞编剧兼导演项目。"
+      ],
+      "whyItMatters": "这为AI原创剧提供不同于广告分成的融资路线：平台支持制作，长期价值来自受众、版权资产与持续更新。",
+      "caveats": [
+        "后台设备数据和IP合同细节为创作者自述；第三季细节待定，两项好莱坞项目尚未签约。"
+      ],
+      "figures": [
+        "续订2季",
+        "结局10天约190万播放",
+        "电视观看时长57.2%"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Forbes 12月23日04:18 EST，即上海17:18。",
+      "sources": [
+        {
+          "name": "Forbes独家采访（Magnific邮件确认）",
+          "url": "https://tollbit.forbes.com/sites/maureenkerr/2026/12/23/kavan-the-kids-ai-series-wins-two-more-seasons-as-hollywood-takes-notice/",
+          "role": "primary"
+        },
+        {
+          "name": "大结局原版",
+          "url": "https://www.youtube.com/watch?v=7XDPRrdH2cQ",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/evening-04.webp",
+        "alt": "该剧在好莱坞的广告牌",
+        "credit": "资料图｜Facundo Andrés / Magnific，12月10日好莱坞广告牌",
+        "sourcePage": "https://tollbit.forbes.com/sites/maureenkerr/2026/12/23/kavan-the-kids-ai-series-wins-two-more-seasons-as-hollywood-takes-notice/",
+        "retrievedFrom": "https://imageio.forbes.com/specials-images/imageserve/6b2a51782e47f8fcc733b09b/Billboard/0x0.jpg?crop=3608%2C1690%2Cx0%2Cy354%2Csafe&width=960",
+        "retrievedAt": "2026-12-24T12:01:24+00:00"
+      }
+    },
+    {
+      "id": "2026-12-24-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "DIGITAL PERFORMANCE",
+      "headline": "Tilly Norwood亮相逾一年尚无电影成片，面孔曾迭代2000次",
+      "standfirst": "数字演员的开发与镜头控制仍有大量人工成本。",
+      "paragraphs": [
+        "法新社12月23日新采访中，Particle6创始人Eline van der Velden表示，2025年亮相的数字角色Tilly Norwood仍未完成首部电影，其计划中的长片《Misaligned》预计2027年推出。她称角色面孔经过5个月约2000次调整，另有15页人物设定。",
+        "记者现场观察一次表演生成：咖啡杯下落、惊讶反应和背景对话在多次尝试中均出现问题。单次约0.5美元并不能概括最终镜头成本。英国演员工会Equity强调专业表演和获得授权的重要性。"
+      ],
+      "whyItMatters": "真实的成本单位不是一条生成指令，而是一条能剪进成片的合格镜头；数字角色同样需要导演建立行为与表演标准。",
+      "caveats": [
+        "电影计划不是已完成的影片；报道中的单场实验也不能证明所有AI表演工具都更贵。"
+      ],
+      "figures": [
+        "5个月",
+        "约2000次面孔迭代",
+        "15页角色设定"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "AFP 12月23日采访；各刊载媒体为同一通讯社来源。",
+      "sources": [
+        {
+          "name": "AFP经Gulf News刊载",
+          "url": "https://gulfnews.com/entertainment/hollywood/tilly-norwood-the-ai-actress-that-shook-hollywood-has-yet-to-appear-in-a-film-1.500793300",
+          "role": "primary"
+        },
+        {
+          "name": "AFP经Le Figaro刊载",
+          "url": "https://www.lefigaro.fr/cinema/l-actrice-ia-tilly-norwood-ex-terreur-de-hollywood-toujours-en-quete-de-son-premier-film-20261223",
+          "role": "secondary"
+        },
+        {
+          "name": "Global News早期采访背景",
+          "url": "https://globalnews.ca/news/11954175/tilly-norwood-ai-actor-feature-film-misaligned/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/evening-05.webp",
+        "alt": "Tilly Norwood数字角色肖像",
+        "credit": "资料图｜Tilly Norwood Instagram，经Gulf News刊载；数字角色图",
+        "sourcePage": "https://gulfnews.com/entertainment/hollywood/tilly-norwood-the-ai-actress-that-shook-hollywood-has-yet-to-appear-in-a-film-1.500793300",
+        "retrievedFrom": "https://media.assettype.com/gulfnews%2F2025-10-01%2Fnp0b6soj%2FTilly-Norwood?auto=format%2Ccompress&fit=max&w=480",
+        "retrievedAt": "2026-12-24T12:01:25+00:00"
+      }
+    },
+    {
+      "id": "2026-12-24-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "INTERACTIVE CINEMA",
+      "headline": "Slopverse公开逐回合生成影像流程，玩家一句话变成约七个镜头",
+      "standfirst": "互动叙事由预拍分支转向每次选择之后新生成镜头。",
+      "paragraphs": [
+        "Slopverse于12月22日更新实录流程、23日更新计价；美国独立开发者Jonathan Larson展示玩家输入动作后，编剧模型先写续段、规划器拆分镜头，角色肖像与场景资料用于生成首帧，随后逐镜头生成视频并在浏览器播放。",
+        "开发者公开两条11月测试回合：35秒八镜头及20秒六镜头；12月中位每回合约22秒、七镜头，首镜头约10秒后开始播放。其早期体验仍会因算力席位不足退回图片模式，衣物、表情、道具一致性也未完全解决。"
+      ],
+      "whyItMatters": "它提供一种可比较的互动影院设计：叙事状态、镜头规划与视频流分离，而不必预先拍摄所有选项。",
+      "caveats": [
+        "指标为开发者自测，不是独立实测；视频模式11月29日已推出，本期是新公布的流程与价格，不宣称今日首发。18+产品。"
+      ],
+      "figures": [
+        "22秒/回合中位",
+        "约7镜头",
+        "首镜头约10秒"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "官方流程12月22日更新，价格12月23日更新。",
+      "sources": [
+        {
+          "name": "Slopverse官方实录与工作流",
+          "url": "https://slopverse.ai/guide/ai-movie-game",
+          "role": "primary"
+        },
+        {
+          "name": "开发者官方媒体材料",
+          "url": "https://slopverse.ai/press",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/evening-06.webp",
+        "alt": "Slopverse玩家指令与生成场景",
+        "credit": "Slopverse｜官方实际游戏画面（生成内容）",
+        "sourcePage": "https://slopverse.ai/guide/ai-movie-game",
+        "retrievedFrom": "https://slopverse.ai/static/app/current/brand/og-play.jpg?v=c2a10e54fb",
+        "retrievedAt": "2026-12-24T12:01:25+00:00"
+      }
+    },
+    {
+      "id": "2026-12-24-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "SERIAL FORMAT",
+      "headline": "《灵葫仙缘：凡夫问道》首季千集上线，第二季已更新至886集",
+      "standfirst": "AI漫剧开始测试不同于短平快爽剧的超长连载模式。",
+      "paragraphs": [
+        "独舌短剧12月23日发布分析称，该剧首季1000集在11月26日上线，第二季先发200集后日更30集，报道时更新至886集，第三季开放预约。故事主角在取得修仙能力后仍执着种地、积累田产和经营生活，与迅速升级的复仇叙事不同。",
+        "该媒体称剧集上线20天内累计观看量超过50亿，但未给出平台原始统计明细。长集数、一次性放出全集、续季持续更新，会让单个观众带来的累计观看次数与传统单片完全不同。"
+      ],
+      "whyItMatters": "其创作启示是持续陪伴、低情绪消耗也能成为连载钩子；超长剧的累计播放不能直接与单部电影比较。",
+      "caveats": [
+        "集数、日更速度及50亿观看量均为独舌短剧报道，未取得红果完整后台验证，50亿不是独立观众。"
+      ],
+      "figures": [
+        "首季1000集",
+        "第二季报道时886集",
+        "媒体称20天50亿累计观看"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12月23日22:23 独舌短剧原创分析；首季11月上线。",
+      "sources": [
+        {
+          "name": "独舌短剧原创（新浪刊载）",
+          "url": "https://kandian.sina.cn/article_5724000880_1552d527000101wjc6.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/evening-07.webp",
+        "alt": "剧中主角种植粮食的画面",
+        "credit": "独舌短剧｜作品画面组合（生成内容）",
+        "sourcePage": "https://kandian.sina.cn/article_5724000880_1552d527000101wjc6.html",
+        "retrievedFrom": "https://n.sinaimg.cn/sinakd20122/479/w1080h1799/20261223/f8ea-c5e77d03ba3a6b8a13fe6f749bac7cf4.jpg",
+        "retrievedAt": "2026-12-24T12:01:25+00:00"
+      }
+    },
+    {
+      "id": "2026-12-24-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "FILM COMPETITION",
+      "headline": "Vidu接入阿里云AI影像创作大赛，新开放短片与中长片投稿入口",
+      "standfirst": "创作者可通过Vidu渠道参加已有赛事，不是全新一届赛事。",
+      "paragraphs": [
+        "Vidu于12月23日20:54（北京时间）公布与阿里云、HappyWan合作的AI Action赛事入口，官方页面列出两大赛道与五个创作方向，包括未来想象、人物故事、品牌影像及历史场景重构等。合格作品可获得500个Vidu积分，并有按社媒观看量计的额外激励。",
+        "Vidu将筛选符合赛事要求的作品并转交阿里云评审及发奖。官方页面明确社媒观看量统计截止2027年1月15日23:59（UTC+8）。获选影片有机会参加国际影展放映；同一赛事此前已有其他合作入口。"
+      ],
+      "whyItMatters": "对独立电影人而言，此类合作既提供制作支持和展映机会，也要求区分平台积分、现金奖金与实际影展资格。",
+      "caveats": [
+        "社媒数据统计截止并非确认的投稿截止；总奖金与柏林放映性质仍须查主办方正式细则，不写成柏林电影节官方竞赛入选。"
+      ],
+      "figures": [
+        "2个赛道",
+        "5个创作方向",
+        "500 Vidu积分/合格投稿"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Vidu原帖12月23日12:54 UTC；赛事此前已开始，此为新渠道。",
+      "sources": [
+        {
+          "name": "Vidu官方活动页",
+          "url": "https://www.vidu.com/activity/3607361352954358",
+          "role": "primary"
+        },
+        {
+          "name": "Vidu官方X原帖",
+          "url": "https://x.com/ViduAI_official/status/2135720588845228445",
+          "role": "secondary"
+        },
+        {
+          "name": "Topview同一赛事官方宣传（背景）",
+          "url": "https://www.youtube.com/watch?v=3dqfWO27gBM",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/evening-08.webp",
+        "alt": "Topview参与同一阿里云AI影像大赛的宣传图",
+        "credit": "资料图｜Topview、阿里云、HappyWan，同一赛事另一合作入口，非Vidu官方海报",
+        "sourcePage": "https://www.youtube.com/watch?v=3dqfWO27gBM",
+        "retrievedFrom": "https://i.ytimg.com/vi/3dqfWO27gBM/hqdefault.jpg",
+        "retrievedAt": "2026-12-24T12:01:59+00:00"
+      }
+    },
+    {
+      "id": "2026-12-24-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "ANIMATION IP",
+      "headline": "成都AI三维科普动画《骑士街9号》亮相，计划2027年1月上线",
+      "standfirst": "出版、电视台和AI制作方共同开发可持续少儿内容IP。",
+      "paragraphs": [
+        "封面新闻12月23日现场消息显示，由成都童画有光、华语教学出版社、成都市广播电视台与北京星迹互动联合出品的《骑士街9号》近期亮相成都，预计2027年1月正式上线。故事以兔子侦探与刺猬搭档的科学推理为主线，融合川西建筑、街巷文化和动物知识。",
+        "团队采用AI生成与人工精修结合的三维动画流程，并称自研系统用于不同物种角色的动作、表情、口型及多语种适配。今年6月项目已启动，此次新信息是作品进一步亮相及预计上线时间。"
+      ],
+      "whyItMatters": "地方美术资产与科普内容可以形成长期原创IP，制作流程需处理角色一致性及知识准确性，而非单纯提高产量。",
+      "caveats": [
+        "预计档期不等于实际播出；未公布集数、制作预算和独立效率评估。"
+      ],
+      "figures": [
+        "预计2027年1月上线",
+        "4家联合出品方"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "封面新闻12月23日19:48发布；项目6月曾启动。",
+      "sources": [
+        {
+          "name": "封面新闻记者原创报道（新浪刊载）",
+          "url": "https://kandian.sina.cn/article_1496814565_593793e502002a42s.html",
+          "role": "primary"
+        },
+        {
+          "name": "星迹互动官方项目资料",
+          "url": "https://www.startraildigital.com/",
+          "role": "secondary"
+        },
+        {
+          "name": "中国出版传媒商报6月项目启动背景",
+          "url": "https://www.cbbr.com.cn/contents/533/110260.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/evening-09.webp",
+        "alt": "活动现场展示《骑士街9号》海报",
+        "credit": "封面新闻｜成都新IP亮相现场",
+        "sourcePage": "https://kandian.sina.cn/article_1496814565_593793e502002a42s.html",
+        "retrievedFrom": "https://n.sinaimg.cn/sinakd20261223s/116/w1080h636/20261223/7f4b-a37188b277194ce58a70443ccf7f2bfb.png",
+        "retrievedAt": "2026-12-24T12:01:25+00:00"
+      }
+    },
+    {
+      "id": "2026-12-24-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "BRAND FILM",
+      "headline": "印度Shemaroo推出2050年孟买圣诞AI短片，以机器人与家庭讲述接纳",
+      "standfirst": "成熟媒体品牌把未来城市世界观用于节日传播。",
+      "paragraphs": [
+        "印度娱乐公司Shemaroo发布圣诞品牌片《Love Is The Algorithm》，12月23日向行业媒体介绍创作构想。片中2050年的孟买由AI生成视觉呈现，人类与机器共同生活；一名女孩及家庭与另一位角色相遇，通过开门接纳、安慰等行为展开故事。",
+        "公司市场负责人Anuja Trivedi表示，AI视觉用来把未来城市塑造成既陌生又可亲的环境，主题则落在人的情感需求而非技术展示。原版已在官方YouTube频道公开，行业报道并未披露所用模型或具体制作成本。"
+      ],
+      "whyItMatters": "品牌片的可借鉴处在于先设定未来世界的情感冲突，再由美术和场景承担世界观表达，避免把影片做成技术演示。",
+      "caveats": [
+        "这是商业品牌作品，创意说明来自公司；没有公开数据证明传播效果或成本优势。"
+      ],
+      "figures": [
+        "2050年孟买",
+        "官方成片可观看"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "官方YouTube页面显示12月22日发布；12月23日17:45 IST行业报道，即上海20:15。",
+      "sources": [
+        {
+          "name": "Shemaroo官方成片",
+          "url": "https://www.youtube.com/watch?v=DiY_wTR0WAc",
+          "role": "primary"
+        },
+        {
+          "name": "afaqs行业报道",
+          "url": "https://www.afaqs.com/news/advertising/shemaroo-entertainment-imagines-christmas-in-2050-with-an-ai-film-12940313",
+          "role": "secondary"
+        },
+        {
+          "name": "Indian Television报道",
+          "url": "https://indiantelevision.com/mam/shemaroo-imagines-christmas-2050-with-ai-led-campaign-love-is-the-algorithm/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/evening-10.webp",
+        "alt": "圣诞2050品牌片宣传图",
+        "credit": "Shemaroo｜活动官方视觉，经afaqs刊载（生成内容）",
+        "sourcePage": "https://www.afaqs.com/news/advertising/shemaroo-entertainment-imagines-christmas-in-2050-with-an-ai-film-12940313",
+        "retrievedFrom": "https://img-cdn.publive.online/fit-in/1200x675/afaqs/media/media_files/2026/12/23/shemaroo-2026-12-23-17-44-06.jpg",
+        "retrievedAt": "2026-12-24T12:01:22+00:00"
+      }
+    }
+  ]
+}
