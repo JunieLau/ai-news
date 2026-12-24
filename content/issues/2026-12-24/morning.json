@@ -1,0 +1,434 @@
+{
+  "issueDate": "2026-12-24",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-24T08:15:00+08:00",
+  "retrievedThrough": "2026-12-24T08:15:00+08:00",
+  "slot": "10:00",
+  "slotNote": "北京时间08:00档启动，实际截稿见 retrievedThrough。",
+  "title": "AI新闻速报",
+  "editorsNote": "12月24日综合早报；10条（海外6条、国内4条），6条建议发送。正文已按网站规范精简，图片均来自已核验原报道或官方发布资料，第10条暂无合格配图标为缺图。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-24-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "AI Infrastructure",
+      "headline": "SpaceX 拟 2027 年斥资约 2500 亿美元采购 NVIDIA 芯片，获超其他客户总和返点",
+      "standfirst": "算力出租已成为 SpaceX 最大收入来源，与 NVIDIA 的深度绑定重塑全球芯片供给格局。",
+      "paragraphs": [
+        "据《纽约时报》12月23日披露并经 Forbes、CNBC 报道，SpaceX 计划 2027 年斥资约 2500 亿美元采购 NVIDIA 芯片，约占 NVIDIA 当年预计 7000 亿美元总营收的三分之一。NVIDIA 据称向其提供了超过其他所有客户总和的返点折扣、优先交付与维修通道，并派驻数十名工程师协助建设数据中心。",
+        "报道称，SpaceX 旗下 AI 部门现运行约 200 万颗先进 NVIDIA 芯片，并将其算力对外出租给 Anthropic、Google 等对手，月租金达数十亿美元，已成为公司最大收入来源。"
+      ],
+      "whyItMatters": "超级单一买家的巨额采购与优先拿货权，意味着全球前沿算力进一步向极少数资本与基础设施巨头集中，中小实验室和云厂商的议价空间被大幅压缩。",
+      "figures": [
+        "约 2500 亿美元采购计划（约占 NVIDIA 2027 年预计 7000 亿美元营收的 1/3）；现运行约 200 万颗先进芯片；2026 年前 9 个月资本开支 481 亿美元。"
+      ],
+      "caveats": [
+        "采购规模与返点条款源于《纽约时报》援引知情人士报道，SpaceX 与 NVIDIA 尚未公开正式合同细节。"
+      ],
+      "publishedAt": "2026-12-23T23:36:00+08:00",
+      "publishedAtNote": "Forbes 报道时间：美东 12 月 23 日 10:36。",
+      "sources": [
+        {
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/23/spacexs-reported-250-billion-nvidia-chip-buying-plan-includes-discounts-and-priority-access/",
+          "role": "primary"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/video/2026/12/23/spacex-to-buy-250-billion-in-nvidia-chips-in-2027-report.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/morning-01.webp",
+        "alt": "Elon Musk 与 Jensen Huang 2025 年 11 月在华盛顿会面资料图",
+        "credit": "资料图｜Forbes / Getty Images",
+        "sourcePage": "https://www.forbes.com/sites/maryroeloffs/2026/12/23/spacexs-reported-250-billion-nvidia-chip-buying-plan-includes-discounts-and-priority-access/",
+        "retrievedFrom": "https://imageio.forbes.com/specials-images/imageserve/6b2bea1e45d4cbc3d247ef41/0x0.jpg?format=jpg&crop=2957,1663,x0,y84,safe&height=900&width=1600&fit=bounds",
+        "retrievedAt": "2026-12-24T00:15:03.959Z"
+      }
+    },
+    {
+      "id": "2026-12-24-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "AI Governance",
+      "headline": "Sam Altman 呼吁设立专门美国联邦 AI 监管机构，提议对模型智能设上限",
+      "standfirst": "OpenAI CEO 称模型已在部分重要领域超越人类，需要联邦政府直接介入安全监管。",
+      "paragraphs": [
+        "美西时间 12 月 23 日，OpenAI CEO Sam Altman 在 X 发文呼吁美国政府设立专门的联邦 AI 监管机构，直指「这是 AI 的紧迫时刻，模型在某些重要方面已比人类更聪明，这种质变需要联邦政府高度关注」。",
+        "Altman 提议该机构仅聚焦具备造成灾难性危害能力的最前沿实验室与系统，要求其遵守「共同能力上限」并提交「安全案例」方可突破；他甚至提出，未来可能需要对 AI 相对人类的智能水平设定上限，以保障人类控制权。"
+      ],
+      "whyItMatters": "就在白宫特别工作组日前淡化全面新立法之际，头部实验室掌门人主动呼吁联邦级硬性能力上限，将直接左右 2027 年美国国会与白宫的 AI 监管博弈。",
+      "figures": [
+        "拟覆盖对象限定为具备灾难性风险的最前沿实验室与系统，需经共同能力上限与安全案例双重门槛。"
+      ],
+      "caveats": [
+        "目前仅为 Altman 个人与 OpenAI 公开倡议，其他前沿实验室尚未作出正式回应，亦无配套国会法案落地。"
+      ],
+      "publishedAt": "2026-12-24T06:19:00+08:00",
+      "publishedAtNote": "TechCrunch 发布时间：美西 12 月 23 日 14:19。",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "role": "primary"
+        },
+        {
+          "name": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/tech-and-telecom-law/altman-says-industry-would-benefit-from-federal-direction",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/morning-02.webp",
+        "alt": "OpenAI CEO Sam Altman 资料肖像",
+        "credit": "资料图｜TechCrunch / Getty Images",
+        "sourcePage": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "retrievedFrom": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
+        "retrievedAt": "2026-12-24T00:15:03.959Z"
+      }
+    },
+    {
+      "id": "2026-12-24-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Big Tech Layoffs",
+      "headline": "Oracle 被曝考虑再裁员逾 4.1 万人，压缩人力为 950 亿美元 AI 数据中心腾出资金",
+      "standfirst": "部分高管拟将全球员工压至 10 万以下，联席 CEO 称云业务可用不到 500 人运转。",
+      "paragraphs": [
+        "据 Business Insider 披露并经 Mint 12 月 23 日报道，Oracle 部分高管正探讨将公司全球员工总数从今年 5 月底的 14.1 万人压降至 10 万人以下，意味着在上一财年已裁员 2.1 万人（13%）和 9 月新一轮裁员之后，仍有超过 4.1 万个岗位面临风险。",
+        "报道称，此举旨在大幅削减薪酬开支，为公司 950 亿美元规模的 AI 数据中心扩张筹措现金流；联席 CEO Clay Magouyrk 据称多次向内部高管表示，其云业务仅需 500 人以内即可维持运转。"
+      ],
+      "whyItMatters": "传统软件与云巨头正以极端方式将「人力预算」置换为「算力资本开支」，反映出 AI 基础设施重资产投入对科技大厂组织形态和就业结构的深层冲击。",
+      "figures": [
+        "潜在裁员逾 4.1 万人（全球员工拟压至 10 万以下）；上一财年已裁员 2.1 万人；AI 数据中心押注 950 亿美元；联席 CEO 称云业务可由 500 人以内运营。"
+      ],
+      "caveats": [
+        "Oracle 尚未公开确认任何正式裁员目标，并拒绝就 Business Insider 的报道置评。"
+      ],
+      "publishedAt": "2026-12-23T21:42:00+08:00",
+      "publishedAtNote": "Mint 发布时间：印度时间 12 月 23 日 19:12。",
+      "sources": [
+        {
+          "name": "Mint",
+          "url": "https://www.livemint.com/companies/news/oracle-weighs-cutting-over-41-000-jobs-to-shrink-workforce-below-100-000-amid-95-billion-ai-bet-report-11798032082725.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/morning-03.jpg",
+        "alt": "Oracle 公司标志资料图",
+        "credit": "资料图｜Mint / Reuters",
+        "sourcePage": "https://www.livemint.com/companies/news/oracle-weighs-cutting-over-41-000-jobs-to-shrink-workforce-below-100-000-amid-95-billion-ai-bet-report-11798032082725.html",
+        "retrievedFrom": "https://www.livemint.com/lm-img/img/2026/12/23/1600x900/logo/ORACLE-RESULTS--0_1798032101114_xT9v_1798032135785_MIe1_e80f2cf2-c8bc-4f3c-b678-f7040a1e290c_dxNl.JPG",
+        "retrievedAt": "2026-12-24T00:15:03.959Z"
+      }
+    },
+    {
+      "id": "2026-12-24-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "AI Capital",
+      "headline": "NVIDIA 2026 年狂投至少 700 亿美元覆盖 148 笔 AI 交易，标普下调其评级至 AA-",
+      "standfirst": "一边充当「AI 央行」重金投资大客户，一边因循环融资风险遭遇信用评级下调。",
+      "paragraphs": [
+        "据 CNBC 12 月 23 日统计，NVIDIA 2026 年向外部企业（绝大多数为 AI 公司）投入至少 700 亿美元，参与 148 轮融资（较去年 97 轮大幅跃升），涵盖 OpenAI 1220 亿美元融资、xAI 200 亿美元融资以及 Anthropic 上市后的 100 亿美元追加投资，仅 10 月 26 日至 12 月 7 日就新增或承诺投资 110 亿美元。",
+        "前一日，标普全球评级将 NVIDIA 长期信用评级从 AA 下调至 AA-，并警告若继续过度资助下游客户，可能触发进一步下调。"
+      ],
+      "whyItMatters": "NVIDIA 既是最大芯片卖方又是最大资本买方，标普降级首次把市场对 AI「循环融资」泡沫与绑定风险的担忧摆上了主权级信用评估台面。",
+      "figures": [
+        "2026 年投资至少 700 亿美元、覆盖 148 笔交易；标普长期信用评级由 AA 下调至 AA-。"
+      ],
+      "caveats": [
+        "分析师预计 NVIDIA 2027 年外部投资节奏可能放缓，且单笔交易的实际出资比例并非全部公开。"
+      ],
+      "publishedAt": "2026-12-23T21:55:00+08:00",
+      "publishedAtNote": "TNW 报道时间：格林尼治时间 12 月 23 日 13:55。",
+      "sources": [
+        {
+          "name": "TNW",
+          "url": "https://thenextweb.com/news/nvidia-investments-70bn-148-deals-credit-rating-central-bank-of-ai",
+          "role": "primary"
+        },
+        {
+          "name": "财联社",
+          "url": "https://www.cls.cn/detail/2569662",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/morning-04.jpg",
+        "alt": "NVIDIA 台北内湖办公室标志资料图",
+        "credit": "资料图｜TNW / CC BY-SA 4.0",
+        "sourcePage": "https://thenextweb.com/news/nvidia-investments-70bn-148-deals-credit-rating-central-bank-of-ai",
+        "retrievedFrom": "https://media.thenextweb.com/2026/11/nvidia-logo-sign-taipei-neihu-office.jpg",
+        "retrievedAt": "2026-12-24T00:15:03.959Z"
+      }
+    },
+    {
+      "id": "2026-12-24-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "China AI Chips",
+      "headline": "路透独家：字节、阿里、腾讯承诺采购逾 200 万颗 Intel Crescent Island AI 芯片",
+      "standfirst": "潜在订单价值超 200 亿美元，Intel 借 NVIDIA 对华停供窗口抢占中国算力市场。",
+      "paragraphs": [
+        "据路透社 12 月 22 日独家报道，在 NVIDIA 陷入合规风波、其对华合规芯片 RTX Pro 5500 暂停出货之际，字节跳动、阿里巴巴和腾讯等中国科技巨头已承诺采购超过 200 万颗 Intel 新款 Crescent Island AI 芯片，潜在总价值或超 200 亿美元。",
+        "知情人士称，Intel 销售团队正私下向中国客户推介该芯片作为 NVIDIA 产品的替代方案，这可能成为 Intel 多年来在 AI 芯片领域挑战 NVIDIA 的关键突破。"
+      ],
+      "whyItMatters": "中国头部互联网厂商在国产算力之外同步押注 Intel 替代通道，显示在算力紧缺窗口期，巨头正在多路径对冲单一美国供应商的合规断供风险。",
+      "figures": [
+        "采购承诺逾 200 万颗 Crescent Island 芯片；潜在估值超 200 亿美元。"
+      ],
+      "caveats": [
+        "目前仅为非约束性采购承诺、尚未签署正式订单，且仍面临美国出口管制收紧与政治审查风险；四家涉事企业均未就具体客户置评。"
+      ],
+      "publishedAt": "2026-12-22T15:15:00+08:00",
+      "publishedAtNote": "路透社经 The Edge Malaysia 发布时间：12 月 22 日 15:15。",
+      "sources": [
+        {
+          "name": "The Edge Malaysia (Reuters)",
+          "url": "https://theedgemalaysia.com/node/830683",
+          "role": "primary"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/morning-05.jpg",
+        "alt": "Intel 公司标志资料图",
+        "credit": "资料图｜The Edge Malaysia / Reuters",
+        "sourcePage": "https://theedgemalaysia.com/node/830683",
+        "retrievedFrom": "https://assets.theedgemarkets.com/2025-08-19T122624Z_259810471_RC2CAGA86M4U_RTRMADP_3_USA-INTEL-TRUMP_20250820224807_Reuters_0.jpg",
+        "retrievedAt": "2026-12-24T00:15:03.959Z"
+      }
+    },
+    {
+      "id": "2026-12-24-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Semiconductor Capital",
+      "headline": "SK Hynix 公告拟于 2027 年向 AI 与半导体基金投入 100 亿美元现金",
+      "standfirst": "韩国存储巨头设立外部专项基金，将 HBM 周期红利转化为全产业链资本布局。",
+      "paragraphs": [
+        "12 月 24 日，韩国存储芯片巨头 SK Hynix 发布监管公告称，将在未来一年内以现金分期出资 100 亿美元（约合 13.4 万亿韩元），设立外部「AI 与半导体」投资基金，以把握 AI 产业长期增长并提升资金回报。",
+        "公司表示，投资将通过外部基金间接执行，并视外部商业环境动态调整具体出资节奏。"
+      ],
+      "whyItMatters": "上游核心存储大厂动用百亿美元级真金白银下场做生态投资，预示 2027 年 AI 芯片与存储产业链的资本绑定和上游并购将进一步升温。",
+      "figures": [
+        "100 亿美元（约 13.4 万亿韩元）现金出资；投资周期为未来一年。"
+      ],
+      "caveats": [
+        "公告尚未披露具体目标标的，且最终出资金额与节奏可能随外部商业环境变动。"
+      ],
+      "publishedAt": "2026-12-24T07:17:00+08:00",
+      "publishedAtNote": "韩联社发布时间：韩国时间 12 月 24 日 08:17。",
+      "sources": [
+        {
+          "name": "Yonhap News Agency",
+          "url": "https://en.yna.co.kr/view/AEN20261224000800320",
+          "role": "primary"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/morning-06.jpg",
+        "alt": "SK Hynix 公司标志资料图",
+        "credit": "资料图｜Yonhap News Agency",
+        "sourcePage": "https://en.yna.co.kr/view/AEN20261224000800320",
+        "retrievedFrom": "https://img8.yna.co.kr/photo/cms/2023/02/27/92/PCM20230227000092990_P4.jpg",
+        "retrievedAt": "2026-12-24T00:15:03.959Z"
+      }
+    },
+    {
+      "id": "2026-12-24-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "AI Cybersecurity",
+      "headline": "Anthropic 公布 OSS Scanner 两月成绩：覆盖 594 个开源项目、推动修复 21,337 个漏洞",
+      "standfirst": "AI 自动化安全扫描效率远超人工核验，但也让开源维护者面临更大审核压力。",
+      "paragraphs": [
+        "Anthropic 前沿红队 12 月 22 日公布免费开源安全工具 OSS Scanner 上线两个月的早期结果：已有 594 个开源项目接入，维护者累计合入 21,337 个由扫描器报告的安全补丁，远超此前 4 至 10 月人工核验渠道披露的 1,338 个漏洞与 496 个修复。",
+        "Anthropic 同时宣布新增 GitHub Security Advisories 集成及依赖项风险告警功能，帮助防御者在攻击者之前修补漏洞。"
+      ],
+      "whyItMatters": "前沿模型在真实开源软件攻防中已实现规模化生产级落地，安全维护正从「人工逐条审计」全面转向「AI 高频扫描与补丁生成」。",
+      "figures": [
+        "594 个接入项目；21,337 个已合入漏洞补丁（此前人工核验期修复 496 个）。"
+      ],
+      "caveats": [
+        "WIRED 等媒体指出，海量自动化漏洞报告在提升修复速度的同时，也显著增加了开源维护者的误报甄别与审核负担。"
+      ],
+      "publishedAt": "2026-12-22T22:00:00+08:00",
+      "publishedAtNote": "Anthropic 官方博客发布日期：2026 年 12 月 22 日。",
+      "sources": [
+        {
+          "name": "Anthropic Research",
+          "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+          "role": "primary"
+        },
+        {
+          "name": "WIRED",
+          "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/morning-07.jpg",
+        "alt": "Anthropic OSS Scanner 官方研究配图",
+        "credit": "官方发布｜Anthropic",
+        "sourcePage": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+        "retrievedFrom": "https://assets.claude.com/c5b018f5421023150e06f4540c948dd349da0e8f.jpg",
+        "retrievedAt": "2026-12-24T00:15:03.959Z"
+      }
+    },
+    {
+      "id": "2026-12-24-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "On-Device Multimodal",
+      "headline": "面壁智能发布全双工全模态模型 MiniCPM-o 5.5 与 AgentCPM，端侧内存压至 7.58 GiB",
+      "standfirst": "35B 激活 3B 的 MoE 架构支持边听边看边调工具，同步宣布愿景转向端侧普惠。",
+      "paragraphs": [
+        "12 月 23 日，面壁智能与 OpenBMB 在北京技术开放日上发布原生全双工全模态智能体模型 MiniCPM-o 5.5 及软硬件一体化端侧生产系统 AgentCPM，支持「边听边看边说、边思考边行动」与实时工具调用。",
+        "该模型采用 35B 总参数、3B 激活参数的 MoE 架构，端侧内存占用由 42.4 GiB 压缩至 7.58 GiB，P95 帧级延迟 0.88 秒；面壁智能同步宣布愿景从 AGI for Lives 转向 AI for Lives，聚焦手机、汽车与物理终端落地。"
+      ],
+      "whyItMatters": "将实时音视频全双工与工具调用压缩进 8GB 级端侧内存，是国产小模型抢占手机、车载座舱与硬件入口的关键门槛。",
+      "figures": [
+        "35B 总参数 / 3B 激活参数；端侧内存 7.58 GiB；P95 帧级延迟 0.88 秒；OpenBMB 社区累计模型下载超 8800 万次。"
+      ],
+      "caveats": [
+        "目前仅开放 API 与线上体验，权重与代码暂未开源；部分工具调用成绩基于自建评测基准，尚待外部复现。"
+      ],
+      "publishedAt": "2026-12-23T22:19:00+08:00",
+      "publishedAtNote": "澎湃新闻发布时间：12 月 23 日 22:19。",
+      "sources": [
+        {
+          "name": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34771889",
+          "role": "primary"
+        },
+        {
+          "name": "21世纪经济报道",
+          "url": "https://m.21jingji.com/article/20261223/herald/995e7ea17ed0b601b1b64468d63ef2a6.html",
+          "role": "secondary"
+        },
+        {
+          "name": "字节笔记本",
+          "url": "https://www.bytenote.net/article/minicpm-o-55-full-duplex-35b-a3b-api",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/morning-08.png",
+        "alt": "OpenBMB 官方发布的 MiniCPM-o 5.5 架构与能力主图",
+        "credit": "官方发布｜OpenBMB / 面壁智能",
+        "sourcePage": "https://www.bytenote.net/article/minicpm-o-55-full-duplex-35b-a3b-api",
+        "retrievedFrom": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/assets/minicpmo5dot5/minicpm-o-5_5_zh.png",
+        "retrievedAt": "2026-12-24T00:15:03.959Z"
+      }
+    },
+    {
+      "id": "2026-12-24-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Enterprise Agents",
+      "headline": "百度智能云千帆外部调用量增速达 30 倍、沙箱增长 130 倍，发布企业级助理「小搭」",
+      "standfirst": "国内大厂加速把企业智能体从单点助手推向核心业务流程闭环。",
+      "paragraphs": [
+        "12 月 23 日，百度智能云在上海超级智能体大会上披露，千帆平台外部客户模型调用量增速达 30 倍，智能体沙箱服务总量增长 130 倍；旗下企业入口「百度搭子」已覆盖 70 多个行业场景、7000 余家企业并接入 1800 多项专业能力。",
+        "大会同步发布国内首个企业级主动服务助理「小搭」（已开放 PC 端内测）及百度搭子×百度秒哒联合版，主打 7×24 小时感知业务变化并自主推进多任务闭环。"
+      ],
+      "whyItMatters": "沙箱服务 130 倍的爆发式增速说明，国内企业级 AI 正在从单纯「对话问答」转向「在隔离环境中真实执行代码与业务流程」。",
+      "figures": [
+        "千帆外部客户模型调用量增速 30 倍；沙箱服务总量增长 130 倍；百度搭子覆盖 70+ 行业场景、7000 余家企业。"
+      ],
+      "caveats": [
+        "增速数据为百度官方大会披露口径，未同步公布绝对调用基数与相关业务营收明细。"
+      ],
+      "publishedAt": "2026-12-23T13:58:00+08:00",
+      "publishedAtNote": "澎湃新闻发布时间：12 月 23 日 13:58。",
+      "sources": [
+        {
+          "name": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34767397",
+          "role": "primary"
+        },
+        {
+          "name": "新浪科技",
+          "url": "https://finance.sina.com.cn/tech/2026-12-23/doc-inkfcpns1537674.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/morning-09.jpg",
+        "alt": "百度智能云超级智能体大会现场图",
+        "credit": "媒体配图｜新浪科技",
+        "sourcePage": "https://finance.sina.com.cn/tech/2026-12-23/doc-inkfcpns1537674.shtml",
+        "retrievedFrom": "https://n.sinaimg.cn/finance/transform/250/w630h420/20261223/4f2a-75ca277497fc65ebd33f2df136a66959.jpg",
+        "retrievedAt": "2026-12-24T00:15:03.959Z"
+      }
+    },
+    {
+      "id": "2026-12-24-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "China AI Commercialization",
+      "headline": "中信建投研报：字节跳动与阿里巴巴大模型相关 ARR 分别突破 500 亿元和 300 亿元",
+      "standfirst": "券商测算显示国内头部云与互联网大厂大模型商业化已迈入数百亿元年化收入量级。",
+      "paragraphs": [
+        "12 月 23 日，中信建投证券发布最新行业研报指出，伴随智能体加速落地与国产芯片联合训练突破，国内大模型商业化明显提速，其中字节跳动与阿里巴巴大模型相关年化经常性收入（ARR）已分别突破 500 亿元和 300 亿元。",
+        "研报认为，应用侧高收入叠加海外光互连升级与国产算力放量，将继续拉动算力基础设施与高速光模块需求。"
+      ],
+      "whyItMatters": "数百亿元级别的 ARR 估算为中国大模型商业化提供了直观的资本市场标尺，验证头部厂商已度过纯补贴获客阶段。",
+      "figures": [
+        "字节跳动大模型相关 ARR 突破 500 亿元；阿里巴巴大模型相关 ARR 突破 300 亿元。"
+      ],
+      "caveats": [
+        "500 亿元与 300 亿元为中信建投研报估算口径，字节跳动与阿里巴巴尚未在官方财报中单独披露同口径明细。"
+      ],
+      "publishedAt": "2026-12-23T11:11:00+08:00",
+      "publishedAtNote": "新浪科技转发时间：12 月 23 日 11:11。",
+      "sources": [
+        {
+          "name": "新浪科技（转引中信建投研报）",
+          "url": "https://finance.sina.com.cn/tech/roll/2026-12-23/doc-inkfasii1227235.shtml",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "本期源稿未提供合格配图，按缺图规则刊出，页面标明无存档图片。"
+      }
+    }
+  ]
+}
