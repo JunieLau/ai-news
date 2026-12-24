@@ -1,0 +1,420 @@
+{
+  "issueDate": "2026-12-24",
+  "sequence": 2,
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-24T20:30:00+08:00",
+  "retrievedThrough": "2026-12-24T20:30:00+08:00",
+  "slot": "20:00",
+  "slotNote": "2026-12-24 电影晚报第二期（独立编报，不覆盖当天第一期 evening.json）。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "本期聚焦过去 48 小时内最具行业风向的 10 条国内外 AI 电影与视频动态：OpenAI 公开代码驱动 3D 世界的可编辑动画模型 GPT-Ada，Kling 4.5 Preview 登顶 Artificial Analysis 视频双榜，奥斯卡级导演 Luca Guadagnino 谈圣诞档新片《Artificial》，以及多场高额奖金 AI 影视赛事与国内粤剧 AI 短剧首播。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-24-2-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "OPENAI",
+      "headline": "OpenAI 公布 GPT-Ada 协作动画短片，主打代码驱动 3D 世界、逐帧可编辑",
+      "standfirst": "不再靠抽卡重算整段像素，艺术家可直接修改灯光、镜头与角色表演细节。",
+      "paragraphs": [
+        "OpenAI 发布《Animating worlds》技术预览，展示人类创作者与 Voyager 计划首批模型之一 GPT-Ada 协作完成的动画短片与研究案例。GPT-Ada 通过编写代码并调用专业 3D 工具，从零构建角色、场景、光影、物理模拟与镜头运动。",
+        "由于底层输出的是可拆解的 3D 工程而非死像素，创作者可独立微调光照、角色微笑时机或围巾运动轨迹，无需推倒重来；同一套 3D 世界还被直接转化为可交互游戏场景。"
+      ],
+      "whyItMatters": "把 AI 动画从不可控的像素抽卡拉回可迭代的 3D 工业管线，直接回应专业动画与影视团队对精细控制的核心痛点。",
+      "caveats": [
+        "GPT-Ada 目前仅通过 OpenAI Voyager 项目向少数合作公司与研究机构提供早期访问，未公布公众开放时间与定价。"
+      ],
+      "figures": [
+        "官方 X 发布帖播放 227.7 万次、点赞 1.55 万次。"
+      ],
+      "publishedAt": "2026-12-24T01:41:47+08:00",
+      "publishedAtNote": "以 @OpenAI 官方 X 帖发布时间 2026-12-23T17:41:47Z 换算为 Asia/Shanghai。",
+      "sources": [
+        {
+          "name": "OpenAI 官方博客：Animating worlds",
+          "url": "https://openai.com/index/animating-worlds/",
+          "role": "primary"
+        },
+        {
+          "name": "OpenAI 官方 X 发布帖",
+          "url": "https://x.com/OpenAI/status/2135793003688288338",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/evening-2-01.jpg",
+        "alt": "OpenAI Animating worlds 官方预览头图，展示由 GPT-Ada 协助构建的 3D 动画世界画面。",
+        "credit": "OpenAI 官方博客《Animating worlds》头图",
+        "sourcePage": "https://openai.com/index/animating-worlds/",
+        "retrievedFrom": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
+        "retrievedAt": "2026-12-24T12:30:00Z"
+      }
+    },
+    {
+      "id": "2026-12-24-2-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "KLING AI",
+      "headline": "Kling 4.5 Preview 登顶 Artificial Analysis 视频双榜，单次可生成 45 秒双声道视频",
+      "standfirst": "文生视频与图生视频同步拿下第一，定价不到 Seedance 2.5 的一半。",
+      "paragraphs": [
+        "独立评测机构 Artificial Analysis 公布最新视频榜单，快手可灵旗下 Kling 4.5 Preview 同时夺得文生视频（紧随其后为 Meta Muse Video 2 720p）与图生视频（大幅领先 PixVerse V7）第一名，Kling 官方随后转发确认。",
+        "该预览版单次最长可生成 45 秒视频，内置对白、音乐、音效与双声道立体声，现已向 Kling AI 订阅用户及第三方 API 开放。"
+      ],
+      "whyItMatters": "45 秒音画同步长镜头叠加明显低于高端竞品的单价，使 Kling 4.5 在短片、广告与漫剧商业制片中具备直接替换成本优势。",
+      "caveats": [
+        "当前 Preview 版仅支持 Text-to-Video 与 Image-to-Video，单价 14.76 美元/分钟仍高于 PixVerse V7 和 Muse Video 等同类模型。"
+      ],
+      "figures": [
+        "Text-to-Video 与 Image-to-Video 双榜第 1；14.76 美元/分钟（低于 Dreamina Seedance 2.5 的 34.12 美元/分钟一半）；单次最长 45 秒。"
+      ],
+      "publishedAt": "2026-12-24T02:13:49+08:00",
+      "publishedAtNote": "以 Artificial Analysis 官方评测帖 2026-12-23T18:13:49Z 换算为 Asia/Shanghai。",
+      "sources": [
+        {
+          "name": "Artificial Analysis 官方评测帖",
+          "url": "https://x.com/ArtificialAnlys/status/2135801064142385334",
+          "role": "primary"
+        },
+        {
+          "name": "Kling AI 官方 X 回应",
+          "url": "https://x.com/Kling_ai/status/2135928273834295543",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/evening-2-02.jpg",
+        "alt": "Artificial Analysis 发布的 Kling 4.5 Preview 视频榜单结果卡片。",
+        "credit": "Artificial Analysis 官方 X 帖缩略图",
+        "sourcePage": "https://x.com/ArtificialAnlys/status/2135801064142385334",
+        "retrievedFrom": "https://pbs.twimg.com/tweet_video_thumb/HaPiobiaEAAriLD.jpg",
+        "retrievedAt": "2026-12-24T12:30:00Z"
+      }
+    },
+    {
+      "id": "2026-12-24-2-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "HOLLYWOOD",
+      "headline": "Luca Guadagnino 谈 OpenAI 电影《Artificial》圣诞上映：更担心掌握技术的人失控",
+      "standfirst": "Andrew Garfield 出演 Sam Altman 的院线黑色喜剧定档圣诞节，导演拒绝用算法替代片场协作。",
+      "paragraphs": [
+        "由《Call Me by Your Name》《Challengers》导演 Luca Guadagnino 执导、Simon Rich 编剧、Andrew Garfield 饰演 Sam Altman 的黑色喜剧《Artificial》将于 12 月 25 日北美院线上映，重现 2023 年 OpenAI 董事会解雇与复职风波。",
+        "Guadagnino 在洛杉矶首映日接受《Los Angeles Times》专访时表示，比起担心 AI 技术本身失控，他更担心背后的人失控；尽管编剧 Simon Rich 认为 AI 已能超越人类，Guadagnino 仍拒绝为了效率放弃充满混乱与协作的电影拍摄过程。"
+      ],
+      "whyItMatters": "这是首部以一线作者导演与明星阵容杀入圣诞档主流院线的硅谷 AI 权力斗争长片，将把 AI 伦理与行业争议推向普通院线观众。",
+      "caveats": [
+        "影片为基于真实事件改编的黑色喜剧，具体票房与影评口碑需待 12 月 25 日公映后验证。"
+      ],
+      "figures": [
+        "12 月 25 日圣诞档北美院线上映；聚焦 2023 年 OpenAI 宫斗事件。"
+      ],
+      "publishedAt": "2026-12-23T19:00:00+08:00",
+      "publishedAtNote": "以 Los Angeles Times 标注时间 Dec. 23, 2026 3 AM PT 换算为 Asia/Shanghai。",
+      "sources": [
+        {
+          "name": "Los Angeles Times 专访",
+          "url": "https://www.latimes.com/entertainment-arts/movies/story/2026-12-23/luca-guadagnino-artificial-ai-simon-rich-interview",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/evening-2-03.jpg",
+        "alt": "导演 Luca Guadagnino 2026 年 12 月在洛杉矶接受《Los Angeles Times》专访时的肖像照。",
+        "credit": "Jason Armond / Los Angeles Times",
+        "sourcePage": "https://www.latimes.com/entertainment-arts/movies/story/2026-12-23/luca-guadagnino-artificial-ai-simon-rich-interview",
+        "retrievedFrom": "https://ca-times.brightspotcdn.com/dims4/default/ee52efb/2147483647/strip/true/crop/4013x2107+0+1955/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F2b%2F38%2F5ef680e342d8b45c9a9b8def2a06%2F1580774-et-director-luca-guadagnino-007.jpg",
+        "retrievedAt": "2026-12-24T12:30:00Z"
+      }
+    },
+    {
+      "id": "2026-12-24-2-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "HIGGSFIELD",
+      "headline": "Higgsfield 公布 20 万美元 AI 动画赛果，并开启 Arena Zero 5 万美元剧集征片",
+      "standfirst": "96 小时极限动画赛选出 23 部获奖片，同日把战场拉向 5 至 15 分钟叙事剧集。",
+      "paragraphs": [
+        "AI 影视平台 Higgsfield 公布 96 小时限时动画短片赛 RUN:TIME Sakuga 结果，共 23 部满足「画面必须出现黄色元素」命题的作品瓜分 20 万美元奖金。",
+        "同日平台启动 Arena Zero Contest，面向全球创作者征集 5 至 15 分钟设定在 Arena Zero 官方世界观下的剧集，大奖提供 5 万美元现金与无限积分资助进入 Higgsfield Originals，另设 150 万积分奖池，2027 年 1 月 5 日截稿。"
+      ],
+      "whyItMatters": "工具平台正用真金白银把 AI 创作者从 60 秒炫技短片推向 5–15 分钟长剧集与自有原创厂牌孵化。",
+      "caveats": [
+        "Arena Zero 赛事要求基于官方设定与素材包创作，截稿窗口较短（截至 2027 年 1 月 5 日）。"
+      ],
+      "figures": [
+        "RUN:TIME Sakuga 96 小时、23 部获奖片、20 万美元奖金；Arena Zero 征集 5–15 分钟剧集，大奖 5 万美元 + 150 万积分奖池。"
+      ],
+      "publishedAt": "2026-12-24T06:01:19+08:00",
+      "publishedAtNote": "以 @higgsfield_ai 发布 Arena Zero 赛事帖时间 2026-12-23T22:01:19Z 换算为 Asia/Shanghai；Sakuga 赛果帖为同日 03:13 UTC+8。",
+      "sources": [
+        {
+          "name": "Higgsfield 官方 X：Arena Zero Contest 启动",
+          "url": "https://x.com/higgsfield_ai/status/2135858316962361745",
+          "role": "primary"
+        },
+        {
+          "name": "Higgsfield 官方 X：RUN:TIME Sakuga 赛果公布",
+          "url": "https://x.com/higgsfield_ai/status/2135816161203982471",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/evening-2-04.jpg",
+        "alt": "Higgsfield Arena Zero Contest 官方宣传视频静帧。",
+        "credit": "Higgsfield 官方 X 视频静帧",
+        "sourcePage": "https://x.com/higgsfield_ai/status/2135858316962361745",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2135857964435255296/img/Lz6pV9aFg7u85FJD.jpg",
+        "retrievedAt": "2026-12-24T12:30:00Z"
+      }
+    },
+    {
+      "id": "2026-12-24-2-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "CANTONESE OPERA",
+      "headline": "广州粤剧院首部粤剧 AI 融合短剧《焚香记》12 月 25 日首播，20 集纪念红线女",
+      "standfirst": "采用「真人实拍+AI 延展」，完整保留演员唱腔身段，率先登陆爱奇艺与红果。",
+      "paragraphs": [
+        "广州粤剧院出品、郑一见导演、粤剧名家李嘉宜与李伟骢领衔主演的首部广东粤剧 AI 融合短剧《焚香记》定档 12 月 25 日率先在爱奇艺首播，后续登陆红果、7猫、咪咕等平台，以此纪念粤剧宗师红线女诞辰 101 周年。",
+        "全剧 20 集、总时长约两小时，采用「真人实拍+AI 延展」：微电影级实拍保留演员四功五法、唱腔与眼神，AI 不替代任何表演本体，仅负责将海神庙等写意舞台由虚转实并衔接剧情场景。"
+      ],
+      "whyItMatters": "传统国有戏曲院团以「表演保真、场景用 AI」的明确分工切入竖屏与短剧主流渠道，为非遗与地方戏曲的 AI 影视化给出可复制样本。",
+      "caveats": [
+        "目前尚未公布该剧具体制作预算、使用模型及后续商业分账模式，观众接受度有待 12 月 25 日首播后观察。"
+      ],
+      "figures": [
+        "全剧 20 集、每集 5–8 分钟、总时长约 2 小时；12 月 25 日红线女诞辰 101 周年首播。"
+      ],
+      "publishedAt": "2026-12-23T22:51:22+08:00",
+      "publishedAtNote": "以广州日报/花城+ 报道发布时间 2026-12-23 22:51:22 (Asia/Shanghai) 为准。",
+      "sources": [
+        {
+          "name": "广州日报 / 花城+",
+          "url": "https://huacheng.gz-cmc.com/pages/2026/12/23/6ff4498aef5444d2b24800dcb1bdbb30.html",
+          "role": "primary"
+        },
+        {
+          "name": "中新网（经新浪财经）",
+          "url": "https://finance.sina.com.cn/roll/2026-12-23/doc-inkfctvc7413158.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/evening-2-05.jpg",
+        "alt": "广东粤剧 AI 融合短剧《焚香记》官方宣传图。",
+        "credit": "广州日报 / 花城+ 报道配图",
+        "sourcePage": "https://huacheng.gz-cmc.com/pages/2026/12/23/6ff4498aef5444d2b24800dcb1bdbb30.html",
+        "retrievedFrom": "https://oss.gz-cmc.com/pgcr/root/huacheng/upload/news/image/2026/12/23/87c209e9e7434490925dd0e1c2fbbc6e.jpg",
+        "retrievedAt": "2026-12-24T12:30:00Z"
+      }
+    },
+    {
+      "id": "2026-12-24-2-evening-06",
+      "rank": 6,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "RUNWAY",
+      "headline": "Runway 开源发布 Runway CLI，一条终端命令调用 34 款视频模型并查实时报价",
+      "standfirst": "Apache 2.0 协议开放，把多厂视频、音频与 3D API 接入脚本和编程 Agent。",
+      "paragraphs": [
+        "Runway 正式推出开源命令行工具 Runway CLI（Apache 2.0 协议，支持 GitHub 与 npm 安装），将 Runway Dev API 下的全部 34 款 AI 视频模型以及图像、音频、3D 工具统一接入终端，并实时展示每秒积分价格。",
+        "接入模型覆盖 Google、xAI、ByteDance、Kling、Meta、Alibaba 与 MiniMax 等第三方厂商，开发者无需手写 SDK 样板或轮询代码，即可接入批处理脚本、CI 流水线及编程 Agent。"
+      ],
+      "whyItMatters": "AI 视频工具竞争正从网页端界面转向开发者与 Agent 自动化管线，多模型聚合与透明比价将成为制片基础设施标配。",
+      "caveats": [
+        "实际调用仍需绑定 Runway API 账户并按积分计费，主要面向技术型制片团队与开发者。"
+      ],
+      "figures": [
+        "Apache 2.0 开源；单终端入口聚合 34 款 AI 视频模型。"
+      ],
+      "publishedAt": "2026-12-24T00:58:20+08:00",
+      "publishedAtNote": "以 @runwayml 官方 X 发布帖 2026-12-23T16:58:20Z 换算为 Asia/Shanghai。",
+      "sources": [
+        {
+          "name": "Runway 官方 X 发布帖",
+          "url": "https://x.com/runwayml/status/2135782065857511896",
+          "role": "primary"
+        },
+        {
+          "name": "RunwayMLDevs 官方 X 演示帖",
+          "url": "https://x.com/RunwayMLDevs/status/2135781657693032854",
+          "role": "secondary"
+        },
+        {
+          "name": "i10x 报道",
+          "url": "https://i10x.ai/news/runway-cli-terminal-ai-video-models-api-pricing-fal",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/evening-2-06.jpg",
+        "alt": "RunwayMLDevs 发布的 Runway CLI 命令行演示视频静帧。",
+        "credit": "RunwayMLDevs 官方 X 视频静帧",
+        "sourcePage": "https://x.com/RunwayMLDevs/status/2135781657693032854",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2135781555683336192/img/37_btxp1StHg4CRy.jpg",
+        "retrievedAt": "2026-12-24T12:30:00Z"
+      }
+    },
+    {
+      "id": "2026-12-24-2-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "LUMA AI",
+      "headline": "Luma AI 推出 Agent 3D 预演空间 Blockout Buddy，对话搭景后可调 Seedance 渲染",
+      "standfirst": "Luma Build 开启 Beta 公测，把 3D 机位规划与多模型渲染串进同一工作区。",
+      "paragraphs": [
+        "Luma AI 宣布在开启 Beta 公测的 Luma Build 中上线 Agent 3D 工作区 Blockout Buddy。用户可直接用自然语言与 Buddy 对话规划并搭建 3D 场景，从机位调度到模型结构实现全程可控编辑。",
+        "完成 3D 预演与序列调整后，创作者可直接在工作区内调用 Seedance 或 H3 完成最终视频渲染，兼顾新手与专业 3D 美术团队。"
+      ],
+      "whyItMatters": "与 OpenAI GPT-Ada 同日呼应，说明「先搭可控 3D 场景、再渲染成片」正成为 AI 影视前期预演（Pre-vis）的共识方向。",
+      "caveats": [
+        "Luma Build 目前处于 Beta 公测阶段，渲染额度与完整支持模型清单以官网实际页面为准。"
+      ],
+      "figures": [
+        "Luma Build 开启 Beta 公测；原生支持对接 Seedance 与 H3 渲染。"
+      ],
+      "publishedAt": "2026-12-24T01:35:00+08:00",
+      "publishedAtNote": "以 @LumaLabsAI 官方 X 发布帖 2026-12-23T17:35:00Z 换算为 Asia/Shanghai。",
+      "sources": [
+        {
+          "name": "Luma AI 官方 X 发布帖",
+          "url": "https://x.com/LumaLabsAI/status/2135791294408474737",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/evening-2-07.jpg",
+        "alt": "Luma AI Blockout Buddy 官方演示视频静帧。",
+        "credit": "Luma AI 官方 X 视频静帧",
+        "sourcePage": "https://x.com/LumaLabsAI/status/2135791294408474737",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2135789909999013889/img/Lk4hzQoB3qq6ofqt.jpg",
+        "retrievedAt": "2026-12-24T12:30:00Z"
+      }
+    },
+    {
+      "id": "2026-12-24-2-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "DREAMINA AI",
+      "headline": "Dreamina AI 启动新年电影大赛「The New Chapter Film Contest」，1 月 22 日截稿",
+      "standfirst": "即梦海外版面向全球创作者开启新年征片，主视觉由 CPP 创作者操刀。",
+      "paragraphs": [
+        "字节跳动旗下 Dreamina AI（即梦海外版）正式宣布启动新年 AI 电影竞赛「The New Chapter Film Contest」，号召创作者跳出熟悉的创作角色、用 Dreamina AI 尝试搁置已久的大胆构想。",
+        "赛事投稿开放至 2027 年 1 月 22 日，官方主视觉海报由其创作者合作计划（CPP）成员 @Tidewall 设计。"
+      ],
+      "whyItMatters": "在 Seedance 2.6 刚上线即梦、海外平台密集办赛的节点，字节同步以全球电影竞赛抢占创作者生态与标杆案例。",
+      "caveats": [
+        "官方 X 首发帖未列出具体奖金细则与评选标准，需以报名页完整规则为准。"
+      ],
+      "figures": [
+        "征片截止日期为 2027 年 1 月 22 日。"
+      ],
+      "publishedAt": "2026-12-24T19:43:29+08:00",
+      "publishedAtNote": "以 @dreamina_ai 官方 X 发布帖 2026-12-24T11:43:29Z 换算为 Asia/Shanghai。",
+      "sources": [
+        {
+          "name": "Dreamina AI 官方 X 赛事帖",
+          "url": "https://x.com/dreamina_ai/status/2136065222725226716",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/evening-2-08.jpg",
+        "alt": "Dreamina AI The New Chapter Film Contest 官方主视觉海报（@Tidewall 设计）。",
+        "credit": "Dreamina AI 官方 X 海报（设计：@Tidewall）",
+        "sourcePage": "https://x.com/dreamina_ai/status/2136065222725226716",
+        "retrievedFrom": "https://pbs.twimg.com/media/HaTDrX-aYAAIVAP.jpg",
+        "retrievedAt": "2026-12-24T12:30:00Z"
+      }
+    },
+    {
+      "id": "2026-12-24-2-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "CREATOR FILM",
+      "headline": "AI 电影社区 Curious Refuge 发布短片《The Goldfish》，实测 Meta Muse Video 2",
+      "standfirst": "由导演 Alec Goldberg 执导，成为 Meta 新视频模型首批创作者成片样本。",
+      "paragraphs": [
+        "知名 AI 电影创作者社区 Curious Refuge 上线由 Alec Goldberg 执导的新短片《The Goldfish》，全片采用 Meta 最新推出的视频生成模型 Muse Video 2 制作。",
+        "Curious Refuge 公开称赞该模型的成片表现，叠加 Artificial Analysis 榜单显示 Muse Video 2（720p）在文生视频上紧咬 Kling 4.5，Meta 在 AI 影视创作圈的声量明显抬升。"
+      ],
+      "whyItMatters": "头部 AI 电影社群的实战成片为导演和制片人提供了评估 Meta Muse Video 2 叙事与质感表现的直观参考。",
+      "caveats": [
+        "官方帖未披露该片完整制作周期、镜头抽卡率及后期合成工具链。"
+      ],
+      "figures": [
+        "官方 X 发布帖播放 8,263 次，全片时长 2 分 46 秒。"
+      ],
+      "publishedAt": "2026-12-24T02:37:36+08:00",
+      "publishedAtNote": "以 @CuriousRefuge 官方 X 发布帖 2026-12-23T18:37:36Z 换算为 Asia/Shanghai。",
+      "sources": [
+        {
+          "name": "Curious Refuge 官方 X 发布帖",
+          "url": "https://x.com/CuriousRefuge/status/2135807049388683567",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-24/evening-2-09.jpg",
+        "alt": "Curious Refuge 短片《The Goldfish》官方视频静帧。",
+        "credit": "Curious Refuge 官方 X 视频静帧",
+        "sourcePage": "https://x.com/CuriousRefuge/status/2135807049388683567",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2135805305053233152/img/v5fkRb_rcf410db8.jpg",
+        "retrievedAt": "2026-12-24T12:30:00Z"
+      }
+    },
+    {
+      "id": "2026-12-24-2-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "AIGC DRAMA",
+      "headline": "2026 AIGC 精品短剧（漫剧）优秀作品盛典 12 月 25 日北京宋庄启幕，红果短剧协办",
+      "standfirst": "两天议程涵盖颁奖、免费展映与创投路演，推动 AIGC 短剧与资本对接。",
+      "paragraphs": [
+        "由北京市通州区委宣传部与中国电视艺术家协会指导、中国传媒大学视听研究中心等主办、红果短剧平台协办的「2026 AIGC 精品短剧（漫剧）优秀作品盛典」将于 12 月 25 日至 26 日在北京宋庄上上国际美术馆举办。",
+        "活动汇聚平台内容负责人、导演编剧、投资机构合伙人与 AI 创作平台代表，25 日下午颁出荣誉奖项，26 日上午接续青年短剧人 AIGC 创投路演与精准商务对接，并同期开放大屏展映与孵化工坊。"
+      ],
+      "whyItMatters": "官方行业协会、高校研究中心与红果等头部短剧平台联合举办盛典与创投路演，标志着国内 AIGC 漫剧正加速走向规范化与产业集群落地。",
+      "caveats": [
+        "目前报道尚未公开具体获奖名单及参演创投项目清单，待 12 月 25–26 日现场揭晓。"
+      ],
+      "figures": [
+        "12 月 25–26 日两天议程，设作品展演区、创作孵化工坊、潮玩市集三大板块及创投路演。"
+      ],
+      "publishedAt": "2026-12-24T06:36:00+08:00",
+      "publishedAtNote": "以新浪财经转载《北京城市副中心报》发布时间 2026-12-24 06:36 (Asia/Shanghai) 为准。",
+      "sources": [
+        {
+          "name": "北京城市副中心报（经新浪财经）",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfeqxv6375050.shtml",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "新浪财经转载页仅含默认登录图标，未附活动实图或官方海报，未以无关图片替代。"
+      }
+    }
+  ]
+}
