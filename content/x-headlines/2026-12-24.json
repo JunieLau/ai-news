@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-24",
+  "note": "本期收录6条经核实的独立话题。12月24日约18:51（上海）采集 XTrends Worldwide 同一快照，页面更新标记12月24日9:42 AM（时区未注明），按 Tweets 栏整数降序。站点追踪近24小时趋势，未披露各词完整发帖计数窗口；不代表 X 官方实时全站排行、浏览量或独立人数。圣诞泛话题及同事件词归并，不叠加；无数字、无代表帖或归因不明的不列。配图 6/6，缺图保留帖文入口。",
+  "measurement": "https://www.xtrends.today/en/?by=posts",
+  "metricLabel": "帖 · 同一快照",
+  "stories": [
+    {
+      "posts": 2766127,
+      "trend": "クリスマス",
+      "headline": "平安夜与圣诞祝福占据全球趋势",
+      "summary": "日语圣诞热词居同一快照发帖数首位。圣诞节、Christmas Eve、Feliz Navidad 等多语种祝福以及圣诞老人、驯鹿等泛节日话题在同一主题下归并，不叠加计数。日本气象媒体关注今晚会否下雪，属于节日讨论的一个例子。",
+      "post": "https://x.com/wni_jp/status/2135876844058779798",
+      "primary": "https://weathernews.jp/news/202612/230141/",
+      "preview": {
+        "text": "Weathernews 分享白色圣诞夜天气预报。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://pbs.twimg.com/media/HaQoqCKbUAApwrX.jpg?name=orig",
+        "imageLabel": "wni_jp｜X 原帖图片",
+        "alt": "平安夜与圣诞祝福占据全球趋势，X 原帖图片",
+        "image": "2026-12-24/x-world-01.webp"
+      }
+    },
+    {
+      "posts": 85779,
+      "trend": "가요대전",
+      "headline": "SBS 歌谣大战30周年首次连续两天举行",
+      "summary": "韩国 SBS 今年的歌谣大战于12月24日和25日在一山 KINTEX 举行，首次为期两天。官方预告跨世代合作舞台，发布多组艺人拍立得照片。相关粉丝标签不重复计算。",
+      "post": "https://x.com/SBSNOW/status/2135998108958081085",
+      "primary": "https://ent.sbs.co.kr/amp/article.do?article_id=E10010326625",
+      "preview": {
+        "text": "SBS 官方发帖分享艺人四格照片和活动日期。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://pbs.twimg.com/media/HaSWIBEbsAA8Cyz.jpg?name=orig",
+        "imageLabel": "SBSNOW｜X 原帖图片",
+        "alt": "SBS 歌谣大战30周年首次连续两天举行，X 原帖图片",
+        "image": "2026-12-24/x-world-02.webp"
+      }
+    },
+    {
+      "posts": 55626,
+      "trend": "スーパームーン",
+      "headline": "平安夜遇上2026年最大满月",
+      "summary": "日本气象媒体报道，12月24日关东、近畿等地区观测到今年视直径最大的满月。它也是俗称 Cold Moon 的十二月满月。",
+      "post": "https://x.com/wni_jp/status/2136038307125768583",
+      "primary": "https://weathernews.jp/news/202612/240211/",
+      "preview": {
+        "text": "Weathernews 展示当晚所见的超级月亮。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://pbs.twimg.com/media/HaS7gRNaYAAAZL5.jpg?name=orig",
+        "imageLabel": "wni_jp｜X 原帖图片",
+        "alt": "平安夜遇上2026年最大满月，X 原帖图片",
+        "image": "2026-12-24/x-world-03.webp"
+      }
+    },
+    {
+      "posts": 31900,
+      "trend": "#KingReview",
+      "headline": "沙鲁克·汗新片《King》首映引发口碑讨论",
+      "summary": "Siddharth Anand 执导的影片于12月24日上映。《印度时报》汇总早期社交反应，不少人肯定主演的银幕魅力，也有人批评剧情和视效；首日评论不能代替票房结果，也不能据观众评论认定制作技术。",
+      "post": "https://x.com/rohitjswl01/status/2135953834057032017",
+      "primary": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-x-review-from-solid-entertainer-to-epic-level-of-disappointment-shah-rukh-khans-film-leaves-x-users-sharply-divided/articleshow/137004356.cms",
+      "preview": {
+        "text": "影评人 Rohit Jaiswal 分享对动作与演出的个人评价，称故事围绕复仇展开。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://pbs.twimg.com/media/HaRurZqa0AAwcOB.jpg?name=orig",
+        "imageLabel": "rohitjswl01｜X 原帖图片",
+        "alt": "沙鲁克·汗新片《King》首映引发口碑讨论，X 原帖图片",
+        "image": "2026-12-24/x-world-04.webp"
+      }
+    },
+    {
+      "posts": 15858,
+      "trend": "ケンタッキー",
+      "headline": "日本圣诞炸鸡消费话题持续升温",
+      "summary": "日本肯德基发布圣诞菜单在售消息，并提醒不同门店与时段供应可能不同。讨论为品牌相关热词，不代表实际销售数字。",
+      "post": "https://x.com/KFC_jp/status/2135389920181272772",
+      "primary": "https://www.kfc.co.jp/lp/xmas",
+      "preview": {
+        "text": "日本 KFC 官方发帖确认圣诞菜单在售，并附供应说明。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://pbs.twimg.com/media/HaB_vlQacAAOHfR.jpg?name=orig",
+        "imageLabel": "KFC_jp｜X 原帖图片",
+        "alt": "日本圣诞炸鸡消费话题持续升温，X 原帖图片",
+        "image": "2026-12-24/x-world-05.webp"
+      }
+    },
+    {
+      "posts": 12535,
+      "trend": "ゴリアット",
+      "headline": "日本有马纪念赛公布参赛马出发顺序",
+      "summary": "12月24日举行公开抽签；法国赛马 Goliath 获16号出发位，赛事将于12月27日在中山赛马场举办。多匹参赛马的热词合并，不叠加；不代表比赛结果。",
+      "post": "https://x.com/netkeiba/status/2136030229009502488",
+      "primary": "https://news.sp.netkeiba.com/?no=353277&pid=news_view",
+      "preview": {
+        "text": "netkeiba 发布枠顺信息，展示多匹参赛马的位置。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://pbs.twimg.com/media/HaS0FOEaUAA0Th0.jpg?name=orig",
+        "imageLabel": "netkeiba｜X 原帖图片",
+        "alt": "日本有马纪念赛公布参赛马出发顺序，X 原帖图片",
+        "image": "2026-12-24/x-world-06.webp"
+      }
+    }
+  ]
+}
