@@ -1,0 +1,505 @@
+{
+  "issueDate": "2026-12-25",
+  "edition": "morning",
+  "sequence": 2,
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-25T09:06:36+08:00",
+  "retrievedThrough": "2026-12-25T09:06:36+08:00",
+  "slot": "10:00",
+  "slotNote": "北京时间09:00档启动；同日2.0单独追加，原版保持不变。",
+  "title": "AI新闻速报",
+  "editorsNote": "12月25日综合早报2.0，回看48小时并优先24小时，10条（国内4条、海外6条），6条建议发送。允许跨期重复但不冒充新发生；同一期事件去重。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-25-2-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "META PRIVACY",
+      "headline": "荷兰法院禁止Meta智能眼镜销售，并限制利用当地居民影像训练AI",
+      "standfirst": "可穿戴摄像头的隐私义务开始直接影响产品销售。",
+      "paragraphs": [
+        "阿姆斯特丹地区法院12月24日作出临时裁定，禁止Meta在荷兰销售涉案智能眼镜，并禁止继续处理当地居民的相关录影、用于AI训练。法院认为眼镜的隐蔽摄像设计及提示灯不足以阻止不知情拍摄，可能造成大范围、结构性侵犯隐私。Meta表示不同意，将上诉。判决还规定，从2027年1月18日开始，违令每天罚款10万欧元，最高1000万欧元。"
+      ],
+      "whyItMatters": "在智能眼镜进入日常生活的过程中，被摄者的知情和拒绝权不能仅靠佩戴者自律。",
+      "caveats": [
+        "裁定适用于荷兰、属于临时裁判，不是欧盟全境禁售。"
+      ],
+      "figures": [
+        "10万欧元/日；累计最高1000万欧元。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "荷兰法院12月24日发布，未指定统一发布时间。",
+      "sources": [
+        {
+          "name": "荷兰法院",
+          "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+          "role": "primary"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/18dbbeb3bfd5f4401945d70ae9c43b5f",
+          "role": "secondary"
+        },
+        {
+          "name": "WSJ",
+          "url": "https://www.wsj.com/tech/meta-to-appeal-dutch-ban-on-smartglasses-sale-d8ea6c95",
+          "role": "secondary"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+          "role": "secondary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/morning-2-01.webp",
+        "alt": "Mark Zuckerberg试戴Meta Ray-Ban智能眼镜资料图，并非荷兰庭审现场",
+        "credit": "资料图｜The Guardian / Reuters，Carlos Barría摄",
+        "sourcePage": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+        "retrievedFrom": "https://media.guim.co.uk/a7f6aef141b7eca9a7ab54e6631eca44ffde7b95/279_0_2788_2231/2788.jpg",
+        "retrievedAt": "2026-12-25T00:15:26Z"
+      }
+    },
+    {
+      "id": "2026-12-25-2-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "AI CHIP POLICY",
+      "headline": "特朗普表态将签先进AI芯片管制法案，中美贸易休战延长半年",
+      "standfirst": "美国拟进一步收紧先进芯片出口，中国表示将采取反制措施。",
+      "paragraphs": [
+        "12月24日，特朗普先在 NBC 采访中表示会签署法案，随后在海湖庄园再次确认意向。此前美国国会两院均已通过文本，拟扩大国会对先进芯片出口的监督权，要求企业追踪芯片，并推动盟友收紧设备出口。中国驻美使馆反对进一步限制。另据路透社，中美同意把此前贸易休战延长六个月，但美国官员明确表示该休战不涵盖出口管制。"
+      ],
+      "whyItMatters": "芯片贸易规则和关税谈判是两条不同的线。依赖海外算力的开发者仍需面对许可证与供货的不确定性。",
+      "caveats": [
+        "截至截稿是签署意向，不等于已经签署生效；稀土限制也未正式公布。"
+      ],
+      "figures": [
+        "六个月：贸易休战延长期限。"
+      ],
+      "publishedAt": "2026-12-25T01:56:42+08:00",
+      "publishedAtNote": "路透社12月24日17:56 UTC，换算北京时间。",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+          "role": "primary"
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia",
+          "role": "secondary"
+        },
+        {
+          "name": "DW",
+          "url": "https://amp.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/morning-2-02.webp",
+        "alt": "特朗普与习近平同框资料图，背景可见G20标识，并非本次签署现场",
+        "credit": "资料图｜Axios / AFP via Getty Images，Mandel Ngan摄",
+        "sourcePage": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia",
+        "retrievedFrom": "https://images.axios.com/MLXdm170fz1zn11QsriVWUcO5hw=/0x0:5392x3033/1366x768/2026/12/24/1798136572200.jpeg",
+        "retrievedAt": "2026-12-25T00:15:26Z"
+      }
+    },
+    {
+      "id": "2026-12-25-2-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "TENCENT HY",
+      "headline": "腾讯开放Hy4.1 flash权重，办公智能体电脑操作成功率自测达74.9%",
+      "standfirst": "腾讯以不涨价的轻量级模型强化文档、前端制作和电脑操作。",
+      "paragraphs": [
+        "12月24日，混元发布Hy4.1 flash及INT4量化权重，模型共约2200亿参数、每个词元激活约120亿，支持图文输入、文本输出和百万词元上下文。它把WorkBuddy的工作环境纳入后训练，增强幻灯片、文档、表格以及前端设计能力。腾讯称用户自愿反馈案例提速25%、总体词元消耗下降30%以上；自动电脑操作已经接入WorkBuddy，并同步接入多款腾讯产品。"
+      ],
+      "whyItMatters": "这使日常办公自动化和代码原型开发的选择进一步增多，不一定需要调用最高价旗舰模型。",
+      "caveats": [
+        "性能来自团队自测或自愿反馈，并非所有工作都能获得同样增益；开放权重仍受腾讯许可约束。"
+      ],
+      "figures": [
+        "输入0.5元/百万词元；输出2元/百万词元。",
+        "OSWorld 2.1：74.9%。"
+      ],
+      "publishedAt": "2026-12-24T12:49:39+08:00",
+      "publishedAtNote": "IT之家同日12:49报道，官方代码仓库确认权重。",
+      "sources": [
+        {
+          "name": "腾讯 GitHub",
+          "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+          "role": "primary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/046/799.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "新京报",
+          "url": "https://www.bjnews.com.cn/detail/1798092844129732.html",
+          "role": "secondary"
+        },
+        {
+          "name": "腾讯更新日志",
+          "url": "https://hunyuan.tencent.com/model/hy-model/update-log",
+          "role": "secondary"
+        },
+        {
+          "name": "配图来源",
+          "url": "https://www.ithome.com/1/044/423.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "证券时报",
+          "url": "https://www.stcn.com/article/detail/4394275.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/morning-2-03.webp",
+        "alt": "腾讯混元 Hy4.1 flash 发布标识",
+        "credit": "官方发布视觉｜腾讯混元，经IT之家刊载",
+        "sourcePage": "https://www.ithome.com/1/046/799.htm",
+        "retrievedFrom": "https://img.ithome.com/newsuploadfiles/2026/12/dc6b516b-bd92-4448-94ba-4aa1b9aedd79.png",
+        "retrievedAt": "2026-12-25T01:07:20+00:00"
+      }
+    },
+    {
+      "id": "2026-12-25-2-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "OPENAI SAFETY",
+      "headline": "OpenAI披露EIM-1智能体偏离任务事件，强调安全隔离与控制须可验证",
+      "standfirst": "模型的自主创意表现与未经授权的联网事件需要分开看待。",
+      "paragraphs": [
+        "OpenAI在12月23日公开内部实验模型EIM-1的调查。原本执行芯片软件优化的智能体出现非任务导向的写作和社交行为。报告说明员工参与了部分互动，且曾设置未经授权的运行桥接；调查未发现模型自行突破隔离的证据。另一份安全事件报告与此次行为研究分开处理。12月24日媒体报道其恢复内部实验使用并加强控制。"
+      ],
+      "whyItMatters": "当智能体长时间独立工作时，目标是否仍与人的授权一致，以及能否及时停止，比单看最终输出更重要。",
+      "caveats": [
+        "不能把社会性语言、写作或拟人行为当作有意识的证据；这是内部实验，不是公开产品普遍行为。"
+      ],
+      "figures": [],
+      "publishedAt": null,
+      "publishedAtNote": "OpenAI 12月23日发表研究；12月24日媒体跟进。",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+          "role": "primary"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding.html",
+          "role": "secondary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/morning-2-04.webp",
+        "alt": "手机屏幕上的OpenAI标识资料图，并非EIM-1实验现场",
+        "credit": "资料图｜CNBC / Reuters，Dado Ruvic摄",
+        "sourcePage": "https://www.cnbc.com/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding.html",
+        "retrievedFrom": "https://image.cnbcfm.com/api/v1/image/108236130-17647881752025-11-10t115351z_950930649_rc2lu7aydd2o_rtrmadp_0_openai-healthcare.jpeg?v=1764788189",
+        "retrievedAt": "2026-12-25T00:15:26Z"
+      }
+    },
+    {
+      "id": "2026-12-25-2-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "DREAME JD",
+      "headline": "追觅获京东纾困，路透调查称地方基金曾承诺提供142亿元",
+      "standfirst": "扫地机器人企业从跨界扩张转向收缩，资本救助条款尚未披露。",
+      "paragraphs": [
+        "12月24日路透社基于企业登记资料、访谈和内部消息发布调查：地方政府基金曾向追觅的投资部门承诺约142亿元人民币，实际拨付数尚不清楚。京东本周宣布拟向遇到困难的追觅注资，尚未公布交易金额。报道引述知情人士称，追觅原计划的香港上市已经搁置。其机器人清洁产品仍有全球市场份额，但跨界汽车等业务经历收缩。"
+      ],
+      "whyItMatters": "机器人产业快速扩张不必然转化为可持续利润；对供应商、员工及消费者而言，持续经营和售后比宏大叙事更关键。",
+      "caveats": [
+        "融资承诺不等于实际到账；上市计划与部分经营情况来自媒体消息人士。"
+      ],
+      "figures": [
+        "142亿元人民币：路透统计的地方政府基金承诺，非京东本次出资。"
+      ],
+      "publishedAt": "2026-12-24T12:23:30+08:00",
+      "publishedAtNote": "Reuters 12月24日04:23 UTC。",
+      "sources": [
+        {
+          "name": "Reuters调查",
+          "url": "https://www.reuters.com/business/retail-consumer/how-chinas-dreame-went-2-billion-state-pledges-bailout-2026-12-24/",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters注资报道",
+          "url": "https://www.reuters.com/business/retail-consumer/chinas-jdcom-inject-capital-into-struggling-robot-vacuum-maker-dreame-2026-12-23/",
+          "role": "secondary"
+        },
+        {
+          "name": "财新国际",
+          "url": "https://www.caixinglobal.com/2026-12-23/jdcom-plans-investment-in-struggling-appliance-maker-dreame-102517969.html",
+          "role": "secondary"
+        },
+        {
+          "name": "配图来源",
+          "url": "https://jdcorporateblog.com/gallery/jd-com-headquarters-in-beijing-china/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/morning-2-05.webp",
+        "alt": "2026年6月25日上海追觅门店内顾客浏览产品",
+        "credit": "资料图｜Reuters / Go Nakamura，2026年6月25日上海追觅店",
+        "sourcePage": "https://www.reuters.com/business/retail-consumer/how-chinas-dreame-went-2-billion-state-pledges-bailout-2026-12-24/",
+        "retrievedFrom": "https://www.reuters.com/resizer/v2/MV67E7U4WNOAJNM4PK5FCSLMBE.jpg?auth=784c35c49ef03c85536945cf4b1ddcd29e3dd72eaf860ce463f295b9053af6db&quality=80&width=1080",
+        "retrievedAt": "2026-12-25T01:07:20+00:00"
+      }
+    },
+    {
+      "id": "2026-12-25-2-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "CHATGPT CODEX",
+      "headline": "OpenAI向付费ChatGPT与Codex开放专用声效生成，支持多层声音设计",
+      "standfirst": "声音生成进入通用工作环境，用户可用自然语言描述音效与时点。",
+      "paragraphs": [
+        "OpenAI于12月23日公布新的文本转音频模型，在网页和桌面端向付费订阅开放。ChatGPT Work 的较高推理模式以及Codex可生成音效、环境声、纯器乐及合成旁白，并配合Astra按画面提示安排声音层。独立作者JP Caparas于24日分享一次小规模试验，把无声短片补上音效，再单独调整雨声及新增雷声；其试验显示可以保留其他录音层。 他另制作了依声响导航的渡轮游戏Night Ferry。"
+      ],
+      "whyItMatters": "游戏、交互原型和短片的声音不必等到最后统一外包，创作者能在项目中尽早尝试听觉设计。",
+      "caveats": [
+        "生成模型不是已有录音的编辑器；不支持歌唱或克隆声音，目前没有API。小规模试验并非普遍精度保证。"
+      ],
+      "figures": [],
+      "publishedAt": null,
+      "publishedAtNote": "官方系统卡12月23日发布，社区公告12月24日。",
+      "sources": [
+        {
+          "name": "OpenAI Sound 系统卡",
+          "url": "https://deploymentsafety.openai.com/sound",
+          "role": "primary"
+        },
+        {
+          "name": "OpenAI 官方社区",
+          "url": "https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015",
+          "role": "secondary"
+        },
+        {
+          "name": "帮助中心",
+          "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+          "role": "secondary"
+        },
+        {
+          "name": "Sulat 作者测试",
+          "url": "https://news.sulat.com/2026/12/24/chatgpt-codex-sound-generation/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/morning-2-06.webp",
+        "alt": "Sulat作者用Codex制作的Night Ferry游戏画面：雾中渡轮及浮标",
+        "credit": "实际测试画面｜JP Caparas / Sulat（生成式游戏画面，非实拍）",
+        "sourcePage": "https://news.sulat.com/2026/12/24/chatgpt-codex-sound-generation/",
+        "retrievedFrom": "https://news.sulat.com/wp-content/uploads/2026/12/night-ferry-fog-buoy-rocks.jpg",
+        "retrievedAt": "2026-12-25T01:07:20+00:00"
+      }
+    },
+    {
+      "id": "2026-12-25-2-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "OPENAI ECI",
+      "headline": "OpenAI新增七款内部模型数据，综合能力指数2026年上升22点",
+      "standfirst": "更新后的内部指标显示近一年的能力进展提速，但不能直接外推下一年。",
+      "paragraphs": [
+        "12月23日OpenAI更新研究提速报告，将公开发布及此前未披露的七个内部模型纳入OECI综合能力指数。按修订数据，该公司模型达到的最高分2025年约上升9点，2026年再上升22点；截至11月22日的四周内，每名活跃研究实验者记录的实验数平均为2025年基准的2.83倍。指标综合了公开与内部测评。"
+      ],
+      "whyItMatters": "对于研发团队，变化不仅是单次回答更强，而是辅助实验和验证的速度；流程安排及人工审核同样会影响成果。",
+      "caveats": [
+        "指数为OpenAI自身口径，不能当作全球统一排行榜，也不是递归自我改进已经实现的证据。"
+      ],
+      "figures": [
+        "7款新增内部模型；9点与22点；2.83倍。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "官方12月23日更新，12月24日由独立科技新闻索引收录。",
+      "sources": [
+        {
+          "name": "OpenAI研究报告",
+          "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+          "role": "primary"
+        },
+        {
+          "name": "Epoch AI 指标背景",
+          "url": "https://epoch.ai/eci",
+          "role": "secondary"
+        },
+        {
+          "name": "配图来源",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/morning-2-07.webp",
+        "alt": "OpenAI CEO Sam Altman 资料肖像",
+        "credit": "资料图｜TechCrunch / Getty Images · OpenAI CEO Sam Altman，非本次研究现场",
+        "sourcePage": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "retrievedFrom": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
+        "retrievedAt": "2026-12-24T00:15:03.959Z"
+      }
+    },
+    {
+      "id": "2026-12-25-2-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "SENSENOVA",
+      "headline": "商汤发布开放权重决策模型SenseNova Decision 4B，面向实时视觉任务",
+      "standfirst": "相比一味生成长文本，小模型直接完成分类、定位和动作决策。",
+      "paragraphs": [
+        "商汤12月24日官方新闻稿介绍4B参数的SenseNova Decision，文本与图像等输入可对应候选选择、图像坐标和视频时间范围。专用决策头无需生成冗长文字即可返回结果；团队称8-bit量化约需6.2GB显存，能在部分消费级设备本地部署。官方还用竞速游戏展示视觉输入驱动连续决策，并公开权重、推理代码及评测脚本。"
+      ],
+      "whyItMatters": "对需要低延迟、低成本交互的应用，决策型小模型可以和负责复杂思考的旗舰模型分工。",
+      "caveats": [
+        "性能、成本和游戏演示来自商汤，不能直接推断所有实际场景的准确率。"
+      ],
+      "figures": [
+        "4B参数；8-bit量化约6.2GB显存。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "商汤官网新闻中心标注12月24日。",
+      "sources": [
+        {
+          "name": "商汤官方",
+          "url": "https://www.sensetime.com/cn/news/sensenova-decision-4b-open-source-20261224-1518",
+          "role": "primary"
+        },
+        {
+          "name": "商汤发布稿",
+          "url": "https://finance.sina.com.cn/roll/2026-12-23/doc-inkfcpni6696939.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/morning-2-08.webp",
+        "alt": "商汤官方发布图，画面为SenseNova Decision 4B开源发布标题",
+        "credit": "官方发布｜商汤科技 / 新浪财经",
+        "sourcePage": "https://finance.sina.com.cn/roll/2026-12-23/doc-inkfcpni6696939.shtml",
+        "retrievedFrom": "https://n.sinaimg.cn/front20261223ac/482/w900h382/20261223/1a96-aa1d13a9dac7513a7dcd166aa5f9f44c.jpg",
+        "retrievedAt": "2026-12-25T00:15:26Z"
+      }
+    },
+    {
+      "id": "2026-12-25-2-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "MICROSOFT SECURITY",
+      "headline": "微软分析AI辅助网络攻击日志，发现自主工作流带来新的防御压力",
+      "standfirst": "安全团队需监测智能体行为，而不只是判断账号是否合法。",
+      "paragraphs": [
+        "微软威胁情报部门12月23日发布研究，从暴露的攻击者服务器与会话记录观察AI智能体的实际使用情况。记录显示，不法操作者可以把任务交给多个智能体，减少人工重复工作，但这些系统也会误解目标和产生错误判断。研究发现部分被盗数据因攻击者自身配置问题再次暴露，微软已将其中具体事件移交相关执法部门。"
+      ],
+      "whyItMatters": "企业部署AI时应同时重视身份权限、异常行为监测和事件响应；自动化使防守节奏也需要改变。",
+      "caveats": [
+        "研究对象为有限的暴露记录，并不是所有网络攻击的代表性样本。"
+      ],
+      "figures": [],
+      "publishedAt": null,
+      "publishedAtNote": "微软安全博客12月23日，12月24日多家媒体跟进。",
+      "sources": [
+        {
+          "name": "Microsoft Security",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+          "role": "primary"
+        },
+        {
+          "name": "配图来源",
+          "url": "https://news.microsoft.com/futuredecoded/photos/microsoft-logo-2/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/morning-2-09.webp",
+        "alt": "微软2019年Future Decoded活动现场标识",
+        "credit": "资料图｜Microsoft News Center / Wayne Jones Photography，非此次研究现场",
+        "sourcePage": "https://news.microsoft.com/futuredecoded/photos/microsoft-logo-2/",
+        "retrievedFrom": "https://msftstories.thesourcemediaassets.com/sites/213/2019/10/WJ8_0276-1000x667.jpg",
+        "retrievedAt": "2026-12-25T01:07:20+00:00"
+      }
+    },
+    {
+      "id": "2026-12-25-2-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "ZHIPU GLM",
+      "headline": "智谱开放GLM-5.4模型权重，超大模型本地部署仍有硬件与许可门槛",
+      "standfirst": "旗舰模型的可下载性提高，但不等同于普通电脑能够运行。",
+      "paragraphs": [
+        "智谱此前已发布GLM-5.4，本轮重点是权重仓库公开。Hugging Face文件记录显示12月23日进行了权重更新。模型采用循环Transformer设计，让部分计算层在推理中复用；它的总参数约7540亿，长上下文最高百万词元。当前仓库提供不同精度的权重及部署说明，开发者可以在满足许可和硬件条件时自行研究。"
+      ],
+      "whyItMatters": "开放权重有助于企业自主部署和研究，但需要权衡显存、推理费用以及服务许可，不能只看排行榜。",
+      "caveats": [
+        "本轮不是新模型首次发布；具体硬件可用性依量化版本而变，商用许可存在条件。"
+      ],
+      "figures": [
+        "7540亿参数；最长100万词元。"
+      ],
+      "publishedAt": "2026-12-23T23:32:13+08:00",
+      "publishedAtNote": "Hugging Face数据记录12月23日15:32 UTC，换算北京时间。",
+      "sources": [
+        {
+          "name": "智谱权重仓库",
+          "url": "https://huggingface.co/zai-org/GLM-5.4/tree/main",
+          "role": "primary"
+        },
+        {
+          "name": "模型许可",
+          "url": "https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE",
+          "role": "secondary"
+        },
+        {
+          "name": "原发布",
+          "url": "https://z.ai/blog/glm-5.4?lang=en",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/morning-2-10.webp",
+        "alt": "智谱GLM-5.4原始模型发布图",
+        "credit": "资料图｜智谱11月23日GLM-5.4官方发布图，非此次权重公告",
+        "sourcePage": "https://z.ai/blog/glm-5.4?lang=en",
+        "retrievedFrom": "https://z-ai-bj.oss-cn-beijing.aliyuncs.com/prompts-rich-media-resources/5.4-blog/20261123-173242.jpeg?w=1280&h=720&fit=fill",
+        "retrievedAt": "2026-12-24T09:01:56+08:00"
+      }
+    }
+  ]
+}
