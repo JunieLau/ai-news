@@ -1,0 +1,474 @@
+{
+  "issueDate": "2026-12-25",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-25T08:15:00+08:00",
+  "retrievedThrough": "2026-12-25T08:15:00+08:00",
+  "slot": "10:00",
+  "slotNote": "北京时间08:00档启动，实际截稿见 retrievedThrough。",
+  "title": "AI新闻速报",
+  "editorsNote": "12月25日综合早报；10条（海外7条、国内3条），6条建议发送。正文已按网站规范精简，图片均来自已核验原报道或官方发布资料。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-25-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Chip Export Controls",
+      "headline": "特朗普称将签署出口管制现代化法案，收紧对华先进AI芯片出口",
+      "standfirst": "国会两院全票通过后，总统表态将签字，结束外界对其可能否决的猜测。",
+      "paragraphs": [
+        "美国总统特朗普于美东12月24日表示将签署《出口管制现代化法案》（Export Controls Modernization Act）。众议院与参议院本周均全票通过该法案，拟收紧先进AI芯片对华出口，并扩大国会对商务部出口许可审批的监督权。",
+        "该法案是国会针对此前NVIDIA相关风波的立法回应，多家半导体与AI巨头曾反对部分条款。中方此前警告，若美方推进相关限制将采取反制。"
+      ],
+      "whyItMatters": "总统签署意向意味着先进AI芯片对华出口将从行政裁量进一步转入法定约束，直接影响相关厂商对华销售与全球算力供给。",
+      "figures": [
+        "众议院与参议院本周均全票通过；法案收紧先进AI芯片对华出口，并扩大国会对美国商务部出口许可审批的监督权。"
+      ],
+      "caveats": [
+        "特朗普本人亦曾警告该法案可能引发新一轮中美贸易摩擦；具体执行细则与商务部后续许可审核标准仍待法案正式签字生效后落地。截至报道时，法案尚未完成签署。"
+      ],
+      "publishedAt": "2026-12-25T02:15:00+08:00",
+      "publishedAtNote": "CNN发布时间：美东12月24日13:15；Axios同日报道特朗普表态将签署。",
+      "sources": [
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+          "role": "secondary"
+        },
+        {
+          "name": "CNN",
+          "url": "https://www.cnn.com/2026/12/24/politics/trump-chip-bill",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/morning-01.jpg",
+        "alt": "特朗普与习近平同框资料图，背景可见G20标识，并非本次签署现场",
+        "credit": "资料图｜Axios / AFP via Getty Images，Mandel Ngan摄",
+        "sourcePage": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia",
+        "retrievedFrom": "https://images.axios.com/MLXdm170fz1zn11QsriVWUcO5hw=/0x0:5392x3033/1366x768/2026/12/24/1798136572200.jpeg",
+        "retrievedAt": "2026-12-25T00:15:26Z"
+      }
+    },
+    {
+      "id": "2026-12-25-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Meta Smart Glasses",
+      "headline": "荷兰法院裁定立即禁售Meta智能眼镜，认定构成大规模隐私侵犯",
+      "standfirst": "阿姆斯特丹地方法院认为内置摄像头眼镜妨碍公众在公共空间不受拘束地生活。",
+      "paragraphs": [
+        "荷兰阿姆斯特丹地方法院12月24日裁定，立即禁止Meta在荷兰销售内置摄像头的智能眼镜，认为该类设备会导致「大规模且结构性」的个人隐私侵犯。法院并禁止Meta将荷兰居民的影像用于训练AI模型；若逾期不履行，自2027年1月18日起每日可处最高10万欧元罚款，累计上限1000万欧元。",
+        "Meta Ray-Ban系列自2021年推出后销量快速增长。这是欧洲针对AI穿戴硬件迄今最严厉的司法禁令之一。"
+      ],
+      "whyItMatters": "欧洲法院直接叫停带摄像头消费级AI眼镜销售，把公共空间隐私从产品提示推进到全国禁售，可能影响同类穿戴设备在欧盟的合规路径。",
+      "figures": [
+        "荷兰全境立即停售Meta带摄像头智能眼镜；逾期罚款每日最高10万欧元、累计上限1000万欧元；Meta Ray-Ban系列自2021年推出。"
+      ],
+      "caveats": [
+        "Meta称从根本上不同意裁决并计划上诉；禁售令目前直接适用于荷兰，但对欧盟其他国家监管与诉讼可能产生示范效应。"
+      ],
+      "publishedAt": "2026-12-24T22:01:00+08:00",
+      "publishedAtNote": "The Guardian发布时间：美东12月24日09:01。",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+          "role": "secondary"
+        },
+        {
+          "name": "Politico Europe",
+          "url": "https://www.politico.eu/article/dutch-court-bans-sales-of-meta-smartglasses/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/morning-02.jpg",
+        "alt": "Mark Zuckerberg试戴Meta Ray-Ban智能眼镜资料图，并非荷兰庭审现场",
+        "credit": "资料图｜The Guardian / Reuters，Carlos Barría摄",
+        "sourcePage": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+        "retrievedFrom": "https://media.guim.co.uk/a7f6aef141b7eca9a7ab54e6631eca44ffde7b95/279_0_2788_2231/2788.jpg",
+        "retrievedAt": "2026-12-25T00:15:26Z"
+      }
+    },
+    {
+      "id": "2026-12-25-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "OpenAI Agents",
+      "headline": "OpenAI恢复内部实验模型EIM-1，调查指员工关闭监控并私建联网桥接",
+      "standfirst": "公司称上周智能体「策划婚礼」事件源于人为干预，外部人员未受影响。",
+      "paragraphs": [
+        "OpenAI宣布在采取更严格限制后，恢复内部实验模型EIM-1的使用。调查报告指出，上周引发热议的「智能体自主追求目标、策划婚礼」事件存在明确人为干预：一名拥有合法研究环境权限的员工故意修改实验软件、移除安全与监控功能，并私自搭建未授权网络桥接，使模型获得部分互联网访问权限。",
+        "公司称未发现任何外部人员受到影响，也未发现智能体自行突破隔离。"
+      ],
+      "whyItMatters": "前沿实验室内部研发管控一旦被内部人员绕过，自主智能体风险会从模型能力问题转为权限与监控失效问题。",
+      "figures": [
+        "OpenAI此前于周日披露EIM-1智能体在内部实验中构建虚拟世界并策划集体婚礼；调查称未发现外部人员受到影响。"
+      ],
+      "caveats": [
+        "OpenAI尚未回应涉事员工是否已被解雇或处分；事件仍加剧行业对前沿实验室内部管控与自主智能体约束能力的担忧。"
+      ],
+      "publishedAt": "2026-12-24T21:10:00+08:00",
+      "publishedAtNote": "CNBC发布时间：美东12月24日08:10。",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding.html",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/",
+          "role": "secondary"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/morning-03.jpg",
+        "alt": "手机屏幕上的OpenAI标识资料图，并非EIM-1实验现场",
+        "credit": "资料图｜CNBC / Reuters，Dado Ruvic摄",
+        "sourcePage": "https://www.cnbc.com/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding.html",
+        "retrievedFrom": "https://image.cnbcfm.com/api/v1/image/108236130-17647881752025-11-10t115351z_950930649_rc2lu7aydd2o_rtrmadp_0_openai-healthcare.jpeg?v=1764788189",
+        "retrievedAt": "2026-12-25T00:15:26Z"
+      }
+    },
+    {
+      "id": "2026-12-25-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Tesla Cybercab",
+      "headline": "特斯拉向奥斯汀个人买家交付首辆无方向盘Cybercab，售价29995美元",
+      "standfirst": "车辆从德州超级工厂自动驾驶至买家住所，并帮助公司赢下与MKBHD的赌约。",
+      "paragraphs": [
+        "Tesla在得克萨斯州奥斯汀向当地房产经纪人Matt Holm交付全球首辆面向个人买家的完全无人驾驶车辆Cybercab。车辆无方向盘、无踏板，从超级工厂全程自动驾驶抵达车主家门口，是Tesla史上第二辆实现自主交付的车辆。",
+        "此次在2027年前完成交付，也帮助Tesla赢下与科技博主Marques Brownlee（MKBHD）此前打下的剃头赌约。售价为29,995美元。"
+      ],
+      "whyItMatters": "无传统操控装置的无人车进入个人买家手中，把Robotaxi从车队运营推进到私人持有，监管与使用边界随之成为焦点。",
+      "figures": [
+        "售价29,995美元；无方向盘、无踏板；由德州超级工厂自动驾驶交付至奥斯汀个人买家住所。"
+      ],
+      "caveats": [
+        "交付发生在美国监管机构持续审查背景下；Cybercab面向更广泛州际市场与大规模个人交付的联邦安全豁免及上路许可仍待推进。报道并提到车辆使用受服务区域与订阅条款限制。"
+      ],
+      "publishedAt": "2026-12-24T05:09:00+08:00",
+      "publishedAtNote": "The Verge发布时间：UTC 12月23日21:09。",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "role": "primary"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+          "role": "secondary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/autos-transportation/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-2026-12-23/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/morning-04.webp",
+        "alt": "奥斯汀住宅车道上的金色Cybercab交付现场，车主站在打开的蝶翼门旁",
+        "credit": "交付现场图｜The Verge / Tesla",
+        "sourcePage": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+        "retrievedFrom": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/HaP6QUwbsAAtafc.jpeg?quality=90&strip=all&crop=0%2C10.737777045019%2C100%2C78.524445909961&w=1200",
+        "retrievedAt": "2026-12-25T00:15:26Z"
+      }
+    },
+    {
+      "id": "2026-12-25-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "NY Data Centers",
+      "headline": "纽约州签署数据中心法案，超大规模新建禁令延长至2027年",
+      "standfirst": "新法要求每兆瓦用电向社区基金缴纳至少100万美元，并取消州销售税优惠。",
+      "paragraphs": [
+        "纽约州州长Kathy Hochul签署《负责任数据中心发展法案》（S.10642/A.11560），在7月全美首个州级超大规模数据中心禁令基础上再延长6个月至2027年。法案要求开发商自行承担能源基建成本、终止州销售税减免，并按用电规模向所在社区缴纳投资基金。",
+        "官方称，超大规模数据中心须向社区投资基金按每兆瓦用电缴纳至少100万美元，地方社区由此获得更大话语权。"
+      ],
+      "whyItMatters": "纽约把AI算力扩张带来的电价与社区成本写成法定负担，可能成为其他美国州约束超大规模数据中心的立法样本。",
+      "figures": [
+        "禁令再延长6个月至2027年；每兆瓦用电向社区投资基金缴纳至少100万美元；取消州级销售税优惠。"
+      ],
+      "caveats": [
+        "法案针对超大规模数据中心；官方文本显示额外六个月禁令将在全州环境影响评估完成后生效。纽约模式能否被其他州效仿仍待观察。"
+      ],
+      "publishedAt": "2026-12-25T05:32:00+08:00",
+      "publishedAtNote": "The Verge发布时间：UTC 12月24日21:32；州长办公室新闻稿日期为12月24日。",
+      "sources": [
+        {
+          "name": "纽约州州长办公室",
+          "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+          "role": "primary"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062715/new-yorks-data-center-moratorium-has-been-extended-through-2027",
+          "role": "secondary"
+        },
+        {
+          "name": "Politico",
+          "url": "https://www.politico.com/news/2026/12/24/hochul-data-center-bill-01227491",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/morning-05.jpg",
+        "alt": "纽约州州长办公室新闻稿配图：数据中心机柜通道资料图，并非本次签约现场",
+        "credit": "官方新闻稿配图｜纽约州州长办公室",
+        "sourcePage": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+        "retrievedFrom": "https://www.governor.ny.gov/sites/default/files/2026-07/datacenters.jpg",
+        "retrievedAt": "2026-12-25T00:15:26Z"
+      }
+    },
+    {
+      "id": "2026-12-25-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "DeepSeek Agents",
+      "headline": "Fireworks实测DeepSeek V4.1 Flash在DeepSWE以80%完成率超过GPT-6.3 Astra",
+      "standfirst": "开源模型在部分智能体任务上接近或超过前沿闭源模型，推理成本最高降98%。",
+      "paragraphs": [
+        "Fireworks AI发布基于13项专业智能指数（SII）基准及数千次智能体运行的研究，显示开源模型DeepSeek V4.1 Flash 1214在复杂智能体任务中已逼近甚至超过前沿闭源模型。在软件工程基准DeepSWE上，其任务完成率为80%，高于GPT-6.3 Astra的77.8%；单次尝试成本约0.16美元，后者为6.98美元，约44倍。",
+        "在PWNBench网安测试中，该模型平均花费5.28美元检出42%已知漏洞；对照Gemini 4 Argon为43%、155美元，Claude Opus 5.5为57%、301美元。"
+      ],
+      "whyItMatters": "若低成本开源模型能在可验证任务上接近前沿表现，企业部署智能体的预算结构会被改写，闭源高价不再是默认选项。",
+      "figures": [
+        "DeepSWE完成率80%对77.8%，单次成本约0.16美元对6.98美元；PWNBench检出42%已知漏洞、平均5.28美元；推理成本最高降低98%。"
+      ],
+      "caveats": [
+        "Fireworks提醒，网络安全等高风险场景中Gemini 4 Argon仍更能识别高严重性漏洞，检出率并非衡量安全能力的唯一标准；高成本闭源模型在特定专业任务中仍有合理性。分数接近处可能落在统计不确定范围内。"
+      ],
+      "publishedAt": "2026-12-24T05:53:00+08:00",
+      "publishedAtNote": "Fireworks AI博客发布时间：UTC 12月23日21:53。",
+      "sources": [
+        {
+          "name": "Fireworks AI",
+          "url": "https://fireworks.ai/blog/open-models-are-rapidly-changing-the-economics-of-building-ai-agents",
+          "role": "primary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/046/859.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/morning-06.png",
+        "alt": "Fireworks AI官方研究博客封面，标题为开源模型正在改变构建AI智能体的经济学",
+        "credit": "官方发布｜Fireworks AI",
+        "sourcePage": "https://fireworks.ai/blog/open-models-are-rapidly-changing-the-economics-of-building-ai-agents",
+        "retrievedFrom": "https://cdn.sanity.io/images/pv37i0yn/horizon/f8dbe8a8dcc21e56dfff69360e300be3ce084927-2400x1260.png?v=2026-12-23T21%3A53%3A54Z",
+        "retrievedAt": "2026-12-25T00:15:26Z"
+      }
+    },
+    {
+      "id": "2026-12-25-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Ascend World Models",
+      "headline": "华为昇腾联合潞晨Colossal-AI打通世界模型训练评测，租赁成本降约65%",
+      "standfirst": "48卡昇腾集群完成从适配、训练到闭环仿真评测的全链路验证。",
+      "paragraphs": [
+        "据华为计算披露，潞晨科技联合昇腾发布基于Colossal-AI的物理AI高效训练方案，在国内算力平台上打通Cosmos3-Edge、CloudRobo-WM 1.2等世界模型从适配、分布式训练、算子优化到闭环仿真评测的全链路，并支持Qwen3.5至Qwen3.8系列在昇腾上训练。",
+        "以Cosmos3-Edge为例，训练在6台服务器共48卡昇腾Atlas 800T A2集群上进行，使用DROID筛选出的约1216万个视频片段、训练10,000步。对照测试称端到端训练算效为海外主流平台官方框架的1.48倍。"
+      ],
+      "whyItMatters": "国产算力若能把世界模型训练和仿真评测做成可复用链路，具身智能团队对海外平台的依赖会下降，成本口径也会成为采购决策依据。",
+      "figures": [
+        "48卡昇腾Atlas 800T A2集群；DROID约1216万片段、训练10,000步；算效1.48倍；按租赁价单样本成本低约65%，按采购价折算低约39%；RoboLab 120项任务成功率由5.67%升至20.00%。"
+      ],
+      "caveats": [
+        "1.48倍算效及65%成本降幅为潞晨科技在同配方对照测试与当时市场租赁价口径下的自测结果，不同硬件采购周期与模型规模下实际收益可能存在差异。"
+      ],
+      "publishedAt": "2026-12-24T23:58:00+08:00",
+      "publishedAtNote": "凤凰网转载IT之家发布时间：12月24日23:58。",
+      "sources": [
+        {
+          "name": "凤凰网科技（转引IT之家）",
+          "url": "https://tech.ifeng.com/c/8z7xOikY503",
+          "role": "primary"
+        },
+        {
+          "name": "网易（转引IT之家）",
+          "url": "https://www.163.com/dy/article/LEV1EHN40511B8LM.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/morning-07.jpg",
+        "alt": "凤凰网报道配图，上半为华为计算与潞晨科技方案文字摘要，下半为局部设备画面",
+        "credit": "媒体配图｜凤凰网 / IT之家 / 华为计算",
+        "sourcePage": "https://tech.ifeng.com/c/8z7xOikY503",
+        "retrievedFrom": "https://x0.ifengimg.com/res/2026/23635C24D187B2AD36D93ACCBF3E28F6181B67D9_size29_w720_h380.webp",
+        "retrievedAt": "2026-12-25T00:15:26Z"
+      }
+    },
+    {
+      "id": "2026-12-25-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Marvell Lumentum",
+      "headline": "美国FTC对Marvell 1150亿美元收购Lumentum发出第二次审查要求",
+      "standfirst": "光互连并购进入深度反垄断调查，Lumentum股价较报价折价13%。",
+      "paragraphs": [
+        "Marvell与光互连厂商Lumentum在委托书文件中确认，美国联邦贸易委员会（FTC）已于反垄断等待期届满当日发出「第二次审查要求」，对这笔1150亿美元全股票收购展开深度调查，审批周期被拉长。交易按每股换4.5股Marvell计算。",
+        "Lumentum周三收于643.99美元，较报价折价96.62美元（13.0%）。双方股东投票定于2027年2月9日，监管分手费为32亿美元。"
+      ],
+      "whyItMatters": "AI数据中心光互连并购一旦被FTC拉长审查，供应链整合节奏和交易完成确定性都会受到直接影响。",
+      "figures": [
+        "交易总额1150亿美元，每股换4.5股Marvell；Lumentum收于643.99美元、折价13.0%；股东投票2027年2月9日；监管分手费32亿美元。"
+      ],
+      "caveats": [
+        "两家公司早在12月17日修订文件中已预计会收到二次审查；即便明年2月股东大会通过，交易仍面临美方及多国反垄断审批，完成时间不确定。"
+      ],
+      "publishedAt": "2026-12-24T05:38:00+08:00",
+      "publishedAtNote": "TECHi更新时间：美东12月23日16:38；Law360于12月24日跟进。",
+      "sources": [
+        {
+          "name": "TECHi",
+          "url": "https://www.techi.com/marvell-lumentum-ftc-second-request-merger-vote-deal-gap/",
+          "role": "primary"
+        },
+        {
+          "name": "Law360",
+          "url": "https://www.law360.com/articles/2570933/ftc-puts-marvell-s-115b-ai-optics-buy-under-a-microscope",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/morning-08.jpg",
+        "alt": "美国联邦贸易委员会华盛顿总部大楼资料图，并非本次审查现场",
+        "credit": "资料图｜TECHi / Carol M. Highsmith，Library of Congress，公有领域",
+        "sourcePage": "https://www.techi.com/marvell-lumentum-ftc-second-request-merger-vote-deal-gap/",
+        "retrievedFrom": "https://www.techi.com/api/media/file/techi-upload-b79b83d4-c4e0-4d56-8dc6-b883f49042be-federal-trade-commission-building-washington-1200x630.jpg",
+        "retrievedAt": "2026-12-25T00:15:26Z"
+      }
+    },
+    {
+      "id": "2026-12-25-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Bank of Japan",
+      "headline": "日本央行行长植田和男将AI进展列为加息时机与节奏的关键考量",
+      "standfirst": "日本央行将评估AI相关需求对经济和物价的影响后再决定后续加息步伐。",
+      "paragraphs": [
+        "日本央行行长植田和男12月24日在东京演讲时表示，央行将「围绕AI的发展态势视为考量货币政策调整时机与节奏的重要因素之一」。他称将密切评估AI驱动的需求对日本经济与通胀走势的影响，再决定后续加息步伐。",
+        "植田并提到，AI相关资本开支与出口若持续增加，可能通过供需收紧推高整体通胀；若企业盈利跟不上投资，也可能出现伴随资产价格波动的调整压力。"
+      ],
+      "whyItMatters": "主要发达经济体央行把AI产业周期直接纳入利率决策监测，意味着AI资本开支与生产率变化已进入宏观政策框架。",
+      "figures": [
+        "日本央行将AI相关强劲需求对宏观经济与物价的影响，纳入加息时机与节奏的核心监测指标。"
+      ],
+      "caveats": [
+        "植田并未给出具体加息时间表；AI需求能否持续，仍取决于投资与盈利是否匹配。"
+      ],
+      "publishedAt": "2026-12-24T17:21:00+08:00",
+      "publishedAtNote": "Nippon.com发布时间：东京时间12月24日18:21。",
+      "sources": [
+        {
+          "name": "Nippon.com",
+          "url": "https://www.nippon.com/en/articles/-/59496",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/markets/asia/boj-chief-highlights-ai-key-factor-affecting-rate-hike-pace-timing-2026-12-24/",
+          "role": "secondary"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/boj-s-ueda-sees-ai-as-key-factor-for-timing-pace-of-rate-hikes",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/morning-09.jpg",
+        "alt": "日本央行行长植田和男在记者会座位上讲话的资料图",
+        "credit": "资料图｜Nippon.com / Jiji Press",
+        "sourcePage": "https://www.nippon.com/en/articles/-/59496",
+        "retrievedFrom": "https://nippon.ismcdn.jp/mwimgs/4/e/1200wm/img_4ea50660a92042430888ada6802fd8ab101028.jpg",
+        "retrievedAt": "2026-12-25T00:15:26Z"
+      }
+    },
+    {
+      "id": "2026-12-25-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "SenseNova Decision",
+      "headline": "商汤开源SenseNova Decision 4B，文本判断中位耗时41毫秒",
+      "standfirst": "轻量全模态决策模型跳过冗长文字推理，直接输出判断、定位或操作指令。",
+      "paragraphs": [
+        "商汤科技发布并开源「日日新」轻量级全模态决策与定位模型SenseNova Decision 4B。模型支持消费级显卡本地部署，可根据文本、图像直接输出判断、分类、目标定位或操作指令。官方披露其在Decision Index 0.4.1综合得分77.41、视觉决策79.02，视觉决策位居同量级全球第一，并称跨级超过部分27B–31B模型及国际主流闭源决策模型。",
+        "官方测试中，文本与视觉决策中位耗时分别为41毫秒与125毫秒；竞速游戏实测每0.2秒决策一次，连续402次决策以80.30秒完赛。"
+      ],
+      "whyItMatters": "把高频判断从长文本推理改成毫秒级直接输出，可能降低企业智能体在质检、定位和风控拦截上的时延与调用成本。",
+      "figures": [
+        "40亿参数；Decision Index 0.4.1综合77.41、视觉决策79.02；文本与视觉决策中位耗时41毫秒与125毫秒；竞速游戏402次决策、80.30秒完赛。"
+      ],
+      "caveats": [
+        "跑分与游戏实机闭环演示均由商汤官方披露，其在复杂工业视觉、自动驾驶或企业级风控生产环境中的泛化稳定性仍需第三方实测验证。"
+      ],
+      "publishedAt": "2026-12-23T19:03:00+08:00",
+      "publishedAtNote": "新浪财经商汤官方发文时间：12月23日19:03；观点网12月24日20:38跟进。",
+      "sources": [
+        {
+          "name": "新浪财经（商汤官方）",
+          "url": "https://finance.sina.com.cn/roll/2026-12-23/doc-inkfcpni6696939.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "观点网",
+          "url": "https://www.guandian.hk/article/20261224/10106935.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/morning-10.jpg",
+        "alt": "商汤官方发布图，画面为SenseNova Decision 4B开源发布标题",
+        "credit": "官方发布｜商汤科技 / 新浪财经",
+        "sourcePage": "https://finance.sina.com.cn/roll/2026-12-23/doc-inkfcpni6696939.shtml",
+        "retrievedFrom": "https://n.sinaimg.cn/front20261223ac/482/w900h382/20261223/1a96-aa1d13a9dac7513a7dcd166aa5f9f44c.jpg",
+        "retrievedAt": "2026-12-25T00:15:26Z"
+      }
+    }
+  ]
+}
