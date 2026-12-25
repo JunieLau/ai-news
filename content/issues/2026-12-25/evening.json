@@ -1,0 +1,530 @@
+{
+  "issueDate": "2026-12-25",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-25T20:02:59+08:00",
+  "retrievedThrough": "2026-12-25T20:02:59+08:00",
+  "slot": "20:00",
+  "slotNote": "北京时间20:00档，实际截稿 20:02；优先近24小时，核查完整48小时。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "12月25日电影晚报：10条、6条主推；4条国内、6条海外。区分当日播出档期、已确认上线、近期新报道、制作复盘与后续计划；缺图如实标注。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-25-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "FILM FINANCE",
+      "headline": "华谊与《持械入宋》总策划拟开发狄仁杰AI电影，预算1500万至2000万元",
+      "standfirst": "爆款短剧的生产经验正进入传统电影IP的商业合作。",
+      "paragraphs": [
+        "华谊兄弟23日晚披露，子公司华谊电影与张汉生、挖金客签署片单合作协议，拟将《狄仁杰》系列改编为AI电影《狄仁杰之持械入唐》（暂定名），项目预算为1500万至2000万元。24日挖金客也发布公告。",
+        "合作安排将传统电影版权、AI制作以及发行渠道分工：华谊负责IP授权、审核、发行与版权链，张汉生收取剧本和算力预付款后负责策划、制作与交付，挖金客提供工具、算力及商业化分发对接。张汉生不承担协议内的投资费用。"
+      ],
+      "whyItMatters": "AI短剧的规模化生产能力，正在获得传统版权方的项目机会；但制作能力是否转化成票房或分账仍要看成片。",
+      "caveats": [
+        "现有文件仅为合作意向，有效期三个月；预算不是已到账投资，正式制作协议、排期和收益分配未确定。"
+      ],
+      "figures": [
+        "1500万至2000万元预算",
+        "三个月合作意向"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "华谊23日晚、挖金客24日披露，24日各媒体报道；本报24日晚已报道，本期仍在窗口。",
+      "sources": [
+        {
+          "name": "挖金客公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225742056.PDF",
+          "role": "primary"
+        },
+        {
+          "name": "华谊公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-23/1225741922.PDF",
+          "role": "secondary"
+        },
+        {
+          "name": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34774166",
+          "role": "secondary"
+        },
+        {
+          "name": "扬子晚报",
+          "url": "https://www.yangtse.com/news/wy/202612/t20261224_425734.html",
+          "role": "secondary"
+        },
+        {
+          "name": "证券时报",
+          "url": "https://www.stcn.com/article/detail/4393727.html",
+          "role": "secondary"
+        },
+        {
+          "name": "天津日报张汉生采访资料",
+          "url": "https://epaper.tianjinwe.com/tjrb/html/2026-12/22/content_143096_4133542.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/evening-01.webp",
+        "alt": "张汉生肖像",
+        "credit": "资料图｜天津日报，张汉生肖像",
+        "sourcePage": "https://epaper.tianjinwe.com/tjrb/html/2026-12/22/content_143096_4133542.htm",
+        "retrievedFrom": "https://epaper.tianjinwe.com/tjrb/resfile/2026-12-22/10/p1_b.jpg",
+        "retrievedAt": "2026-12-25T12:02:59+00:00"
+      }
+    },
+    {
+      "id": "2026-12-25-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "CANTONESE OPERA",
+      "headline": "广州粤剧院《焚香记》20集AI融合短剧定于今日首播，保留演员原声与唱腔",
+      "standfirst": "岭南戏曲借AI延展场景，而不是用数字人替代真实表演。",
+      "paragraphs": [
+        "广州粤剧院宣布12月25日、红线女诞辰101周年，首部广东粤剧AI融合短剧《焚香记》率先登陆爱奇艺，后续计划在红果、七猫、咪咕上线。郑一见执导，李嘉宜、李伟骢主演，全剧20集、每集5至8分钟、总长约两小时。",
+        "片方以1958年首演的粤剧名作及2022年重排版为基础，实拍演员唱腔、身段、眼神与情绪，结合生成式AI扩展海神庙、剧情环境等场景。创作将节奏较快的旁白与完整表演段落区分，保留核心唱段的留白。"
+      ],
+      "whyItMatters": "这个项目为传统文化改编提供另一条路径：保持演员专业技艺和情感，把AI投入实拍难以实现的环境，而不把剧种压缩成简单的爽剧。",
+      "caveats": [
+        "首播安排获院方确认；截至截稿未取得可直接播放的爱奇艺完整剧集页面，其他平台上线时间亦未核实。"
+      ],
+      "figures": [
+        "20集",
+        "每集5至8分钟",
+        "约2小时"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12月23日22:03及22:51院方消息，24日媒体采访；25日为原定首播日。",
+      "sources": [
+        {
+          "name": "中新网据广州粤剧院消息",
+          "url": "https://www.chinanews.com/cul/2026/12-23/10753808.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "广州日报院方采访",
+          "url": "https://huacheng.gz-cmc.com/pages/2026/12/23/6ff4498aef5444d2b24800dcb1bdbb30.html",
+          "role": "secondary"
+        },
+        {
+          "name": "羊城晚报主创专访",
+          "url": "https://kandian.sina.cn/article_2131593523_7f0d893302001rcan.html?from=ent",
+          "role": "secondary"
+        },
+        {
+          "name": "新快报",
+          "url": "https://www.xkb.com.cn/articleDetail/547233",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/evening-02.webp",
+        "alt": "《焚香记》院方宣传图",
+        "credit": "广州粤剧院供图，经中新网刊载｜《焚香记》宣传图",
+        "sourcePage": "https://www.chinanews.com/cul/2026/12-23/10753808.shtml",
+        "retrievedFrom": "https://i2.chinanews.com.cn/simg/ypt/2026/261223/d3f58528-375e-4566-8fc4-a1e9a9408e30_zsite.jpg",
+        "retrievedAt": "2026-12-25T12:02:55+00:00"
+      }
+    },
+    {
+      "id": "2026-12-25-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "STREAMING EDIT",
+      "headline": "Netflix上线《克里夫·布斯》后，争议马车镜头中两名乘客被移除",
+      "standfirst": "流媒体版本更改镜头，AI后期制作争议仍没有完整解释。",
+      "paragraphs": [
+        "12月23日《The Further Mis-Adventures of Cliff Booth》在Netflix上线。影视行业媒体What’s on Netflix对比院线版和流媒体版画面，发现此前倒着坐在马车上的两名人物已经消失，而马车与马匹仍在。该镜头在此前预告片和院线放映后引起观众对AI画面错误的讨论。",
+        "导演大卫·芬奇此前承认电影部分后期使用AI进行口型处理等，但尚未公开具体解释这段马车镜头的制作方法及改动原因。另有World of Reel、Martin Cid等报道对比结果。"
+      ],
+      "whyItMatters": "成片的公开修改说明流媒体发行可以在院线之后继续修正镜头；对于专业AI项目，细微的物理与空间错误也可能损害观众对整个作品的信任。",
+      "caveats": [
+        "不能据此认定该镜头是全AI生成，也没有Netflix或芬奇确认改动的原因。"
+      ],
+      "figures": [
+        "12月23日流媒体上线",
+        "争议镜头移除2名人物"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12月23日08:15美国东部时间（上海21:15）报道；23日另有独立报道。",
+      "sources": [
+        {
+          "name": "What’s on Netflix画面对照",
+          "url": "https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-ai-shot-edited/",
+          "role": "primary"
+        },
+        {
+          "name": "World of Reel",
+          "url": "https://www.worldofreel.com/blog/2026/12/23/cliff-booth-is-now-on-netflix-ai-wagon-shot-has-been-quietly-fixed",
+          "role": "secondary"
+        },
+        {
+          "name": "Martin Cid Magazine",
+          "url": "https://www.martincid.com/movies/cliff-booth-netflix-wagon-shot-ai/",
+          "role": "secondary"
+        },
+        {
+          "name": "Netflix官方影片资料",
+          "url": "https://www.netflix.com/tudum/articles/the-further-mis-adventures-of-cliff-booth-photos-plot",
+          "role": "secondary"
+        },
+        {
+          "name": "Variety早前导演采访",
+          "url": "https://au.variety.com/2026/film/news/david-fincher-explains-ai-use-cliff-booth-42928/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/evening-03.webp",
+        "alt": "新版空马车画面",
+        "credit": "Netflix / What’s on Netflix｜新版马车镜头报道配图",
+        "sourcePage": "https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-ai-shot-edited/",
+        "retrievedFrom": "https://www.whats-on-netflix.com/wp-content/uploads/2026/12/b69ab630-e8ed-417f-b342-4803357b7ed0-1053x720.jpg",
+        "retrievedAt": "2026-12-25T12:02:56+00:00"
+      }
+    },
+    {
+      "id": "2026-12-25-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "HOLIDAY STREAMING",
+      "headline": "MASSIVE与CapCut的三部AI辅助圣诞动画登陆免费电视发行档期",
+      "standfirst": "50余人的团队把真人配音、专业编剧与生成视频结合成约66分钟节目。",
+      "paragraphs": [
+        "CapCut官方公布与MASSIVE Studios合作的三部动画特辑，按计划于美国12月24日下午3点（北京时间25日04:00）开始在Fairground TV通过Roku VOD免费播出，并计划覆盖Xumo、Amazon Live TV、LG Live TV。三部各约22分钟。",
+        "导演Reza Sixo Safai与专业编剧、制片、配音及音乐团队协作，逾50位演员、动画师等参与；制作方称使用基于Seedance 2.5 4K的Video Studio进行迭代。三部以复古定格质感、玩具盒和毛毡童话等不同视觉风格讲述节日故事。"
+      ],
+      "whyItMatters": "免费电视点播成为AI辅助动画进入家庭长视频消费的一条路径；实际创作仍是专业团队的协作，并非单人一键生成。",
+      "caveats": [
+        "平台访问受地区限制，未独立实播验证各端；制作预算未公开，不能推断单分钟成本。"
+      ],
+      "figures": [
+        "3部约22分钟",
+        "50余位创作者",
+        "Seedance 2.5 4K"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "官方12月24日新闻室说明；美国平安夜档期对应上海25日04:00。",
+      "sources": [
+        {
+          "name": "CapCut官方新闻室",
+          "url": "https://www.capcut.com/newsroom/capcut-massive",
+          "role": "primary"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/news/3-free-ai-assisted-christmas-specials-massive-capcut-hit-roku",
+          "role": "secondary"
+        },
+        {
+          "name": "Cord Cutters News 25日报道",
+          "url": "https://cordcuttersnews.com/three-new-animated-christmas-films-are-coming-to-roku-for-free/?amp=1",
+          "role": "secondary"
+        },
+        {
+          "name": "BSCkids 24日报道",
+          "url": "https://www.bsckids.com/2026/12/three-new-animated-christmas-specials-bring-timeless-holiday-magic-to-christmas-eve/amp/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/evening-04.webp",
+        "alt": "三部圣诞动画官方视觉",
+        "credit": "CapCut / MASSIVE｜官方圣诞动画宣传图（生成内容）",
+        "sourcePage": "https://www.capcut.com/newsroom/capcut-massive",
+        "retrievedFrom": "https://p16-seeyou-sg.ibyteimg.com/tos-alisg-i-2zwwjm3azk-sg/da3587bf8a554186a0a82f229fb3da71~tplv-2zwwjm3azk-image.image",
+        "retrievedAt": "2026-12-25T12:02:59+00:00"
+      }
+    },
+    {
+      "id": "2026-12-25-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "DIRECTOR WORKFLOW",
+      "headline": "许宏宇公开首部AI短片《此刻》幕后：十人团队26天完成真人与AI混制",
+      "standfirst": "影视导演可把生成镜头的工作交给多部门，同时保留审美和实拍表演。",
+      "paragraphs": [
+        "12月25日澎湃新闻发布导演许宏宇采访，他回顾在火山引擎FORCE大会放映的首部AI短片《此刻》。十人团队用26天完成短片，将龙、麒麟、女娲等传统神话形象融入现代都市，以真人演出和AI生成视觉混合制作。",
+        "许宏宇称传统方式制作几个龙的镜头估计需两个月，此次用Seedance 2.6通过文字、参考图和不断迭代在数天内完成。中途剧本也进行较大调整，素材共享让美术、动作、分镜等主创并行探索；他仍保留了部分需要现场光线与演员反应的实拍镜头。"
+      ],
+      "whyItMatters": "最有实践价值的不是单纯比较生成时长，而是确定团队共用素材、审美决策和试错流程，才能把快速生成真正转化为一个有故事的世界。",
+      "caveats": [
+        "周期、团队规模与传统制作估算来自导演及报道，并非独立成本审计；影片此前已首映，今日是新采访。"
+      ],
+      "figures": [
+        "10人团队",
+        "26天",
+        "真人实拍与AI混制"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "澎湃12月25日07:16，科创板日报12:27；作品在此前FORCE大会发布。",
+      "sources": [
+        {
+          "name": "澎湃新闻主创专访",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34774860",
+          "role": "primary"
+        },
+        {
+          "name": "科创板日报王耐报道",
+          "url": "https://www.chinastarmarket.cn/detail/2572653",
+          "role": "secondary"
+        },
+        {
+          "name": "IT时报主创采访",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34771394",
+          "role": "secondary"
+        },
+        {
+          "name": "热血动物官方发布",
+          "url": "https://m.weibo.cn/2/detail/5377469639297243",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/evening-05.webp",
+        "alt": "许宏宇和其团队",
+        "credit": "澎湃新闻｜许宏宇与其创作团队报道配图",
+        "sourcePage": "https://www.thepaper.cn/newsDetail_forward_34774860",
+        "retrievedFrom": "https://imgpai.thepaper.cn/newpai/image/media/1798078967043_Jki6fi_1798078986276.jpg?x-oss-process=image/resize,w_1024",
+        "retrievedAt": "2026-12-25T12:02:58+00:00"
+      }
+    },
+    {
+      "id": "2026-12-25-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "OPEN WORLD IP",
+      "headline": "Higgsfield开放Arena Zero剧集世界观创作赛，单一冠军获5万美元",
+      "standfirst": "平台用角色资产、世界观规则和现金奖励征集完整新剧集。",
+      "paragraphs": [
+        "Higgsfield在北京时间12月24日06:00开放Arena Zero创作比赛，邀请参赛者使用官方角色素材与世界规则，制作5至15分钟的独立章节。个人或最多四人团队均可参与，报名免费但制作消耗平台积分。2027年1月7日06:00（北京时间）截止。",
+        "唯一大奖为5万美元现金；另有3名入围者各获30万积分，12名荣誉奖各获5万积分。作品须在YouTube和Instagram公开完整版本，评审不看点赞数；最强作品有机会纳入官方剧季。大奖还附独立原创项目合作机会，须另签协议。"
+      ],
+      "whyItMatters": "这是把世界观开放给不同导演共同创作的商业实验，不只是模型演示；可比较在统一角色与规则下的叙事分歧和作者表达。",
+      "caveats": [
+        "提交后全部项目、提示词与生成记录公开且不可撤回，平台取得长期许可；该平台拥有Arena Zero IP，非自由商业改编授权。"
+      ],
+      "figures": [
+        "5万美元现金大奖",
+        "5至15分钟",
+        "16项奖励"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "规则23日22:00 UTC开放，即上海24日06:00；截止2027年1月6日22:00 UTC。",
+      "sources": [
+        {
+          "name": "Higgsfield官方规则",
+          "url": "https://higgsfield.ai/contests/arena-zero?tab=rules",
+          "role": "primary"
+        },
+        {
+          "name": "官方赛事公告",
+          "url": "https://higgsfield.ai/blog/arena-zero-contest-win-for-an-original",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/evening-06.webp",
+        "alt": "Arena Zero官方比赛海报",
+        "credit": "Higgsfield｜Arena Zero官方活动视觉",
+        "sourcePage": "https://higgsfield.ai/blog/arena-zero-contest-win-for-an-original",
+        "retrievedFrom": "https://cdn.sanity.io/images/s479xw3z/production/d1c919b7c3ad0267a1937c50abf5dd682da1bc2b-5760x3240.jpg?w=1100",
+        "retrievedAt": "2026-12-25T12:02:57+00:00"
+      }
+    },
+    {
+      "id": "2026-12-25-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "HISTORICAL FILM",
+      "headline": "巴基斯坦建国者150周年推出AI历史片《Jinnah》，电视监管同时限制生成影像",
+      "standfirst": "同一个历史主题在网络电影与电视新闻中遇到不同的真实性要求。",
+      "paragraphs": [
+        "巴基斯坦媒体Hamariweb报道，由Sahar Waqtnama制作的历史AI电影《JINNAH: Against the Clock》在当地12月25日午夜于YouTube首映，纪念建国者穆罕默德·阿里·真纳诞辰150周年。作品聚焦英属印度统治末期的政治决策和历史压力，不以完整传记为主。",
+        "影片发布恰逢当地广播监管机构PEMRA在12月18日要求卫星电视与广告避免使用AI生成的真纳影像，建议采用真实历史照片与档案。上述电视指导不等于对所有网络历史剧情片的普遍禁令。"
+      ],
+      "whyItMatters": "AI历史再现的价值和风险同时出现：影视创作能够重塑缺少摄影记录的场景，但必须清晰标注戏剧化生成内容，避免被公众误认为档案证据。",
+      "caveats": [
+        "首映由媒体报道，官方预告可定位；未取得完整电影可播放链接及独立观看数据，片中史实准确性未核验。"
+      ],
+      "figures": [
+        "150周年",
+        "当地25日午夜上线（媒体报道）"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Hamariweb 12月25日报道；官方预告12月21日；监管指导12月18日为背景。",
+      "sources": [
+        {
+          "name": "Hamariweb 25日首映报道",
+          "url": "https://enews.hamariweb.com/entertainment/ai-film-jinnah-against-the-clock-premieres-on-quaid-e-azams-150th-birth-anniversary/",
+          "role": "primary"
+        },
+        {
+          "name": "UrduPoint预告与档期报道",
+          "url": "https://www.urdupoint.com/showbiz/en/showbiz-updates/jinnah-against-the-clock-trailer-dec-25-2026-youtube-release.html",
+          "role": "secondary"
+        },
+        {
+          "name": "制作方官方预告",
+          "url": "https://www.youtube.com/watch?v=xvpq0ASnI9A",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/evening-07.webp",
+        "alt": "《JINNAH: Against the Clock》预告封面",
+        "credit": "Mian Yousaf Salahuddin官方频道｜预告封面（非历史档案）",
+        "sourcePage": "https://www.youtube.com/watch?v=xvpq0ASnI9A",
+        "retrievedFrom": "https://i.ytimg.com/vi/xvpq0ASnI9A/hqdefault.jpg",
+        "retrievedAt": "2026-12-25T12:02:56+00:00"
+      }
+    },
+    {
+      "id": "2026-12-25-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "DIRECTOR PERSPECTIVE",
+      "headline": "日本导演细田守谈AI创意与合作：生成大量点子不等于找到作者动机",
+      "standfirst": "知名动画导演支持把AI用于繁琐工作，但不愿把创意判断外包。",
+      "paragraphs": [
+        "12月24日日本ITmedia刊发对《穿越时空的少女》《未来的未来》导演细田守的采访。细田表示尝试让AI提出企划点子，结果并非因为质量一定差，而是这些点子没有与自己作为作者的创作动机关联，因此缺少真正的兴趣。",
+        "他认为社交平台的一些Seedance影像已令人惊讶，但一个导演加AI并不意味着创作团队失去价值。不同人才共同工作产生的结果仍是其创作乐趣的重要部分。他也谈及美国电影艺术与科学学院内部对于AI动画资格的争议。"
+      ],
+      "whyItMatters": "模型生成大量方案之后，什么值得拍、为什么值得拍仍需要创作者的经验与动机，这也让协作方式而非纯粹生成速度成为行业分歧。",
+      "caveats": [
+        "这是细田守个人观察，不能据此宣称奥斯卡已发布新规则或所有AI创作均被排除。"
+      ],
+      "figures": [
+        "12月24日新采访",
+        "奥斯卡提名导演观点"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "日本当地12月24日07:00发布（上海06:00），访谈缘于10月峰会。",
+      "sources": [
+        {
+          "name": "ITmedia原创专访",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html",
+          "role": "primary"
+        },
+        {
+          "name": "采访第二页",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/24/news013_2.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/evening-08.webp",
+        "alt": "细田守导演采访肖像",
+        "credit": "ITmedia｜河嶌太郎摄，细田守采访照片",
+        "sourcePage": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html",
+        "retrievedFrom": "https://image.itmedia.co.jp/business/articles/2612/24/hoso_1.jpg",
+        "retrievedAt": "2026-12-25T12:02:56+00:00"
+      }
+    },
+    {
+      "id": "2026-12-25-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "ACTION PREVIS",
+      "headline": "Reallusion与555 Studios公开36秒动作片制作流程，先动捕和三维预演再生成",
+      "standfirst": "可修改的三维引导减少复杂动作生成中人物漂移和空间错误。",
+      "paragraphs": [
+        "12月24日Reallusion披露与巴西555 Studios合作的《Surfing La Paulista》制作复盘。成片36秒、三个动作段落，以圣保罗街道为环境；制作团队先在Character Creator构建可绑定的数字替身，用Vicon采集表演，并通过iClone建立三维动作、机位及透视引导。",
+        "团队随后结合角色参考、三维视频和真实街道影像生成镜头，先以草稿测试，再做高清渲染及调色。复盘指出灯光较一致的多角度人物照片有利于维持形象，简单空间参照可以稳定地面关系，前一镜头和同一环境参考也有助于统一色调。"
+      ],
+      "whyItMatters": "对希望拍复杂动作场面的导演，这种将表演和摄影控制保留在三维层、再以AI完成视觉表现的工作流，比只靠文字反复生成更容易检查。",
+      "caveats": [
+        "原始工作坊12月11日举行，本期是12月24日发表的完整流程，不是新片首映；效果来自联合制作方自述。"
+      ],
+      "figures": [
+        "36秒成片",
+        "3个动作段落",
+        "动捕与三维引导"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Reallusion 12月24日发布制作复盘，12月11日工作坊为背景。",
+      "sources": [
+        {
+          "name": "Reallusion制作复盘",
+          "url": "https://magazine.reallusion.com/2026/12/24/2026-virtual-production-summit-reallusion-555-studios-pioneer-3d-guided-ai-in-brazil/amp/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/evening-09.webp",
+        "alt": "巴西虚拟制片工作坊现场与观众",
+        "credit": "资料图｜Reallusion，12月虚拟制片工作坊现场",
+        "sourcePage": "https://magazine.reallusion.com/2026/12/24/2026-virtual-production-summit-reallusion-555-studios-pioneer-3d-guided-ai-in-brazil/amp/",
+        "retrievedFrom": "https://magazine.reallusion.com/wp-content/uploads/2026/12/Workshop-audience-full-1024x473.jpeg",
+        "retrievedAt": "2026-12-25T12:04:09+00:00"
+      }
+    },
+    {
+      "id": "2026-12-25-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "SERIAL ECONOMICS",
+      "headline": "蓝鲸采访AI短剧制作方：承制转自有IP，另有团队尝试品牌定制和中长剧",
+      "standfirst": "产量增长并不必然带来利润，制作公司开始寻找差异化收入。",
+      "paragraphs": [
+        "12月24日蓝鲸新闻采访天娇星辰创始人陈星与重庆码格影视负责人陈健，陈星称今年从按单承制转向自有版权剧，部分剧目取得商业回报；陈健表示在尝试将品牌商品融入剧情的定制模式，并探索中长剧项目。",
+        "报道援引DataEye此前的上半年统计：抖音端AI剧、漫剧新剧22.19万部，破亿爆款率0.48%，接近盈亏平衡的剧目占1.3%；11月AI漫剧百强榜中64部标题含季数。这些历史数据说明快速供给中仍有大量作品难以取得稳定回报。"
+      ],
+      "whyItMatters": "生产工具趋同后，长期原创角色与IP的版权收益、品牌合作及故事连载能力，可能比短期产量更重要；不同制作方正在试验不同路径。",
+      "caveats": [
+        "盈利率为第三方此前统计口径，非平台审计；受访者的商业回报与未来项目未披露具体金额，不能视为行业普遍结论。"
+      ],
+      "figures": [
+        "上半年22.19万部（DataEye）",
+        "0.48%破亿率",
+        "11月百强中64部带季数"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "蓝鲸12月24日新访谈，DataEye上半年及11月历史统计明确标注。",
+      "sources": [
+        {
+          "name": "蓝鲸新闻原创采访",
+          "url": "https://www.lanjinger.com/d/1798092867928118451",
+          "role": "primary"
+        },
+        {
+          "name": "天娇星辰官方作品资料",
+          "url": "https://allinagi.com.cn/ai-drama.html",
+          "role": "secondary"
+        },
+        {
+          "name": "天娇星辰官网创始人资料",
+          "url": "https://allinagi.com.cn/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/evening-10.webp",
+        "alt": "陈星官网肖像",
+        "credit": "资料图｜天娇星辰官网，创始人陈星",
+        "sourcePage": "https://allinagi.com.cn/",
+        "retrievedFrom": "https://allinagi.com.cn/assets/images/instructor.jpg",
+        "retrievedAt": "2026-12-25T12:03:15+00:00"
+      }
+    }
+  ]
+}
