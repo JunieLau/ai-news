@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-25",
+  "note": "本期收录10条。12月25日约18:51（上海）核验 Tech Twitter 12月25日02:00 AM PT 的过去24小时主题快照，并以同一页面主题列表补充并列低位；按监测科技社群的 Posts 24h 降序，非整个X的总发帖量、人次或实时官方榜。Toolhype最新可读数据仍为12月24日，未当作今日数据重用。主题可交叉、不相加；每条代表帖解释一个相关动态，不代表全部帖子讨论该事件。相同计数并列，展示顺序仅用于阅读；原帖未核验者不列。配图9/10，不伪造缺图。",
+  "measurement": "https://www.techtwitter.com/twitter-trending",
+  "metricLabel": "帖 · 24h样本",
+  "stories": [
+    {
+      "posts": 13,
+      "trend": "Claude",
+      "headline": "Claude 节日额度翻倍继续受到关注",
+      "summary": "开发者 Theo 24日发帖提醒用户使用一次性额度重置。官方说明符合条件的计划在1月3日16:00 PT前使用量按一半计；一次性重置已于12月24日23:59 PT截止（上海25日15:59），与翻倍优惠不同，不适用于API。",
+      "post": "https://x.com/theo/status/2136193752117252340",
+      "primary": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+      "preview": {
+        "text": "Theo 分享限额使用经验；当前翻倍规则以官方帮助中心为准。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2136185751188668416/img/POOeMYeC-UqBukf-.jpg",
+        "imageLabel": "theo｜X 引用帖（theo）视频封面（静态）",
+        "alt": "Claude 节日额度翻倍继续受到关注，X 引用帖（theo）视频封面（静态）",
+        "image": "2026-12-25/x-a01.webp"
+      }
+    },
+    {
+      "posts": 8,
+      "trend": "Anthropic",
+      "headline": "Anthropic 试行前沿模型后继研究等待期",
+      "summary": "The Information 发帖回顾14天等待期；Anthropic公开的Model 8内部政策文件确认等待期间限制该模型参与后继能力研发，相关限制随后解除。这不是全行业暂停训练或正式监管。",
+      "post": "https://x.com/theinformation/status/2136220435100397790",
+      "primary": "https://assets.claude.com/cc7421e93110db606b0674a071fc50a947456496.pdf",
+      "preview": {
+        "text": "The Information 介绍试点及间歇式暂停的政策讨论。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://pbs.twimg.com/card_img/2135858058337153025/qD4oVNyq?format=jpg&name=800x419",
+        "imageLabel": "theinformation｜X 原帖关联报道链接卡图片",
+        "alt": "Anthropic 试行前沿模型后继研究等待期，X 原帖关联报道链接卡图片",
+        "image": "2026-12-25/x-a02.webp"
+      }
+    },
+    {
+      "posts": 7,
+      "trend": "ChatGPT",
+      "headline": "实时视频对话用于圣诞厨房协作",
+      "summary": "Greg Brockman 24日转发用户分享，用户称使用 iPhone Live Video 辅助准备圣诞餐超过两小时。既有 GPT-Live-1.2 支持实时视觉与语音对话；这是用户个人体验而非新发布或食品安全验证。",
+      "post": "https://x.com/gdb/status/2136165877812953337",
+      "primary": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "preview": {
+        "text": "Brockman 分享实时视频协助烹饪的用户案例。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2136094479790804992/img/UmBRMwZvCAVpLJul.jpg",
+        "imageLabel": "gdb｜X 引用帖（iambenslater）视频封面（静态）",
+        "alt": "实时视频对话用于圣诞厨房协作，X 引用帖（iambenslater）视频封面（静态）",
+        "image": "2026-12-25/x-a03.webp"
+      }
+    },
+    {
+      "posts": 6,
+      "trend": "GPT-6.3 Astra",
+      "headline": "Astra 被用于探索真实地理数据并制作地图",
+      "summary": "Ethan Mollick 分享一次自然语言数据可视化实验：要求模型找出有洞察力的美国地图，模型声称从大量道路段分析出俄亥俄州历史土地授予边界和道路方向的关联。分析与数据量未独立验证。",
+      "post": "https://x.com/emollick/status/2136151116970971512",
+      "primary": "https://www.techtwitter.com/tweet/bea40c4e-43e0-499c-abca-f857f7bf289d",
+      "preview": {
+        "text": "Mollick 展示提示方向与生成地图。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://pbs.twimg.com/media/HaUiEdpWQAAY-20.jpg?name=orig",
+        "imageLabel": "emollick｜X 原帖图片",
+        "alt": "Astra 被用于探索真实地理数据并制作地图，X 原帖图片",
+        "image": "2026-12-25/x-a04.webp"
+      }
+    },
+    {
+      "posts": 5,
+      "trend": "Opus 5.6",
+      "headline": "生成解释性视频时，先定义观众的认知背景",
+      "summary": "Anthropic 的 Alex Albert 分享提示建议：让模型将观看者视为对背景一无所知、只快速看一次的人，聚焦少量核心概念并留出重点句。这是个人制作经验，不是正式测评结果。",
+      "post": "https://x.com/alexalbert__/status/2136114693060313461",
+      "primary": "https://www.techtwitter.com/tweet/6598b326-3e4f-4e88-bfc1-df4872c5a7e5",
+      "preview": {
+        "text": "Alex Albert 分享让解释性视频更易懂的提示思路。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2135817256907292672/img/a--PcOziuyGiVqBS.jpg",
+        "imageLabel": "alexalbert__｜X 引用帖（bcherny）视频封面（静态）",
+        "alt": "生成解释性视频时，先定义观众的认知背景，X 引用帖（bcherny）视频封面（静态）",
+        "image": "2026-12-25/x-a05.webp"
+      }
+    },
+    {
+      "posts": 5,
+      "trend": "T3 Code",
+      "headline": "开发者分享 AI 代理介入 CI 维护的工作流",
+      "summary": "Theo 称自己使用 T3 Code 和 webhook 自动应对代码主分支 CI 失败。他提出将故障时长压至五分钟内的目标；这是个人项目经验，不能当作可靠性承诺。该热词样本来自同一作者的五条帖子。",
+      "post": "https://x.com/theo/status/2136175494228033739",
+      "primary": "https://www.techtwitter.com/tweet/4e7603f5-f0bf-41e5-bc79-b438be2d1cd5",
+      "preview": {
+        "text": "Theo 展示自身项目的 CI 自动化设计。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://pbs.twimg.com/media/HaU4SjYbwAAAIrK.jpg?name=orig",
+        "imageLabel": "theo｜X 原帖图片",
+        "alt": "开发者分享 AI 代理介入 CI 维护的工作流，X 原帖图片",
+        "image": "2026-12-25/x-a06.webp"
+      }
+    },
+    {
+      "posts": 4,
+      "trend": "Claude Code",
+      "headline": "远程开发工具体验引发用户比较",
+      "summary": "X 用户 Crémieux 更新了此前比较 Antigravity、Claude Code 和 Codex 远程使用体验的观点，称现在更喜欢 Claude Code。它是单一用户的主观经验，不是通用性能或可靠性排名。",
+      "post": "https://x.com/cremieuxrecueil/status/2136233053265555879",
+      "primary": "https://www.techtwitter.com/tweet/9617b1a4-37ab-470d-977e-134ccddb017f",
+      "preview": {
+        "text": "用户修改了自己此前的远程访问体验评价。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖"
+      }
+    },
+    {
+      "posts": 4,
+      "trend": "Codex",
+      "headline": "创作者演示为已有 NASA 画面制作声音",
+      "summary": "OpenAI 团队成员分享一段使用现有 NASA 影像的声音制作案例，称通过 Codex、GPT-6.3 Astra 与新声音模型生成41个音效。它是配音效的案例，不是生成原始影像，也未独立试听验证。",
+      "post": "https://x.com/reach_vb/status/2136121439979700497",
+      "primary": "https://www.techtwitter.com/tweet/7076626b-b791-4d43-bbf9-355fdbda62cf",
+      "preview": {
+        "text": "作者发帖称该片段的41个声音由新工作流生成。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2136120464946626561/img/mj6NyTN2WzOnsZkz.jpg",
+        "imageLabel": "reach_vb｜X 原帖视频封面（静态）",
+        "alt": "创作者演示为已有 NASA 画面制作声音，X 原帖视频封面（静态）",
+        "image": "2026-12-25/x-a08.webp"
+      }
+    },
+    {
+      "posts": 4,
+      "trend": "Gemini",
+      "headline": "Gemini 4 医学能力研究发布引发讨论",
+      "summary": "Demis Hassabis 24日介绍已提交的预印本，研究包含12组基准共11,359项任务以及六项合作研究，覆盖临床和医学科研等场景。研究也发现事实与规划缺口，仍需核对来源和临床人员监督，不代表获准独立诊疗。",
+      "post": "https://x.com/SRSchmidgall/status/2136167335815975090",
+      "primary": "https://arxiv.org/abs/2612.38225",
+      "preview": {
+        "text": "Hassabis 分享论文及评估范围。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://pbs.twimg.com/media/HaUv0QmasAA7V_X.jpg?name=orig",
+        "imageLabel": "SRSchmidgall｜X 原帖图片",
+        "alt": "Gemini 4 医学能力研究发布引发讨论，X 原帖图片",
+        "image": "2026-12-25/x-a09.webp"
+      }
+    },
+    {
+      "posts": 4,
+      "trend": "OpenRouter",
+      "headline": "OpenRouter MCP 在兼容客户端显示生成媒体",
+      "summary": "OpenRouter 官方称通过 MCP Apps 支持在兼容的 Claude、Ori 等客户端中直接显示视频、图片、音频和异步任务结果。具体支持取决于客户端和账号，公告不是所有工具的统一体验。",
+      "post": "https://x.com/OpenRouter/status/2136202696961171615",
+      "primary": "https://openrouter.ai/mcp",
+      "preview": {
+        "text": "OpenRouter 官方公布生成媒体在聊天界面中的展示能力。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://pbs.twimg.com/media/HaVQrqCa4AAz-f1.jpg?name=orig",
+        "imageLabel": "OpenRouter｜X 原帖图片",
+        "alt": "OpenRouter MCP 在兼容客户端显示生成媒体，X 原帖图片",
+        "image": "2026-12-25/x-a10.webp"
+      }
+    }
+  ]
+}
