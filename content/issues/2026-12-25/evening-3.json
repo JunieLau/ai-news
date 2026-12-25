@@ -1,0 +1,443 @@
+{
+  "issueDate": "2026-12-25",
+  "sequence": 3,
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-25T20:40:00+08:00",
+  "retrievedThrough": "2026-12-25T20:40:00+08:00",
+  "slot": "20:00",
+  "slotNote": "2026-12-25 电影晚报第三期。补入当天第一期已上线、但仍在新鲜窗口且此前几天未报的 Netflix《Cliff Booth》流媒体改镜与细田守访谈；不覆盖第一期和第二期。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "12月25日电影晚报第三期：10条、7条主推。覆盖 Amazon 放弃发行《Artificial》的新披露、沙鲁克·汗《King》的生成式 AI 争议、Netflix 版《Cliff Booth》争议马车镜头改动、AI 短剧撞脸与同质化，以及村田雄介、细田守对 AI 影像的表态。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-25-3-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "AMAZON",
+      "headline": "《华尔街日报》：Amazon 放弃发行 OpenAI 题材电影《Artificial》，此前 CEO Andy Jassy 看过片",
+      "standfirst": "Jassy 看片后与制片负责人讨论另寻发行方，影片随后由 Neon 接手，12 月 25 日在纽约、洛杉矶限定上映。",
+      "paragraphs": [
+        "《华尔街日报》报道，Amazon MGM Studios 决定放弃发行 Luca Guadagnino 执导、Andrew Garfield 饰演 Sam Altman 的《Artificial》。报道称，CEO Andy Jassy 看过一个剪辑版本后，与 Prime Video 负责人 Mike Hopkins 讨论为影片另寻出路，之后影片卖给独立发行商 Neon。",
+        "报道称影片把 Altman 塑造成不诚实、善于操纵的形象，而 Amazon 与 OpenAI 的合作同期加深：OpenAI 同意在 Amazon 云上投入 380 亿美元，Amazon 随后同意向 OpenAI 投资最高 500 亿美元。影片制作成本约 4500 万美元。",
+        "这是此前报道之外的新事实：12 月 24 日晚报报道的是 Guadagnino 谈影片圣诞上映，未涉及 Jassy 看片。"
+      ],
+      "whyItMatters": "一部关于 AI 公司的电影，其发行去向被指与平台母公司 CEO 看片有关，把科技巨头与内容发行之间的利益关系推到台前。影片恰在圣诞档进入院线。",
+      "figures": [
+        "制作成本约 4500 万美元；Neon 前期不付版权费，但须投入超过 1000 万美元做营销发行。",
+        "美国 12 月 25 日纽约、洛杉矶限定上映，1 月 8 日全美扩映。"
+      ],
+      "caveats": [
+        "WSJ 并未说 Jassy 直接下令放弃发行，也未说 OpenAI 提出要求。Hopkins 此前给出的理由是成片“没有完全达到预期”。Altman 曾否认介入。"
+      ],
+      "publishedAt": "2026-12-24T21:30:00+08:00",
+      "publishedAtNote": "WSJ 于 2026-12-24 报道；The Hollywood Reporter 标注 2026-12-24 8:30am，按美东时间约合 21:30 Asia/Shanghai。",
+      "sources": [
+        {
+          "name": "The Wall Street Journal",
+          "url": "https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672",
+          "role": "primary"
+        },
+        {
+          "name": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/amazon-dropped-artificial-movie-after-ceo-andy-jassy-watched-1236783662/",
+          "role": "secondary"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1062667/amazon-reportedly-dropped-its-sam-altman-movie-after-ceo-andy-jassy-watched-it",
+          "role": "secondary"
+        },
+        {
+          "name": "TNW",
+          "url": "https://thenextweb.com/news/amazon-artificial-openai-film-jassy-watched",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/evening-2-01.webp",
+        "alt": "Amazon CEO Andy Jassy 在蓝色背景的台上讲话。",
+        "credit": "The Hollywood Reporter 报道配图，Noah Berger/Getty Images for Amazon Web Services；当事人资料照，非看片现场",
+        "sourcePage": "https://www.hollywoodreporter.com/movies/movie-news/amazon-dropped-artificial-movie-after-ceo-andy-jassy-watched-1236783662/",
+        "retrievedFrom": "https://www.hollywoodreporter.com/wp-content/uploads/2025/02/GettyImages-2188101054.jpg?w=1296&h=730&crop=1",
+        "retrievedAt": "2026-12-25T12:24:00Z"
+      }
+    },
+    {
+      "id": "2026-12-25-3-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "KING",
+      "headline": "Variety 影评指沙鲁克·汗圣诞档电影《King》大量使用生成式 AI 场面，并称部分场面照搬好莱坞动作片",
+      "standfirst": "影评称影片后段在背景乃至整段场面中使用生成式 AI，并指若干场面在节奏和构图上取自《Mission: Impossible》与《Iron Man 2》。",
+      "paragraphs": [
+        "Variety 影评人 Siddhant Adlakha 评论 Siddharth Anand 执导、沙鲁克·汗主演的圣诞档电影《King》，称影片后段不仅在背景、而且在整段场面中使用“畸形、观感丑陋的生成式 AI”，这些画面“与其说在运动，不如说在变形”。",
+        "影评还称，若干 AI 场面在节奏和构图上似乎直接取自前两部《Mission: Impossible》和《Iron Man 2》，并称之为“严重的伦理越界”。"
+      ],
+      "whyItMatters": "宝莱坞顶级明星的圣诞档大片被主流影评直接点名使用生成式 AI，并涉及场面照搬的指控，让院线大片的 AI 使用成为普通观众也会讨论的话题。",
+      "figures": [
+        "片长 197 分钟；Variety 于 2026-12-23 在纽约 AMC Empire 25 看片。"
+      ],
+      "caveats": [
+        "关于生成式 AI 及场面照搬的说法来自 Variety 影评人的判断，片方 Red Chillies Entertainment 未就此回应。"
+      ],
+      "publishedAt": "2026-12-25T00:33:00+08:00",
+      "publishedAtNote": "Variety 标注 Dec 24, 2026 8:33am PT，换算为 2026-12-25 00:33 Asia/Shanghai。",
+      "sources": [
+        {
+          "name": "Variety 影评",
+          "url": "https://variety.com/2026/film/news/king-review-1236984165/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/evening-2-02.webp",
+        "alt": "电影《King》海报，沙鲁克·汗站在火焰圆环前。",
+        "credit": "Variety 影评页刊载的《King》官方海报，Red Chillies Entertainment/Marflix Pictures",
+        "sourcePage": "https://variety.com/2026/film/news/king-review-1236984165/",
+        "retrievedFrom": "https://variety.com/wp-content/uploads/2026/12/SRK-King-poster.jpg?w=1000&h=667&crop=1",
+        "retrievedAt": "2026-12-25T12:24:00Z"
+      }
+    },
+    {
+      "id": "2026-12-25-3-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "STREAMING EDIT",
+      "headline": "Netflix上线《克里夫·布斯》后，争议马车镜头中两名乘客被移除",
+      "standfirst": "流媒体版本更改镜头，AI后期制作争议仍没有完整解释。",
+      "paragraphs": [
+        "12月23日《The Further Mis-Adventures of Cliff Booth》在Netflix上线。影视行业媒体What’s on Netflix对比院线版和流媒体版画面，发现此前倒着坐在马车上的两名人物已经消失，而马车与马匹仍在。该镜头在此前预告片和院线放映后引起观众对AI画面错误的讨论。",
+        "导演大卫·芬奇此前承认电影部分后期使用AI进行口型处理等，但尚未公开具体解释这段马车镜头的制作方法及改动原因。另有World of Reel、Martin Cid等报道对比结果。"
+      ],
+      "whyItMatters": "成片的公开修改说明流媒体发行可以在院线之后继续修正镜头；对于专业AI项目，细微的物理与空间错误也可能损害观众对整个作品的信任。",
+      "caveats": [
+        "不能据此认定该镜头是全AI生成，也没有Netflix或芬奇确认改动的原因。"
+      ],
+      "figures": [
+        "12月23日流媒体上线",
+        "争议镜头移除2名人物"
+      ],
+      "publishedAt": "2026-12-23T21:15:00+08:00",
+      "publishedAtNote": "12月23日08:15美国东部时间（上海21:15）报道；23日另有独立报道。",
+      "sources": [
+        {
+          "name": "What’s on Netflix画面对照",
+          "url": "https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-ai-shot-edited/",
+          "role": "primary"
+        },
+        {
+          "name": "World of Reel",
+          "url": "https://www.worldofreel.com/blog/2026/12/23/cliff-booth-is-now-on-netflix-ai-wagon-shot-has-been-quietly-fixed",
+          "role": "secondary"
+        },
+        {
+          "name": "Martin Cid Magazine",
+          "url": "https://www.martincid.com/movies/cliff-booth-netflix-wagon-shot-ai/",
+          "role": "secondary"
+        },
+        {
+          "name": "Netflix官方影片资料",
+          "url": "https://www.netflix.com/tudum/articles/the-further-mis-adventures-of-cliff-booth-photos-plot",
+          "role": "secondary"
+        },
+        {
+          "name": "Variety早前导演采访",
+          "url": "https://au.variety.com/2026/film/news/david-fincher-explains-ai-use-cliff-booth-42928/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/evening-03.webp",
+        "alt": "新版空马车画面",
+        "credit": "Netflix / What’s on Netflix｜新版马车镜头报道配图",
+        "sourcePage": "https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-ai-shot-edited/",
+        "retrievedFrom": "https://www.whats-on-netflix.com/wp-content/uploads/2026/12/b69ab630-e8ed-417f-b342-4803357b7ed0-1053x720.jpg",
+        "retrievedAt": "2026-12-25T12:02:56+00:00"
+      }
+    },
+    {
+      "id": "2026-12-25-3-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "LIKENESS",
+      "headline": "AI 短剧《傻柱的逆袭》角色被指撞脸朱一龙、何冰，即梦客服称相似参考图可能不会被拦截",
+      "standfirst": "发布账号称参考图并不像，是交给即梦后个别镜头更像；两位演员暂未回应。",
+      "paragraphs": [
+        "大皖新闻报道，抖音上的 AI 短剧《傻柱的逆袭》中，角色“许大茂”在部分镜头里与演员朱一龙十分相似，主角“何雨柱”也被网友指与演员何冰有些相似。该剧几天前开始发布，截至 12 月 24 日下午 4:30 已更新至第 20 集，多数视频点赞破万。",
+        "发布账号回应称：“我的参考图根本就不像，是交给即梦AI之后，有的个别镜头会像一点。”即梦 AI 客服 12 月 24 日表示，用户拿明星的脸生成图片或视频会被拦截，但如果参考图只是与明星有点相似、并非非常像，则可能不会拦截。",
+        "抖音客服称，平台会审核题材、画面等内容，并要求 AI 微短剧添加提示标识；针对 AI 角色肖像问题设有侵权举报入口。截至发稿，朱一龙、何冰暂未回应。"
+      ],
+      "whyItMatters": "明星脸被 AI 短剧“撞脸”再次引发肖像权讨论，平台客服承认相似但不完全相像的参考图可能漏过拦截，说明现有防护仍有空隙。",
+      "figures": [
+        "截至 12 月 24 日下午 4:30 更新至第 20 集；发布账号粉丝超 6 万，该剧最高一条视频点赞超 4 万。"
+      ],
+      "caveats": [
+        "“撞脸”是网友和记者的观感描述，报道未认定构成侵权；演员本人尚未回应。"
+      ],
+      "publishedAt": "2026-12-24T19:59:00+08:00",
+      "publishedAtNote": "大皖新闻微博发布时间 2026-12-24 19:59（Asia/Shanghai）。",
+      "sources": [
+        {
+          "name": "大皖新闻（新浪）",
+          "url": "https://www.sina.cn/news/detail/5379740698940839.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/evening-2-03.webp",
+        "alt": "《傻柱的逆袭》抖音播放页截图，一名男子面向背对镜头的女子。",
+        "credit": "大皖新闻微博配图，《傻柱的逆袭》抖音播放页截图",
+        "sourcePage": "https://www.sina.cn/news/detail/5379740698940839.html",
+        "retrievedFrom": "https://wx4.sinaimg.cn/large/001Uy0Wggy1ikc7qugviwj60u011i44b02.jpg",
+        "retrievedAt": "2026-12-25T12:24:00Z"
+      }
+    },
+    {
+      "id": "2026-12-25-3-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "AI DRAMA",
+      "headline": "极目调查：多部 AI 短剧剧情、人物姓名和台词一字不差",
+      "standfirst": "非独占 IP 授权、按原文批量改编和低价二创，被指是雷同短剧批量出现的原因之一。",
+      "paragraphs": [
+        "极目新闻调查发现，多部 AI 短剧不仅剧情套路一致，人物姓名、旁白和台词也一字不差。观众反映悬疑短剧《流浪汉消失那天，我辞职跑路了》在某平台有十几个雷同版本；“6000 万元项目与 5 万元招待费”题材也至少有三部“孪生剧”。",
+        "报道将原因归于小说 IP 非独占授权、按原文批量改编、同一原创剧本卖给多家制作方，以及低价搬运二创。一名从业者称，一部 50 集短剧从获取剧本到形成二创剧本约 100 至 200 元，再生成短剧约 2000 元。",
+        "红果短剧客服 12 月 22 日表示，不同制作公司分别购买同一小说版权再改编，“目前应该不算违规”。"
+      ],
+      "whyItMatters": "观众反复刷到同一套剧情和台词，直接影响观看体验；平台对“同一 IP 多家改编”的口径，也关系到同质化内容能否被约束。",
+      "figures": [
+        "一部悬疑短剧被指有十几个雷同版本；50 集短剧二创剧本约 100 至 200 元，生成短剧约 2000 元。"
+      ],
+      "caveats": [
+        "红果客服同时表示对台词相同的具体规则不太了解，并称发现违规会下架；该说法是客服口径，不是平台正式规则文本。"
+      ],
+      "publishedAt": "2026-12-24T20:54:00+08:00",
+      "publishedAtNote": "极目新闻经搜狐发布，时间 2026-12-24 20:54（Asia/Shanghai）。",
+      "sources": [
+        {
+          "name": "极目新闻（搜狐）",
+          "url": "https://www.sohu.com/a/1119415744_121284943",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/evening-2-04.webp",
+        "alt": "极目调查封面图，标题“剧情人物雷同 台词一字不差”，下方排列多部短剧封面。",
+        "credit": "极目新闻报道配图",
+        "sourcePage": "https://www.sohu.com/a/1119415744_121284943",
+        "retrievedFrom": "https://q9.itc.cn/q_70/images03/20261224/3097e189ad094e738c603123aa75a603.png",
+        "retrievedAt": "2026-12-25T12:24:00Z"
+      }
+    },
+    {
+      "id": "2026-12-25-3-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "AI FILM",
+      "headline": "《持械入宋》导演何秀山透露将开发同名 AI 电影，最快明年暑期上映",
+      "standfirst": "李东珅同时表示，明年将推出《红楼梦》IP 精品长剧集，并与芒果 TV 共同开发 AI 电影。",
+      "paragraphs": [
+        "新浪娱乐“新浪潮 talk”圆桌预告中，《持械入宋》导演何秀山独家透露，未来还将把《持械入宋》搬上大银幕，预计最快明年暑期档上映。",
+        "AI 长剧《后西游记》导演李东珅表示，明年将推出《红楼梦》IP 的精品长剧集，并和芒果 TV 共同开发 AI 电影，希望能在暑期档上映。完整对谈定于 12 月 28 日上线。",
+        "这是原剧导演谈《持械入宋》同名电影，不同于此前已报道的华谊兄弟与《持械入宋》总策划合作的《狄仁杰之持械入唐》。"
+      ],
+      "whyItMatters": "爆款 AI 短剧团队开始把同一 IP 推向大银幕和长剧，AI 内容从短剧流量走向院线与长视频的路径更具体了。",
+      "figures": [
+        "同名 AI 电影预计最快明年暑期档上映；完整对谈 12 月 28 日上线。"
+      ],
+      "caveats": [
+        "目前是导演在对谈预告中的透露，尚未公布立项、投资方或定档信息。"
+      ],
+      "publishedAt": "2026-12-24T14:00:00+08:00",
+      "publishedAtNote": "新浪娱乐发布，新浪香港转载页标注 12月24日 14:00（Asia/Shanghai）。",
+      "sources": [
+        {
+          "name": "新浪娱乐（新浪香港转载）",
+          "url": "https://portal.sina.com.hk/entertainment/weibosinaent/2026/12/24/2024565/%e6%8c%81%e6%a2%b0%e5%85%a5%e5%ae%8b%e9%82%84%e5%b0%87%e9%96%8b%e7%99%bc%e5%90%8c%e5%90%8dai%e9%9b%bb%e5%bd%b1/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/evening-2-05.webp",
+        "alt": "新浪潮 talk 海报，标题“AI影视如何让观众持续买单？”，下方为四位对谈嘉宾。",
+        "credit": "新浪娱乐报道配图，新浪潮 talk 海报",
+        "sourcePage": "https://portal.sina.com.hk/entertainment/weibosinaent/2026/12/24/2024565/%e6%8c%81%e6%a2%b0%e5%85%a5%e5%ae%8b%e9%82%84%e5%b0%87%e9%96%8b%e7%99%bc%e5%90%8c%e5%90%8dai%e9%9b%bb%e5%bd%b1/",
+        "retrievedFrom": "https://wx1.sinaimg.cn/large/001Na93Ily1ikbx9jvft4j60u01hcx6p02.jpg",
+        "retrievedAt": "2026-12-25T12:24:00Z"
+      }
+    },
+    {
+      "id": "2026-12-25-3-evening-07",
+      "rank": 7,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "MURATA",
+      "headline": "《一拳超人》作画村田雄介谈 AI 生成视频：问题虽多，作为影像技术品质惊人",
+      "standfirst": "他在 X 发帖称 AI 视频仍处于发展途中，并表示会不禁想象 AI 能走多远。",
+      "paragraphs": [
+        "《一拳超人》作画村田雄介 12 月 25 日在 X 发帖：“AIによる生成動画が話題ですね。多くの問題はあるにせよ、映像技術としてはすさまじいクオリティで目を見張ります。”意思是 AI 生成视频正成为话题，尽管存在许多问题，作为影像技术其品质惊人。",
+        "他接着说，AI 仍完全处于发展途中，让人不禁想象它能走多远。随后他在同一串回复中延伸谈到奇点等话题。该帖截至核查时约有 82.5 万次浏览。"
+      ],
+      "whyItMatters": "知名漫画家公开评价 AI 视频的画面品质，同时没有回避问题，这类创作者表态容易在动画和影视观众中引发讨论。",
+      "figures": [
+        "截至核查时约 82.5 万次浏览、约 3589 个赞、约 302 次转发。"
+      ],
+      "caveats": [
+        "帖文没有指明他观看的是哪一条 AI 视频，也没有附带视频。"
+      ],
+      "publishedAt": "2026-12-25T11:58:57+08:00",
+      "publishedAtNote": "村田雄介 X 帖发布时间 2026-12-25T03:58:57Z，换算为 11:58 Asia/Shanghai。",
+      "sources": [
+        {
+          "name": "村田雄介 X 帖",
+          "url": "https://x.com/NEBU_KURO/status/2136310705536237836",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "村田雄介的原帖为纯文字，没有附图，未用头像或其他无关图片替代。"
+      }
+    },
+    {
+      "id": "2026-12-25-3-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "DIRECTOR PERSPECTIVE",
+      "headline": "日本导演细田守谈AI创意与合作：生成大量点子不等于找到作者动机",
+      "standfirst": "知名动画导演支持把AI用于繁琐工作，但不愿把创意判断外包。",
+      "paragraphs": [
+        "12月24日日本ITmedia刊发对《穿越时空的少女》《未来的未来》导演细田守的采访。细田表示尝试让AI提出企划点子，结果并非因为质量一定差，而是这些点子没有与自己作为作者的创作动机关联，因此缺少真正的兴趣。",
+        "他认为社交平台的一些Seedance影像已令人惊讶，但一个导演加AI并不意味着创作团队失去价值。不同人才共同工作产生的结果仍是其创作乐趣的重要部分。他也谈及美国电影艺术与科学学院内部对于AI动画资格的争议。"
+      ],
+      "whyItMatters": "模型生成大量方案之后，什么值得拍、为什么值得拍仍需要创作者的经验与动机，这也让协作方式而非纯粹生成速度成为行业分歧。",
+      "caveats": [
+        "这是细田守个人观察，不能据此宣称奥斯卡已发布新规则或所有AI创作均被排除。"
+      ],
+      "figures": [
+        "12月24日新采访",
+        "奥斯卡提名导演观点"
+      ],
+      "publishedAt": "2026-12-24T06:00:00+08:00",
+      "publishedAtNote": "日本当地12月24日07:00发布（上海06:00），访谈缘于10月峰会。",
+      "sources": [
+        {
+          "name": "ITmedia原创专访",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html",
+          "role": "primary"
+        },
+        {
+          "name": "采访第二页",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/24/news013_2.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/evening-08.webp",
+        "alt": "细田守导演采访肖像",
+        "credit": "ITmedia｜河嶌太郎摄，细田守采访照片",
+        "sourcePage": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html",
+        "retrievedFrom": "https://image.itmedia.co.jp/business/articles/2612/24/hoso_1.jpg",
+        "retrievedAt": "2026-12-25T12:02:56+00:00"
+      }
+    },
+    {
+      "id": "2026-12-25-3-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "HONGGUO",
+      "headline": "红果 AI 漫剧综艺《重启吧！浪漫旅行》定档 12 月 25 日开播，网友吐槽“八个人两张脸”",
+      "standfirst": "节目预约人数已突破 5.2 万，四部人气短剧 IP 的八位主角联动出演。",
+      "paragraphs": [
+        "红果短剧预热的 AI 漫剧综艺《重启吧！浪漫旅行》定档 12 月 25 日开播，预约人数已突破 5.2 万。节目设定为四部人气短剧 IP 联动，八位男女主角散落南京，记忆清零后靠旧物线索重新相认。",
+        "红果预约评论区多为期待；另一家文娱社区吐槽更多，有网友说角色“长得都一样”，也有人认为这是“完全是剧本恋综”。"
+      ],
+      "whyItMatters": "短剧平台把热门 IP 联动和恋爱综艺形式结合，开播前就出现对 AI 角色同质化的吐槽，是观察观众是否接受 AI 综艺的一个样本。",
+      "figures": [
+        "预约人数突破 5.2 万；四部短剧 IP、八位主角。"
+      ],
+      "caveats": [
+        "报道发布于开播前，尚未有开播后的观看数据或平台回应。"
+      ],
+      "publishedAt": "2026-12-24T17:09:00+08:00",
+      "publishedAtNote": "三言科技经网易发布，时间 2026-12-24 17:09（Asia/Shanghai）。",
+      "sources": [
+        {
+          "name": "三言科技（网易）",
+          "url": "https://www.163.com/dy/article/LEU9BTMC0519U3I5.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/evening-2-07.webp",
+        "alt": "红果《重启吧！浪漫旅行》预约页截图，显示节目信息和嘉宾形象。",
+        "credit": "三言科技报道配图，红果预约页截图",
+        "sourcePage": "https://www.163.com/dy/article/LEU9BTMC0519U3I5.html",
+        "retrievedFrom": "http://dingyue.ws.126.net/2026/1224/a2c3e73aj00tqjktb00jjd000u000vbg.jpg",
+        "retrievedAt": "2026-12-25T12:24:00Z"
+      }
+    },
+    {
+      "id": "2026-12-25-3-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "AI LABEL",
+      "headline": "钱江晚报实测：最低 5 元可抹去 AI 视频标识，上传 4 个平台中 2 个未能识别",
+      "standfirst": "记者支付 5 元后，画面中的 AI 生成提示和元数据中的相关字段都被去除。",
+      "paragraphs": [
+        "钱江晚报记者用合规工具生成“双标识齐全”的 AI 视频，在二手交易平台花 5 元请卖家处理。十几分钟后，画面中“视频由AI生成”的提示被抹除，元数据里与 AI 生成相关的字段也被删除或替换。",
+        "记者把处理后的视频上传到 4 个平台，且均选择不添加自主声明。其中 2 个平台触发风险提示并标注含 AI 生成内容，另 2 个未能识别。报道称，市场上此类服务标价约 1 元至 9.9 元。",
+        "《人工智能生成合成内容标识办法》规定，任何组织和个人不得恶意删除、篡改、伪造、隐匿生成合成内容标识，也不得为他人实施上述行为提供工具或服务。"
+      ],
+      "whyItMatters": "几元钱就能去掉 AI 标识，而部分平台识别不出来，普通观众更难分辨眼前的视频是不是 AI 生成。",
+      "figures": [
+        "实测支付 5 元；上传 4 个平台，2 个标注含 AI 生成内容，2 个未能识别。"
+      ],
+      "caveats": [
+        "报道未点名这 4 个平台；测试素材是记者自制的模拟监控画面。"
+      ],
+      "publishedAt": "2026-12-24T11:29:00+08:00",
+      "publishedAtNote": "钱江晚报经搜狐发布，时间 2026-12-24 11:29（Asia/Shanghai）。",
+      "sources": [
+        {
+          "name": "钱江晚报（搜狐）",
+          "url": "https://www.sohu.com/a/1119165481_121627717",
+          "role": "primary"
+        },
+        {
+          "name": "大河财立方转载",
+          "url": "https://dahecube.com/live/915192.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-25/evening-2-08.webp",
+        "alt": "测试视频去除 AI 标识前后对比，上方画面带“视频由AI生成”提示，下方同一画面的提示已消失。",
+        "credit": "钱江晚报报道配图“AI标识去除前后对比”",
+        "sourcePage": "https://www.sohu.com/a/1119165481_121627717",
+        "retrievedFrom": "https://q1.itc.cn/q_70/images03/20261224/7a2d10f9b8384e9eb9796700021d321f.jpeg",
+        "retrievedAt": "2026-12-25T12:24:00Z"
+      }
+    }
+  ]
+}
