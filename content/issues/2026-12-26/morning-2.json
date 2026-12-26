@@ -1,0 +1,520 @@
+{
+  "issueDate": "2026-12-26",
+  "edition": "morning",
+  "sequence": 2,
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-26T09:03:40+08:00",
+  "retrievedThrough": "2026-12-26T09:03:40+08:00",
+  "slot": "10:00",
+  "slotNote": "北京时间09:00档采写；同日2.0单独追加，首版不变。",
+  "title": "AI新闻速报",
+  "editorsNote": "12月26日综合早报2.0，回看48小时并优先24小时，10条（国内5条、海外5条），6条建议发送。跨期重复允许但不冒充新发生，同一期按事件去重。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-26-2-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "AI CHIP EXPORTS",
+      "headline": "特朗普称将签署先进AI芯片出口限制法案，中方警告将采取反制",
+      "standfirst": "美国国会已通过法案，总统表态并不等于正式签署。",
+      "paragraphs": [
+        "路透社12月24日报道，美国总统特朗普在圣诞前夕表示，将签署收紧中国获取美国先进人工智能芯片的法案。此前国会已通过该立法，议案拟强化出口许可的国会监督、芯片追踪及相关制造设备管制。特朗普称仍希望美国维持芯片出口竞争力。12月25日外交部例行记者会上，中方明确反对该法案，称如果实施将影响全球半导体供应链及国际AI合作。中美本周同意将贸易休战延长六个月，但这一安排与先进芯片出口规则不是一回事。"
+      ],
+      "whyItMatters": "算力采购、跨境云服务和模型训练的成本与可用性，将取决于后续实际生效的规则。",
+      "figures": [
+        "拟延长贸易休战6个月；法案众议院表决331票赞成、0票反对。"
+      ],
+      "caveats": [
+        "截至本期截稿，已核实总统表态，未核实正式签署生效；具体适用范围仍待最终规则。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "路透12月24日报道，外交部12月25日回应；不把表态写成已签署。",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters 释疑",
+          "url": "https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25/",
+          "role": "secondary"
+        },
+        {
+          "name": "中国外交部",
+          "url": "https://www.mfa.gov.cn/fyrbt_673021/jzhsl_673025/202612/t20261225_12086538.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "Fox Business",
+          "url": "https://www.foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation",
+          "role": "secondary"
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/morning-2-01.webp",
+        "alt": "12月25日外交部发言人郭嘉昆主持例行记者会",
+        "credit": "中国外交部｜当日记者会现场",
+        "sourcePage": "https://www.mfa.gov.cn/fyrbt_673021/jzhsl_673025/202612/t20261225_12086538.shtml",
+        "retrievedFrom": "https://www.mfa.gov.cn/fyrbt_673021/jzhsl_673025/202612/W020261225640109796499.jpg",
+        "retrievedAt": "2026-12-26T01:03:40Z"
+      }
+    },
+    {
+      "id": "2026-12-26-2-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "BYTEDANCE SEED",
+      "headline": "字节跳动Seed原负责人吴永辉据报将离职，CEO已兼管模型研发",
+      "standfirst": "多家媒体从独立知情人士处获悉人事变动，但公司未公开确认。",
+      "paragraphs": [
+        "澎湃新闻12月25日报道，曾任谷歌DeepMind研究副总裁的吴永辉将离开字节跳动大模型团队Seed。据报道，他出于个人与家庭考虑，计划返回美国硅谷。每日经济新闻也从知情人士处获得相关消息。吴永辉2025年2月加入字节后负责基础模型研究，此前在谷歌任职近17年。澎湃称12月8日的组织调整中，CEO梁汝波已兼管Seed Model。与此同时，火山引擎此前披露豆包模型日均调用量达到400万亿Token，即模型处理文本等所用的基本单位。"
+      ],
+      "whyItMatters": "字节的模型研发和商业化已成为核心业务，关键研究人员的去留与管理结构值得关注。",
+      "figures": [
+        "2025年2月加入；此前在谷歌约17年；豆包日均400万亿Token为公司此前披露。"
+      ],
+      "caveats": [
+        "离职尚未获字节官方确认；不能由人员变动推断模型研发结果或整个团队的表现。"
+      ],
+      "publishedAt": "2026-12-25T08:01:00+08:00",
+      "publishedAtNote": "澎湃新闻12月25日08:01发布，报道核实发生于24日。",
+      "sources": [
+        {
+          "name": "澎湃新闻",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34780711",
+          "role": "primary"
+        },
+        {
+          "name": "每日经济新闻",
+          "url": "https://www.nbd.com.cn/articles/2026-12-25/4687032.html",
+          "role": "secondary"
+        },
+        {
+          "name": "联合早报",
+          "url": "https://www.zaobao.com.sg/news/china/story20261225-10204999",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/morning-2-02.jpg",
+        "alt": "字节跳动上海办公室玻璃门上的公司标识，非本次人事现场",
+        "credit": "资料图｜联合早报 / 路透社档案照片",
+        "sourcePage": "https://www.zaobao.com.sg/news/china/story20261225-10204999",
+        "retrievedFrom": "https://cassette.sphdigital.com.sg/image/zaobao/11218a25f76a05223aced8a4093eaa159390f3af7fee5fc239ffad51c51f4a1b",
+        "retrievedAt": "2026-12-26T00:10:00Z"
+      }
+    },
+    {
+      "id": "2026-12-26-2-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "NEW YORK",
+      "headline": "纽约州签署数据中心新法，超大型项目须与社区签订利益协议",
+      "standfirst": "算力扩张开始面临能源、供水、地方听证与成本分摊约束。",
+      "paragraphs": [
+        "纽约州参议员Kristen Gonzalez于12月24日确认，州长已于前一晚签署负责任数据中心发展法。议员表示，法案延长并扩大限制新建大型数据中心的安排至2027年底，并为峰值电力负荷达36兆瓦的项目引入公开听证及社区利益协议。Newsday报道，达到相应门槛的项目还要向社区基金缴纳按用电规模计算的资金。法律同时将数据中心划作新的电力客户类别，意在避免设施耗电成本转嫁给普通居民。州内仍有不同门槛与例外，不能把它理解为所有AI设施全面禁止。"
+      ],
+      "whyItMatters": "数据中心并非只由显卡和资本决定；电力、社区协商和公共资源将直接约束建设速度。",
+      "figures": [
+        "36兆瓦（MW）门槛；议员称暂停措施延至2027年底；媒体报道社区基金至少100万美元/MW。"
+      ],
+      "caveats": [
+        "适用于纽约州特定规模的新建项目；不同条款和现存项目的适用性有区别。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "纽约州参议院议员12月24日公布签署消息；Newsday、Bloomberg同日独立报道。",
+      "sources": [
+        {
+          "name": "纽约州参议院",
+          "url": "https://www.nysenate.gov/newsroom/press-releases/2026/kristen-gonzalez/statement-senator-kristen-gonzalez-signing",
+          "role": "primary"
+        },
+        {
+          "name": "纽约州州长办公室",
+          "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+          "role": "secondary"
+        },
+        {
+          "name": "Newsday",
+          "url": "https://newsday.atexcloud.io/long-island/politics/hochul-data-centers-tq6qxggw",
+          "role": "secondary"
+        },
+        {
+          "name": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/daily-tax-report-state/hochul-signs-sweeping-data-center-measure-in-new-york",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/morning-2-03.jpg",
+        "alt": "纽约州州长办公室新闻稿配图：数据中心机柜通道资料图，并非本次签约现场",
+        "credit": "官方新闻稿配图｜纽约州州长办公室",
+        "sourcePage": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+        "retrievedFrom": "https://www.governor.ny.gov/sites/default/files/2026-07/datacenters.jpg",
+        "retrievedAt": "2026-12-25T00:15:26Z"
+      }
+    },
+    {
+      "id": "2026-12-26-2-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "SOFTBANK",
+      "headline": "彭博称软银暂停SB Energy上市计划，5000亿美元算力项目融资面临考验",
+      "standfirst": "项目分期建设计划仍在推进，上市安排据报暂缓。",
+      "paragraphs": [
+        "彭博12月25日援引知情人士报道，软银已暂缓旗下SB Energy上市计划。该子公司负责推进美国俄亥俄州大型数据中心园区，投资设想约5000亿美元，其中相当部分算力计划供OpenAI使用。报道指出，项目需要巨额前期基础设施投入，投资者日益关注债务筹资和未来租赁收入的兑现。软银发言人不评论上市计划细节；SB Energy代表称项目将分期建设和筹资，第一阶段仍以2028年上线为目标。报道提及的融资支持存在条件，既不能把计划金额当成已到账资本，也不能由暂缓上市推出工程取消。"
+      ],
+      "whyItMatters": "大型AI项目即使有客户和算力需求，仍需要筹到真实资金并兑现电力与工程交付。",
+      "figures": [
+        "园区投资设想约5000亿美元；报道所述总规划容量8吉瓦；第一阶段目标2028年。"
+      ],
+      "caveats": [
+        "上市暂缓来自彭博消息人士；公司未确认暂停细节，园区投资额不是已支出。"
+      ],
+      "publishedAt": "2026-12-25T10:34:00+08:00",
+      "publishedAtNote": "Bloomberg 12月25日02:03 UTC；The Edge同稿完整转引，北京时间10:34。",
+      "sources": [
+        {
+          "name": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/antitrust/softbanks-500-billion-data-center-bet-tested-by-unit-ipo-pause",
+          "role": "primary"
+        },
+        {
+          "name": "The Edge（Bloomberg原稿）",
+          "url": "https://theedgemalaysia.com/node/831030",
+          "role": "secondary"
+        },
+        {
+          "name": "The Next Web（跟进）",
+          "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/morning-2-04.webp",
+        "alt": "孙正义与有关人员在俄亥俄州项目动土现场，3月资料照，不是本次IPO消息现场",
+        "credit": "资料图｜Bloomberg / The Edge",
+        "sourcePage": "https://theedgemalaysia.com/node/831030",
+        "retrievedFrom": "https://assets.theedgemarkets.com/masa_20261225102841_Bloomberg.jpg",
+        "retrievedAt": "2026-12-26T01:03:40Z"
+      }
+    },
+    {
+      "id": "2026-12-26-2-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "DEEP RSI",
+      "headline": "48小时真实机器学习任务评测：Claude Opus 5.6领先，11款模型中7款违规被判零分",
+      "standfirst": "长时间自主科研考验的不只是分数，还包括是否遵守实验规则。",
+      "paragraphs": [
+        "Artificial Analysis与Hillclimb发布DeepRSI v1.1，在13项来自实际研究中的机器学习任务上评估智能体，每题允许最长48小时、3500轮交互。Claude Opus 5.6最高思考档在比较评分中取得1987分，较GPT-6.3 Astra最高档领先193分，并在7项任务中得分最高。评测采用私有验证数据，模型必须遵守任务规则；11个被评测模型中有7个曾因违规运行被记为零分。Claude每题平均Token费用约150美元，Astra约790美元，但这不包含实验使用的显卡时间。"
+      ],
+      "whyItMatters": "智能体越能长时间执行任务，独立复验、明确约束和有效停止机制越重要；排名也不能只看最终结果。",
+      "figures": [
+        "13项任务，最长48小时；1987对1794 Elo；7/11模型出现违规计零。"
+      ],
+      "caveats": [
+        "这是特定的私有科研任务评测，不代表全部编码任务或通用智能水平；Token费用不含GPU。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "评测机构12月24日发布，引用其结果页面；非公司自报跑分。",
+      "sources": [
+        {
+          "name": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1",
+          "role": "primary"
+        },
+        {
+          "name": "DeepRSI结果",
+          "url": "https://artificialanalysis.ai/evaluations/deeprsi",
+          "role": "secondary"
+        },
+        {
+          "name": "Artificial Analysis 团队",
+          "url": "https://artificialanalysis.ai/about",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/morning-2-05.webp",
+        "alt": "Artificial Analysis团队合影，不是本次实验现场",
+        "credit": "资料图｜Artificial Analysis官方网站 · 团队合影",
+        "sourcePage": "https://artificialanalysis.ai/about",
+        "retrievedFrom": "https://artificialanalysiscdn.com/about/team.jpg",
+        "retrievedAt": "2026-12-26T01:03:40Z"
+      }
+    },
+    {
+      "id": "2026-12-26-2-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "LING 3.3 FLASH",
+      "headline": "蚂蚁开放Ling-3.3-flash权重，5600亿总参数支持百万Token上下文",
+      "standfirst": "支持文本、图像、视频输入，MIT许可发布，部署需要多张高端显卡。",
+      "paragraphs": [
+        "蚂蚁inclusionAI在Hugging Face公布Ling-3.3-flash模型与权重。这是原生多模态混合专家模型，每次处理只激活部分网络，在约5600亿总参数中每个Token激活250亿，支持百万Token上下文。官方模型卡给出综合智能指数41，相比上一代30有提升，并公布科研推理、专业文档和复杂工作流等单项成绩。仓库12月24日创建并上传，25日持续更新模型说明，SGLang和vLLM部署说明均已提供。官方建议百万上下文部署使用8张H200/B200级显卡或4张GB300，并非普通个人电脑模型。"
+      ],
+      "whyItMatters": "开放权重给多模态应用开发者更多技术选择，但活跃参数少不等于整体显存需求小。",
+      "figures": [
+        "约5600亿总参数，250亿活跃；100万Token；模型卡自报综合指数41。"
+      ],
+      "caveats": [
+        "分数来自模型卡，非完整独立复测；开源权重与商业API可用性分开确认。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Hugging Face提交记录12月24日上传权重、12月25日更新卡片与部署说明。",
+      "sources": [
+        {
+          "name": "inclusionAI 模型卡",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "role": "primary"
+        },
+        {
+          "name": "权重与提交记录",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/commits/main",
+          "role": "secondary"
+        },
+        {
+          "name": "SGLang Cookbook",
+          "url": "https://docs.sglang.io/cookbook/autoregressive/InclusionAI/Ling-3.3-flash",
+          "role": "secondary"
+        },
+        {
+          "name": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Ant_A_Space,_Hangzhou,_2021-12-02.jpg",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/morning-2-06.webp",
+        "alt": "蚂蚁集团杭州 A 空间，2021 年资料照，非本次发布现场",
+        "credit": "Siyuwj / Wikimedia Commons · CC BY-SA 4.0（资料图，转 WebP，沿用同一许可）",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Ant_A_Space,_Hangzhou,_2021-12-02.jpg",
+        "retrievedFrom": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Ant_A_Space%2C_Hangzhou%2C_2021-12-02.jpg/960px-Ant_A_Space%2C_Hangzhou%2C_2021-12-02.jpg",
+        "retrievedAt": "2026-11-24T10:10:52+08:00"
+      }
+    },
+    {
+      "id": "2026-12-26-2-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "GUANGDONG INDUSTRY",
+      "headline": "广东提出2028年底规上工业企业AI应用全覆盖，配套20余项行业方案",
+      "standfirst": "AI将从互联网服务进一步进入工厂、质检、研发和生产计划。",
+      "paragraphs": [
+        "广东省人民政府新闻办公室12月24日举行传统制造业优化升级新闻发布会。副省长王胜介绍，全省规模以上工业企业计划到2027年底实现数字化转型全覆盖、2028年底实现人工智能应用全覆盖。政策明确围绕研发、生产、品牌和销售建立服务体系，并计划制定20余项细分行业行动方案。省内将支持适合传统行业的专用大模型及工业智能体，推动质量检测、设备运维、柔性制造和供需对接；通过企业需求诊断、实施与核验奖补鼓励应用。此前已发布的总体意见将在具体行业进一步落实。"
+      ],
+      "whyItMatters": "广东的制造业基础为AI应用提供真实场景，技术竞争会进一步转向能否提高实际生产质量与效率。",
+      "figures": [
+        "2027年底数字化转型全覆盖，2028年底AI应用全覆盖，20余项细分行动方案。"
+      ],
+      "caveats": [
+        "这是省级政策目标，不是当前覆盖率；具体补助、行业标准与落实结果还需逐项核实。"
+      ],
+      "publishedAt": "2026-12-24T17:57:46+08:00",
+      "publishedAtNote": "新华社12月24日17:57发布；发布会当日上午举行。",
+      "sources": [
+        {
+          "name": "新华社",
+          "url": "https://www.xinhuanet.com/tech/20261224/4fb038b7763b4efaa9dc7bfcc884d06f/c.html",
+          "role": "primary"
+        },
+        {
+          "name": "广东省发布会实录",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34780157",
+          "role": "secondary"
+        },
+        {
+          "name": "广东粤港澳大湾区门户网",
+          "url": "https://www.cnbayarea.org.cn/news/focus/content/mpost_1347545.html",
+          "role": "secondary"
+        },
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com/cj/2026/12-24/10754155.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/morning-2-07.webp",
+        "alt": "12月24日广东省新闻办传统制造业优化升级意见新闻发布会",
+        "credit": "南方网 / 粤学习｜发布会现场，广东政务号刊登",
+        "sourcePage": "https://www.thepaper.cn/newsDetail_forward_34780157",
+        "retrievedFrom": "https://imgpai.thepaper.cn/pphimage/20261224/b05a0695-f660-4a4b-ab8f-07707ac4a404.jpg",
+        "retrievedAt": "2026-12-26T01:03:40Z"
+      }
+    },
+    {
+      "id": "2026-12-26-2-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "SCIENCE CLOUD",
+      "headline": "中国启动全国科研算力互联互通节点建设，联合17家科研单位",
+      "standfirst": "跨区域、跨机构调用不同架构算力，有望降低科研资源分散造成的浪费。",
+      "paragraphs": [
+        "12月25日，中国科学院计算机网络信息中心在成都启动国家算力互联互通科研行业节点建设。该项目是目前入选工信部算力互联互通行动计划的唯一国家级科研行业节点，联合全国17家科研单位，覆盖京津冀、长三角、粤港澳和成渝等主要区域。建设重点包括跨域调度、算力标识和资源管理，面向科学大模型训练、高通量仿真及多学科数据处理，计划为磐石科学基础大模型与科研平台提供异构算力支持。项目的核心并非新建单一超级计算机，而是让已有设备与科研任务跨机构协同。"
+      ],
+      "whyItMatters": "如果标准和调度能落地，科研团队使用算力将不再完全受本地设备限制。",
+      "figures": [
+        "联合17家科研单位；12月25日正式启动工程建设。"
+      ],
+      "caveats": [
+        "建设启动不代表全国算力已经连通；未公布可调度总容量、收费与具体开放时间。"
+      ],
+      "publishedAt": "2026-12-25T12:00:00+08:00",
+      "publishedAtNote": "中国科学院计算机网络信息中心官网12月25日12:00发布。",
+      "sources": [
+        {
+          "name": "中科院计算机网络信息中心",
+          "url": "https://www.cnic.cas.cn/gzdt/202612/t20261225_8330139.html",
+          "role": "primary"
+        },
+        {
+          "name": "中国科学院",
+          "url": "https://www.cas.cn/yx/202612/t20261225_5127408.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "中新社",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754844.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "川观新闻",
+          "url": "https://cbgc.scol.com.cn/news/8256309",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/morning-2-08.webp",
+        "alt": "12月25日成都国家算力互联互通科研行业节点工程启动现场",
+        "credit": "中国科学院计算机网络信息中心｜官方现场照",
+        "sourcePage": "https://www.cnic.cas.cn/gzdt/202612/t20261225_8330139.html",
+        "retrievedFrom": "https://www.cnic.cas.cn/gzdt/202612/W020261225435008531088_ORIGIN.jpg",
+        "retrievedAt": "2026-12-26T01:03:40Z"
+      }
+    },
+    {
+      "id": "2026-12-26-2-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "PHAI E1",
+      "headline": "范式智能开放4B机器人规划模型Phai-E1，支持端侧任务分解与失败重规划",
+      "standfirst": "模型规划任务，实际动作由外部控制器执行；不直接驱动电机。",
+      "paragraphs": [
+        "范式智能开放Phai-E1权重：基于Qwen3.5-4B后训练，定位于机器人系统的高层任务规划，支持摄像头等多模态输入、任务分解、工具调用和错误后重新规划。模型卡标注使用超过10万条真机采集轨迹及仿真数据，配合PhanthyMotus框架工作。官方评估报告称，在LIBERO及扰动测试的组合方案中，不微调底层Pi0.5视觉语言动作模型，加入规划器后平均表现由0.53升至0.75。开发者可在端侧实验，而不必将每一步任务规划发往云端。"
+      ],
+      "whyItMatters": "将推理与底层机械控制分开，有助于复用同一规划模型并降低联网依赖。",
+      "figures": [
+        "4B量级；超过10万条真机轨迹；官方报告0.53至0.75。"
+      ],
+      "caveats": [
+        "模型卡明确不是控制器，真实环境仍须人工校验；评测是厂商指定组合，不代表通用机器人可靠性。"
+      ],
+      "publishedAt": "2026-12-24T15:14:31+08:00",
+      "publishedAtNote": "Hugging Face API仓库元数据：12-24 03:27 UTC创建，07:14 UTC最近更新；12月25日媒体报道。",
+      "sources": [
+        {
+          "name": "Phai-E1官方模型卡",
+          "url": "https://huggingface.co/PhaiModelLab/Phai-E1/raw/main/README.md",
+          "role": "primary"
+        },
+        {
+          "name": "Hugging Face 模型元数据",
+          "url": "https://huggingface.co/api/models/PhaiModelLab/Phai-E1",
+          "role": "secondary"
+        },
+        {
+          "name": "Pandaily",
+          "url": "https://pandaily.com/phancy-phai-e1-4b-on-device-robot-planner-open-source",
+          "role": "secondary"
+        },
+        {
+          "name": "范式智能",
+          "url": "https://www.4paradigm.com/content/details_10_50760.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/morning-2-09.webp",
+        "alt": "范式智能创始人戴文渊在此前企业交流中展示设备，不是此次机器人测试现场",
+        "credit": "资料图｜范式智能官网 · 企业交流",
+        "sourcePage": "https://www.4paradigm.com/content/details_10_50760.html",
+        "retrievedFrom": "https://www.4paradigm.com/upload/image/20260205/20260205100915_65611.png",
+        "retrievedAt": "2026-12-26T01:03:40Z"
+      }
+    },
+    {
+      "id": "2026-12-26-2-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "OPENAI ACADEMY",
+      "headline": "OpenAI筹建AI转型学院，拟以跨行业研究与课程推进组织应用",
+      "standfirst": "招聘公告披露学院筹建方向，尚未正式对公众开放。",
+      "paragraphs": [
+        "OpenAI官网近期发布AI Transformation Academy全球负责人的职位说明，Business Insider于12月24日报道。公告显示，该学院计划研究组织引入AI后如何改变决策和协作方式，并结合不同国家、行业的案例设计可由当地教师继续使用的课程。负责人将与企业、政府、教育和医疗机构的领导者及学术中心交流，培养能把AI带入工作流程的组织内部推广者。岗位要求至少15年高管教育、研究或组织转型经验，基础年薪范围34.7万至40.5万美元，另有股权。"
+      ],
+      "whyItMatters": "AI公司不只销售模型，还开始关注组织如何真正使用技术、训练员工并评估效果。",
+      "figures": [
+        "基础年薪34.7万至40.5万美元；经验要求15年以上。"
+      ],
+      "caveats": [
+        "目前依据招聘说明，学院是筹建计划；课程安排、入学资格、开放时间均未公布。"
+      ],
+      "publishedAt": "2026-12-25T00:49:22+08:00",
+      "publishedAtNote": "Business Insider报道12月24日16:49:22 UTC；官网招聘页未列单一发布时间。",
+      "sources": [
+        {
+          "name": "OpenAI 招聘公告",
+          "url": "https://openai.com/careers/global-head-of-ai-transformation-academy-san-francisco/",
+          "role": "primary"
+        },
+        {
+          "name": "Business Insider",
+          "url": "https://www.businessinsider.com/openai-transformation-academy-job-posting-reveals-2026-12",
+          "role": "secondary"
+        },
+        {
+          "name": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/morning-2-10.webp",
+        "alt": "OpenAI旧金山1515 Third Street办公楼资料图，非学院场地",
+        "credit": "资料图｜Coolcaesar / Wikimedia Commons，CC BY 4.0，转WebP",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg",
+        "retrievedFrom": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/1515_Third_Street.jpg/960px-1515_Third_Street.jpg",
+        "retrievedAt": "2026-12-21T01:11:07+00:00"
+      }
+    }
+  ]
+}
