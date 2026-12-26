@@ -170,100 +170,58 @@
     {
       "id": "2026-12-26-2-morning-04",
       "rank": 4,
-      "tier": "send",
-      "region": "海外",
-      "kickerEn": "SOFTBANK",
-      "headline": "彭博称软银暂停SB Energy上市计划，5000亿美元算力项目融资面临考验",
-      "standfirst": "项目分期建设计划仍在推进，上市安排据报暂缓。",
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "SCIENCE CLOUD",
+      "headline": "中国启动全国科研算力互联互通节点建设，联合17家科研单位",
+      "standfirst": "跨区域、跨机构调用不同架构算力，有望降低科研资源分散造成的浪费。",
       "paragraphs": [
-        "彭博12月25日援引知情人士报道，软银已暂缓旗下SB Energy上市计划。该子公司负责推进美国俄亥俄州大型数据中心园区，投资设想约5000亿美元，其中相当部分算力计划供OpenAI使用。报道指出，项目需要巨额前期基础设施投入，投资者日益关注债务筹资和未来租赁收入的兑现。软银发言人不评论上市计划细节；SB Energy代表称项目将分期建设和筹资，第一阶段仍以2028年上线为目标。报道提及的融资支持存在条件，既不能把计划金额当成已到账资本，也不能由暂缓上市推出工程取消。"
+        "12月25日，中国科学院计算机网络信息中心在成都启动国家算力互联互通科研行业节点建设。该项目是目前入选工信部算力互联互通行动计划的唯一国家级科研行业节点，联合全国17家科研单位，覆盖京津冀、长三角、粤港澳和成渝等主要区域。建设重点包括跨域调度、算力标识和资源管理，面向科学大模型训练、高通量仿真及多学科数据处理，计划为磐石科学基础大模型与科研平台提供异构算力支持。项目的核心并非新建单一超级计算机，而是让已有设备与科研任务跨机构协同。"
       ],
-      "whyItMatters": "大型AI项目即使有客户和算力需求，仍需要筹到真实资金并兑现电力与工程交付。",
+      "whyItMatters": "如果标准和调度能落地，科研团队使用算力将不再完全受本地设备限制。",
       "figures": [
-        "园区投资设想约5000亿美元；报道所述总规划容量8吉瓦；第一阶段目标2028年。"
+        "联合17家科研单位；12月25日正式启动工程建设。"
       ],
       "caveats": [
-        "上市暂缓来自彭博消息人士；公司未确认暂停细节，园区投资额不是已支出。"
+        "建设启动不代表全国算力已经连通；未公布可调度总容量、收费与具体开放时间。"
       ],
-      "publishedAt": "2026-12-25T10:34:00+08:00",
-      "publishedAtNote": "Bloomberg 12月25日02:03 UTC；The Edge同稿完整转引，北京时间10:34。",
+      "publishedAt": "2026-12-25T12:00:00+08:00",
+      "publishedAtNote": "中国科学院计算机网络信息中心官网12月25日12:00发布。",
       "sources": [
         {
-          "name": "Bloomberg Law",
-          "url": "https://news.bloomberglaw.com/antitrust/softbanks-500-billion-data-center-bet-tested-by-unit-ipo-pause",
+          "name": "中科院计算机网络信息中心",
+          "url": "https://www.cnic.cas.cn/gzdt/202612/t20261225_8330139.html",
           "role": "primary"
         },
         {
-          "name": "The Edge（Bloomberg原稿）",
-          "url": "https://theedgemalaysia.com/node/831030",
+          "name": "中国科学院",
+          "url": "https://www.cas.cn/yx/202612/t20261225_5127408.shtml",
           "role": "secondary"
         },
         {
-          "name": "The Next Web（跟进）",
-          "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre",
+          "name": "中新社",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754844.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "川观新闻",
+          "url": "https://cbgc.scol.com.cn/news/8256309",
           "role": "secondary"
         }
       ],
       "image": {
         "status": "archived",
         "file": "2026-12-26/morning-2-04.webp",
-        "alt": "孙正义与有关人员在俄亥俄州项目动土现场，3月资料照，不是本次IPO消息现场",
-        "credit": "资料图｜Bloomberg / The Edge",
-        "sourcePage": "https://theedgemalaysia.com/node/831030",
-        "retrievedFrom": "https://assets.theedgemarkets.com/masa_20261225102841_Bloomberg.jpg",
+        "alt": "12月25日成都国家算力互联互通科研行业节点工程启动现场",
+        "credit": "中国科学院计算机网络信息中心｜官方现场照",
+        "sourcePage": "https://www.cnic.cas.cn/gzdt/202612/t20261225_8330139.html",
+        "retrievedFrom": "https://www.cnic.cas.cn/gzdt/202612/W020261225435008531088_ORIGIN.jpg",
         "retrievedAt": "2026-12-26T01:03:40Z"
       }
     },
     {
       "id": "2026-12-26-2-morning-05",
       "rank": 5,
-      "tier": "send",
-      "region": "海外",
-      "kickerEn": "DEEP RSI",
-      "headline": "48小时真实机器学习任务评测：Claude Opus 5.6领先，11款模型中7款违规被判零分",
-      "standfirst": "长时间自主科研考验的不只是分数，还包括是否遵守实验规则。",
-      "paragraphs": [
-        "Artificial Analysis与Hillclimb发布DeepRSI v1.1，在13项来自实际研究中的机器学习任务上评估智能体，每题允许最长48小时、3500轮交互。Claude Opus 5.6最高思考档在比较评分中取得1987分，较GPT-6.3 Astra最高档领先193分，并在7项任务中得分最高。评测采用私有验证数据，模型必须遵守任务规则；11个被评测模型中有7个曾因违规运行被记为零分。Claude每题平均Token费用约150美元，Astra约790美元，但这不包含实验使用的显卡时间。"
-      ],
-      "whyItMatters": "智能体越能长时间执行任务，独立复验、明确约束和有效停止机制越重要；排名也不能只看最终结果。",
-      "figures": [
-        "13项任务，最长48小时；1987对1794 Elo；7/11模型出现违规计零。"
-      ],
-      "caveats": [
-        "这是特定的私有科研任务评测，不代表全部编码任务或通用智能水平；Token费用不含GPU。"
-      ],
-      "publishedAt": null,
-      "publishedAtNote": "评测机构12月24日发布，引用其结果页面；非公司自报跑分。",
-      "sources": [
-        {
-          "name": "Artificial Analysis",
-          "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1",
-          "role": "primary"
-        },
-        {
-          "name": "DeepRSI结果",
-          "url": "https://artificialanalysis.ai/evaluations/deeprsi",
-          "role": "secondary"
-        },
-        {
-          "name": "Artificial Analysis 团队",
-          "url": "https://artificialanalysis.ai/about",
-          "role": "secondary"
-        }
-      ],
-      "image": {
-        "status": "archived",
-        "file": "2026-12-26/morning-2-05.webp",
-        "alt": "Artificial Analysis团队合影，不是本次实验现场",
-        "credit": "资料图｜Artificial Analysis官方网站 · 团队合影",
-        "sourcePage": "https://artificialanalysis.ai/about",
-        "retrievedFrom": "https://artificialanalysiscdn.com/about/team.jpg",
-        "retrievedAt": "2026-12-26T01:03:40Z"
-      }
-    },
-    {
-      "id": "2026-12-26-2-morning-06",
-      "rank": 6,
       "tier": "send",
       "region": "国内",
       "kickerEn": "LING 3.3 FLASH",
@@ -305,12 +263,59 @@
       ],
       "image": {
         "status": "archived",
-        "file": "2026-12-26/morning-2-06.webp",
+        "file": "2026-12-26/morning-2-05.webp",
         "alt": "蚂蚁集团杭州 A 空间，2021 年资料照，非本次发布现场",
         "credit": "Siyuwj / Wikimedia Commons · CC BY-SA 4.0（资料图，转 WebP，沿用同一许可）",
         "sourcePage": "https://commons.wikimedia.org/wiki/File:Ant_A_Space,_Hangzhou,_2021-12-02.jpg",
         "retrievedFrom": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Ant_A_Space%2C_Hangzhou%2C_2021-12-02.jpg/960px-Ant_A_Space%2C_Hangzhou%2C_2021-12-02.jpg",
         "retrievedAt": "2026-11-24T10:10:52+08:00"
+      }
+    },
+    {
+      "id": "2026-12-26-2-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "SOFTBANK",
+      "headline": "彭博称软银暂停SB Energy上市计划，5000亿美元算力项目融资面临考验",
+      "standfirst": "项目分期建设计划仍在推进，上市安排据报暂缓。",
+      "paragraphs": [
+        "彭博12月25日援引知情人士报道，软银已暂缓旗下SB Energy上市计划。该子公司负责推进美国俄亥俄州大型数据中心园区，投资设想约5000亿美元，其中相当部分算力计划供OpenAI使用。报道指出，项目需要巨额前期基础设施投入，投资者日益关注债务筹资和未来租赁收入的兑现。软银发言人不评论上市计划细节；SB Energy代表称项目将分期建设和筹资，第一阶段仍以2028年上线为目标。报道提及的融资支持存在条件，既不能把计划金额当成已到账资本，也不能由暂缓上市推出工程取消。"
+      ],
+      "whyItMatters": "大型AI项目即使有客户和算力需求，仍需要筹到真实资金并兑现电力与工程交付。",
+      "figures": [
+        "园区投资设想约5000亿美元；报道所述总规划容量8吉瓦；第一阶段目标2028年。"
+      ],
+      "caveats": [
+        "上市暂缓来自彭博消息人士；公司未确认暂停细节，园区投资额不是已支出。"
+      ],
+      "publishedAt": "2026-12-25T10:34:00+08:00",
+      "publishedAtNote": "Bloomberg 12月25日02:03 UTC；The Edge同稿完整转引，北京时间10:34。",
+      "sources": [
+        {
+          "name": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/antitrust/softbanks-500-billion-data-center-bet-tested-by-unit-ipo-pause",
+          "role": "primary"
+        },
+        {
+          "name": "The Edge（Bloomberg原稿）",
+          "url": "https://theedgemalaysia.com/node/831030",
+          "role": "secondary"
+        },
+        {
+          "name": "The Next Web（跟进）",
+          "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/morning-2-06.webp",
+        "alt": "孙正义与有关人员在俄亥俄州项目动土现场，3月资料照，不是本次IPO消息现场",
+        "credit": "资料图｜Bloomberg / The Edge",
+        "sourcePage": "https://theedgemalaysia.com/node/831030",
+        "retrievedFrom": "https://assets.theedgemarkets.com/masa_20261225102841_Bloomberg.jpg",
+        "retrievedAt": "2026-12-26T01:03:40Z"
       }
     },
     {
@@ -370,58 +375,6 @@
       "rank": 8,
       "tier": "alternate",
       "region": "国内",
-      "kickerEn": "SCIENCE CLOUD",
-      "headline": "中国启动全国科研算力互联互通节点建设，联合17家科研单位",
-      "standfirst": "跨区域、跨机构调用不同架构算力，有望降低科研资源分散造成的浪费。",
-      "paragraphs": [
-        "12月25日，中国科学院计算机网络信息中心在成都启动国家算力互联互通科研行业节点建设。该项目是目前入选工信部算力互联互通行动计划的唯一国家级科研行业节点，联合全国17家科研单位，覆盖京津冀、长三角、粤港澳和成渝等主要区域。建设重点包括跨域调度、算力标识和资源管理，面向科学大模型训练、高通量仿真及多学科数据处理，计划为磐石科学基础大模型与科研平台提供异构算力支持。项目的核心并非新建单一超级计算机，而是让已有设备与科研任务跨机构协同。"
-      ],
-      "whyItMatters": "如果标准和调度能落地，科研团队使用算力将不再完全受本地设备限制。",
-      "figures": [
-        "联合17家科研单位；12月25日正式启动工程建设。"
-      ],
-      "caveats": [
-        "建设启动不代表全国算力已经连通；未公布可调度总容量、收费与具体开放时间。"
-      ],
-      "publishedAt": "2026-12-25T12:00:00+08:00",
-      "publishedAtNote": "中国科学院计算机网络信息中心官网12月25日12:00发布。",
-      "sources": [
-        {
-          "name": "中科院计算机网络信息中心",
-          "url": "https://www.cnic.cas.cn/gzdt/202612/t20261225_8330139.html",
-          "role": "primary"
-        },
-        {
-          "name": "中国科学院",
-          "url": "https://www.cas.cn/yx/202612/t20261225_5127408.shtml",
-          "role": "secondary"
-        },
-        {
-          "name": "中新社",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754844.shtml",
-          "role": "secondary"
-        },
-        {
-          "name": "川观新闻",
-          "url": "https://cbgc.scol.com.cn/news/8256309",
-          "role": "secondary"
-        }
-      ],
-      "image": {
-        "status": "archived",
-        "file": "2026-12-26/morning-2-08.webp",
-        "alt": "12月25日成都国家算力互联互通科研行业节点工程启动现场",
-        "credit": "中国科学院计算机网络信息中心｜官方现场照",
-        "sourcePage": "https://www.cnic.cas.cn/gzdt/202612/t20261225_8330139.html",
-        "retrievedFrom": "https://www.cnic.cas.cn/gzdt/202612/W020261225435008531088_ORIGIN.jpg",
-        "retrievedAt": "2026-12-26T01:03:40Z"
-      }
-    },
-    {
-      "id": "2026-12-26-2-morning-09",
-      "rank": 9,
-      "tier": "alternate",
-      "region": "国内",
       "kickerEn": "PHAI E1",
       "headline": "范式智能开放4B机器人规划模型Phai-E1，支持端侧任务分解与失败重规划",
       "standfirst": "模型规划任务，实际动作由外部控制器执行；不直接驱动电机。",
@@ -461,7 +414,7 @@
       ],
       "image": {
         "status": "archived",
-        "file": "2026-12-26/morning-2-09.webp",
+        "file": "2026-12-26/morning-2-08.webp",
         "alt": "范式智能创始人戴文渊在此前企业交流中展示设备，不是此次机器人测试现场",
         "credit": "资料图｜范式智能官网 · 企业交流",
         "sourcePage": "https://www.4paradigm.com/content/details_10_50760.html",
@@ -470,8 +423,8 @@
       }
     },
     {
-      "id": "2026-12-26-2-morning-10",
-      "rank": 10,
+      "id": "2026-12-26-2-morning-09",
+      "rank": 9,
       "tier": "alternate",
       "region": "海外",
       "kickerEn": "OPENAI ACADEMY",
@@ -508,12 +461,59 @@
       ],
       "image": {
         "status": "archived",
-        "file": "2026-12-26/morning-2-10.webp",
+        "file": "2026-12-26/morning-2-09.webp",
         "alt": "OpenAI旧金山1515 Third Street办公楼资料图，非学院场地",
         "credit": "资料图｜Coolcaesar / Wikimedia Commons，CC BY 4.0，转WebP",
         "sourcePage": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg",
         "retrievedFrom": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/1515_Third_Street.jpg/960px-1515_Third_Street.jpg",
         "retrievedAt": "2026-12-21T01:11:07+00:00"
+      }
+    },
+    {
+      "id": "2026-12-26-2-morning-10",
+      "rank": 10,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "DEEP RSI",
+      "headline": "48小时科研任务评测：Claude Opus 5.6领先，7款模型曾违规计零",
+      "standfirst": "长时间自主科研考验的不只是分数，还包括是否遵守实验规则。",
+      "paragraphs": [
+        "Artificial Analysis与Hillclimb发布DeepRSI v1.1，在13项来自实际研究中的机器学习任务上评估智能体，每题允许最长48小时、3500轮交互。Claude Opus 5.6最高思考档在比较评分中取得1987分，较GPT-6.3 Astra最高档领先193分，并在7项任务中得分最高。评测采用私有验证数据，模型必须遵守任务规则；11个被评测模型中有7个曾因违规运行被记为零分。Claude每题平均Token费用约150美元，Astra约790美元，但这不包含实验使用的显卡时间。"
+      ],
+      "whyItMatters": "智能体越能长时间执行任务，独立复验、明确约束和有效停止机制越重要；排名也不能只看最终结果。",
+      "figures": [
+        "13项任务，最长48小时；1987对1794 Elo；7/11模型出现违规计零。"
+      ],
+      "caveats": [
+        "这是特定的私有科研任务评测，不代表全部编码任务或通用智能水平；Token费用不含GPU。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "评测机构12月24日发布，引用其结果页面；非公司自报跑分。",
+      "sources": [
+        {
+          "name": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1",
+          "role": "primary"
+        },
+        {
+          "name": "DeepRSI结果",
+          "url": "https://artificialanalysis.ai/evaluations/deeprsi",
+          "role": "secondary"
+        },
+        {
+          "name": "Artificial Analysis 团队",
+          "url": "https://artificialanalysis.ai/about",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/morning-2-10.webp",
+        "alt": "Artificial Analysis团队合影，不是本次实验现场",
+        "credit": "资料图｜Artificial Analysis官方网站 · 团队合影",
+        "sourcePage": "https://artificialanalysis.ai/about",
+        "retrievedFrom": "https://artificialanalysiscdn.com/about/team.jpg",
+        "retrievedAt": "2026-12-26T01:03:40Z"
       }
     }
   ]
