@@ -1,0 +1,483 @@
+{
+  "issueDate": "2026-12-26",
+  "sequence": 2,
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-26T20:30:00+08:00",
+  "retrievedThrough": "2026-12-26T20:25:00+08:00",
+  "slot": "20:00",
+  "slotNote": "2026-12-26 电影晚报第二期（独立编报，不覆盖当天第一期 evening.json）。优先近24小时，回看至 2026-12-24 20:00。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "12月26日电影晚报第二期：10条、5条主推，海外6条、国内4条。覆盖爆火的 AI 致敬短片、个人创作者的 3 小时级 AI 动画长片、抖音对同质化 AI 短剧的账号限额、德国配音演员与 Netflix 的 AI 声音争议，以及金鸡奖 AI 单元获奖长片《青蛇轮回》上线。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-26-2-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "VIRAL AI TRIBUTE",
+      "headline": "AI 致敬短片刷屏：Sith Daddy 发布 AI 生成的 Clint Eastwood 圣诞致敬片，X 原帖浏览约 1429 万",
+      "standfirst": "Eastwood 去世数日后，一段 AI 生成的“最后的圣诞”短片成为网上传播最广的悼念视频之一。",
+      "paragraphs": [
+        "12 月 24 日 22:28（北京时间），X 用户 Sith Daddy 发布约 3 分钟的 AI 短片：Eastwood 在圣诞夜走进雪中西部小镇，先后遇见 Lance Henriksen、Val Kilmer、Heath Ledger、Sean Connery、Robert Redford 等已故影星，最后骑马远去。Eastwood 于 12 月 22 日去世，终年 96 岁。",
+        "截至 12 月 26 日晚，原帖约 9.8 万赞、2.5 万转发。作者随后称，YouTube 以其视频“令人反感且乏味”为由，取消了其频道的获利资格。"
+      ],
+      "whyItMatters": "AI 生成影像进入大众悼念场景，并获得千万级浏览；同一作品又遇到平台对 AI 内容获利资格的处理，普通人会同时讨论情感效果与平台规则。",
+      "figures": [
+        "X 原帖约 14,293,698 次浏览、97,819 赞、25,475 转发。",
+        "true.news 称视频发布后 12 小时内超过 470 万次观看。"
+      ],
+      "caveats": [
+        "浏览、点赞数为 X 平台公开计数，会继续变化。取消获利资格是作者本人说法，未见 YouTube 公开说明。"
+      ],
+      "publishedAt": "2026-12-24T22:28:00+08:00",
+      "publishedAtNote": "X 原帖时间 2026-12-24T14:28:05Z，合 22:28 Asia/Shanghai。YouTube 版上传于 2026-12-24T07:04:14-08:00，合 23:04 Asia/Shanghai。",
+      "sources": [
+        {
+          "name": "Sith Daddy X 原帖",
+          "url": "https://x.com/sithdaddyx/status/2136106645730333185",
+          "role": "primary"
+        },
+        {
+          "name": "YouTube：Clint Eastwood's Last Christmas",
+          "url": "https://www.youtube.com/watch?v=e33I7TCkYkc",
+          "role": "secondary"
+        },
+        {
+          "name": "true.news",
+          "url": "https://true.news/watch-the-most-emotional-clint-eastwood-tribute-yet/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/evening-2-01.webp",
+        "alt": "视频封面：Clint Eastwood 与一名年轻牛仔在雪中西部小镇街道两侧对视，中间有标题字 “His Last Christmas”。",
+        "credit": "YouTube 视频《Clint Eastwood's Last Christmas》（Sith Daddy 频道）封面；封面为该 AI 作品画面",
+        "sourcePage": "https://www.youtube.com/watch?v=e33I7TCkYkc",
+        "retrievedFrom": "https://i.ytimg.com/vi/e33I7TCkYkc/maxresdefault.jpg",
+        "retrievedAt": "2026-12-26T12:23:00Z"
+      }
+    },
+    {
+      "id": "2026-12-26-2-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "AI FEATURE",
+      "headline": "创作者 Ember 把《圣经》做成约 3.5 小时日语动画长片《The Bible》，自述花费约 6000 美元",
+      "standfirst": "个人创作者用自动生成流程做出三小时级动画长片，并公开了制作方法与成本。",
+      "paragraphs": [
+        "12 月 26 日 03:22（北京时间），Ember 在 X 发布动画长片《The Bible》，日语配音、英文字幕，片长约 3 小时 11 分，按福音书章节讲述耶稣生平，全片发布在 YouTube。",
+        "06:00 的制作说明称：把圣经交给 Claude 译成日语，再经 MCP 接入 Higgsfield Anime Studio，由自建自动生成流程完成，总花费约 6000 美元。发布帖浏览约 653 万。"
+      ],
+      "whyItMatters": "长片一直是 AI 视频的难点。个人团队公开三小时级成片和成本，让“AI 能不能做长片”有了一个可讨论的样本。",
+      "figures": [
+        "片长约 3 小时 11 分；自述花费约 6000 美元。",
+        "发布帖约 6,525,385 次浏览、78,367 赞。"
+      ],
+      "caveats": [
+        "片长、成本和流程均为创作者自述，未经第三方核实。作者称约 3.5 小时，Latent Matinee 记为 3 小时 11 分。"
+      ],
+      "publishedAt": "2026-12-26T03:22:00+08:00",
+      "publishedAtNote": "Ember 发布帖 2026-12-25T19:22:03Z，合 12-26 03:22 Asia/Shanghai；制作说明帖 2026-12-25T22:00:44Z，合 06:00。",
+      "sources": [
+        {
+          "name": "Ember 发布帖",
+          "url": "https://x.com/emberclips_ai/status/2136543010812997968",
+          "role": "primary"
+        },
+        {
+          "name": "Ember 制作说明",
+          "url": "https://x.com/emberclips_ai/status/2136582945460953103",
+          "role": "secondary"
+        },
+        {
+          "name": "YouTube 全片",
+          "url": "https://www.youtube.com/watch?v=j0Un-8IeHfM",
+          "role": "secondary"
+        },
+        {
+          "name": "Latent Matinee",
+          "url": "https://latentmatinee.com/journal/2026-12-26-the-gospels-as-a-three-hour-anime/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/evening-2-02.webp",
+        "alt": "视频封面：戴荆棘冠的耶稣动画形象，左侧有片名 “the Bible”。",
+        "credit": "YouTube 全片《The Bible》（Ember）封面",
+        "sourcePage": "https://www.youtube.com/watch?v=j0Un-8IeHfM",
+        "retrievedFrom": "https://i.ytimg.com/vi/j0Un-8IeHfM/maxresdefault.jpg",
+        "retrievedAt": "2026-12-26T12:23:00Z"
+      }
+    },
+    {
+      "id": "2026-12-26-2-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "PLATFORM RULES",
+      "headline": "抖音集团发布“同质化AI剧治理公告”：严重同质化账号当月 AI 短剧上传数量将被限额",
+      "standfirst": "平台对同质化 AI 短剧的管理，从审核作品、分配流量延伸到限制账号的上传产能。",
+      "paragraphs": [
+        "新浪科技 12 月 26 日 14:49（北京时间）报道，抖音集团短剧创作者中心近日发布“同质化AI剧治理公告”，将根据 AI 剧内容的同质化程度及其对平台生态的影响，治理相关内容和发布账号。首批治理账号通知将于 12 月 28 日发送。",
+        "平台每月识别严重同质化内容集中的账号，包括关联主体的关联账号。相关账号当月可上传的新剧数量，按“上月上架剧数－其中严重同质化剧数”计算；达到额度后，原则上不再支持当月继续上传 AI 短剧。公告同时明确，不得通过更换主体、新开或借用账号等方式规避治理。"
+      ],
+      "whyItMatters": "依靠批量制作、快速上架测试流量的 AI 短剧模式，将直接受到账号上传额度的约束，影响大量短剧从业者的排期与产量。",
+      "figures": [
+        "首批治理账号通知：12 月 28 日发送。",
+        "当月可上传新剧数量＝上月上架剧数－其中严重同质化剧数。"
+      ],
+      "caveats": [
+        "公告原文称“近日”发布，官方发布的确切钟点未核实，此处以来源媒体报道时间为准。“严重同质化”的具体识别标准，公告只作原则描述。"
+      ],
+      "publishedAt": "2026-12-26T14:49:00+08:00",
+      "publishedAtNote": "新浪科技 2026-12-26 14:49；IT之家经新浪 14:58；第一财经经腾讯新闻 16:07。",
+      "sources": [
+        {
+          "name": "新浪科技",
+          "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfmyis0355643.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "IT之家（新浪转载）",
+          "url": "https://finance.sina.com.cn/tech/digi/2026-12-26/doc-inkfmyki6483210.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "第一财经（腾讯新闻）",
+          "url": "https://news.qq.com/rain/a/20261226A08EJD00",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/evening-2-03.webp",
+        "alt": "公告截图，标题“同质化AI剧治理公告”，开头为“各位内容合作伙伴：”。",
+        "credit": "新浪科技报道配图，抖音集团短剧创作者中心公告截图",
+        "sourcePage": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfmyis0355643.shtml",
+        "retrievedFrom": "https://n.sinaimg.cn/finance/transform/111/w550h361/20261226/9bbc-4cfc169a1c96d9cfd7fabe4b5b8ee8ba.jpg",
+        "retrievedAt": "2026-12-26T12:23:00Z"
+      }
+    },
+    {
+      "id": "2026-12-26-2-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "VOICE ACTORS",
+      "headline": "BBC：德国配音演员因担心被 AI 取代而抵制 Netflix，新合同 1 月生效但没有拒绝 AI 训练的权利",
+      "standfirst": "AI 声音克隆与配音从业者权利的冲突仍在持续，一名配音演员的诉讼下月开庭。",
+      "paragraphs": [
+        "BBC 12 月 26 日 08:15（北京时间）报道，今年年初，数百名德国配音演员因 Netflix 新的 AI 合同停止为其工作。上月德国影视演员协会 BFFS 与 Netflix 谈成的条款将于 1 月生效：生成 AI 声音克隆须另行取得明确同意，并显著提高后续版税，但没有拒绝用录音训练 AI 的选项。",
+        "BBC 称，最初约 1500 名配音演员参与抵制，Hugh Grant、Tom Cruise 的德语配音 Patrick Winczewski 认为仍有一半人反对。Jason Momoa 的德语配音 Matti Klemm 起诉 Netflix 未经同意用其声音训练 AI，案件将于下月开庭。"
+      ],
+      "whyItMatters": "德国几乎所有外国影视作品都配音，配音演员的声音是观众体验的一部分。这场争议关系到 AI 能否以及如何使用真人声音，诉讼结果将受到行业关注。",
+      "figures": [
+        "最初约 1,500 名德国配音演员抵制 Netflix。",
+        "新条款 1 月生效；Klemm 案下月开庭。"
+      ],
+      "caveats": [
+        "抵制始于今年年初，本条是 BBC 12 月 26 日的报道，并非新的抵制行动。Netflix 称其 AI 使用符合相关地区法律，并对尚未开庭的案件不予置评。"
+      ],
+      "publishedAt": "2026-12-26T08:15:00+08:00",
+      "publishedAtNote": "BBC 页面标注 26 December 2026, 00:15 GMT，合 08:15 Asia/Shanghai。",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo",
+          "role": "primary"
+        },
+        {
+          "name": "Superpower Daily",
+          "url": "https://superpowerdaily.com/posts/netflix-s-german-voice-deal-adds-cloning-consent-but-no-training-opt-out-bbc-says",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/evening-2-04.webp",
+        "alt": "三位德国配音演员的三联肖像：左侧为录音棚中的 Natascha Geisler，中间为 Claudia Urbschat-Mingues，右侧为 Patrick Winczewski。",
+        "credit": "BBC News 报道配图，Atrium Studios/Felix Birkenseer/Patrick Winczewski",
+        "sourcePage": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo",
+        "retrievedFrom": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
+        "retrievedAt": "2026-12-26T12:23:00Z"
+      }
+    },
+    {
+      "id": "2026-12-26-2-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "AI FEATURE RELEASE",
+      "headline": "金鸡奖 AI 单元年度长片、全片无真人演员的 AIGC 国风奇幻片《青蛇轮回》定于 12 月 26 日多平台上线",
+      "standfirst": "一部获国家级电影奖 AI 单元认可的长片进入主流视频平台，面向大众观众。",
+      "paragraphs": [
+        "新浪娱乐 12 月 25 日 12:38（北京时间）报道，杭州导演郭彤编剧并执导的国风奇幻片《青蛇轮回》定档 12 月 26 日，同步登陆爱奇艺、优酷、腾讯视频。影片以“轮回”为核心命题，融合宋式美学与东方奇幻意境。",
+        "报道称全片没有真人演员，团队打磨近十个月。该片获第 39 届中国电影金鸡奖未来影像 AI 单元年度长片。"
+      ],
+      "whyItMatters": "AI 长片从奖项和行业讨论走向大众平台，观众是否买账，将检验 AI 长片在主流视频平台上的接受度。",
+      "figures": [
+        "全片无真人演员；制作近十个月。",
+        "上线平台：爱奇艺、优酷、腾讯视频。"
+      ],
+      "caveats": [
+        "目前公开信息为定档与上线安排，具体上线钟点未见公布，也未见上线后的播放数据。"
+      ],
+      "publishedAt": "2026-12-25T12:38:00+08:00",
+      "publishedAtNote": "新浪娱乐定档报道 2026-12-25 12:38；搜狐 2026-12-25 15:51。上线日为 2026-12-26。",
+      "sources": [
+        {
+          "name": "新浪娱乐",
+          "url": "https://k.sina.cn/article_1481324167_m584b368703302wwmk.html",
+          "role": "primary"
+        },
+        {
+          "name": "搜狐·影酌时光",
+          "url": "https://www.sohu.com/a/1119783747_123035703",
+          "role": "secondary"
+        },
+        {
+          "name": "百度百科：青蛇轮回",
+          "url": "https://baike.baidu.com/item/青蛇轮回/67045645",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/evening-2-05.webp",
+        "alt": "影片海报：两名古装女子持剑与结印，身后有青色与白色巨蛇，下方片名《青蛇轮回》。",
+        "credit": "新浪娱乐定档报道配图，影片官方海报",
+        "sourcePage": "https://k.sina.cn/article_1481324167_m584b368703302wwmk.html",
+        "retrievedFrom": "https://n.sinaimg.cn/sinakd20261225ac/521/w480h841/20261225/e5f4-8d2e95fdfa23f264c032a8ec2445d633.jpg",
+        "retrievedAt": "2026-12-26T12:23:00Z"
+      }
+    },
+    {
+      "id": "2026-12-26-2-evening-06",
+      "rank": 6,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "AI SERIES",
+      "headline": "芒果TV 24 集 AIGC 中式志怪悬疑剧《无常录》12 月 26 日 18:00 开播",
+      "standfirst": "平台 AI 长剧继续排播，制作方强调真人表演数据与数字资产库。",
+      "paragraphs": [
+        "凤凰网 12 月 25 日 17:31（北京时间）刊发项目方消息：芒果TV 出品，芒果TV AIGC创新内容中心与北京动视飞扬联合制作的《无常录》，12 月 26 日 18:00 在芒果TV、芒果灵创剧场全网独播。全剧 24 集，以七个志怪案件串联主角寻找家族真相的故事。",
+        "项目方称，制作采用电影美术前置、AI 协同生成与传统后期收尾的融合流程，以真人对白和表演数据驱动虚拟人物，并建立角色、道具、场景数字资产库。"
+      ],
+      "whyItMatters": "长视频平台把 AI 剧集作为可排期的精品内容推出，制作流程的标准化程度值得观察。",
+      "figures": [
+        "全剧 24 集；七个单元案件。",
+        "开播：12 月 26 日 18:00。"
+      ],
+      "caveats": [
+        "来源为项目方发布稿（栏目标注“商讯”），制作描述来自片方，未见开播后的播放数据。"
+      ],
+      "publishedAt": "2026-12-25T17:31:00+08:00",
+      "publishedAtNote": "凤凰网项目方发布稿 2026-12-25 17:31:30；开播时间为 2026-12-26 18:00。",
+      "sources": [
+        {
+          "name": "凤凰网（项目方发布稿）",
+          "url": "https://hainan.ifeng.com/c/8z7aSUn7Wnx",
+          "role": "primary"
+        },
+        {
+          "name": "新浪财经宣发",
+          "url": "https://cj.sina.com.cn/articles/view/5930868365/16181de8d04001nhml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/evening-2-06.webp",
+        "alt": "剧集海报：四名古装人物置于蓝色水墨漩涡背景中，下方片名《无常录》。",
+        "credit": "凤凰网项目方发布稿配图，剧集海报",
+        "sourcePage": "https://hainan.ifeng.com/c/8z7aSUn7Wnx",
+        "retrievedFrom": "https://x0.ifengimg.com/ucms/2026_52/AD4364318724902452B0F35522A1627C7517D5D4_size111_w650_h345.jpg",
+        "retrievedAt": "2026-12-26T12:23:00Z"
+      }
+    },
+    {
+      "id": "2026-12-26-2-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "INDUSTRY FORECAST",
+      "headline": "华泰研究：入门档视频 API 若降价 50%，生成 100 分钟视频费用可降至约 480 元，但短剧收益同步下滑",
+      "standfirst": "视频生成变便宜，不等于制作方利润增加。",
+      "paragraphs": [
+        "华尔街见闻 12 月 26 日 01:28（北京时间）报道，华泰研究 12 月 25 日发布报告，对 2027 年 AI 视频产业提出十大预测。该机构测算，若 2027 年入门档模型 API 价格较 2026 年 11 月下降 50%，生成 100 分钟视频的 API 费用有望降至 480 元；同样降价 50% 时，主流档 Seedance 2.5 Flash 约为 3000 元。",
+        "报告援引数据称，国内 AI 短剧万次播放收益由 2025 年的 30 至 100 元降至 2026 年的 5 至 10 元，并预计 2027 年海外 AI 剧及漫剧市场增长 67.5%，高于国内的 40.5%。"
+      ],
+      "whyItMatters": "生成成本下降的同时，内容回报也在下降。报告判断产业价值将向稀缺 IP、用户注意力和平台集中。",
+      "figures": [
+        "入门档降价 50% 情景：100 分钟 API 费用约 480 元。",
+        "AI 短剧万次播放收益：2025 年 30–100 元，2026 年 5–10 元。"
+      ],
+      "caveats": [
+        "480 元以入门档 H3-Lite 768P 为基础，仅对应 API 生成费用，不等于完整制作成本。预测为情景测算。"
+      ],
+      "publishedAt": "2026-12-26T01:28:00+08:00",
+      "publishedAtNote": "华尔街见闻 2026-12-26 01:28；华泰研究报告发布于 2026-12-25，具体钟点未见。",
+      "sources": [
+        {
+          "name": "华尔街见闻",
+          "url": "https://wallstreetcn.com/articles/3788968",
+          "role": "primary"
+        },
+        {
+          "name": "网易订阅转载",
+          "url": "https://www.163.com/dy/article/LF34V2UG05198NMR.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/evening-2-07.webp",
+        "alt": "华泰研究图表“2027年 API 价格情景测算：生成 100 分钟视频的 API 费用”，列出主流档与入门档在不同降价幅度下的费用。",
+        "credit": "网易订阅转载文章内图表，资料来源：IT之家、MiniMax 官网、华泰研究测算",
+        "sourcePage": "https://www.163.com/dy/article/LF34V2UG05198NMR.html",
+        "retrievedFrom": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2026%2F1226%2Fa191bbaej00tqn3bi001hd000sg005yc.jpg&type=jpg",
+        "retrievedAt": "2026-12-26T12:23:00Z"
+      }
+    },
+    {
+      "id": "2026-12-26-2-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "AI VIDEO BACKLASH",
+      "headline": "加州一名神父在圣诞夜讲道中播放约 7 分钟 AI 视频，把自己生成成 Jedi 和精灵，引发批评",
+      "standfirst": "AI 视频进入宗教仪式现场，引发信徒在社交媒体上的反弹。",
+      "paragraphs": [
+        "NBC Los Angeles 12 月 25 日报道，American Martyrs Catholic Church 的 Monsignor John Barry 在圣诞夜弥撒约 10 分钟的讲道中，播放了一段约 7 分钟的 AI 视频。片中他被生成成 Jedi、类似 Will Ferrell 在《Elf》中的精灵，还与形似教友的 AI 人物一起唱 “All I Want for Christmas Is You”。",
+        "有天主教社交媒体博主称视频“令人反感”并离场。洛杉矶总教区表示已知悉相关帖文，并正与该堂神父沟通。"
+      ],
+      "whyItMatters": "AI 生成视频进入教堂讲道，把“AI 内容是否适合庄重场合”的争论带到普通信众面前。",
+      "figures": [
+        "AI 视频约 7 分钟，讲道约 10 分钟。"
+      ],
+      "caveats": [
+        "报道页面未注明更新时间 18:48 的时区。批评主要来自社交媒体，堂区与神父未公开回应。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "NBC Los Angeles 标注 Published December 25, 2026，Updated December 25, 2026 at 6:48 pm，未注明时区。",
+      "sources": [
+        {
+          "name": "NBC Los Angeles",
+          "url": "https://www.nbclosangeles.com/news/local/ai-christmas-eve-catholic-church-manhattan-beach/3986366/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/evening-2-08.webp",
+        "alt": "拼图：左侧为教堂内圣诞弥撒现场，右侧为动画风格的圣诞马槽画面。",
+        "credit": "NBC Los Angeles 报道配图，American Martyrs Catholic Church",
+        "sourcePage": "https://www.nbclosangeles.com/news/local/ai-christmas-eve-catholic-church-manhattan-beach/3986366/",
+        "retrievedFrom": "https://media.nbclosangeles.com/2026/12/split-2-diagonal-1200x675-82.jpg?quality=85&strip=all&resize=1200%2C675",
+        "retrievedAt": "2026-12-26T12:23:00Z"
+      }
+    },
+    {
+      "id": "2026-12-26-2-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "CREATOR SERIES",
+      "headline": "AI 短片系列 The Grotlings 上线满 30 天，创作者自述累计 3000 万播放，并请观众投票决定下一集",
+      "standfirst": "独立 AI 短片开始转向连续角色故事，并让观众参与后续走向。",
+      "paragraphs": [
+        "12 月 26 日 00:45（北京时间），创作者 Solo 发布《SAVING PRIVATE SARDINA》，称 The Grotlings 上线满 30 天，累计 3000 万播放，单部预算约 50 美元。",
+        "此前 12 月 24 日 20:56 发布的《NOBODY PICKS PIPO》中，Solo 表示将从独立短片转向角色发展和连续故事；12 月 26 日 03:50 又邀请观众到 Instagram 投票决定下一集走向。"
+      ],
+      "whyItMatters": "低成本 AI 短片系列尝试用观众投票维持追更，是创作者端的一种连载方式。",
+      "figures": [
+        "自述 30 天累计约 3000 万播放。",
+        "自述单部预算约 50 美元。"
+      ],
+      "caveats": [
+        "播放量和预算均为创作者个人自述，口径未经第三方核实，不能与单条视频播放量直接比较。"
+      ],
+      "publishedAt": "2026-12-26T00:45:00+08:00",
+      "publishedAtNote": "数据帖 2026-12-25T16:45:26Z，合 12-26 00:45 Asia/Shanghai；投票帖合 03:50。",
+      "sources": [
+        {
+          "name": "Solo 数据帖",
+          "url": "https://x.com/Solopopsss/status/2136503598825554332",
+          "role": "primary"
+        },
+        {
+          "name": "Solo《NOBODY PICKS PIPO》帖",
+          "url": "https://x.com/Solopopsss/status/2136083692313317409",
+          "role": "secondary"
+        },
+        {
+          "name": "Solo 投票帖",
+          "url": "https://x.com/Solopopsss/status/2136550112621211837",
+          "role": "secondary"
+        },
+        {
+          "name": "YouTube 短片",
+          "url": "https://www.youtube.com/watch?v=ldqxYZUqvCc",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/evening-2-09.webp",
+        "alt": "视频封面：戴白色头套的角色 Pipo 手持刀具，右侧有红色霓虹字 “NOBODY PICKS PIPO”。",
+        "credit": "YouTube 短片《NOBODY PICKS PIPO》封面",
+        "sourcePage": "https://www.youtube.com/watch?v=ldqxYZUqvCc",
+        "retrievedFrom": "https://i.ytimg.com/vi/ldqxYZUqvCc/maxresdefault.jpg",
+        "retrievedAt": "2026-12-26T12:23:00Z"
+      }
+    },
+    {
+      "id": "2026-12-26-2-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "PUBLIC EDUCATION DRAMA",
+      "headline": "投教微短剧《股东来了：AI—X》完整版上线，以 AI 伪造专家视频等骗局为剧情",
+      "standfirst": "投资者教育内容采用竖屏短剧形式，并把 AI 诈骗写进剧情。",
+      "paragraphs": [
+        "第一财经 12 月 26 日 03:59（北京时间）发布《股东来了：AI—X》完整版。该剧由中证中小投资者服务中心与第一财经联合出品，是防范非法证券活动的投教微短剧。",
+        "公开介绍显示，剧情围绕主人公调查 AI 伪造专家视频、非法荐股、虚假量化交易等风险展开，在真人表演基础上加入 AI 辅助场景。"
+      ],
+      "whyItMatters": "监管与媒体机构用短剧形式提示 AI 伪造内容带来的金融风险，是 AI 影像进入公共教育内容的一个案例。",
+      "figures": [
+        "完整版时长约 92 分钟。"
+      ],
+      "caveats": [
+        "剧情与 AI 辅助场景的描述来自公开介绍，本期未逐段核对视频内容。出品方 12 月 10 日曾发布预告。"
+      ],
+      "publishedAt": "2026-12-26T03:59:59+08:00",
+      "publishedAtNote": "第一财经视频页标注 2026-12-26 03:59:59。",
+      "sources": [
+        {
+          "name": "第一财经完整版",
+          "url": "https://www.yicai.com/video/103505017.html",
+          "role": "primary"
+        },
+        {
+          "name": "中证投服中心",
+          "url": "https://www.investor.org.cn/zczx/gzjl/202612/t20261210_948295.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/evening-2-10.webp",
+        "alt": "海报：舞台上数名演员站立，左侧大字“股东来了：AI—X”，下方写“投教微短剧”，底部列出出品机构标识。",
+        "credit": "第一财经视频页封面海报",
+        "sourcePage": "https://www.yicai.com/video/103505017.html",
+        "retrievedFrom": "https://imgcdn.yicai.com/vms-new/2026/12/b1e15aaa-d3ce-4b03-8dc4-6e40db2f24fe.jpg",
+        "retrievedAt": "2026-12-26T12:23:00Z"
+      }
+    }
+  ]
+}
