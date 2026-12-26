@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-26",
+  "note": "本期收录10条。12月26日约18:50（上海）核验 TechTwitter 当日02:00 AM PT（上海18:00）过去24小时快照，共监测120条科技社群帖子。按同一主题列表 Posts 24h 降序；不是X全站总发帖量或独立人数。Toolhype仍显示12月24日数据，未重用。主题可交叉，不相加；同数并列，展示顺序仅用于阅读。Skydive虽并列3帖，但未核实独立新动态，故未收录。Pomelo 7帖仅来自一名作者。每条代表帖解释相关动态，不代表该主题全部帖子。配图9/10，未核实不伪造。",
+  "measurement": "https://www.techtwitter.com/twitter-trending",
+  "metricLabel": "帖 · 24h样本",
+  "stories": [
+    {
+      "posts": 11,
+      "trend": "Claude",
+      "headline": "Theo 推出面向智能体的实验性操作系统 t3os",
+      "summary": "Theo 宣布发布基于 Ubuntu 的实验系统，为每个智能体线程按需创建独立画面。他自述相较 macOS 工具调用错误下降逾70%、界面任务最多快2倍，属于开发者自测，未经独立验证。",
+      "post": "https://x.com/theo/status/2136532744041607632",
+      "primary": "https://www.techtwitter.com/tweet/cd7ffe6c-851a-4472-bfd8-339c3b9603de",
+      "preview": {
+        "text": "Theo 介绍 t3os 设计与自测结果。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-26/x-a01.webp",
+        "imageSource": "https://pbs.twimg.com/media/HaZ7_FQXcAAjvda.jpg?name=orig",
+        "imageLabel": "theo｜X 原帖图片",
+        "alt": "Theo 推出面向智能体的实验性操作系统 t3os，X 原帖图片"
+      }
+    },
+    {
+      "posts": 8,
+      "trend": "Anthropic",
+      "headline": "媒体称 AI 公司与白宫商议危险事件报告机制",
+      "summary": "The Information 报道 Anthropic、OpenAI 等与特朗普政府合作讨论危险事件通报框架，预计可能于明年启动。尚非已实施法规，报道细节仍待正式确认。",
+      "post": "https://x.com/theinformation/status/2136537517784490347",
+      "primary": "https://thein.fo/4uen0hB",
+      "preview": {
+        "text": "The Information 报道相关磋商与拟议机制。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-26/x-a02.webp",
+        "imageSource": "https://pbs.twimg.com/card_img/2136107258039730177/WbMtyc7k?format=jpg&name=800x419",
+        "imageLabel": "theinformation｜X 原帖关联报道链接卡图片",
+        "alt": "媒体称 AI 公司与白宫商议危险事件报告机制，X 原帖关联报道链接卡图片"
+      }
+    },
+    {
+      "posts": 7,
+      "trend": "GPT-6.3 Astra",
+      "headline": "Perplexity 多智能体演示北极狼毛发物理模拟",
+      "summary": "Arav Srinivas 称使用 Perplexity Computer 多智能体模式，以 Astra6.3 与 Opus5.6 构建三维模拟；成年狼模拟近500万根毛发，考虑风、惯性、湿毛结团与水滴。数量与质量为作者描述，未独立验证。",
+      "post": "https://x.com/AravSrinivas/status/2136510272278008137",
+      "primary": "https://www.techtwitter.com/tweet/8fa306cb-52de-4b26-a4c5-f7c0e2c3099c",
+      "preview": {
+        "text": "Srinivas 展示毛发动态模拟。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-26/x-a03.webp",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2136510142946615297/img/nXnCFt2Qt5AT8dn2.jpg",
+        "imageLabel": "AravSrinivas｜X 原帖视频封面（静态）",
+        "alt": "Perplexity 多智能体演示北极狼毛发物理模拟，X 原帖视频封面（静态）"
+      }
+    },
+    {
+      "posts": 7,
+      "trend": "Pomelo",
+      "headline": "Pomelo 网站重设计与 Claude 结果对比",
+      "summary": "Zara Zhang 分享将同一网站用 Pomelo 重新设计的演示，并询问与 Claude 版本对比的观感。本主题7条监测帖均来自同一作者，不代表全网热度或工具质量排名。",
+      "post": "https://x.com/zarazhangrui/status/2136561002036797547",
+      "primary": "https://www.pomelo.app/",
+      "preview": {
+        "text": "作者展示重新设计的网站。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-26/x-a04.webp",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2136560722561871872/img/_zbK3PUGjkOK9wAw.jpg",
+        "imageLabel": "zarazhangrui｜X 原帖视频封面（静态）",
+        "alt": "Pomelo 网站重设计与 Claude 结果对比，X 原帖视频封面（静态）"
+      }
+    },
+    {
+      "posts": 6,
+      "trend": "Codex",
+      "headline": "开发者分享智能体处理公司季度费用的体验",
+      "summary": "Gergely Orosz 发帖称，Astra 配合 Codex 电脑操作辅助下载账单与发票、标记个人开销与分类，节省约一天。此为个人体验，不保证准确性，也不构成税务建议。",
+      "post": "https://x.com/GergelyOrosz/status/2136736612448907666",
+      "primary": "https://www.techtwitter.com/tweet/a1477202-067f-4cd0-be59-419e1aba1909",
+      "preview": {
+        "text": "Orosz 分享季度费用工作体验。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖"
+      }
+    },
+    {
+      "posts": 5,
+      "trend": "ChatGPT",
+      "headline": "实时翻译用于跨语言旅行交流",
+      "summary": "T Dinh 分享在一小时按摩过程中借 ChatGPT 与两位服务人员交流的经历；相关引用帖描述在中国旅行使用实时模式。属于个人体验，并非新功能发布或翻译质量的独立测试。",
+      "post": "https://x.com/tdinh_me/status/2136736024470630551",
+      "primary": "https://www.techtwitter.com/tweet/f33f5da4-de8b-4aa6-96b3-827012f2ad24",
+      "preview": {
+        "text": "T Dinh 叙述实时翻译体验。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-26/x-a06.webp",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2136617544496955392/img/CyRCGxoBpN5_4jfW.jpg",
+        "imageLabel": "tdinh_me｜X 引用帖（ann_nnng）视频封面（静态）",
+        "alt": "实时翻译用于跨语言旅行交流，X 引用帖（ann_nnng）视频封面（静态）"
+      }
+    },
+    {
+      "posts": 4,
+      "trend": "Opus5.6",
+      "headline": "Meng To 展示等距视角动作角色扮演游戏实验",
+      "summary": "作者称使用 Opus5.6 花费3天、50亿 token 制作受 Bloodborne 启发的游戏实验，Seedream5.0 Pro 生成概念、Muse Video2 作动画参考、Tripo3D 生成模型。时长与用量未独立验证，不代表完整游戏已发布。",
+      "post": "https://x.com/MengTo/status/2136478194568188283",
+      "primary": "https://www.techtwitter.com/tweet/b2ae8d53-e2fc-4d31-9492-dfeb65c77f8f",
+      "preview": {
+        "text": "Meng To 介绍开发方式与演示。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-26/x-a07.webp",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2136450891377205248/img/NM5DXwQwWp1Oxm9r.jpg",
+        "imageLabel": "MengTo｜X 原帖视频封面（静态）",
+        "alt": "Meng To 展示等距视角动作角色扮演游戏实验，X 原帖视频封面（静态）"
+      }
+    },
+    {
+      "posts": 3,
+      "trend": "Gemini",
+      "headline": "媒体报道字节跳动前 AI 负责人吴永辉将离职",
+      "summary": "The Information 援引知情人士报道，曾参与 Google Gemini 研究的吴永辉将在字节调整 AI 领导架构后离开。截至本次观察尚无公司正式确认。",
+      "post": "https://x.com/theinformation/status/2136522421469364506",
+      "primary": "https://thein.fo/4ASG6vu",
+      "preview": {
+        "text": "The Information 发布报道。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-26/x-a08.webp",
+        "imageSource": "https://pbs.twimg.com/card_img/2136085770519924736/z-YNYTFb?format=jpg&name=800x419",
+        "imageLabel": "theinformation｜X 原帖关联报道链接卡图片",
+        "alt": "媒体报道字节跳动前 AI 负责人吴永辉将离职，X 原帖关联报道链接卡图片"
+      }
+    },
+    {
+      "posts": 3,
+      "trend": "Claude Code",
+      "headline": "创作者分享 Claude Code 半小时课程",
+      "summary": "Peter Yang 发布包含35项技巧的30分钟课程，以儿童习惯记录应用作为演示；提出以项目协作、明确完成标准并验证结果、定期精简指令等工作方法。",
+      "post": "https://x.com/petergyang/status/2136576421732782412",
+      "primary": "https://youtu.be/qH1I5qr3PD4",
+      "preview": {
+        "text": "Yang 列出课程三个主题。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-26/x-a09.webp",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2136576403911151616/img/YhafbHszUCUp7KW7.jpg",
+        "imageLabel": "petergyang｜X 原帖视频封面（静态）",
+        "alt": "创作者分享 Claude Code 半小时课程，X 原帖视频封面（静态）"
+      }
+    },
+    {
+      "posts": 3,
+      "trend": "T3 Code",
+      "headline": "T3 Code 0.1.18 发布",
+      "summary": "Theo 宣布新版，称含逾2300项变化，并改善 Claude 内存占用、Copilot 集成与后台运行，提供年度使用统计。性能提升为作者自述。",
+      "post": "https://x.com/theo/status/2136624883949842679",
+      "primary": "https://www.techtwitter.com/tweet/deaf2149-aa49-4fe1-842f-2a0d84208a71",
+      "preview": {
+        "text": "Theo 公布新版与功能清单。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-26/x-a10.webp",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2136617794112217088/img/r8LMKPyL8Q06Aehz.jpg",
+        "imageLabel": "theo｜X 引用帖（theo）视频封面（静态）",
+        "alt": "T3 Code 0.1.18 发布，X 引用帖（theo）视频封面（静态）"
+      }
+    }
+  ]
+}
