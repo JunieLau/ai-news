@@ -1,0 +1,494 @@
+{
+  "issueDate": "2026-12-26",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-26T20:04:03+08:00",
+  "retrievedThrough": "2026-12-26T20:04:03+08:00",
+  "slot": "20:00",
+  "slotNote": "北京时间20:00档，优先近24小时，回看完整48小时。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "12月26日晚报：10条、6条主推，国内4条、海外6条；排播、发行、作品首发与创作者自述分别注明。此前报过的在窗口内仍允许纳入，同一期无重复事件。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-26-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "TV DISTRIBUTION",
+      "headline": "三部AI辅助圣诞动画登陆Roku免费电视档，50余名影视从业者参与",
+      "standfirst": "生成视频进入家庭电视的节日内容供给，仍需传统分工。",
+      "paragraphs": [
+        "美国平安夜12月24日中午（上海25日凌晨4点），MASSIVE Studios与CapCut合作的三部圣诞动画《Up on the Housetop》《Feliz Navidad》《Deck the Halls》进入Roku的Fairground TV免费点播档期。项目以三部独立叙事构成节日动画组合，面向家庭观众。",
+        "据片方及行业媒体Animation World Network介绍，参与者包括50余位艺术家、动画师、编剧、演员及音乐从业者。制作在CapCut Video Studio结合Seedance 2.5 4K生成与剪辑，幕后展示了反复修改镜头和整合不同角色表演的过程。"
+      ],
+      "whyItMatters": "这一发行案例说明AI动画开始进入传统电视消费场景，而非只依赖社交媒体传播。",
+      "figures": [
+        "3部",
+        "50余名参与者"
+      ],
+      "caveats": [
+        "档期及团队由公开资料确认；未公布实际收视率、完整预算或收益，不等于生成工具独自完成影片。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12月24日美西12:00档（上海25日04:00），官方与行业报道早于播出。本报25日已报道这一档期。",
+      "sources": [
+        {
+          "name": "CapCut新闻室",
+          "url": "https://www.capcut.com/newsroom/capcut-massive",
+          "role": "primary"
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/news/3-free-ai-assisted-christmas-specials-massive-capcut-hit-roku",
+          "role": "secondary"
+        },
+        {
+          "name": "片方预告",
+          "url": "https://www.youtube.com/watch?v=mDYAeedWwDE",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/evening-01.webp",
+        "alt": "三部圣诞动画联合宣传海报",
+        "credit": "MASSIVE / CapCut 官方预告封面",
+        "sourcePage": "https://www.youtube.com/watch?v=mDYAeedWwDE",
+        "retrievedFrom": "https://i.ytimg.com/vi/mDYAeedWwDE/hqdefault.jpg",
+        "retrievedAt": "2026-12-26T12:04:03+00:00"
+      }
+    },
+    {
+      "id": "2026-12-26-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "HISTORICAL FILM",
+      "headline": "巴基斯坦AI历史片选在建国者150周年上线，电视台仍受肖像影像限制",
+      "standfirst": "同一历史人物的AI再现，在网络发行与电视播出面临不同边界。",
+      "paragraphs": [
+        "12月25日，AI历史片《JINNAH: Against the Clock》在YouTube迎来首映档期，纪念巴基斯坦建国者穆罕默德·阿里·真纳150周年诞辰。Sahar Waqtnama制作，影片集中描写英属印度统治末期的政治压力与决策，而不是完整传记。",
+        "Hamariweb同时报道，巴基斯坦电子媒体监管机构此前于12月18日要求卫星电视播出方停止使用AI制作的真纳影像，转而采用真实馆藏资料。网络影片的上线并不等于电视播出方可自由采用相同素材。"
+      ],
+      "whyItMatters": "数字复原历史人物必须区分艺术虚构、史料可靠性与播出渠道规则。",
+      "figures": [
+        "150周年",
+        "12月25日首映"
+      ],
+      "caveats": [
+        "12月18日指引针对卫星电视及相关广告，不是所有网络AI影视的禁令。影片传播数据暂无。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12月25日首发档，监管指引是背景；本报25日已报道。",
+      "sources": [
+        {
+          "name": "Hamariweb 25日首映报道",
+          "url": "https://enews.hamariweb.com/entertainment/ai-film-jinnah-against-the-clock-premieres-on-quaid-e-azams-150th-birth-anniversary/",
+          "role": "primary"
+        },
+        {
+          "name": "UrduPoint预告与档期报道",
+          "url": "https://www.urdupoint.com/showbiz/en/showbiz-updates/jinnah-against-the-clock-trailer-dec-25-2026-youtube-release.html",
+          "role": "secondary"
+        },
+        {
+          "name": "制作方官方预告",
+          "url": "https://www.youtube.com/watch?v=xvpq0ASnI9A",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/evening-02.webp",
+        "alt": "《JINNAH: Against the Clock》预告封面",
+        "credit": "Mian Yousaf Salahuddin官方频道｜预告封面（非历史档案）",
+        "sourcePage": "https://www.youtube.com/watch?v=xvpq0ASnI9A",
+        "retrievedFrom": "https://i.ytimg.com/vi/xvpq0ASnI9A/hqdefault.jpg",
+        "retrievedAt": "2026-12-25T12:02:56+00:00"
+      }
+    },
+    {
+      "id": "2026-12-26-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "SERIES PREMIERE",
+      "headline": "芒果TV排播24集AI志怪悬疑剧《无常录》，以真人表演驱动虚拟角色",
+      "standfirst": "长视频精品化的探索开始强调资产管理和真人表演数据。",
+      "paragraphs": [
+        "芒果TV将AIGC志怪悬疑剧《无常录》排于12月26日18:00，在芒果TV及芒果灵创剧场独播。全剧24集，以七个案件串联主角寻找家族真相的故事。平台AIGC创新内容中心与北京动视飞扬联合制作。",
+        "项目方披露，先打磨剧本和美术，再以真人对白、表演数据指导虚拟人物，利用真实光影与镜头参数调整生成指令，并为角色、服装、道具和场景建设专属数字资产库；生成视觉与传统后期流程共同服务于多集连续性。"
+      ],
+      "whyItMatters": "系列AI剧集要解决的不只是单个镜头画质，而是跨集演员表演、造型和世界观一致性。",
+      "figures": [
+        "24集",
+        "7个单元案"
+      ],
+      "caveats": [
+        "排播已获平台首页与项目消息支持；截至截稿未独立确认每一集均已开放或制作成本。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12月25日项目方报道，12月26日18:00为平台排播时段。",
+      "sources": [
+        {
+          "name": "芒果TV排播",
+          "url": "https://www.mgtv.com/fun/",
+          "role": "primary"
+        },
+        {
+          "name": "项目方公开制作说明",
+          "url": "https://hainan.ifeng.com/c/8z7aSUn7Wnx",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/evening-03.webp",
+        "alt": "《无常录》项目定档海报",
+        "credit": "《无常录》项目方，通过凤凰网公开",
+        "sourcePage": "https://hainan.ifeng.com/c/8z7aSUn7Wnx",
+        "retrievedFrom": "https://x0.ifengimg.com/ucms/2026_52/AD4364318724902452B0F35522A1627C7517D5D4_size111_w650_h345.jpg",
+        "retrievedAt": "2026-12-26T12:04:03+00:00"
+      }
+    },
+    {
+      "id": "2026-12-26-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "OPERA ADAPTATION",
+      "headline": "广州粤剧院20集AI融合短剧《焚香记》圣诞首播，保留真人原声与身段",
+      "standfirst": "岭南戏曲借生成场景延伸传统舞台，而非直接替换演员。",
+      "paragraphs": [
+        "广州粤剧院打造的《焚香记》于12月25日红线女诞辰101周年安排率先登陆爱奇艺，全剧20集，每集约5至8分钟。郑一见执导，李嘉宜与李伟骢主演；红果、七猫、咪咕等其他平台属于后续计划。",
+        "创作者以既有粤剧版本为基础，将现场演员的唱腔、身段和情绪保留下来，在传统舞台无法充分展开的空间中引入生成场景，如海神庙等。影像不必完整模仿舞台，但关键唱段仍保有戏曲节奏与情感交代。"
+      ],
+      "whyItMatters": "传统非遗影像化中，技术可以扩展场景和想象，却不需要把戏曲演员最有价值的专业表演替换掉。",
+      "figures": [
+        "20集",
+        "约5至8分钟每集"
+      ],
+      "caveats": [
+        "院方确认首播安排，未独立检查爱奇艺每集可播放性；其他平台日程未确认。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12月23日院方宣布，12月25日为首播档；本报25日已关注。",
+      "sources": [
+        {
+          "name": "广州日报 / 花城",
+          "url": "https://huacheng.gz-cmc.com/pages/2026/12/23/6ff4498aef5444d2b24800dcb1bdbb30.html",
+          "role": "primary"
+        },
+        {
+          "name": "佛山在线",
+          "url": "https://www.fsonline.com.cn/FS_PLUS/300461408.html",
+          "role": "secondary"
+        },
+        {
+          "name": "演员及导演采访",
+          "url": "https://kandian.sina.cn/article_2131593523_7f0d893302001rcan.html?from=ent",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/evening-04.webp",
+        "alt": "《焚香记》粤剧AI短剧宣传剧照",
+        "credit": "广州日报 / 广州粤剧院报道配图",
+        "sourcePage": "https://huacheng.gz-cmc.com/pages/2026/12/23/6ff4498aef5444d2b24800dcb1bdbb30.html",
+        "retrievedFrom": "https://oss.gz-cmc.com/pgcr/root/huacheng/upload/news/image/2026/12/23/1798028743308083269.jpg?x-oss-process=style/content",
+        "retrievedAt": "2026-12-26T12:04:03+00:00"
+      }
+    },
+    {
+      "id": "2026-12-26-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "LITERARY IP",
+      "headline": "浙江出版社将经典连环画改编成AI微短剧，第一季八部作品陆续上线",
+      "standfirst": "已有美术版权与生成式动画结合，可形成一批具有统一美术风格的IP。",
+      "paragraphs": [
+        "浙江人民美术出版社与浙江晟喜华视联合出品的《世界文学名著连环画》系列微短剧，第一季自12月25日起陆续进入红果、抖音等平台。改编资源来自1988年起出版的同名丛书，约1.2万幅画作覆盖97部名著。",
+        "第一季选取《水浒传》《哈姆雷特》《堂吉诃德》《鲁迅小说作品选》等八部，尝试让原连环画视觉语言转化为动态影像。项目已进入国家广电总局2026年第三批微短剧扶持项目，第二季已立项备案。"
+      ],
+      "whyItMatters": "连环画版权和原画资产使AI短剧不必完全以新生成的通用视觉开局，也为出版IP增加可辨识的延伸路径。",
+      "figures": [
+        "约1.2万幅原画",
+        "97部文学作品",
+        "首季8部"
+      ],
+      "caveats": [
+        "12月25日为陆续上线起点，并非已证实八部同日全部开放；未公布分集成本或观看数据。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12月23日发布会，24日两家媒体报道，25日起为发行档期。",
+      "sources": [
+        {
+          "name": "浙江日报",
+          "url": "https://zjnews.zjol.com.cn/zjnews/202612/t20261224_32107068.shtml?mode=m2pc",
+          "role": "primary"
+        },
+        {
+          "name": "凤凰网娱乐发布会报道",
+          "url": "https://ent.ifeng.com/c/8z7MXBBalSb",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/evening-05.webp",
+        "alt": "《世界文学名著连环画》微短剧上线发布会现场发言",
+        "credit": "凤凰网娱乐 / 项目发布会报道图",
+        "sourcePage": "https://ent.ifeng.com/c/8z7MXBBalSb",
+        "retrievedFrom": "https://x0.ifengimg.com/ucms/2026_52/576F8D3E3B53E1F4BD0FFD729B3BBBCAA9BD06B8_size309_w4054_h2280.webp",
+        "retrievedAt": "2026-12-26T12:04:03+00:00"
+      }
+    },
+    {
+      "id": "2026-12-26-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "FEATURE ANIMATION",
+      "headline": "创作者Ember公开191分钟日语动画长片《The Bible》，自述约耗6000美元",
+      "standfirst": "个人团队试图把自动化生成管线推进到三小时长片。",
+      "paragraphs": [
+        "Ember将日语动画长片《The Bible》放到YouTube，带英文字幕，片长约191分钟。北京时间12月26日凌晨，创作者发布影片与制作流程说明，将宗教文本组织成连续动画内容，而不是一系列独立的短片。",
+        "据其自述，Claude参与文本环节及日语处理，团队构建流程衔接Higgsfield的Anime Studio，并借已有经文版本制作画面。创作者称花费约6000美元，展示了长片生成需要处理大量镜头、连贯素材及文本转化的规模。"
+      ],
+      "whyItMatters": "相对于极短样片，三小时产物对自动化组织、生成一致性和后期审查提出了明显不同的要求。",
+      "figures": [
+        "191分钟",
+        "约6000美元（作者自述）"
+      ],
+      "caveats": [
+        "创作者报告的金额未审计，不能视为完整人力版权成本；不宣称现有译本由Claude原创，作品连贯性亦需观众评估。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "北京时间12月26日03:22首发帖、06:00工作流帖。",
+      "sources": [
+        {
+          "name": "Ember 作品原页",
+          "url": "https://www.youtube.com/watch?v=j0Un-8IeHfM",
+          "role": "primary"
+        },
+        {
+          "name": "Ember 发布帖",
+          "url": "https://x.com/emberclips_ai/status/2136543010812997968",
+          "role": "secondary"
+        },
+        {
+          "name": "Ember 制作说明",
+          "url": "https://x.com/emberclips_ai/status/2136582945460953103",
+          "role": "secondary"
+        },
+        {
+          "name": "Latent Matinee报道",
+          "url": "https://latentmatinee.com/journal/2026-12-26-the-gospels-as-a-three-hour-anime/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/evening-06.webp",
+        "alt": "Ember《The Bible》官方视频封面",
+        "credit": "Ember / YouTube 原作封面",
+        "sourcePage": "https://www.youtube.com/watch?v=j0Un-8IeHfM",
+        "retrievedFrom": "https://i.ytimg.com/vi/j0Un-8IeHfM/hqdefault.jpg",
+        "retrievedAt": "2026-12-26T12:04:03+00:00"
+      }
+    },
+    {
+      "id": "2026-12-26-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "SERIAL PRODUCTION",
+      "headline": "PJ Ace公开Nexus圣诞特辑制作分工，六名全职人员支撑持续连载",
+      "standfirst": "AI系列剧开始形成与传统节目相似的专业角色分工。",
+      "paragraphs": [
+        "《Nexus》在12月24日发布圣诞特辑《MERY KRISMUS》，25日又推出更短的2分29秒剪辑。Chris Capel负责导演和剪辑，并与Corey Lowe共同负责动画；PJ Ace、Peter Sherer编剧，制作采用Dreamina上的Seedance。",
+        "PJ Ace同时公开制作经验，称其工作室Genre AI为系列投入六名全职成员，一些延续角色来自早期测试片。他披露的年度投入超过75万美元，指向系列层面的费用，而不是这条短片的单次生成价格。"
+      ],
+      "whyItMatters": "对于希望把短片扩展为长期IP的团队，稳定编剧、角色及后期产能比偶然生成成功更重要。",
+      "figures": [
+        "6名全职成员（创作者自述）",
+        "2分29秒新剪辑"
+      ],
+      "caveats": [
+        "年度投入为创作者口径；未审计、也不是单集预算或票房。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12月24日第一版、25日第二剪辑；创作者制作复盘在本窗口。",
+      "sources": [
+        {
+          "name": "Nexus原片",
+          "url": "https://www.youtube.com/watch?v=zbJkbvRnd1U",
+          "role": "primary"
+        },
+        {
+          "name": "PJ Ace制作说明",
+          "url": "https://x.com/PJaccetturo/status/2136102971369021456",
+          "role": "secondary"
+        },
+        {
+          "name": "Latent Matinee制作档案",
+          "url": "https://latentmatinee.com/films/nexus-mery-krismus/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/evening-07.webp",
+        "alt": "Nexus圣诞特辑发布封面",
+        "credit": "Nexus / PJ Ace 官方视频封面",
+        "sourcePage": "https://www.youtube.com/watch?v=zbJkbvRnd1U",
+        "retrievedFrom": "https://i.ytimg.com/vi/zbJkbvRnd1U/hqdefault.jpg",
+        "retrievedAt": "2026-12-26T12:04:03+00:00"
+      }
+    },
+    {
+      "id": "2026-12-26-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "AUDIENCE VOTING",
+      "headline": "The Grotlings把AI短片改为观众投票决定后续，自述30天累计3000万播放",
+      "standfirst": "作品仍是固定视频，但系列发展吸收观众选择。",
+      "paragraphs": [
+        "创作者Solo公布《The Grotlings》新短片《NOBODY PICKS PIPO》，片长3分01秒；在北京时间12月26日的帖子中，邀请观众前往Instagram投票决定下一集走向。角色设计及视频生产使用Midjourney、Seedance等工具，核心是无对白角色与连续剧情。",
+        "Solo另称系列30天累计约3000万播放、单部预算约50美元。这个数字是创作者个人发布的汇总口径，不能与单条YouTube视频播放量直接比较。由独立故事走向系列化，以及让观众参与后续选题，形成可观测的反馈循环。"
+      ],
+      "whyItMatters": "创作者可在固定短片之外构建一种低门槛的参与式IP，先用社区选择影响故事，而非实时生成每位观众的独立版本。",
+      "figures": [
+        "30天3000万累计播放（自述）",
+        "约50美元单部预算（自述）"
+      ],
+      "caveats": [
+        "非实时分支电影；跨平台播放、预算涵盖范围和投票结果未审计。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12月24日20:56新片相关原帖；12月26日00:45数据帖及03:50投票帖。",
+      "sources": [
+        {
+          "name": "Solo短片原页",
+          "url": "https://www.youtube.com/watch?v=ldqxYZUqvCc",
+          "role": "primary"
+        },
+        {
+          "name": "Solo观众投票原帖",
+          "url": "https://x.com/Solopopsss/status/2136550112621211837",
+          "role": "secondary"
+        },
+        {
+          "name": "Solo数据自述",
+          "url": "https://x.com/Solopopsss/status/2136503598825554332",
+          "role": "secondary"
+        },
+        {
+          "name": "原片补充索引",
+          "url": "https://genwave.tv/en/video/a5de47f8-65d2-4e87-96f4-099626abf947",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/evening-08.webp",
+        "alt": "《NOBODY PICKS PIPO》原片封面",
+        "credit": "Solo / YouTube 原作封面",
+        "sourcePage": "https://www.youtube.com/watch?v=ldqxYZUqvCc",
+        "retrievedFrom": "https://i.ytimg.com/vi/ldqxYZUqvCc/hqdefault.jpg",
+        "retrievedAt": "2026-12-26T12:04:03+00:00"
+      }
+    },
+    {
+      "id": "2026-12-26-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "EDUCATIONAL DRAMA",
+      "headline": "中证投服中心与第一财经推出《股东来了：AI—X》，投教短剧引入AI辅助视觉",
+      "standfirst": "把深度伪造和金融骗局转译为竖屏剧情，并用AI扩展科幻场景。",
+      "paragraphs": [
+        "12月26日，中证中小投资者服务中心和第一财经联合打造的防范非法证券活动微短剧《股东来了：AI—X》正式上线。出品方提供完整版观看入口，剧情围绕主人公调查AI伪造专家视频、非法荐股、虚假量化交易等风险展开。",
+        "该季尝试短时长竖屏叙事，在实际表演基础上加入AI辅助的密室、星空等场景。相较正面讲授金融知识，创作把政策和风险信息嵌进人物行动与悬疑推进之中，使科普内容更接近观众常见的短剧观看习惯。"
+      ],
+      "whyItMatters": "AI视频不只服务娱乐和商业广告，也能被教育机构用于构造低成本难实拍的情境，但值得警惕影像本身的误导风险。",
+      "figures": [
+        "12月26日上线"
+      ],
+      "caveats": [
+        "不是全AI影片；生成成本、制作工具、观看成效未公布，不将虚构案例当作现实投资推荐。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "第一财经12月26日03:59刊出完整版，12月10日出品方预告供背景核实。",
+      "sources": [
+        {
+          "name": "第一财经完整版",
+          "url": "https://www.yicai.com/video/103505017.html",
+          "role": "primary"
+        },
+        {
+          "name": "中证投服中心",
+          "url": "https://www.investor.org.cn/zczx/gzjl/202612/t20261210_948295.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/evening-09.webp",
+        "alt": "《股东来了：AI—X》官方投教微短剧海报",
+        "credit": "第一财经 / 中证投服中心官方剧集海报",
+        "sourcePage": "https://www.yicai.com/video/103505017.html",
+        "retrievedFrom": "https://imgcdn.yicai.com/vms-new/2026/12/b1e15aaa-d3ce-4b03-8dc4-6e40db2f24fe.jpg",
+        "retrievedAt": "2026-12-26T12:04:03+00:00"
+      }
+    },
+    {
+      "id": "2026-12-26-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "KOREAN SHORT",
+      "headline": "韩国九分钟动画《THE SPIDER》圣诞公开，Kling生成画面与真人演员配音结合",
+      "standfirst": "年初完成的AI作品仍具发行价值，表演不必全部合成。",
+      "paragraphs": [
+        "韩国导演Dejawa（Yunsun Lee）与团队公开九分钟动画剧情短片《THE SPIDER》（거미），以两位人物Mia、Seobin为主角。根据作品资料，所有视觉镜头采用Kling AI 2.0制作，但声音由现实中的韩国演员Shim Dal-gi及Hong Seo-bin演绎，并有多首署名歌曲。",
+        "作品二月已完成，到12月25日才公开发行。使用较早一代视频模型并没有阻止主创把它作为独立短片发布；在最新模型不断推出的背景下，时间点也提醒创作者区分作品的制作完成与首次公开。"
+      ],
+      "whyItMatters": "真人声音、导演审美及音乐设计可以作为混合制作的关键组成，而不必追逐每个模型版本。",
+      "figures": [
+        "9分钟",
+        "12月25日公开"
+      ],
+      "caveats": [
+        "制作信息基于创作者公开字幕及资料，未披露制作周期、预算或收看规模。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12月25日原片公开；二月制作完成为历史背景，不把完成日改写为今日。",
+      "sources": [
+        {
+          "name": "Dejawa作品原页",
+          "url": "https://www.youtube.com/watch?v=lTGvLoz6ZK0",
+          "role": "primary"
+        },
+        {
+          "name": "Latent Matinee档案",
+          "url": "https://latentmatinee.com/films/the-spider-dejawa/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-26/evening-10.webp",
+        "alt": "韩国动画剧情短片《THE SPIDER》发布封面",
+        "credit": "Dejawa / YouTube 原作封面",
+        "sourcePage": "https://www.youtube.com/watch?v=lTGvLoz6ZK0",
+        "retrievedFrom": "https://i.ytimg.com/vi/lTGvLoz6ZK0/hqdefault.jpg",
+        "retrievedAt": "2026-12-26T12:04:03+00:00"
+      }
+    }
+  ]
+}
