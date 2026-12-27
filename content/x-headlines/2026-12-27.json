@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-27",
+  "note": "本期收录10条独立话题，约18:37—18:42（上海）采集 XTrends Worldwide 两份同日快照：源站12月27日16:34的当前页面及10:30历史页面（https://www.xtrends.today/en/?by=posts&ago=6），源站未注明时区。每条注明对应快照、按 Tweets 栏整数降序；不是严格同一时刻排名。站点追踪近24小时趋势，未披露每项完整计数窗口；不是X官方全站实时榜或独立人数。同事件、同义词归并不相加，独立赛事单列。代表帖不一定是首发，也不等同该主题全部发帖。配图10/10，未核实不伪造。",
+  "measurement": "https://www.xtrends.today/en/?by=posts",
+  "metricLabel": "帖 · 两次快照",
+  "stories": [
+    {
+      "posts": 1040696,
+      "trend": "Cuba",
+      "headline": "美国军舰被指现身古巴近海，地区紧张局势引发讨论",
+      "summary": "源站12月27日 10:30 快照（时区未注明）。路透社报道，圣诞假期，邮轮乘客目击美国军舰出现在古巴近海，引发对可能军事行动的担忧；美国方面并未据这则报道证实攻击计划。",
+      "post": "https://x.com/Reuters/status/2136633129691419126",
+      "primary": "https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/",
+      "preview": {
+        "text": "路透社发布有关目击事件与地区紧张局势的报道。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-27/x-w01.webp",
+        "imageSource": "https://pbs.twimg.com/card_img/2136633132195483648/0sxk7Zuw?format=jpg&name=800x419",
+        "imageLabel": "Reuters｜X 原帖关联报道链接卡图片",
+        "alt": "美国军舰被指现身古巴近海，地区紧张局势引发讨论，X 原帖关联报道链接卡图片"
+      }
+    },
+    {
+      "posts": 498024,
+      "trend": "有馬記念",
+      "headline": "日本有马纪念赛：クロワデュノール夺冠",
+      "summary": "源站12月27日 16:34 快照（时区未注明）。12月27日，第71届有马纪念赛结束。JRA赛果显示クロワデュノール获胜，バステール第二，ダノンデサイル第三。相关马名并入同一话题，不相加。",
+      "post": "https://x.com/netkeiba/status/2137077487624654896",
+      "primary": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0106202605081120261227%2F8F",
+      "preview": {
+        "text": "netkeiba 公布前三名及赛果。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-27/x-w02.webp",
+        "imageSource": "https://www.tv-tokyo.co.jp/sports/assets/2026/12/a8f1c7497865c7903a4c39239c9ef10d649d1db8-thumb-1672x940-62880.png",
+        "imageLabel": "TV Tokyo｜同一赛事报道图片",
+        "alt": "日本有马纪念赛：クロワデュノール夺冠，同一赛事报道图片"
+      }
+    },
+    {
+      "posts": 54566,
+      "trend": "Vikings",
+      "headline": "NFL：Commanders 17比10击败 Vikings",
+      "summary": "源站12月27日 16:34 快照（时区未注明）。美国当地12月26日，华盛顿指挥官队17比10战胜明尼苏达维京人队；末段 K’Lavon Chaisson 完成关键抄截，维京人未能把握锁定季后赛席位的机会。",
+      "post": "https://x.com/ClutchPoints/status/2137038686692995440",
+      "primary": "https://www.vikings.com/game-day/2026/commanders-reg-week16/",
+      "preview": {
+        "text": "ClutchPoints 发布结束比赛的关键抄截片段。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-27/x-w03.webp",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2137036329456447488/img/mxyly-n6rUJ68wVr.jpg",
+        "imageLabel": "ClutchPoints｜X 原帖视频封面（静态）",
+        "alt": "NFL：Commanders 17比10击败 Vikings，X 原帖视频封面（静态）"
+      }
+    },
+    {
+      "posts": 50308,
+      "trend": "#仮面ライダーマイス",
+      "headline": "《假面骑士Myth》新战士公开，年末一集引发讨论",
+      "summary": "源站12月27日 10:30 快照（时区未注明）。日本东映官方宣布12月27日播出的第16集之后，公开包括藍土時生人（漆山拓実饰）变身的新战士ディノザ等角色；第17集于1月10日播出。",
+      "post": "https://x.com/my_th_toei/status/2136983147501801705",
+      "primary": "https://www.kamen-rider-official.com/news_articles/3363",
+      "preview": {
+        "text": "东映作品官方账号公开了新战士及演员造型。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-27/x-w04.webp",
+        "imageSource": "https://pbs.twimg.com/media/HagUp9fbQAAiY6f.jpg?name=orig",
+        "imageLabel": "my_th_toei｜X 原帖图片",
+        "alt": "《假面骑士Myth》新战士公开，年末一集引发讨论，X 原帖图片"
+      }
+    },
+    {
+      "posts": 44218,
+      "trend": "Donnarumma",
+      "headline": "多纳鲁马失误引发英超热议",
+      "summary": "源站12月27日 10:30 快照（时区未注明）。路透社报道，曼城节礼日2比1击败纽卡斯尔，门将多纳鲁马失误导致失球。Opta统计其本赛季英超已有4次直接导致失球的失误，为同期球员最高；这一数字针对赛事统计。",
+      "post": "https://x.com/OptaJoe/status/2136928004567965954",
+      "primary": "https://www.reuters.com/sports/soccer/man-city-regain-second-place-despite-donnarumma-error-newcastle-2026-12-26/",
+      "preview": {
+        "text": "OptaJoe 发布多纳鲁马本赛季4次失误导致失球的数据。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-27/x-w05.webp",
+        "imageSource": "https://pbs.twimg.com/media/Hafkr7LXUAExitI.jpg?name=orig",
+        "imageLabel": "OptaJoe｜X 原帖图片",
+        "alt": "多纳鲁马失误引发英超热议，X 原帖图片"
+      }
+    },
+    {
+      "posts": 41927,
+      "trend": "プリキュア",
+      "headline": "《名侦探光之美少女》第47集引发年末动画讨论",
+      "summary": "源站12月27日 10:30 快照（时区未注明）。12月27日播出的第47集围绕1999年新年倒数及遗失的求婚戒指展开，官方同时预告两位角色参与特别播报。#たんプリ等同剧热词归并，不相加。",
+      "post": "https://x.com/TVanime_precure/status/2136658279048544268",
+      "primary": "https://www.toei-anim.co.jp/tv/precure/episode/47/",
+      "preview": {
+        "text": "动画官方公布第47集播出时间和电视限定播报。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-27/x-w06.webp",
+        "imageSource": "https://pbs.twimg.com/media/HaYfIztbUAAUznC.jpg?name=orig",
+        "imageLabel": "TVanime_precure｜X 原帖图片",
+        "alt": "《名侦探光之美少女》第47集引发年末动画讨论，X 原帖图片"
+      }
+    },
+    {
+      "posts": 32404,
+      "trend": "Bengals",
+      "headline": "NFL：Bengals 41比23击败 Colts",
+      "summary": "源站12月27日 10:30 快照（时区未注明）。美国当地12月26日，辛辛那提猛虎队以41比23击败印第安纳波利斯小马队；小马队出现5次失去球权，教练表示计划继续由 Anthony Richardson 担任下一轮首发四分卫。相关同场热词不相加。",
+      "post": "https://x.com/FOX59/status/2136986428076650965",
+      "primary": "https://www.colts.com/news/colts-sticking-with-anthony-richardson-sr-as-starting-quarterback-who-aims-to-bounce-back-after-terrible-performance-in-week-16-loss-to-bengals",
+      "preview": {
+        "text": "FOX59 发布比赛结果和失误统计。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-27/x-w07.webp",
+        "imageSource": "https://pbs.twimg.com/card_img/2136986129110802433/R5_isCJ0?format=jpg&name=800x419",
+        "imageLabel": "FOX59｜X 原帖关联报道链接卡图片",
+        "alt": "NFL：Bengals 41比23击败 Colts，X 原帖关联报道链接卡图片"
+      }
+    },
+    {
+      "posts": 32360,
+      "trend": "Kwanzaa",
+      "headline": "宽扎节开启，节庆文化讨论升温",
+      "summary": "源站12月27日 10:30 快照（时区未注明）。宽扎节是12月26日至1月1日举行的非裔美国及泛非文化节庆，围绕七项原则展开。美国史密森学会非裔美国历史与文化国家博物馆安排了12月27日主题导览。",
+      "post": "https://x.com/Tempegov/status/2136907908348616743",
+      "primary": "https://nmaahc.si.edu/events/kwanzaa-pathway-tour-0",
+      "preview": {
+        "text": "美国坦佩市官方账号发布节庆问候及节日背景。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-27/x-w08.webp",
+        "imageSource": "https://pbs.twimg.com/media/HafSayiWcAAq0_D.jpg?name=orig",
+        "imageLabel": "Tempegov｜X 原帖图片",
+        "alt": "宽扎节开启，节庆文化讨论升温，X 原帖图片"
+      }
+    },
+    {
+      "posts": 22244,
+      "trend": "#日本レコード大賞",
+      "headline": "第68届日本唱片大奖揭晓前，官方宣传带动讨论",
+      "summary": "源站12月27日 16:34 快照（时区未注明）。第68届日本唱片大奖将于12月30日17:30（日本时间）现场直播。节目官方12月27日发布艺人海报等内容，获奖结果尚未揭晓。",
+      "post": "https://x.com/TBS_awards/status/2136997995086553477",
+      "primary": "https://www.tbs.co.jp/recordaward/?vm=r",
+      "preview": {
+        "text": "TBS 大奖官方账号发布 M!LK 演出宣传。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-27/x-w09.webp",
+        "imageSource": "https://pbs.twimg.com/media/HaYCU9ea0AEAgxR.jpg?name=orig",
+        "imageLabel": "TBS_awards｜X 原帖图片",
+        "alt": "第68届日本唱片大奖揭晓前，官方宣传带动讨论，X 原帖图片"
+      }
+    },
+    {
+      "posts": 16812,
+      "trend": "Kabini",
+      "headline": "板球明星 Virat Kohli 谈卡比尼家庭旅行隐私",
+      "summary": "源站12月27日 16:34 快照（时区未注明）。12月27日，印度板球明星 Virat Kohli 在本人X账号表示，家庭旅行期间遭遇围堵车辆和拍打车窗的行为，并呼吁尊重其家人的安全与隐私。事件细节属本人陈述。",
+      "post": "https://x.com/imVkohli/status/2137074143153836140",
+      "primary": "https://www.livemint.com/sports/virat-kohli-kabini-trip-ex-indian-captain-raises-safety-concern-after-fandom-crosses-a-line-our-kids-werescared/amp-11798355192359.html",
+      "preview": {
+        "text": "Kohli 发表本人声明与旅行影像，呼吁尊重私人空间。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-27/x-w10.webp",
+        "imageSource": "https://pbs.twimg.com/media/Hahpl8yaEAAW7LR.jpg?name=orig",
+        "imageLabel": "imVkohli｜X 原帖图片",
+        "alt": "板球明星 Virat Kohli 谈卡比尼家庭旅行隐私，X 原帖图片"
+      }
+    }
+  ]
+}
