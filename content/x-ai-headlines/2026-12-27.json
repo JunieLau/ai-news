@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-27",
+  "note": "本期收录10条。12月27日上海18:36后核验 TechTwitter 当日02:00 AM PT（上海18:00）过去24小时快照，120条科技社群样本。按同一主题 Posts 24h 降序；并在 Topics 的 Sparking now 24h 列表核验同为4帖的 Gemini。不是 X 全站发帖量或独立人数。Toolhype仍显示12月24日数据，未重用。Taylor Lorenz 8帖均来自同一作者且涉及多个非AI议题，故不纳入；主题可交叉、计数不相加，同数并列。代表帖不代表主题全部帖子。配图9/10，未核实素材不伪造。",
+  "measurement": "https://www.techtwitter.com/twitter-trending",
+  "metricLabel": "帖 · 24h样本",
+  "stories": [
+    {
+      "posts": 16,
+      "trend": "Claude",
+      "headline": "AI 创作者发布三个多小时圣经主题动画",
+      "summary": "Aakash Gupta 转发 Ember 的圣诞节发布帖。Ember 自述用 Claude Opus 5.6 与 Higgsfield 制作约3.5小时圣经题材动漫；媒体根据视频元数据报道时长为3小时10分57秒。成本、人工参与程度及完整流程尚未独立核实。",
+      "post": "https://x.com/aakashgupta/status/2137099162919502260",
+      "primary": "https://x.com/emberclips_ai/status/2136543010812997968",
+      "preview": {
+        "text": "Ember 自述使用 Claude 与 Higgsfield 制作长篇动画，Aakash Gupta 转发讨论。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-27/x-a01.webp",
+        "imageSource": "https://pasqualepillitteri.it/uploads/img/news/anime-gesu-claude-higgsfield-cover.webp",
+        "imageLabel": "Pasquale Pillitteri｜同事件报道信息图（非影片截图）",
+        "alt": "AI 创作者发布三个多小时圣经主题动画，Pasquale Pillitteri｜同事件报道信息图（非影片截图）"
+      }
+    },
+    {
+      "posts": 13,
+      "trend": "Anthropic",
+      "headline": "Anthropic 14天模型能力研究等待期再次获热议",
+      "summary": "Anthropic 日前公布内部模型14天等待期试验结果：最新 Model 8 可参与安全相关工作，但不得用于约定的能力研究。公司估算该类用量占比为0.3%，此前 Model 7 为约12%。The Information 当日再次分享此事；并非暂停全部模型训练。",
+      "post": "https://x.com/theinformation/status/2136945177507795318",
+      "primary": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "preview": {
+        "text": "媒体转发14天等待期试验及定期暂停提案，官方已公布试验初步结果。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-27/x-a02.webp",
+        "imageSource": "https://assets.claude.com/a40e627a4f2ed72da55f9c990ea19f56b4e62e6f.png?fit=max&fm=webp&q=70&w=2560",
+        "imageLabel": "Anthropic｜官方试验说明图（同一事件）",
+        "alt": "Anthropic 14天模型能力研究等待期再次获热议，Anthropic｜官方试验说明图（同一事件）"
+      }
+    },
+    {
+      "posts": 8,
+      "trend": "Codex",
+      "headline": "用 Codex 从照片构建浏览器3D饮料瓶博物馆",
+      "summary": "开发者 Romain（@reach_vb）展示以 Astra 将照片转为7种口味共8只饮料瓶的三维模型，并以 C++ 自建渲染引擎通过 WebAssembly 在浏览器运行；作者称整个项目及演示视频由 Codex 辅助完成。",
+      "post": "https://x.com/reach_vb/status/2136844148653338708",
+      "primary": "https://club-mate-bottle-archive.reach-vb.chatgpt.site",
+      "preview": {
+        "text": "开发者展示可浏览的3D饮料瓶档案。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-27/x-a03.webp",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2136844088460656640/img/NvDApsNSS2_frz4D.jpg",
+        "imageLabel": "reach_vb｜X 原帖视频封面（静态）",
+        "alt": "用 Codex 从照片构建浏览器3D饮料瓶博物馆，X 原帖视频封面（静态）"
+      }
+    },
+    {
+      "posts": 8,
+      "trend": "ChatGPT",
+      "headline": "媒体估计 OpenAI 2027年算力账单至少900亿美元",
+      "summary": "The Information 此前基于公开合同、财务预测及知情人士估算，2027年算力支出至少900亿美元，2028年可能进一步增加；相关帖子在今日样本再次出现。非公司正式预算数字，上市计划尚未获确认。",
+      "post": "https://x.com/theinformation/status/2136847009902469602",
+      "primary": "https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand",
+      "preview": {
+        "text": "The Information 转发算力支出预测及上市压力的报道。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖"
+      }
+    },
+    {
+      "posts": 7,
+      "trend": "Grok Bot",
+      "headline": "Grok Bot 从助手扩展到多角色协同工作",
+      "summary": "Matt Palmer 将使用方式描述为个人助手、独立承担任务的助手和多智能体团队三个层次，并分享工程人员组合使用 Grok Bot 与 Grok Build 的演示。他对用户采用情况的说法是个人观察，并非公开总体统计。",
+      "post": "https://x.com/mattyp/status/2136837347169726718",
+      "primary": "https://x.com/mattyp/status/2135752309174948193",
+      "preview": {
+        "text": "Palmer 分享三种使用层次及相关演示。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-27/x-a05.webp",
+        "imageSource": "https://pbs.twimg.com/media/HZO6K1BagAAcqsS.jpg",
+        "imageLabel": "mattyp｜X 引用帖视频封面（静态）",
+        "alt": "Grok Bot 从助手扩展到多角色协同工作，X 引用帖视频封面（静态）"
+      }
+    },
+    {
+      "posts": 5,
+      "trend": "Antigravity",
+      "headline": "Google Antigravity 支持部署全栈网页应用至 Cloud Run",
+      "summary": "Google Antigravity 官方发帖介绍从开发环境直接发布到 .cloud.run 链接，配合 Google Cloud 托管、Firestore 与身份验证；官方教程展示节日虚拟壁炉应用及起步提示。",
+      "post": "https://x.com/antigravity/status/2136872647807922298",
+      "primary": "https://antigravity.google/blog/holiday-virtual-fireplace-with-antigravity-apps/",
+      "preview": {
+        "text": "官方介绍云端部署能力和完整工作示例。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-27/x-a06.webp",
+        "imageSource": "https://antigravity.google/assets/image/blog/holiday-virtual-fireplace-wide.png?v=8ae9a33c",
+        "imageLabel": "Google Antigravity 官方教程图（同一事件）",
+        "alt": "Google Antigravity 支持部署全栈网页应用至 Cloud Run，Google Antigravity 官方教程图（同一事件）"
+      }
+    },
+    {
+      "posts": 5,
+      "trend": "Claude Code",
+      "headline": "Claude Code 的 /insights 总结近期开发会话",
+      "summary": "开发者 @adocomplete 在 Advent of Claude 系列中介绍 /insights，称它可分析近期 Claude Code 会话并生成 HTML 报告，指出工作卡点与改进方向。为用户介绍的工具用法，不是新模型发布。",
+      "post": "https://x.com/adocomplete/status/2136899849362805082",
+      "primary": "https://www.techtwitter.com/tweet/9fff7e30-3b24-441e-90b1-04126182a418",
+      "preview": {
+        "text": "作者演示 /insights 生成工作回顾。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-27/x-a07.webp",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2135502181847670784/img/I1OGk7psdMUGsNiF.jpg",
+        "imageLabel": "adocomplete｜X 原帖视频封面（静态）",
+        "alt": "Claude Code 的 /insights 总结近期开发会话，adocomplete｜X 原帖视频封面（静态）"
+      }
+    },
+    {
+      "posts": 4,
+      "trend": "Gemini",
+      "headline": "开发团队分享 Gemini 与 DeepSeek 的一周 token 使用情况",
+      "summary": "开发者 @thdxr 分享团队过去7天的 token 使用图，称部分用量集中在新产品发布准备，并表示 Gemini 与 DeepSeek 已能承担绝大多数团队任务。为单一团队的经验，不等同通用模型测评。",
+      "post": "https://x.com/thdxr/status/2136859417899352356",
+      "primary": "https://www.techtwitter.com/tweet/b40e3640-932a-47e4-b1b0-317891fe6dcd",
+      "preview": {
+        "text": "作者展示团队实际模型使用分布。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-27/x-a08.webp",
+        "imageSource": "https://pbs.twimg.com/media/HaemUKcWMAAk40T.jpg",
+        "imageLabel": "thdxr｜X 原帖图片",
+        "alt": "开发团队分享 Gemini 与 DeepSeek 的一周 token 使用情况，thdxr｜X 原帖图片"
+      }
+    },
+    {
+      "posts": 4,
+      "trend": "T3 Code",
+      "headline": "T3 Code 开发者解释大量修复与多平台兼容的关系",
+      "summary": "Theo 表示 T3 Code 兼容5种操作系统、11种本地化语言、多个 Git 提供方及十多种智能体运行框架，并称近期7天至少45%的缺陷修复针对多样化用户环境；均为项目维护者自述，尚未独立统计。",
+      "post": "https://x.com/theo/status/2137001973396238527",
+      "primary": "https://www.techtwitter.com/tweet/15adecf4-f5d7-42da-a2a7-a353c14775e2",
+      "preview": {
+        "text": "Theo 解释多平台兼容与修复工作。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-27/x-a09.webp",
+        "imageSource": "https://pbs.twimg.com/media/HagnXEMWAAAKcgr.png",
+        "imageLabel": "theo｜X 原帖图片",
+        "alt": "T3 Code 开发者解释大量修复与多平台兼容的关系，theo｜X 原帖图片"
+      }
+    },
+    {
+      "posts": 4,
+      "trend": "Opus 5.6",
+      "headline": "Perplexity 多智能体制作蜜蜂生命周期三维模拟",
+      "summary": "Arav Srinivas 展示 Perplexity Computer 调度 Astra 6.3 和 Opus 5.6，以 C++、CUDA、NVIDIA OptiX 自建硬件加速渲染器，不使用游戏引擎；作者称参考已发表的运动追踪数据模拟约230次/秒振翅。精度未经独立验证。",
+      "post": "https://x.com/AravSrinivas/status/2136854512023507365",
+      "primary": "https://github.com/trenbolone1122/the-life-of-a-bee",
+      "preview": {
+        "text": "作者展示蜜蜂三维动态模拟并公开源代码。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-27/x-a10.webp",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2136854348063965184/img/JpGsHuMbh4skKiHR.jpg",
+        "imageLabel": "AravSrinivas｜X 原帖视频封面（静态）",
+        "alt": "Perplexity 多智能体制作蜜蜂生命周期三维模拟，X 原帖视频封面（静态）"
+      }
+    }
+  ]
+}
