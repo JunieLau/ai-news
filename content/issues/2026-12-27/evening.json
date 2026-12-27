@@ -1,0 +1,506 @@
+{
+  "issueDate": "2026-12-27",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-27T20:05:06+08:00",
+  "retrievedThrough": "2026-12-27T20:05:06+08:00",
+  "slot": "20:00",
+  "slotNote": "12月27日20:00档电影晚报。优先近24小时，回看至12月25日20:00；保留仍在窗口内的关键事件和新制作材料，日期按原出处。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "10条新闻，6条主推；国内4条、海外6条。抖音短剧上传限额、德国配音权利争议、美国教堂疑似合成影片争议；关注《聊斋》改编热与三部公开制作案例。会议和剧集排期明确区分于现场结果或播出数据。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-27-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "PLATFORM GOVERNANCE",
+      "headline": "抖音将限额严重同质化 AI 短剧，首批账号通知明日发出",
+      "standfirst": "平台将对重复剧情、核心冲突雷同的制作账号设置上传上限。",
+      "paragraphs": [
+        "第一财经12月26日报道，抖音集团短剧创作者中心近日发布同质化AI剧治理公告：每月识别严重同质化集中的账号及关联账号，首批治理通知于12月28日发出。新剧额度以此前一月上架剧数减去被认定严重同质化的剧数计算，额度用尽后原则上不能再上传。平台禁止借用或新开账号规避。",
+        "第一财经引用DataEye样本称，2026年10月集团端约23.59万部原生AI短剧的播放增量中，91.6%的作品不超过100万新增播放，只有727部突破1亿。生产速度和商业成功并非同一回事。"
+      ],
+      "whyItMatters": "规则将约束批量铺剧和矩阵运营，编剧原创性、角色资产与有效成片率的重要性提高。",
+      "figures": [
+        "12月28日首批通知；月额度按上月上架数减严重同质化剧数。",
+        "DataEye样本：23.59万部；约0.31%月新增播放破亿。"
+      ],
+      "caveats": [
+        "公告针对严重同质化账号及关联主体，并非限制所有AI短剧；样本不是全平台精确普查。"
+      ],
+      "publishedAt": "2026-12-26T11:27:34+08:00",
+      "publishedAtNote": "第一财经原发2026-12-26 11:27:34；新浪科技同日报道；12月28日通知尚未发出。",
+      "sources": [
+        {
+          "name": "第一财经原创",
+          "url": "https://www.yicai.com/news/103508027.html",
+          "role": "primary"
+        },
+        {
+          "name": "新浪科技",
+          "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfmyis0355643.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1047886.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "字节跳动产品官网（资料图）",
+          "url": "https://www.bytedance.com/products-services?locale=zh",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/evening-01.webp",
+        "alt": "抖音品牌音符标志",
+        "credit": "资料图｜字节跳动产品与服务官网 · 抖音品牌标识",
+        "sourcePage": "https://www.bytedance.com/products-services?locale=zh",
+        "retrievedFrom": "https://lf3-static.bytednsdoc.com/obj/eden-cn/shjpmmv_ljuhklafi/ljhwZthlaukjlkulzlp/images/362f4e52770080043f60d2774527d0decb055d67-20260807045958-20261029150459.png",
+        "retrievedAt": "2026-12-27T12:05:06Z"
+      }
+    },
+    {
+      "id": "2026-12-27-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "VOICE RIGHTS",
+      "headline": "德国配音演员抵制 Netflix 声音训练条款，新协议元旦生效",
+      "standfirst": "授权克隆与训练许可并不等同，德国演员工会新合同引起分歧。",
+      "paragraphs": [
+        "BBC于12月26日报道，德国配音演员因Netflix的新AI合同持续抗议，一些人今年早些时候停止接活。工会BFFS与平台谈妥的新安排将于2027年1月1日实施：生成特定演员的声音复制品需取得明确的额外同意，并有后续报酬，但协议未允许配音演员单独拒绝用其录音训练模型。",
+        "曾长期为Jennifer Lopez配德语的Natascha Geisler已经失去一部Netflix电影的配音工作；Matti Klemm对自己的录音被用于训练提出诉讼。"
+      ],
+      "whyItMatters": "声音本身是演员职业资产。制作方签署AI语音许可时需要分清训练、合成使用和后续补偿。",
+      "figures": [
+        "BBC报道最初约1500名德国配音演员抵制；新约1月1日生效。",
+        "克隆声音须另行同意，训练没有退出选项。"
+      ],
+      "caveats": [
+        "抵制并非12月26日刚开始；涉诉主张尚未裁定。Netflix称其AI使用遵循适用法律。"
+      ],
+      "publishedAt": "2026-12-26T08:15:00+08:00",
+      "publishedAtNote": "BBC 26 Dec 00:15 GMT，合北京时间08:15；The Next Web与Aju Press同日转述，后两者不计独立原发。",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo",
+          "role": "primary"
+        },
+        {
+          "name": "The Next Web（据BBC）",
+          "url": "https://thenextweb.com/news/german-voice-actors-netflix-ai-training-agreement",
+          "role": "secondary"
+        },
+        {
+          "name": "Aju Press（据BBC）",
+          "url": "https://www.ajupress.com/view/20261226121010871",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/evening-02.webp",
+        "alt": "三位德国配音演员的三联肖像：左侧为录音棚中的 Natascha Geisler，中间为 Claudia Urbschat-Mingues，右侧为 Patrick Winczewski。",
+        "credit": "BBC News 报道配图，Atrium Studios/Felix Birkenseer/Patrick Winczewski",
+        "sourcePage": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo",
+        "retrievedFrom": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
+        "retrievedAt": "2026-12-26T12:23:00Z"
+      }
+    },
+    {
+      "id": "2026-12-27-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "AI IN PUBLIC LIFE",
+      "headline": "加州神父圣诞讲道播放七分钟疑似 AI 视频，教区已介入沟通",
+      "standfirst": "教堂放映的合成影像引发观众对内容与场合的争论。",
+      "paragraphs": [
+        "FOX 11于当地12月26日报道，曼哈顿海滩American Martyrs天主教堂的平安夜弥撒中，John Barry神父在约10分钟讲道里播放一段约7分钟的预制影片，画面把神父变成科幻和圣诞电影式角色，引起部分到场者不满，也有观众认为它只是为了让节日气氛轻松。",
+        "洛杉矶总教区告诉FOX 11，已经了解流传的视频并正与牧师沟通。教堂没有确认制作是否使用AI，官网亦未提供当晚完整回放。"
+      ],
+      "whyItMatters": "同一段合成影像在娱乐平台和具有仪式感的公共场合可能引发截然不同的反应；场景与观众预期影响作品接受度。",
+      "figures": [
+        "视频约7分钟，讲道约10分钟。",
+        "教区已回应，未公布调查结论。"
+      ],
+      "caveats": [
+        "FOX 11使用疑似AI生成的表述，具体生成工具、制作人员、技术过程未获教堂确认。"
+      ],
+      "publishedAt": "2026-12-27T06:39:17+08:00",
+      "publishedAtNote": "FOX 11 当地2026-12-26 14:39 PST，合北京时间12月27日06:39；NBC早先独立报道。",
+      "sources": [
+        {
+          "name": "FOX 11 Los Angeles",
+          "url": "https://www.foxla.com/news/manhattan-beach-catholic-priest-alleged-ai-christmas-homily-scrutiny",
+          "role": "primary"
+        },
+        {
+          "name": "NBC Los Angeles",
+          "url": "https://www.nbclosangeles.com/news/local/ai-christmas-eve-catholic-church-manhattan-beach/3986366/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/evening-03.webp",
+        "alt": "American Martyrs天主教堂外观及教堂标牌",
+        "credit": "FOX 11报道配图｜American Martyrs Catholic Church外观（非弥撒现场）",
+        "sourcePage": "https://www.foxla.com/news/manhattan-beach-catholic-priest-alleged-ai-christmas-homily-scrutiny",
+        "retrievedFrom": "https://images.foxtv.com/static.foxla.com/www.foxla.com/content/uploads/2026/12/1200/630/american-martyrs.jpg?ve=1&tl=1",
+        "retrievedAt": "2026-12-27T12:05:06Z"
+      }
+    },
+    {
+      "id": "2026-12-27-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "CHINESE FOLKLORE",
+      "headline": "《聊斋》八集 AI 短剧三天破亿，古典志怪成为短视频热门改编题材",
+      "standfirst": "12月26日澎湃原创报道聚焦《丑狐》与多个国风动画账号。",
+      "paragraphs": [
+        "澎湃新闻12月26日发表原创采访，列举近期走红的AI聊斋改编。八集仿真人短剧《丑狐》据报道上线三天全网播放过亿；B站账号古卷残灯的《陆判》上下两集接近1000万次播放。报道还观察到创作者把不同原著人物串到新的故事中，并重写女性角色的动机与结局。",
+        "受访者指出，聊斋篇目往往短小独立、因果结构集中，并且原著处于公版，可供低成本试错。作品的热门并非单纯来自生成技术，改编时对人物、情节和观众期待的重新理解也发挥作用。"
+      ],
+      "whyItMatters": "公版古典故事可成为反复开发的内容来源；跨故事的角色关联、明确的情绪张力，比单纯复刻国风画面更适合建立系列。",
+      "figures": [
+        "《丑狐》8集、3天全网播放过亿（澎湃报道）。",
+        "《陆判》上下两集B站接近1000万播放（报道口径）。"
+      ],
+      "caveats": [
+        "报道发表在12月26日，作品并非当天首发；播放统计来自报道，不等同独立后台审计。公版原著不代表现代改编、音乐等素材均可自由使用。"
+      ],
+      "publishedAt": "2026-12-26T15:35:00+08:00",
+      "publishedAtNote": "澎湃原创采访12月26日15:35；统计所涉作品为此前数周。",
+      "sources": [
+        {
+          "name": "澎湃新闻原创采访",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34780680",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/evening-04.webp",
+        "alt": "《丑狐》剧中两种容貌的狐女画面对照",
+        "credit": "澎湃新闻报道配图｜《丑狐》原作品画面",
+        "sourcePage": "https://www.thepaper.cn/newsDetail_forward_34780680",
+        "retrievedFrom": "https://imgpai.thepaper.cn/newpai/image/media/1798125372000_8SF3MM_1798125385886.png?x-oss-process=image/resize,w_1024",
+        "retrievedAt": "2026-12-27T12:05:06Z"
+      }
+    },
+    {
+      "id": "2026-12-27-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "AI FEATURE",
+      "headline": "创作者 Ember 公布三小时 AI 动画长片，自述制作花费约六千美元",
+      "standfirst": "一部完整日语动画公开，制作方称使用Claude与Higgsfield自动化流程。",
+      "paragraphs": [
+        "12月26日凌晨，Ember在X分享动画长片《The Bible》，以日语配音、英文字幕分章节讲述耶稣生平，YouTube版本约3小时11分钟。创作者随后披露，把文本交给Claude处理日语翻译，通过MCP连接Higgsfield Anime Studio，再由自建自动化流程完成生成，成本约6000美元。",
+        "Latent Matinee于12月26日整理其发布与制作说明，指出片尾还标明所参考的两个既有圣经文本版本。以整部影片展示自动生产管线，比单个高质量镜头更能观察长叙事的连续性和角色表现。"
+      ],
+      "whyItMatters": "生成式长片可由小型团队尝试，但真正的成本还包括导演选择、编剧、编辑、声音和人工验证等未必被生成账单覆盖的工作。",
+      "figures": [
+        "片长约3小时11分；创作者自述约6000美元。",
+        "原帖12月26日凌晨发布，制作说明06:00。"
+      ],
+      "caveats": [
+        "花费与自动化范围均来自作者自述，未经过第三方成本审计；片长采用实际视频资料，不采用作者约3.5小时的粗略称呼。"
+      ],
+      "publishedAt": "2026-12-26T03:22:00+08:00",
+      "publishedAtNote": "发布帖12月25日19:22 UTC，合北京时间26日03:22；制作说明22:00 UTC。",
+      "sources": [
+        {
+          "name": "Ember发布原帖",
+          "url": "https://x.com/emberclips_ai/status/2136543010812997968",
+          "role": "primary"
+        },
+        {
+          "name": "Ember制作说明",
+          "url": "https://x.com/emberclips_ai/status/2136582945460953103",
+          "role": "secondary"
+        },
+        {
+          "name": "Latent Matinee",
+          "url": "https://latentmatinee.com/journal/2026-12-26-the-gospels-as-a-three-hour-anime/",
+          "role": "secondary"
+        },
+        {
+          "name": "原始电影",
+          "url": "https://www.youtube.com/watch?v=j0Un-8IeHfM",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/evening-05.webp",
+        "alt": "视频封面：戴荆棘冠的耶稣动画形象，左侧有片名 “the Bible”。",
+        "credit": "YouTube 全片《The Bible》（Ember）封面",
+        "sourcePage": "https://www.youtube.com/watch?v=j0Un-8IeHfM",
+        "retrievedFrom": "https://i.ytimg.com/vi/j0Un-8IeHfM/maxresdefault.jpg",
+        "retrievedAt": "2026-12-26T12:23:00Z"
+      }
+    },
+    {
+      "id": "2026-12-27-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "FEATURE WORKFLOW",
+      "headline": "PixVerse 公开两小时 AI 长片《但丁地狱篇》的制作流程与画布",
+      "standfirst": "一人工作室的长片项目公开幕后视频与可查看的项目画布。",
+      "paragraphs": [
+        "北京时间12月25日23:04，PixVerse发布《DANTE’S INFERNO》幕后制作介绍。Epic AI Films主创Alex以一人工作室形式制作，原片约115分钟，绝大多数镜头使用V7，主要在PixVerse Canvas里完成镜头开发和迭代。主创需要兼顾宏大场景、动作与近景人物表演，并保持跨长片段的视觉一致。",
+        "除成片与短版制作视频外，片方提供可打开的共享画布，呈现实际项目的组织方式。影片此前已于12月21日发布，这次在窗口内的新内容是制作拆解，并非长片首映。"
+      ],
+      "whyItMatters": "值得研究的不是生成一段奇观，而是如何在115分钟中把人物、场景、镜头版本和连续性变成可管理的资产。",
+      "figures": [
+        "电影约1小时55分，幕后约2分34秒；第二部PixVerse×Epic AI Films原创合作。",
+        "共享制作画布已公开：441801753139578。"
+      ],
+      "caveats": [
+        "独立制作规模和模型使用占比是片方叙述，未披露最终总成本，不能据此推出所有长片均可一人自动完成。"
+      ],
+      "publishedAt": "2026-12-25T23:04:00+08:00",
+      "publishedAtNote": "PixVerse X原帖12月25日15:04 UTC；YouTube幕后发布页显示Dec 25，具体PTS未公开。",
+      "sources": [
+        {
+          "name": "PixVerse制作原帖",
+          "url": "https://x.com/PixVerse/status/2136478234581913688",
+          "role": "primary"
+        },
+        {
+          "name": "官方幕后",
+          "url": "https://www.youtube.com/watch?v=VA7vSjVtf9U",
+          "role": "secondary"
+        },
+        {
+          "name": "公开制作画布",
+          "url": "https://app.pixverse.ai/canvas/project/view/441801753139578",
+          "role": "secondary"
+        },
+        {
+          "name": "原始长片",
+          "url": "https://www.youtube.com/watch?v=Sz3mpE6Yof4",
+          "role": "secondary"
+        },
+        {
+          "name": "Latent Matinee",
+          "url": "https://latentmatinee.com/films/dantes-inferno-epic-ai-films/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/evening-06.webp",
+        "alt": "DANTE’S INFERNO幕后视频封面，橙色火焰与奇幻场景",
+        "credit": "PixVerse官方YouTube幕后视频原封面",
+        "sourcePage": "https://www.youtube.com/watch?v=VA7vSjVtf9U",
+        "retrievedFrom": "https://i.ytimg.com/vi/VA7vSjVtf9U/maxresdefault.jpg",
+        "retrievedAt": "2026-12-27T12:05:06Z"
+      }
+    },
+    {
+      "id": "2026-12-27-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "INDUSTRY FORUM",
+      "headline": "北京27日排定 AI 影视产业大会，议程包含新视听委员会成立仪式",
+      "standfirst": "行业会议邀请电影、平台、算力和版权等多方讨论AI影视产业生态。",
+      "paragraphs": [
+        "主办方活动行页面及公开议程显示，“光影引擎：AI+影视产业生产力行业交流”排定于12月27日下午13:00至16:30在北京正大中心举行。主办单位列为中国文联电影艺术中心、中国电影家协会新视听工作委员会，拟议程包含委员会成立仪式、Seedance行业应用、影视级创作实践、成本治理及版权商业化专题。",
+        "圆桌嘉宾名单包括红果短剧、爱奇艺、中文在线等代表。报名页显示约6.59万浏览和1098个赞；这些是页面互动计数，并非到场人数，也不证明任何合作已经签约。"
+      ],
+      "whyItMatters": "AI影视行业把内容制作、发行、计算成本及权利运作摆进同一场专业议程，值得追踪后续是否形成实际项目。",
+      "figures": [
+        "12月27日13:00–16:30；北京正大中心。",
+        "公开议程含8项，报名页面约65,892浏览、1098赞（查询时）。"
+      ],
+      "caveats": [
+        "目前核实为主办方排期和活动列表，未找到会后公报，不能确认成立仪式、现场发言及签约结果。"
+      ],
+      "publishedAt": "2026-12-27T13:00:00+08:00",
+      "publishedAtNote": "时间为官方活动排定的开始时刻，不是新闻稿发表时间。",
+      "sources": [
+        {
+          "name": "主办方活动行页面",
+          "url": "https://www.huodongxing.com/event/2891848695700",
+          "role": "primary"
+        },
+        {
+          "name": "公开议程索引",
+          "url": "https://aieventnow.com/e/d474bdd53f/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/evening-07.webp",
+        "alt": "光影引擎AI影视行业交流蓝色活动议程海报",
+        "credit": "主办方活动行正式日程海报（非会后现场照）",
+        "sourcePage": "https://www.huodongxing.com/event/2891848695700",
+        "retrievedFrom": "https://cdn.huodongxing.com/file/ue/20261216/113FB66D40890DF2DA98CD4903AEC31B2A/30536193764525986.jpg",
+        "retrievedAt": "2026-12-27T12:05:06Z"
+      }
+    },
+    {
+      "id": "2026-12-27-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "AI SERIES",
+      "headline": "芒果TV排播24集志怪悬疑剧《无常录》，以真人表演驱动虚拟角色",
+      "standfirst": "项目方强调电影美术、表演数据与场景角色资产库的全流程协同。",
+      "paragraphs": [
+        "芒果TV和北京动视飞扬联合制作《无常录》，项目方宣布12月26日18:00在芒果TV与芒果灵创剧场上线。全剧24集，七桩志怪案件串联寻找家族真相的主线；片方将虚拟角色情绪和质感作为创作重点。",
+        "项目方介绍，真人对白、表演数据与AI生成结合，使用光影、镜头参数等信息迭代角色微表情、毛发与服装细节，并建立专属角色、道具及场景资产库。后续还计划开发漫剧、真人剧等衍生形态。"
+      ],
+      "whyItMatters": "在平台长剧中，以演员表演作为生成输入、以可复用的资产保持稳定，比每集重新抽取画面更接近工业化生产流程。",
+      "figures": [
+        "24集，七个案件；片方公布12月26日18:00首播。"
+      ],
+      "caveats": [
+        "首播时间来自片方和平台排播；截稿未核验播放数据及实际完播。制作效果待观众与成片验证。"
+      ],
+      "publishedAt": "2026-12-26T18:00:00+08:00",
+      "publishedAtNote": "12月25日项目方商讯公布，平台此前排播为12月26日18:00。",
+      "sources": [
+        {
+          "name": "片方发布稿（凤凰网）",
+          "url": "https://hainan.ifeng.com/c/8z7aSUn7Wnx",
+          "role": "primary"
+        },
+        {
+          "name": "芒果TV官方排播",
+          "url": "https://www.mgtv.com/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/evening-08.webp",
+        "alt": "剧集海报：四名古装人物置于蓝色水墨漩涡背景中，下方片名《无常录》。",
+        "credit": "凤凰网项目方发布稿配图，剧集海报",
+        "sourcePage": "https://hainan.ifeng.com/c/8z7aSUn7Wnx",
+        "retrievedFrom": "https://x0.ifengimg.com/ucms/2026_52/AD4364318724902452B0F35522A1627C7517D5D4_size111_w650_h345.jpg",
+        "retrievedAt": "2026-12-26T12:23:00Z"
+      }
+    },
+    {
+      "id": "2026-12-27-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "HORROR SERIES",
+      "headline": "AI恐怖连载《Night Shift》推出第二集，公开多视角表演控制方法",
+      "standfirst": "两名主角跨集保持造型，以第一人称镜头和动作时序制造压迫感。",
+      "paragraphs": [
+        "北京时间12月25日21:06，PixVerse发布Mike Staniforth执导的《Night Shift》第二集Tracking，片方原帖说明，作品使用V7控制两名重复登场角色，以及低照度、不同人物角度和连续镜头中的多人运动。第二集延续便利店后门的悬疑，两个夜班员工在录像带里看到越来越近的异常景象。",
+        "导演官网称整个项目使用Agentic Canvas预先组织角色和店铺场景，再通过V7实现表演。片方在第二集公开视频中提出难点：让镜头贴近电视，两个角色同时探入画面并随着画面变清晰而产生反应。"
+      ],
+      "whyItMatters": "真正的恐怖感来自揭示的节奏、人物动作与空间关系，而不是堆积怪物；这一案例把少量可重复角色与可控表演放在优先位置。",
+      "figures": [
+        "第二集约2分钟，两个连续角色；7页创作指导由Latent Matinee索引。"
+      ],
+      "caveats": [
+        "工作流与表现控制来自创作者及合作方；未公布独立成本、生成成功率。"
+      ],
+      "publishedAt": "2026-12-25T21:06:00+08:00",
+      "publishedAtNote": "PixVerse X原帖12月25日13:06 UTC；平台成片发布页日期12月25日。",
+      "sources": [
+        {
+          "name": "PixVerse原帖",
+          "url": "https://x.com/PixVerse/status/2136448393778188316",
+          "role": "primary"
+        },
+        {
+          "name": "第二集官方视频",
+          "url": "https://www.youtube.com/watch?v=nbZgHKvy1ZE",
+          "role": "secondary"
+        },
+        {
+          "name": "导演官网",
+          "url": "https://mikestaniforth.com/night-shift",
+          "role": "secondary"
+        },
+        {
+          "name": "系列索引及制作手册",
+          "url": "https://latentmatinee.com/films/night-shift-mike-staniforth/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/evening-09.webp",
+        "alt": "NIGHT SHIFT EP02 TRACKING原版封面，两名夜班角色",
+        "credit": "PixVerse官方YouTube第二集封面",
+        "sourcePage": "https://www.youtube.com/watch?v=nbZgHKvy1ZE",
+        "retrievedFrom": "https://i.ytimg.com/vi/nbZgHKvy1ZE/maxresdefault.jpg",
+        "retrievedAt": "2026-12-27T12:05:06Z"
+      }
+    },
+    {
+      "id": "2026-12-27-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "DIRECTING AI ANIMATION",
+      "headline": "Wonder 与 Sword Speed 发布《PROXY》幕后，展示同镜头双角色调度",
+      "standfirst": "复古动画短片制作方解释复杂动作与情绪反应的精确时序。",
+      "paragraphs": [
+        "北京时间12月27日00:00，PixVerse发布《PROXY》的幕后说明，该原创短片由Sword Speed与Wonder Studios合作。主创在复古动画风格中尝试对同一场景的不同人物分别下导演指令：其中一人情绪急切，另一人保持冷静，使用时间戳分别安排动作、表情与镜头移动。",
+        "影片正片约4分21秒；合作发布的幕后短片展示创作者如何把导演指示落实为视觉表现。对于独立动画制作，重要的是在生成前组织两个角色的表演动机与时序，而不是只把动作或画风写进单一提示。"
+      ],
+      "whyItMatters": "多人物表演是AI短片叙事的重要瓶颈；分角色、分时间段地控制表情与反应，是该幕后案例值得拆解的具体方法。",
+      "figures": [
+        "正片约4分21秒；官方幕后X帖子查询时约11万浏览（公开索引快照）。"
+      ],
+      "caveats": [
+        "团队对V7能力的评价来自官方合作宣传；不把案例镜头的表现推广为模型在所有复杂动作中的成功率。浏览量为公开索引读取值，不是Instagram播放。"
+      ],
+      "publishedAt": "2026-12-27T00:00:00+08:00",
+      "publishedAtNote": "PixVerse X原帖2026-12-26 16:00 UTC，合北京时间12月27日00:00。",
+      "sources": [
+        {
+          "name": "PixVerse幕后原帖",
+          "url": "https://x.com/PixVerse/status/2136854669049860459",
+          "role": "primary"
+        },
+        {
+          "name": "Sword Speed幕后原始Reel",
+          "url": "https://www.instagram.com/reel/Dhau3hGuruw/",
+          "role": "secondary"
+        },
+        {
+          "name": "原始正片",
+          "url": "https://www.instagram.com/reel/DhVlLNqO1Ve/",
+          "role": "secondary"
+        },
+        {
+          "name": "原帖公开索引（浏览快照）",
+          "url": "https://www.teapawt.org/PixVerse/status/2136854669049860459",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/evening-10.webp",
+        "alt": "PROXY幕后Reel封面：男女在桌前对视，背景金色机械空间",
+        "credit": "Sword Speed／PixVerse／Wonder 原始Instagram幕后Reel封面，经vidIQ公开媒体预览取得",
+        "sourcePage": "https://www.instagram.com/reel/Dhau3hGuruw/",
+        "retrievedFrom": "https://www.instagram.com/reel/Dhau3hGuruw/",
+        "retrievedAt": "2026-12-27T12:05:06Z"
+      }
+    }
+  ]
+}
