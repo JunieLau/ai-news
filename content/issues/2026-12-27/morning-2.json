@@ -1,0 +1,509 @@
+{
+  "issueDate": "2026-12-27",
+  "edition": "morning",
+  "sequence": 2,
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-27T09:01:39+08:00",
+  "retrievedThrough": "2026-12-27T09:01:39+08:00",
+  "slot": "10:00",
+  "slotNote": "北京时间09:00档更新，同日早报2.0，保留此前首版。",
+  "title": "AI新闻速报",
+  "editorsNote": "2.0｜覆盖北京时间12月25日早间至12月27日截稿，优先最近24小时；延续已核实新闻并补充新报道。前列依据独立原发覆盖及新闻价值排序，不是平台实时热搜。资料照标明出处及非发布现场。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "region": "国内",
+      "kickerEn": "CHINA DATA",
+      "headline": "中国每日调用词元超过1200万亿，国家数据局提出扩大合规AI数据供给",
+      "standfirst": "官方数据显示，模型调用规模半年增长逾一倍，2027年将推进词元服务市场。",
+      "paragraphs": [
+        "12月26日，新华社根据国家数据局公布的数据报道，截至11月底，中国日均词元调用量已经超过1200万亿，相较2024年初的1000亿、2026年6月的500万亿继续提高。词元是模型处理信息时的基本计数单位，既可对应输入，也可对应输出，不能直接换算成用户人数。",
+        "12月25日的全国数据工作会议还把数据资源开发与AI创新结合起来。人民日报27日跟进会议披露的指标，包括推动行业高质量数据集建设、完善数据流通。未来的挑战不只在模型供给，更在数据质量、使用许可、真实应用与单位成本。"
+      ],
+      "whyItMatters": "国内AI市场的使用规模继续扩张；比较模型和应用时，调用量比下载量更接近实际使用，但仍须看任务价值。",
+      "caveats": [
+        "不同服务的词元口径和计数方式可能不同；官方总量不是收入、用户数或独立模型使用率。"
+      ],
+      "figures": [
+        "日均词元超过1200万亿；2026年6月为500万亿。"
+      ],
+      "publishedAt": "2026-12-26T17:02:17+08:00",
+      "publishedAtNote": "新华社12月26日17:02；人民日报12月27日刊发独立报道。",
+      "sources": [
+        {
+          "name": "新华社",
+          "url": "https://www.xinhuanet.com/tech/20261226/65229e6ee9f840ab8197296869246af9/c.html",
+          "role": "primary"
+        },
+        {
+          "name": "国家数据局会议原文",
+          "url": "https://www.nda.gov.cn/sjj/swdt/xwfb/1225/20261225215628469257796_mobile.html",
+          "role": "secondary"
+        },
+        {
+          "name": "人民日报",
+          "url": "https://data.people.com.cn/rmrb/20261227/1/3c9fc2107e2045a2b1e25666b8a58af6",
+          "role": "secondary"
+        },
+        {
+          "name": "国家数据局资料图",
+          "url": "https://www.nda.gov.cn/sjj/ywpd/sjzg/0101/20260101111929250024899_pc.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/morning-2-01.webp",
+        "alt": "2025年末全国数据工作会议现场，并非2026年12月25日会议",
+        "credit": "资料图｜国家数据局 · 2025年末全国数据工作会议",
+        "sourcePage": "https://www.nda.gov.cn/sjj/ywpd/sjzg/0101/20260101111929250024899_pc.html",
+        "retrievedFrom": "https://www.nda.gov.cn/sjj/ywpd/sjzg/0101/ff808081-9b5e8657-019b-77ac812b-00e4.jpg",
+        "retrievedAt": "2026-12-27T01:01:39Z"
+      },
+      "id": "2026-12-27-2-morning-01",
+      "rank": 1,
+      "tier": "send"
+    },
+    {
+      "region": "国内",
+      "kickerEn": "IPO",
+      "headline": "中星微科创板IPO申请获受理，拟募集38.5亿元研发感知AI与芯片",
+      "standfirst": "上交所受理中星微的上市申请；来自感知AI和底层芯片的业务仍有亏损。",
+      "paragraphs": [
+        "上交所12月25日更新审核信息，中星微技术股份有限公司的科创板首次公开发行申请已获受理。保荐机构是中国银河证券。招股书申报稿列出的资金用途包括分布式人工智能产品、面向通用人工智能的算法和异构芯片架构研发，以及补充流动资金。",
+        "证券时报26日根据申报稿报道，中星微近年来聚焦视觉感知和系统方案，公司2025年收入4.64亿元，净亏损1.26亿元；2026年上半年收入1.60亿元，净亏损约1.60亿元。企业要把自研硬件和软件体系扩大到更多行业，仍面临投入与规模化收入之间的矛盾。"
+      ],
+      "whyItMatters": "国产AI硬件的资本竞争不限于大模型训练芯片，感知、边缘计算和实际部署同样需要资金。",
+      "caveats": [
+        "受理并非上市获批，38.5亿元是申报计划，不是已经到账；财务数字来自申报材料。"
+      ],
+      "figures": [
+        "拟募资38.5亿元；2025年营收4.64亿元。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "上交所受理日期12月25日；证券时报、21世纪经济报道12月26日跟进。",
+      "sources": [
+        {
+          "name": "上交所审核信息",
+          "url": "https://www.sse.com.cn/listing/renewal/ipo/index_listing_detail.shtml?auditId=10039",
+          "role": "primary"
+        },
+        {
+          "name": "证券时报",
+          "url": "https://www.stcn.com/article/detail/4397175.html",
+          "role": "secondary"
+        },
+        {
+          "name": "21世纪经济报道",
+          "url": "https://m.21jingji.com/article/20261226/herald/d6ed1c54d3d8dd9eba8fb2907c5ad5c7.html",
+          "role": "secondary"
+        },
+        {
+          "name": "凤凰网人物资料",
+          "url": "https://finance.ifeng.com/c/7e8SMPVng6S",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/morning-2-02.webp",
+        "alt": "中星微创始人、中国工程院院士邓中翰早年人物照，非此次IPO现场",
+        "credit": "资料图｜凤凰网 · 邓中翰人物报道",
+        "sourcePage": "https://finance.ifeng.com/c/7e8SMPVng6S",
+        "retrievedFrom": "https://p0.ifengimg.com/2018_26/E385B60FD238A1329FFFFD1115AE342648EC1248_w1500_h1000.jpg",
+        "retrievedAt": "2026-12-27T01:01:39Z"
+      },
+      "id": "2026-12-27-2-morning-02",
+      "rank": 2,
+      "tier": "send"
+    },
+    {
+      "id": "2026-12-27-2-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "LING 3.3 FLASH",
+      "headline": "蚂蚁正式发布Ling-3.3-flash，评测41分并适配国产真武AI芯片",
+      "standfirst": "开放权重模型支持百万词元上下文，12月26日进一步披露定价与国产芯片适配。",
+      "paragraphs": [
+        "蚂蚁百灵12月26日正式发布Ling-3.3-flash。模型先前已有开放权重提交，采用混合专家架构，整体5600亿参数、每个词元激活约250亿参数，支持文字、图像和视频输入。模型卡列出的Artificial Analysis综合智能指数为41，上一代同规模版本为30。",
+        "新京报当天报道，团队称模型已适配平头哥真武系列芯片；相同延迟要求下，在128K至256K输入的代码生成测试中，最大吞吐量达上一代2.75倍。公开报价为每百万输入词元2.2元、输出8.8元，缓存命中0.22元。平台部署成本还取决于并发量、硬件与任务长度。"
+      ],
+      "whyItMatters": "多模态开源模型把复杂任务和长上下文带入更多部署选择，国产芯片适配也为推理服务增加供应路径。",
+      "figures": [
+        "5600亿总参数、250亿活跃参数；1M上下文；指数30→41。"
+      ],
+      "caveats": [
+        "公司报告的吞吐量与榜单成绩并不保证所有真实任务相同；5600亿参数权重的本地部署仍需要大量显存。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "模型权重12月24日上传；12月26日正式发布并对外披露芯片适配。",
+      "sources": [
+        {
+          "name": "inclusionAI 模型卡",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "role": "primary"
+        },
+        {
+          "name": "权重与提交记录",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/commits/main",
+          "role": "secondary"
+        },
+        {
+          "name": "SGLang Cookbook",
+          "url": "https://docs.sglang.io/cookbook/autoregressive/InclusionAI/Ling-3.3-flash",
+          "role": "secondary"
+        },
+        {
+          "name": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Ant_A_Space,_Hangzhou,_2021-12-02.jpg",
+          "role": "secondary"
+        },
+        {
+          "name": "新京报贝壳财经",
+          "url": "https://www.bjnews.com.cn/detail/1798260168129048.html",
+          "role": "secondary"
+        },
+        {
+          "name": "钛媒体",
+          "url": "https://www.tmtpost.com/nictation/6413309",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/morning-2-03.webp",
+        "alt": "蚂蚁集团杭州 A 空间，2021 年资料照，非本次发布现场",
+        "credit": "Siyuwj / Wikimedia Commons · CC BY-SA 4.0（资料图，转 WebP，沿用同一许可）",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Ant_A_Space,_Hangzhou,_2021-12-02.jpg",
+        "retrievedFrom": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Ant_A_Space%2C_Hangzhou%2C_2021-12-02.jpg/960px-Ant_A_Space%2C_Hangzhou%2C_2021-12-02.jpg",
+        "retrievedAt": "2026-11-24T10:10:52+08:00"
+      }
+    },
+    {
+      "region": "国内",
+      "kickerEn": "ROBOTICS",
+      "headline": "赛迪披露中国人形机器人出货量占全球九成以上，年产量预计超10万台",
+      "standfirst": "研究机构披露新的产业规模估计，2027年关注点正转向实际部署和成本。",
+      "paragraphs": [
+        "12月26日，央视新闻转述中国电子信息产业发展研究院消息：2026年中国人形机器人出货量占全球九成以上，上半年整机产品超过400款，产量超过4万台，并预计全年产量突破10万台。前三季度智能仿生机器人出口近1.7万台、价值14.17亿元。",
+        "该研究院的产业展望把工业制造和仓储物流视为具备较早盈利潜力的场景。人形机器人数量增长并不等于每台机器人都具备持续独立的工作能力，也不意味着每个产品已完成商业化。实际价值需要结合工作时间、可靠性、安全性和维护费用衡量。"
+      ],
+      "whyItMatters": "具身智能热点正在从演示视频移向真实产品交付，未来竞争将更多取决于可持续部署而非发布数量。",
+      "caveats": [
+        "研究院数据为行业估计；全年产量是预测，出口“智能仿生机器人”也不完全等同人形整机。"
+      ],
+      "figures": [
+        "全球出货量占比超过90%；上半年产量超4万台；预计全年超10万台。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "央视新闻及财联社12月26日报道，研究院公布产业展望。",
+      "sources": [
+        {
+          "name": "新华财经（央视新闻）",
+          "url": "https://www.cnfin.com/gs-lb/detail/20261226/4514222_1.html",
+          "role": "primary"
+        },
+        {
+          "name": "财联社",
+          "url": "https://www.cls.cn/detail/2573447",
+          "role": "secondary"
+        },
+        {
+          "name": "优必选官方工业应用",
+          "url": "https://www.ubtrobot.com/en/humanoid/solutions/industry",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/morning-2-04.webp",
+        "alt": "优必选工业人形机器人在制造业场景中协同搬运，官方案例资料，非本次统计现场",
+        "credit": "资料图｜优必选 · 工业人形机器人应用",
+        "sourcePage": "https://www.ubtrobot.com/en/humanoid/solutions/industry",
+        "retrievedFrom": "https://owebsite-cdn.ubtrobot.com/resources/image/2024/08/16/580156586369093.png",
+        "retrievedAt": "2026-12-27T01:01:39Z"
+      },
+      "id": "2026-12-27-2-morning-04",
+      "rank": 4,
+      "tier": "send"
+    },
+    {
+      "region": "海外",
+      "kickerEn": "AGENT COMMERCE",
+      "headline": "亚马逊据报与OpenAI、Meta洽谈购物智能体接入，仍坚持自有结账",
+      "standfirst": "从封锁外部购物助手走向有限合作，平台不愿把支付和数据入口全部交出去。",
+      "paragraphs": [
+        "《金融时报》12月25日报道，亚马逊正在和OpenAI、Meta讨论潜在的购物智能体合作；The Information及TNW跟进了这项消息。目前双方尚未公布协议。亚马逊本周已经宣布与个人助手Instinct合作，由Alexa for Shopping为其提供商品建议，用户仍需前往亚马逊完成购买。",
+        "亚马逊长期把商品推荐、广告和付款流程放在自己的网站或应用中。外部智能体如果代替用户比较商品，可能改变广告曝光和消费者发现品牌的方式。亚马逊官方已经确认Instinct合作仅面向美国的iMessage及RCS等渠道，尚未确认与其他助手是否采用同样模式。"
+      ],
+      "whyItMatters": "未来智能体能否代买，不只取决于模型能力，还取决于零售平台是否开放商品、账户和结账接口。",
+      "caveats": [
+        "Meta及OpenAI接入仍属媒体报道的谈判，不能当作已宣布上线。"
+      ],
+      "figures": [
+        "已公开合作方：Instinct；讨论对象：OpenAI、Meta。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "FT 12月25日报道；The Information与TNW同日跟进；官方Instinct公告12月21日。",
+      "sources": [
+        {
+          "name": "Financial Times",
+          "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191",
+          "role": "primary"
+        },
+        {
+          "name": "The Next Web（转述）",
+          "url": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft",
+          "role": "secondary"
+        },
+        {
+          "name": "The Information（转述）",
+          "url": "https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says",
+          "role": "secondary"
+        },
+        {
+          "name": "Amazon 官方Instinct合作公告",
+          "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/morning-2-05.webp",
+        "alt": "Instinct通过手机消息界面搜索商品，是已宣布合作的官方展示，并非OpenAI或Meta界面",
+        "credit": "资料图｜Amazon · Instinct合作官方展示",
+        "sourcePage": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+        "retrievedFrom": "https://assets.aboutamazon.com/a0/0d/2f250bd64c88a747ab7986a4780b/lifestyle-01.jpg",
+        "retrievedAt": "2026-12-27T01:01:39Z"
+      },
+      "id": "2026-12-27-2-morning-05",
+      "rank": 5,
+      "tier": "send"
+    },
+    {
+      "id": "2026-12-27-2-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "SOFTBANK",
+      "headline": "彭博称软银暂停SB Energy上市计划，5000亿美元算力项目融资面临考验",
+      "standfirst": "项目分期建设计划仍在推进，上市安排据报暂缓。",
+      "paragraphs": [
+        "彭博12月25日援引知情人士报道，软银已暂缓旗下SB Energy上市计划。该子公司负责推进美国俄亥俄州大型数据中心园区，投资设想约5000亿美元，其中相当部分算力计划供OpenAI使用。报道指出，项目需要巨额前期基础设施投入，投资者日益关注债务筹资和未来租赁收入的兑现。软银发言人不评论上市计划细节；SB Energy代表称项目将分期建设和筹资，第一阶段仍以2028年上线为目标。报道提及的融资支持存在条件，既不能把计划金额当成已到账资本，也不能由暂缓上市推出工程取消。"
+      ],
+      "whyItMatters": "大型AI项目即使有客户和算力需求，仍需要筹到真实资金并兑现电力与工程交付。",
+      "figures": [
+        "园区投资设想约5000亿美元；报道所述总规划容量8吉瓦；第一阶段目标2028年。"
+      ],
+      "caveats": [
+        "上市暂缓来自彭博消息人士；公司未确认暂停细节，园区投资额不是已支出。"
+      ],
+      "publishedAt": "2026-12-25T10:34:00+08:00",
+      "publishedAtNote": "Bloomberg 12月25日02:03 UTC；The Edge同稿完整转引，北京时间10:34。",
+      "sources": [
+        {
+          "name": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/antitrust/softbanks-500-billion-data-center-bet-tested-by-unit-ipo-pause",
+          "role": "primary"
+        },
+        {
+          "name": "The Edge（Bloomberg原稿）",
+          "url": "https://theedgemalaysia.com/node/831030",
+          "role": "secondary"
+        },
+        {
+          "name": "The Next Web（跟进）",
+          "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/morning-2-06.webp",
+        "alt": "孙正义与有关人员在俄亥俄州项目动土现场，3月资料照，不是本次IPO消息现场",
+        "credit": "资料图｜Bloomberg / The Edge",
+        "sourcePage": "https://theedgemalaysia.com/node/831030",
+        "retrievedFrom": "https://assets.theedgemarkets.com/masa_20261225102841_Bloomberg.jpg",
+        "retrievedAt": "2026-12-26T01:03:40Z"
+      }
+    },
+    {
+      "id": "2026-12-27-2-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "DeepSeek Search API",
+      "headline": "DeepSeek开放图片搜索接口，开发者每1000次成功请求支付5元",
+      "standfirst": "12 月 25 日更新的官方文档显示，图片搜索与文字搜索同价，一次最多返回 50 条。",
+      "paragraphs": [
+        "DeepSeek 更新 API 文档，其自研搜索引擎驱动的 Search API 支持图片搜索，包括以文搜图、以图搜图，以及指定图片局部区域再搜索。圈选时可附加文字要求。",
+        "官方价目为每 1000 次成功请求 5 元。请求需返回结果才计费，没有结果不收费。该接口面向开发者，不是 DeepSeek 手机应用里的找同款功能。"
+      ],
+      "whyItMatters": "开发者和电脑操作类智能体可以直接用截图或局部画面检索，价格被压到每次不足一分钱。",
+      "figures": [
+        "每 1000 次成功请求 5 元；一次默认返回 10 条，最多 50 条。"
+      ],
+      "caveats": [
+        "结果中的原图和缩略图临时链接有效期为 7 天，长期保存需同时保留来源网页。"
+      ],
+      "publishedAt": "2026-12-25T21:28:00+08:00",
+      "publishedAtNote": "官方更新日志日期为 2026-12-25。IT之家报道时间 12 月 25 日 21:28；量子位 12 月 26 日 14:14。",
+      "sources": [
+        {
+          "name": "DeepSeek API Docs",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/search/",
+          "role": "primary"
+        },
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519626.html",
+          "role": "secondary"
+        },
+        {
+          "name": "The Independent · DeepSeek总部资料照",
+          "url": "https://www.independent.co.uk/tech/deepseek-v4-pro-ai-model-china-release-b2964052.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/morning-2-07.webp",
+        "alt": "杭州DeepSeek总部所在办公楼外景，2026年4月资料照，非功能发布现场",
+        "credit": "资料图｜The Independent · DeepSeek总部所在办公楼",
+        "sourcePage": "https://www.independent.co.uk/tech/deepseek-v4-pro-ai-model-china-release-b2964052.html",
+        "retrievedFrom": "https://static.independent.co.uk/2026/04/24/4/34/Building-housing-the-headquarters-of-Chinese-AI-startup-DeepSeek-in-Hangzhou.jpeg",
+        "retrievedAt": "2026-12-27T01:01:39Z"
+      }
+    },
+    {
+      "id": "2026-12-27-2-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Korea Customs Service",
+      "headline": "韩国海关通报疑似AI驱动网络入侵，约86万旅客面临个人信息外泄风险",
+      "standfirst": "当局尚未确认数据是否被实际读取或滥用，也未披露认定使用了 AI 的依据。",
+      "paragraphs": [
+        "韩国关税厅 12 月 25 日通报，旅客在线申报系统 12 月 22 日监测到异常访问后已紧急阻断。可能外泄的信息包括姓名、出生日期、护照号前三位、部分申报详情、随行家属人数及机组成员身份。",
+        "官方计划通知疑似受影响者，并提请情报与网络安全机构联合检查。入侵路径与波及范围仍在调查。"
+      ],
+      "whyItMatters": "公共系统把一次数据泄露与 AI 驱动攻击联系起来，但官方尚未给出认定依据。",
+      "figures": [
+        "估计约 86 万人个人数据面临外泄风险。"
+      ],
+      "caveats": [
+        "“疑遭 AI 驱动网攻”是关税厅的判断，尚未确认数据被读取或滥用。"
+      ],
+      "publishedAt": "2026-12-25T15:17:00+08:00",
+      "publishedAtNote": "联合早报 2026 年 12 月 25 日 15:17。",
+      "sources": [
+        {
+          "name": "联合早报",
+          "url": "https://www.zaobao.com.sg/news/world/story20261225-10205000",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters 日文",
+          "url": "https://www.reuters.com/jp/markets/japan/72CFNWHLERK3RMHTCTJXU25CSQ-2026-12-25/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/morning-2-08.webp",
+        "alt": "首尔明洞商圈街景，联合早报用于韩国海关数据外泄报道的档案照片",
+        "credit": "联合早报 / 法新社档案照片",
+        "sourcePage": "https://www.zaobao.com.sg/news/world/story20261225-10205000",
+        "retrievedFrom": "https://cassette.sphdigital.com.sg/image/zaobao/c9403a441cf4f6929e9ed6cb18bafd1a3ba1b2baf444af0fcef372aa9c5e5a76",
+        "retrievedAt": "2026-12-27T00:05:00Z"
+      }
+    },
+    {
+      "id": "2026-12-27-2-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Akishima data centre suit",
+      "headline": "东京昭岛8名居民起诉GLP，要求停止含8座数据中心项目施工",
+      "standfirst": "原告律师称，这是日本首次由居民直接起诉数据中心开发商。",
+      "paragraphs": [
+        "东京昭岛市 8 名居民 12 月 25 日向东京地方法院起诉 GLP Japan 及四家项目公司，要求停止在 58.8 公顷原高尔夫球场上建设三座物流中心和八座数据中心。物流设施已开工，数据中心尚未取得建筑许可。",
+        "原告称项目侵犯生命、健康与安宁生活的权利，并援引电池和重油火灾风险、全天噪音与排热，以及货车流量上升。他们引用 GLP 的预测：数据中心年用电约 36.3 亿千瓦时，约为该市总用电的六倍；二氧化碳排放约 178 万吨，约为该市总量的四倍。"
+      ],
+      "whyItMatters": "数据中心选址从行政争议进入诉讼，社区对用电、排放和安全的反对有了司法路径。",
+      "figures": [
+        "8 名原告；用地 58.8 公顷；8 座数据中心；年用电约 36.3 亿千瓦时。"
+      ],
+      "caveats": [
+        "用电与排放数字来自原告援引的 GLP 预测。GLP Japan 未就诉讼置评。此前东京都主持的调解在 8 月未达成协议。"
+      ],
+      "publishedAt": "2026-12-26T13:00:00+08:00",
+      "publishedAtNote": "诉讼于 12 月 25 日提出。South China Morning Post 刊发 Reuters 稿，时间为 2026 年 12 月 26 日 13:00。",
+      "sources": [
+        {
+          "name": "South China Morning Post / Reuters",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3379380/residents-sue-developer-glp-japan-halt-data-centre-project",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/government/japan-residents-sue-glp-halt-data-centre-project-first-suit-against-developer-2026-12-25/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/morning-2-09.webp",
+        "alt": "昭岛居民在 GLP 日本办公室前集会，手持反对数据中心的标语",
+        "credit": "South China Morning Post / Reuters",
+        "sourcePage": "https://www.scmp.com/news/asia/east-asia/article/3379380/residents-sue-developer-glp-japan-halt-data-centre-project",
+        "retrievedFrom": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/26/1fbc5204-3773-4321-8fd8-8c816fc1266d_70d05c5d.jpg",
+        "retrievedAt": "2026-12-27T00:06:00Z"
+      }
+    },
+    {
+      "id": "2026-12-27-2-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "JD voice payment",
+      "headline": "京东上线AI操作电脑场景语音支付，用户确认后完成声纹核验",
+      "standfirst": "用户在收银台按提示语音确认，无需手动输入支付密码，但仍保留每笔付款的确认权。",
+      "paragraphs": [
+        "京东 12 月 25 日在 PC 端上线语音支付，称这是面向 AI 操作电脑场景的语音支付。AI 协助选定商品并进入收银台后，用户可语音确认，经声纹核验及风控检查后完成付款。",
+        "已接入京东收银台的商家可开通该能力。京东称验证方式为动态语音指令加活体声纹识别，用于防范录音回放和 AI 声纹合成。"
+      ],
+      "whyItMatters": "AI 代为浏览和加购之后，付款环节开始出现不依赖改密码、但仍由用户确认的承接方式。",
+      "figures": [
+        "京东援引 ONAA 对近 1.5 万家店铺的测试：约 49% 允许智能体无人介入完成选购并进入准备付款，但没有一家允许智能体首次尝试时独立完成付款。"
+      ],
+      "caveats": [
+        "“行业首个”是京东自身表述。安全效果来自公司说明，未见独立测评。"
+      ],
+      "publishedAt": "2026-12-25T21:02:00+08:00",
+      "publishedAtNote": "新浪财经转载京东黑板报，2026 年 12 月 25 日 21:02。",
+      "sources": [
+        {
+          "name": "京东黑板报 / 新浪财经",
+          "url": "https://finance.sina.com.cn/roll/2026-12-25/doc-inkfkfzc6992377.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "京东官方媒体图库",
+          "url": "https://jdcorporateblog.com/gallery/jd-com-headquarters-in-beijing-china/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/morning-2-10.webp",
+        "alt": "京东北京总部建筑外观，非语音支付界面或发布现场",
+        "credit": "资料图｜京东 · 北京总部官方媒体图库",
+        "sourcePage": "https://jdcorporateblog.com/gallery/jd-com-headquarters-in-beijing-china/",
+        "retrievedFrom": "https://jdcorporateblog.com/wp-content/uploads/2022/02/JD-building-headquarters-2022-scaled.jpg",
+        "retrievedAt": "2026-12-23T01:07:33.578Z"
+      }
+    }
+  ]
+}
