@@ -1,0 +1,468 @@
+{
+  "issueDate": "2026-12-27",
+  "edition": "evening",
+  "sequence": 2,
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-27T20:50:00+08:00",
+  "retrievedThrough": "2026-12-27T20:50:00+08:00",
+  "slot": "20:00",
+  "slotNote": "12月27日20:00档电影晚报第二期。当天第一期已发布，本期另发，不覆盖第一期。优先近24小时，回看至12月25日20:00。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "10条新闻，5条主推。创作者长片、影片中插入的AI广告、明星预告的AI质疑，以及国内AI短剧产量与定档。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-27-2-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "FAN FEATURE",
+      "headline": "Ezjie 独自用 AI 把《鬼灭之刃》结局做成 103 分钟电影",
+      "standfirst": "作者称没有团队，约 5 天完成，X 原帖浏览约 542 万。",
+      "paragraphs": [
+        "创作者 Ezjie 12 月 27 日 06:09 发帖称，独自把《鬼灭之刃》「日出倒计时」结局做成 103 分钟电影。他使用 Kling 4.5、Antigravity、Claude，配乐用 Suno，共生成 1,519 个镜头，不含失败次数。影片有完整日语配音和英日字幕。因片长，他先以 480p 生成再升到 4K。",
+        "他后来回复称，仅 Kling 积分就约 2,000 美元，不含其他工具成本。这是非官方粉丝改编。讨论里同时有对制作速度的惊叹，以及对剧透和版权的质疑。"
+      ],
+      "whyItMatters": "个人在几天内做出长片长度的动画，会同时引出效率、完成度和未授权改编能否传播的问题。",
+      "figures": [
+        "X 原帖约 5,420,810 次浏览、11,619 赞。",
+        "约 5 天、1,519 个生成镜头；作者称仅 Kling 积分约 2,000 美元。"
+      ],
+      "caveats": [
+        "浏览数为平台公开计数，会继续变化。2,000 美元是作者对 Kling 积分的说法，不是全部成本。"
+      ],
+      "publishedAt": "2026-12-27T06:09:43+08:00",
+      "publishedAtNote": "X 原帖 2026-12-26T22:09:43Z，合 12 月 27 日 06:09 Asia/Shanghai。",
+      "sources": [
+        {
+          "name": "Ezjie X 原帖",
+          "url": "https://x.com/Ezjie2/status/2136947595197214846",
+          "role": "primary"
+        },
+        {
+          "name": "YouTube 4K 版",
+          "url": "https://www.youtube.com/watch?v=ikMgY-C4MdA",
+          "role": "secondary"
+        },
+        {
+          "name": "作者关于 Kling 积分的回复",
+          "url": "https://x.com/Ezjie2/status/2136987797320061185",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/evening-2-01.webp",
+        "alt": "Ezjie 发布的《鬼灭之刃》AI 电影视频缩略图，画面为眼睛特写。",
+        "credit": "X 原帖视频缩略图",
+        "sourcePage": "https://x.com/Ezjie2/status/2136947595197214846",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2136895761338036224/img/KGogVWNVAhEsrDU7.jpg",
+        "retrievedAt": "2026-12-27T12:47:00Z"
+      }
+    },
+    {
+      "id": "2026-12-27-2-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "IN-FILM AD",
+      "headline": "秘鲁电视台被指在《圣诞怪杰》正片中插入 AI 广告",
+      "standfirst": "观众片段浏览近 391 万；电视台、品牌和片方截至报道时没有公开声明。",
+      "paragraphs": [
+        "观众片段显示，秘鲁 América Televisión 圣诞播出的《How the Grinch Stole Christmas》中，一段约 25 秒、风格贴近正片的 AlaCena 调味品广告被指插入宴席场面。CinemaBlend 12 月 27 日 03:30 跟进，并写明电视台和品牌均为据称。",
+        "截至该报道，电视台、赞助商 Alicorp 和 Universal Pictures 都没有公开声明，是否事先约定也不清楚。秘鲁媒体还称《Stuart Little》出现类似插入。"
+      ],
+      "whyItMatters": "广告如果被做进正片而不是切到广告时段，观众会直接争论影片是否还能按原样观看。",
+      "figures": [
+        "观众片段约 3,911,646 次浏览、65,891 赞。"
+      ],
+      "caveats": [
+        "AI 生成和投放安排目前是观众与媒体的说法，未见当事方确认。"
+      ],
+      "publishedAt": "2026-12-26T11:03:46+08:00",
+      "publishedAtNote": "观众片段 2026-12-26T03:03:46Z，合 11:03 Asia/Shanghai。CinemaBlend 2026-12-26T19:30:32Z，合 12 月 27 日 03:30。",
+      "sources": [
+        {
+          "name": "观众片段",
+          "url": "https://x.com/aliencitogei/status/2136659206555975850",
+          "role": "primary"
+        },
+        {
+          "name": "CinemaBlend",
+          "url": "https://www.cinemablend.com/movies/tv-network-backlash-ai-ad-jim-carrey-grinch-movie",
+          "role": "secondary"
+        },
+        {
+          "name": "DSN",
+          "url": "https://dsn.pe/america-tv-inserta-publicidad-de-alacena-dentro-de-las-peliculas-el-grinch-y-stuart-little-que-dice-la-ley-sobre-el-uso-de-ia/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/evening-2-02.webp",
+        "alt": "DSN 报道配图：AlaCena 瓶身正向一勺食物上挤出酱料。",
+        "credit": "DSN 报道配图",
+        "sourcePage": "https://dsn.pe/america-tv-inserta-publicidad-de-alacena-dentro-de-las-peliculas-el-grinch-y-stuart-little-que-dice-la-ley-sobre-el-uso-de-ia/",
+        "retrievedFrom": "https://dsn.pe/wp-content/uploads/2026/12/alacena-america.webp",
+        "retrievedAt": "2026-12-27T12:47:00Z"
+      }
+    },
+    {
+      "id": "2026-12-27-2-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "STAR PROMO",
+      "headline": "Salman Khan 的《Monster》首支预告被部分观众质疑用了 AI",
+      "standfirst": "预告在他 61 岁生日发布，片方没有确认使用 AI。",
+      "paragraphs": [
+        "12 月 27 日 16:05，Salman Khan 发布《Monster》首支 title glimpse。影片由 Vamshi Paidipally 执导，定于 2027 年 5 月 27 日上映。",
+        "Times Now 等报道反应两极。有人问为什么 Salman Khan 看起来不像本人，并把造型、假发和视觉效果与 AI 联系起来；也有人欢迎他回到动作片。YouTube 片段约 334 万次观看。"
+      ],
+      "whyItMatters": "明星院线片的预告一旦被看成 AI 生成，讨论会从演技和造型转到画面是否还是演员本人。",
+      "figures": [
+        "YouTube 片段约 3,340,671 次观看。",
+        "Salman Khan 原帖约 803,695 次浏览。"
+      ],
+      "caveats": [
+        "AI 使用是部分观众的质疑，制作方没有确认。"
+      ],
+      "publishedAt": "2026-12-27T16:05:04+08:00",
+      "publishedAtNote": "片方 SVC 帖 2026-12-27T08:05:04Z，Salman Khan 帖 08:06:32Z，合 16:05 与 16:06 Asia/Shanghai。",
+      "sources": [
+        {
+          "name": "Salman Khan X 原帖",
+          "url": "https://x.com/BeingSalmanKhan/status/2137097786969800855",
+          "role": "primary"
+        },
+        {
+          "name": "Times Now",
+          "url": "https://www.timesnownews.com/entertainment-news/bollywood/monster-first-look-glimpse-x-reactions-disappointed-fans-ask-is-it-real-salman-khan-or-only-ai-article-156729940",
+          "role": "secondary"
+        },
+        {
+          "name": "YouTube 预告",
+          "url": "https://www.youtube.com/watch?v=GYgYqnsIUnU",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/evening-2-03.webp",
+        "alt": "《Monster》官方海报，Salman Khan 面部特写，标注 27-5-27 上映。",
+        "credit": "Salman Khan X 原帖官方海报",
+        "sourcePage": "https://x.com/BeingSalmanKhan/status/2137097786969800855",
+        "retrievedFrom": "https://pbs.twimg.com/media/Hah8yCoa8AARbnD.jpg",
+        "retrievedAt": "2026-12-27T12:47:00Z"
+      }
+    },
+    {
+      "id": "2026-12-27-2-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "AI ANIME FEATURE",
+      "headline": "Ember 把《伊利亚特》做成约 1.5 小时 AI 动画，自述花费约 1.1 万美元",
+      "standfirst": "他称用 Claude Opus 5.6 处理古希腊原文，再经 Higgsfield 逐场生成。",
+      "paragraphs": [
+        "Ember 12 月 27 日 08:19 发布约 108 分钟的《伊利亚特》AI 动画。他称把 24 卷古希腊原文交给 Claude Opus 5.6，译出 15,693 行日语，再经 Higgsfield MCP 的 Anime Studio 逐场生成，总花费约 1.1 万美元。",
+        "同一天 06:02，他还发布了此前那部《圣经》AI 动画的英文版，回应观众要求。英文版是已公开作品的新版本。"
+      ],
+      "whyItMatters": "公版长篇被连续做成长动画，花费数字让创作者可以对照一部长片实际要付多少生成成本。",
+      "figures": [
+        "片长约 108 分钟；自述花费约 11,000 美元。",
+        "发布帖约 348,397 次浏览。"
+      ],
+      "caveats": [
+        "花费是作者自述。"
+      ],
+      "publishedAt": "2026-12-27T08:19:14+08:00",
+      "publishedAtNote": "X 原帖 2026-12-27T00:19:14Z，合 08:19 Asia/Shanghai。英文版帖 2026-12-26T22:02:44Z，合 06:02。",
+      "sources": [
+        {
+          "name": "Ember《伊利亚特》原帖",
+          "url": "https://x.com/emberclips_ai/status/2136980189309485546",
+          "role": "primary"
+        },
+        {
+          "name": "NextBigFuture",
+          "url": "https://www.nextbigfuture.com/2026/12/108-minute-ai-generated-anime-homer-iliad.html",
+          "role": "secondary"
+        },
+        {
+          "name": "Ember《圣经》英文版",
+          "url": "https://x.com/emberclips_ai/status/2136945836365840775",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/evening-2-04.webp",
+        "alt": "Ember《伊利亚特》AI 动画发布帖的视频缩略图。",
+        "credit": "X 发布帖视频缩略图",
+        "sourcePage": "https://x.com/emberclips_ai/status/2136980189309485546",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2136975941255454720/img/7oS5JhHtvagwRaY2.jpg",
+        "retrievedAt": "2026-12-27T12:47:00Z"
+      }
+    },
+    {
+      "id": "2026-12-27-2-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "MICRODRAMA SCALE",
+      "headline": "央视财经：前 10 个月上线微短剧近 55 万部，AI 剧超过 94%",
+      "standfirst": "报道同时把深圳光明的 AIGC 短剧工厂作为出海案例。",
+      "paragraphs": [
+        "央视财经专题称，广电总局数据显示，今年前 10 个月全国上线微短剧近 55 万部，约为去年全年的近 17 倍，增幅约 1600%，其中 AI 剧超过 94%。新浪财经于 12 月 27 日 06:10 转载。",
+        "节目走进深圳光明区面积超 8000 平方米的 AIGC 短剧「超级工厂」。漫森称，去年一部海外真人剧成本约 20 万至 30 万美元，今年一部 AI 短剧约 1 万美元。同日 SCMP 也发了中国 AI 微短剧转向海外的专题。"
+      ],
+      "whyItMatters": "产量和成本差距说明 AI 短剧已经按工业规模生产，但数量本身不等于多数作品能回本。",
+      "figures": [
+        "前 10 个月近 55 万部，AI 剧超过 94%。",
+        "漫森口径：海外真人剧约 20 万至 30 万美元，AI 短剧约 1 万美元。"
+      ],
+      "caveats": [
+        "55 万部和 94% 是 11 月已公布的数据，本条是央视新专题，不是新统计。成本对比是企业说法。"
+      ],
+      "publishedAt": "2026-12-27T06:10:00+08:00",
+      "publishedAtNote": "新浪财经转载央视稿 2026-12-27 06:10。最早可见电视播出为 12 月 26 日晚。",
+      "sources": [
+        {
+          "name": "新浪财经转载央视财经",
+          "url": "https://finance.sina.com.cn/wm/2026-12-27/doc-inkfphct6117546.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "央视新闻（腾讯新闻）",
+          "url": "https://news.qq.com/rain/a/20261227A069DV00",
+          "role": "secondary"
+        },
+        {
+          "name": "SCMP",
+          "url": "https://www.scmp.com/economy/china-economy/article/3379253/can-ai-topple-live-action-china-leads-trend-microdramas-captivate-global-audiences",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/evening-2-05.webp",
+        "alt": "央视财经节目画面，标题条写着广东深圳 AIGC 短剧超级工厂开园落地。",
+        "credit": "腾讯新闻所载央视节目封面",
+        "sourcePage": "https://news.qq.com/rain/a/20261227A069DV00",
+        "retrievedFrom": "http://puui.qpic.cn/vpic_cover/g3383o2zk58/g3383o2zk58_hz.jpg",
+        "retrievedAt": "2026-12-27T12:47:00Z"
+      }
+    },
+    {
+      "id": "2026-12-27-2-evening-06",
+      "rank": 6,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "AI SERIES DATE",
+      "headline": "AI 动画剧集《赛博英雄传》定档 2027 年 2 月 19 日",
+      "standfirst": "B 站国创导视公布定档 PV 和海报，每周五 12:00 播出。",
+      "paragraphs": [
+        "12 月 27 日，B 站国创导视公布 AI 动画剧集《赛博英雄传》定档 PV 与海报，宣布 2027 年 2 月 19 日起每周五 12:00 播出。阅文集团提供正版 IP 并出品，艺画开天投入 AI 探索和动画制作，联合出品包括 bilibili、即梦片场。",
+        "项目此前已经公布，这次的新事实是定档。今年 8 月第一集上线，全片 24 分钟，报道称 5 天全网播放破千万。"
+      ],
+      "whyItMatters": "正版网文 IP、传统动画公司和平台给出明确播出日，AI 长篇动画从单集试水进入排播。",
+      "figures": [
+        "定档 2027 年 2 月 19 日，每周五 12:00。",
+        "第一集 24 分钟，报道称 5 天播放破千万。"
+      ],
+      "caveats": [
+        "「行业内首个」是片方和媒体口径。"
+      ],
+      "publishedAt": "2026-12-27T14:48:00+08:00",
+      "publishedAtNote": "刺猬公社 2026-12-27 14:48；极目新闻 17:31。",
+      "sources": [
+        {
+          "name": "刺猬公社（搜狐）",
+          "url": "https://www.sohu.com/a/1120479893_141927",
+          "role": "primary"
+        },
+        {
+          "name": "极目新闻",
+          "url": "https://www.ctdsb.net/c1476_202612/2942995.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/evening-2-06.webp",
+        "alt": "《赛博英雄传》定档海报，写明 2 月 19 日起每周五 12:00 播出。",
+        "credit": "定档海报，见于刺猬公社报道",
+        "sourcePage": "https://www.sohu.com/a/1120479893_141927",
+        "retrievedFrom": "https://q0.itc.cn/images01/20261227/01d101e7ac34409bafeed0929243ff00.jpeg",
+        "retrievedAt": "2026-12-27T12:47:00Z"
+      }
+    },
+    {
+      "id": "2026-12-27-2-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "DIRECTOR RESPONSE",
+      "headline": "韦正回应《不羡鸳鸯只羡仙》「全 AI 生成」传言",
+      "standfirst": "他称演员全程真人实拍，AI 负责后期辅助。",
+      "paragraphs": [
+        "导演韦正回应《不羡鸳鸯只羡仙》被写成「全 AI 生成」。据新浪娱乐 12 月 27 日 13:37 转述的娱理工作室专访，他说演员全程真人实拍，现场用 120 台摄影机记录表演，AI 负责后期辅助。",
+        "他表示，团队粗略统计不实信息涉及账号覆盖人群超过 4000 万，辟谣传播量可能只有前者的 1%。第一季尚未播出，共 17 集。"
+      ],
+      "whyItMatters": "真人表演加 AI 后期的项目，仍可能被公众直接理解成全 AI 生成，辟谣很难追上原来的说法。",
+      "figures": [
+        "不实信息覆盖超过 4000 万；辟谣传播量可能约 1%。",
+        "120 台摄影机；第一季 17 集。"
+      ],
+      "caveats": [
+        "原始专访链接未找到，目前依据二手转述。传播数字是团队粗略统计。"
+      ],
+      "publishedAt": "2026-12-27T13:37:15+08:00",
+      "publishedAtNote": "新浪娱乐自媒体 2026-12-27 13:37。文中称娱理工作室专访刊于 12 月 26 日。",
+      "sources": [
+        {
+          "name": "新浪娱乐转述",
+          "url": "https://k.sina.cn/article_3547366961_d370863100101mev2.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/evening-2-07.webp",
+        "alt": "韦正访谈画面，画面上有大字标题。",
+        "credit": "新浪页访谈画面，带标题字",
+        "sourcePage": "https://k.sina.cn/article_3547366961_d370863100101mev2.html",
+        "retrievedFrom": "https://n.sinaimg.cn/sinakd20113/587/w1400h787/20261227/5007-fe8945ac2c9d1335e101468c52910070.jpg",
+        "retrievedAt": "2026-12-27T12:47:00Z"
+      }
+    },
+    {
+      "id": "2026-12-27-2-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "FOLKLORE ADAPTATION",
+      "headline": "《丑狐》上线三天播放破亿，短视频上的聊斋 AI 改编成气候",
+      "standfirst": "澎湃 12 月 26 日的文化专题，梳理多个聊斋 AI 动画账号。",
+      "paragraphs": [
+        "澎湃新闻 12 月 26 日 15:35 报道，八集 AI 仿真人短剧《丑狐》改编自《聊斋志异》，上线三天全网播放破亿。",
+        "B 站「古卷残灯」等账号持续更新仿上海美术电影制片厂风格的聊斋 AI 动画。《陆判》上下两集仅在 B 站就有近 1000 万播放。"
+      ],
+      "whyItMatters": "公版志怪故事短、反转集中，正在成为 AI 短剧反复改编的题材。",
+      "figures": [
+        "《丑狐》上线三天全网播放破亿。",
+        "《陆判》上下两集 B 站近 1000 万播放。"
+      ],
+      "caveats": [
+        "文章没有给出《丑狐》的具体上线日期。这是专题，不是单一新上线事件。"
+      ],
+      "publishedAt": "2026-12-26T15:35:00+08:00",
+      "publishedAtNote": "澎湃原创 2026-12-26 15:35。",
+      "sources": [
+        {
+          "name": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34780680",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/evening-2-08.webp",
+        "alt": "澎湃报道配图：聊斋风格 AI 动画中的女子与烛火。",
+        "credit": "澎湃新闻正文配图",
+        "sourcePage": "https://www.thepaper.cn/newsDetail_forward_34780680",
+        "retrievedFrom": "https://imgpai.thepaper.cn/newpai/image/media/1798125627000_PYYm8R_1798125644206.jpg",
+        "retrievedAt": "2026-12-27T12:47:00Z"
+      }
+    },
+    {
+      "id": "2026-12-27-2-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "FAN BACKLASH",
+      "headline": "《Geronimo Stilton》圣诞特辑被粉丝指使用 AI，Mashable 跟进",
+      "standfirst": "片尾写的是 AI-assisted，没有说明占比。",
+      "paragraphs": [
+        "意大利动画公司 Rainbow 的 37 分钟圣诞特辑《The Lost Christmas Treasure》于 12 月 15 日上线官方 YouTube。随后粉丝认为画面和配音像 AI 生成。Mashable 于 12 月 27 日 02:27 跟进。",
+        "片尾字幕写制作流程结合了先进软件与 AI-assisted technologies，没有说明覆盖多少内容。Rainbow 未见公开回应。"
+      ],
+      "whyItMatters": "儿童向经典形象一旦被观众看成 AI 制作，反弹会落到配音和画面是否还像原来的作品。",
+      "figures": [
+        "特辑时长 37 分钟。"
+      ],
+      "caveats": [
+        "「AI 生成」是观众描述；字幕用语是 AI-assisted。特辑上线日早于本窗口，窗口内的是批评扩散和 Mashable 报道。"
+      ],
+      "publishedAt": "2026-12-27T02:27:38+08:00",
+      "publishedAtNote": "Mashable datePublished 2026-12-26T18:27:38Z，合 12 月 27 日 02:27 Asia/Shanghai。",
+      "sources": [
+        {
+          "name": "Mashable",
+          "url": "https://mashable.com/life/geronimo-stilton-ai-generated-christmas-special-backlash",
+          "role": "primary"
+        },
+        {
+          "name": "官方 YouTube",
+          "url": "https://www.youtube.com/watch?v=m9ZHbVI3i1Q",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/evening-2-09.webp",
+        "alt": "《Geronimo Stilton: The Lost Christmas Treasure》官方封面。",
+        "credit": "官方 YouTube 封面",
+        "sourcePage": "https://www.youtube.com/watch?v=m9ZHbVI3i1Q",
+        "retrievedFrom": "https://i.ytimg.com/vi/m9ZHbVI3i1Q/hqdefault.jpg",
+        "retrievedAt": "2026-12-27T12:47:00Z"
+      }
+    },
+    {
+      "id": "2026-12-27-2-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "AI FEATURE REVENUE",
+      "headline": "《灵魂摆渡》AI 长片系列累计分账超过 1500 万元",
+      "standfirst": "经济观察报人物稿回顾长信传媒的 AI 长片回报。",
+      "paragraphs": [
+        "经济观察报 12 月 27 日 10:45 刊发人物稿。长信传媒 AI 业务负责人李志超负责的《灵魂摆渡·蝴蝶梦》《灵魂摆渡·天女之梦》8 月 22 日上线，3 天累计分账超过 300 万元，首周收回制作成本。系列已上线 3 部，累计分账超过 1500 万元。",
+        "报道称，若真人实拍，三部至少需 5000 万元，用 AI 总投入控制在 800 万元以内。郭靖宇称，AI 能让影视行业与「大网文 IP + 小鲜肉」的路径切割。"
+      ],
+      "whyItMatters": "AI 长片少有可核对的分账数字，这组回报会被拿来判断长片是否比短剧更能收回成本。",
+      "figures": [
+        "3 部累计分账超过 1500 万元。",
+        "真人实拍三部至少 5000 万元；AI 总投入控制在 800 万元以内。"
+      ],
+      "caveats": [
+        "这是年终人物稿，不是新上线。成本和分账为报道转述的片方口径。"
+      ],
+      "publishedAt": "2026-12-27T10:45:52+08:00",
+      "publishedAtNote": "经济观察报网易号 2026-12-27 10:45:52。",
+      "sources": [
+        {
+          "name": "经济观察报（网易号）",
+          "url": "https://www.163.com/dy/article/LF5AEFLT05199DKK.html",
+          "role": "primary"
+        },
+        {
+          "name": "新浪财经转载",
+          "url": "https://finance.sina.com.cn/wm/2026-12-27/doc-inkfqcii5815361.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-27/evening-2-10.webp",
+        "alt": "经济观察报配发的人物肖像，页面未注明是李志超还是郭靖宇。",
+        "credit": "经济观察报网易号配图，人物肖像",
+        "sourcePage": "https://www.163.com/dy/article/LF5AEFLT05199DKK.html",
+        "retrievedFrom": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2026%2F1227%2F7a8fce61j00tqonio00xfd000m800xcp.jpg&thumbnail=660x2147483647&quality=80&type=jpg",
+        "retrievedAt": "2026-12-27T12:47:00Z"
+      }
+    }
+  ]
+}
