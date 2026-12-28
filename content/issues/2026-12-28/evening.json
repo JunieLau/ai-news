@@ -1,0 +1,490 @@
+{
+  "issueDate": "2026-12-28",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-28T20:09:41+08:00",
+  "retrievedThrough": "2026-12-28T20:09:41+08:00",
+  "slot": "20:00",
+  "slotNote": "12月28日20:00档；优先24小时，回看至26日20:00；新报道明确与旧事件区分。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "10条新闻，6条主推。电影与实时世界的制作工作流、AI短剧出海和发行、数字表演授权、生成式舞台与原创动画。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "headline": "11个 Claude 智能体夜间协作，Dave Clark 同时交付科幻电影过场与实时游戏关卡",
+      "standfirst": "从电影过场进入真正可运行的 Unreal 关卡；导演公布八步幕后。",
+      "paragraphs": [
+        "导演 Dave Clark 于27日展示《ASYLUM ZERO》约一分钟科幻恐怖预告，28日发布95秒八步制作拆解。依其介绍，他把参考图与剧情交给11个 Claude Opus 5.6 智能体，令其调用 Blender/Python 创建真正的三维资产、通过 Cycles 云渲染过场，再把场景接入 Unreal Engine 5.9，使用 NVIDIA Kimodo 处理动作。导演仍负责审美判断、逐镜反馈和手柄试玩。相较于仅生成不能编辑的二维镜头，这条路径将电影资产转化为可实时运行与继续迭代的世界，也明确保留了导演的控制权。一次598帧云渲染约15美元且由注册赠额抵扣，不等于全项目预算；截至目前仅创作者展示关卡运行，免费公开试玩版尚未发布。"
+      ],
+      "whyItMatters": "电影与游戏开始共享可编辑三维资产，而不只是生成固定画面。",
+      "figures": [
+        "11个 Claude 智能体；一次598帧渲染约15美元（作者称由赠额抵扣）。"
+      ],
+      "caveats": [
+        "项目总预算及公开可玩版本尚未确认。"
+      ],
+      "publishedAt": "2026-12-27T06:00:23+08:00",
+      "publishedAtNote": "原发日期：2026-12-27T06:00:23+08:00；以来源公开日期为准。",
+      "region": "海外",
+      "kickerEn": "WORKFLOW",
+      "sources": [
+        {
+          "name": "Dave Clark 原始成片 / 12月27日06:00",
+          "url": "https://x.com/Diesol/status/2136945243694203264",
+          "role": "primary"
+        },
+        {
+          "name": "Dave Clark 8步幕后 / 12月28日09:01",
+          "url": "https://x.com/Diesol/status/2137353291067711871",
+          "role": "secondary"
+        },
+        {
+          "name": "原帖文本镜像（非独立来源）",
+          "url": "https://teapaw.org/Diesol/status/2137353291067711871",
+          "role": "secondary"
+        }
+      ],
+      "id": "2026-12-28-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/evening-01.webp",
+        "alt": "11个 Claude 智能体夜间协作，Dave Clark 同时交付科幻电影过场与实时游戏关卡",
+        "credit": "Dave Clark / X 原始预告官方视频封面",
+        "sourcePage": "https://x.com/Diesol/status/2136945243694203264",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2136943001402560512/img/AJcz2hCoJXJ1_9kQ.jpg",
+        "retrievedAt": "2026-12-28T12:09:41Z"
+      }
+    },
+    {
+      "headline": "深圳AI短剧制作出海：3—4人15天一部，企业称成本降至1万美元",
+      "standfirst": "央视走访前海企业，拍摄和后期开始向模型驱动的流水线转移。",
+      "paragraphs": [
+        "12月27日，央视财经走访深圳前海AI短剧企业漫森文化，现场演示由剧本、角色三视图与背景素材驱动30秒视频的制作流程。公司负责人称，去年海外真人剧单部成本约20万—30万美元，如今其AI短剧约1万美元，三四人约15天完成一部。",
+        "酷看文化负责人称，部分项目从加工到海外上线可缩至3—4小时。角色资产、生成、译制与分发正在变为可并行的流水线，但单片成本并非所有公司通用。"
+      ],
+      "whyItMatters": "制作效率与海外发行的协同可能改变短剧行业的规模经济。",
+      "figures": [
+        "3—4人、15天；受访公司称约1万美元/部。"
+      ],
+      "caveats": [
+        "数字源自受访企业，没有独立审计，不代表整个行业。"
+      ],
+      "publishedAt": "2026-12-27T09:03:00+08:00",
+      "publishedAtNote": "央视原发12月27日09:03。",
+      "region": "国内",
+      "kickerEn": "PRODUCTION",
+      "sources": [
+        {
+          "name": "央视财经原始报道",
+          "url": "https://tv.cctv.com/2026/12/27/VIDETYzg6Cp2QrH9iYuIyM7U261227.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "央视报道转载与现场图",
+          "url": "https://finance.eastmoney.com/a/202612273965150866.html",
+          "role": "secondary"
+        }
+      ],
+      "id": "2026-12-28-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/evening-02.webp",
+        "alt": "央视财经深圳AI短剧调查现场配图",
+        "credit": "央视财经 / 东方财富转载",
+        "sourcePage": "https://finance.eastmoney.com/a/202612273965150866.html",
+        "retrievedFrom": "https://np-newspic.dfcfw.com/download/D22136949903773605888_w1080h562.jpg",
+        "retrievedAt": "2026-12-28T12:09:41Z"
+      }
+    },
+    {
+      "headline": "好莱坞试探已故明星的AI表演，Val Kilmer 遗产方授权引发争论",
+      "standfirst": "法新社12月28日采访，关注授权、补偿与数字表演的边界。",
+      "paragraphs": [
+        "法新社12月28日报道，好莱坞从业者对生成式技术的态度出现分化。涉及已故演员Val Kilmer的电影项目使用其照片、声音等档案材料，遗产方已授权并获得补偿。相关影片计划于2027年推出，并非今日首映。",
+        "报道也讨论了以已故明星形象制作数字表演的商业尝试。授权和表演者报酬是关键问题；即使遗产方同意，观众仍可能质疑角色的创作主体与情感真实性。"
+      ],
+      "whyItMatters": "合成表演不是纯技术演示，演员权利和许可将进入制片流程。",
+      "figures": [
+        "影片预计2027年，尚未上映。"
+      ],
+      "caveats": [
+        "报道为新的采访；相关项目此前已公开。不能把数字形象使用等同演员本人完成表演。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "AFP 12月28日；页面时间按原文日期，不补写未经确认的小时。",
+      "region": "海外",
+      "kickerEn": "PERFORMANCE",
+      "sources": [
+        {
+          "name": "AFP 原始采访",
+          "url": "https://www.afp.com/en/hollywood-inches-towards-acceptance-ai",
+          "role": "primary"
+        },
+        {
+          "name": "Anadolu 独立报道",
+          "url": "https://m.aa.com.tr/en/artificial-intelligence/late-hollywood-star-val-kilmer-s-ai-generated-performance-reignites-debate-over-future-of-cinema/4172879",
+          "role": "secondary"
+        }
+      ],
+      "id": "2026-12-28-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/evening-03.webp",
+        "alt": "Anadolu报道引用的Val Kilmer旧片剧照，非AI合成新片",
+        "credit": "Anadolu / 原报道照片",
+        "sourcePage": "https://m.aa.com.tr/en/artificial-intelligence/late-hollywood-star-val-kilmer-s-ai-generated-performance-reignites-debate-over-future-of-cinema/4172879",
+        "retrievedFrom": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/28/thumbs_b_c_7f3127d0bf5c680ef2d67907769ef282.jpg",
+        "retrievedAt": "2026-12-28T12:10:29Z"
+      }
+    },
+    {
+      "headline": "AI剧《摆摊丹医》登抖音与红果双榜第4，日榜抖音播放约1亿",
+      "standfirst": "12月27日日榜更新，同一故事跨平台追更。",
+      "paragraphs": [
+        "12月28日发布的DataEye剧查查日榜显示，都市玄幻作品《摆摊丹医：我靠丹经定风云》于27日在抖音端原生漫剧日播放榜和红果AI剧榜均列第四：前者约1亿次，后者站内热度约6231万。红果官方详情页确认该作归类AI剧，12月18日上线、共214集。",
+        "这类作品的观众反馈不只取决于生成画质，连续追更、题材定位和跨平台分发同样重要。"
+      ],
+      "whyItMatters": "AI影视的竞争从单条画面进入题材、连载与发行体系。",
+      "figures": [
+        "抖音日榜约1亿次播放；红果热度约6231万；214集。"
+      ],
+      "caveats": [
+        "红果热度不等于播放量或收入；抖音数据来自行业监测，未独立核验平台后台。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "DataEye 12月28日发布12月27日日榜；红果详情页本日查验。",
+      "region": "国内",
+      "kickerEn": "AUDIENCE",
+      "sources": [
+        {
+          "name": "红果官方作品页",
+          "url": "https://hongguoduanju.com/detail?series_id=7711651181554043966",
+          "role": "primary"
+        },
+        {
+          "name": "DataEye 日榜原文",
+          "url": "https://mp.weixin.qq.com/s/k9poy1LbnufZk91aMuhUNw",
+          "role": "secondary"
+        },
+        {
+          "name": "行业日榜摘要",
+          "url": "https://duan.cn/items/safomwdnxzonsbtjit9hbmazn",
+          "role": "secondary"
+        }
+      ],
+      "id": "2026-12-28-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/evening-04.webp",
+        "alt": "《摆摊丹医》官方作品海报",
+        "credit": "红果官方作品海报",
+        "sourcePage": "https://hongguoduanju.com/detail?series_id=7711651181554043966",
+        "retrievedFrom": "https://p3-reading-sign.fqnovelpic.com/novel-pic/27d4f50316ac2a77d3075edfe4df24d6~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803643641&x-signature=YSkiUwKVYH0rzDAWDRtqJHsuaOI%3D",
+        "retrievedAt": "2026-12-28T12:10:33Z"
+      }
+    },
+    {
+      "headline": "AI图片视频赛道融资约596亿元，下游影视盈利仍待验证",
+      "standfirst": "12月28日骨朵与上证报分别从资本和制作端审视转型。",
+      "paragraphs": [
+        "骨朵12月28日年度分析援引IT桔子统计：今年上半年国内图片、视频类AIGC赛道84起融资，规模约596.05亿元。范围涵盖图像生成、数字人和影视工具，不应全算为AI电影融资。报告引用快手10月30日公告中的可灵增资交割额约198.02亿元。",
+        "上证报同日原创采访指出，内容从业者仍面临流水线扩产、同质化和投流压力。工具厂商获得融资不等于影片IP获得持续现金流。"
+      ],
+      "whyItMatters": "需要把模型效率、投流成本、版权收入和原创团队的收益分开评估。",
+      "figures": [
+        "84起融资、约596.05亿元（上半年图片与视频类AIGC，非AI电影专项）。"
+      ],
+      "caveats": [
+        "今天发布的是行业年度分析，不是上述融资今日发生；数据范围和时间口径不同。"
+      ],
+      "publishedAt": "2026-12-28T06:57:37+08:00",
+      "publishedAtNote": "骨朵原文元数据2026-12-27 22:57 UTC，合12月28日06:57上海；上证报同日原创。",
+      "region": "国内",
+      "kickerEn": "INDUSTRY",
+      "sources": [
+        {
+          "name": "骨朵年度产业分析",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34797855",
+          "role": "primary"
+        },
+        {
+          "name": "上证报原创行业采访",
+          "url": "https://finance.eastmoney.com/a/202612283965361986.html",
+          "role": "secondary"
+        },
+        {
+          "name": "人民日报海外版制作调查",
+          "url": "https://sc.people.com.cn/n2/2026/1228/c345167-41791505.html",
+          "role": "secondary"
+        }
+      ],
+      "id": "2026-12-28-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/evening-05.webp",
+        "alt": "骨朵报道内火山引擎 FORCE 现场演讲画面",
+        "credit": "骨朵 / 澎湃号原文图片",
+        "sourcePage": "https://www.thepaper.cn/newsDetail_forward_34797855",
+        "retrievedFrom": "https://imgpai.thepaper.cn/pphimage/20261227/2cdfd089-19fc-4962-91eb-3234341c20e4.jpg",
+        "retrievedAt": "2026-12-28T12:11:44Z"
+      }
+    },
+    {
+      "headline": "央视跨媒介舞台探索生成式视觉：舞者动作驱动东方传统纹样",
+      "standfirst": "《纹启万象》与音乐表演把视觉反馈接入现场演出。",
+      "paragraphs": [
+        "12月28日中新网报道12月26日晚央视财经与字节跳动合办的《AI创造力之夜》。中国残疾人艺术团舞蹈《纹启万象》把舞者动作作为视觉输入，Seedance参与生成与东方传统纹样有关的背景，祥云、回字、莲花等六种纹样随表演流转。",
+        "同场方锦龙、阿云嘎的表演使用TRAE编程形成随音乐变化的画面。这类实践把视听叙事与现场表演联系起来，而不是只展示孤立的视频镜头。"
+      ],
+      "whyItMatters": "生成影像有机会成为表演者与观众共同处于现场的动态介质。",
+      "figures": [
+        "6种传统纹样；两类跨媒介演出。"
+      ],
+      "caveats": [
+        "报道于窗口内发布，但节目12月26日18:25开播；未披露具体实时推理延迟、动作采集硬件和预渲染比例。"
+      ],
+      "publishedAt": "2026-12-28T15:36:00+08:00",
+      "publishedAtNote": "中新网12月28日15:36报道；原场次12月26日晚。",
+      "region": "国内",
+      "kickerEn": "LIVE VISUALS",
+      "sources": [
+        {
+          "name": "中新网现场报道",
+          "url": "https://www.chinanews.com/cj/2026/12-28/10755977.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "央视节目预告",
+          "url": "https://news.bjd.com.cn/2026/12/26/12082545.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "演出视频",
+          "url": "https://www.douyin.com/video/7723604457703802852",
+          "role": "secondary"
+        }
+      ],
+      "id": "2026-12-28-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/evening-06.webp",
+        "alt": "《纹启万象》现场舞台照片",
+        "credit": "中国新闻网 /《纹启万象》现场",
+        "sourcePage": "https://www.chinanews.com/cj/2026/12-28/10755977.shtml",
+        "retrievedFrom": "https://www.chinanews.com/cr/2026/1228/1183077207.JPG",
+        "retrievedAt": "2026-12-28T12:09:41Z"
+      }
+    },
+    {
+      "headline": "1:1 曼哈顿变成实时可漫游的像素城市，三款模型协作搭建约4.1万栋建筑",
+      "standfirst": "真人地理比例、动态天气与公共交通成为实时像素城市的世界规则。",
+      "paragraphs": [
+        "创作者 Dekay ‘Volko’ Patil 在26日 UTC 的 Show HN 公布《NYC Overworld》浏览器公测概念原型，按真实比例搭建从曼哈顿南端到155街的街道、约4.1万栋建筑和地铁，列车依据公开时刻表运行。玩家可以步行、乘地铁、骑车，体验动态人群、天气和昼夜，还可玩保龄球等小游戏。作者称 Claude Code 的 Opus 5.6 写主要代码，GPT 6.3 Astra 做美术、审阅与夜间查错，Gemini Neon 优化性能，自己负责创意指挥和试玩反馈。真实地理数据成为可以容纳行动和生活记忆的叙事空间，而非单一镜头。它仍是桌面端概念验证，未经充分审计，有未修复的错误；本次核验未完成实际游玩，且不能将它当作完整商业游戏。"
+      ],
+      "whyItMatters": "电影创作者可以由固定镜头转向可重复体验的完整空间。",
+      "figures": [
+        "约4.1万栋建筑；曼哈顿南端至155街。"
+      ],
+      "caveats": [
+        "原型数据由创作者公开，未独立审计；这是本日窗口内的Show HN公开展示，而非确认首次上线。"
+      ],
+      "publishedAt": "2026-12-27T02:58:00+08:00",
+      "publishedAtNote": "原发日期：2026-12-27T02:58:00+08:00；以来源公开日期为准。",
+      "region": "海外",
+      "kickerEn": "INTERACTIVE",
+      "sources": [
+        {
+          "name": "创作者 Show HN 原帖 / UTC 12月26日18:58",
+          "url": "https://news.ycombinator.com/item?id=51065080",
+          "role": "primary"
+        },
+        {
+          "name": "创作者官方制作说明、实际游戏截图与模型分工",
+          "url": "https://volkopat.me/vibe/nyc-overworld",
+          "role": "secondary"
+        },
+        {
+          "name": "官方试玩",
+          "url": "https://nycoverworld.volkopat.me/",
+          "role": "secondary"
+        },
+        {
+          "name": "12月27日独立游戏目录",
+          "url": "https://foundplay.io/games/nyc-overworld",
+          "role": "secondary"
+        },
+        {
+          "name": "12月27日独立研究索引",
+          "url": "https://missumai.com/p/nyc-overworld",
+          "role": "secondary"
+        }
+      ],
+      "id": "2026-12-28-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/evening-07.webp",
+        "alt": "1:1 曼哈顿变成实时可漫游的像素城市，三款模型协作搭建约4.1万栋建筑",
+        "credit": "Dekay ‘Volko’ Patil / 官方制作页实际游戏8PM时代广场截图",
+        "sourcePage": "https://volkopat.me/vibe/nyc-overworld",
+        "retrievedFrom": "https://volkopat.me/_astro/evolution-2.9TvZ3hP8_aOJpx.webp",
+        "retrievedAt": "2026-12-28T12:09:41Z"
+      }
+    },
+    {
+      "headline": "《The Top》公开4分钟双语动画的逐镜项目：GPT 图像与 Happy Wan 分工",
+      "standfirst": "四分钟完整故事与Higgsfield制作项目，公开图像、动画、音频的分工。",
+      "paragraphs": [
+        "独立创作者 Saad Anwer 的 The ShortFlix 于28日发布4分08秒短片《The Top》。童年盯着旧电视、渴望成为公众人物的 Ravi，四十岁面对全国观众的听证会时，回想攀升过程中被他疏远的人。作品以手绘二维动画质感呈现，采用印地语与英语并配英字幕。公开的制作信息列出 GPT Image 2.6 生成画面、Happy Wan 动画及 ElevenLabs 音频，Higgsfield 社区还提供逐镜项目入口。其价值不是某个生成器的单镜演示，而是创作者能将角色一生的多个时段组织为完整叙事，给观众和同行查看作品及生产项目的不同入口。目前未见完整工时、成本或独立观看数据，模型分工为创作者公开披露，不能由此推导整个制作流程已自动化。"
+      ],
+      "whyItMatters": "角色一生的叙事和可编辑工作流程，比单纯的模型演示更值得导演参考。",
+      "figures": [
+        "4分08秒，印地语和英语。"
+      ],
+      "caveats": [
+        "原片页面访问受限，发布日期为策展索引；成本及观看量未知。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "原发日期：2026-12-28；以来源公开日期为准。",
+      "region": "海外",
+      "kickerEn": "ANIMATION",
+      "sources": [
+        {
+          "name": "The ShortFlix 原片，Dec28（由策展索引溯源，原页访问受限）",
+          "url": "https://www.youtube.com/watch?v=KodiE7UldQE",
+          "role": "primary"
+        },
+        {
+          "name": "创作者官方社区项目，核实剧情与时长",
+          "url": "https://higgsfield.ai/@sandwerm/projects/the-top",
+          "role": "secondary"
+        },
+        {
+          "name": "12月28日策展资料、原片与工具归属",
+          "url": "https://latentmatinee.com/films/the-top-the-shortflix/",
+          "role": "secondary"
+        }
+      ],
+      "id": "2026-12-28-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/evening-08.webp",
+        "alt": "《The Top》公开4分钟双语动画的逐镜项目：GPT 图像与 Happy Wan 分工",
+        "credit": "The ShortFlix / 原始 YouTube 发布配图，经 Latent Matinee 标注来源",
+        "sourcePage": "https://latentmatinee.com/films/the-top-the-shortflix/",
+        "retrievedFrom": "https://latentmatinee.com/media/the-top-the-shortflix.jpg",
+        "retrievedAt": "2026-12-28T12:09:41Z"
+      }
+    },
+    {
+      "headline": "酒店品牌安岚首次展映AI母女奇幻短剧片段，三集计划约12分钟",
+      "standfirst": "12月27日品牌活动放映片段，完整上线仍待确认。",
+      "paragraphs": [
+        "品牌通稿称，安岚度假品牌12月27日在颁奖活动现场首次展映由虹蕴声画制作的AI短剧《没有我的世界》片段，结合三处真实酒店空间与平行世界叙事，以母女关系展开奇幻故事。",
+        "品牌稿称全剧3集约12分钟，计划12月28日发布预告，29至31日在官方视频号与抖音上线。独立报道证实了颁奖活动及品牌获奖，但现阶段未核实完整短剧或预告已公开。"
+      ],
+      "whyItMatters": "从旅游空间到叙事IP，品牌委托开始将AI短剧用作内容表达，而不只是宣传片。",
+      "figures": [
+        "3集、约12分钟；片段已展映（品牌披露）。"
+      ],
+      "caveats": [
+        "尚无模型、成本、播放量或完整上线独立证据；计划不等于实际发布。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "品牌稿12月28日；片段展映12月27日。",
+      "region": "国内",
+      "kickerEn": "BRAND FILM",
+      "sources": [
+        {
+          "name": "安岚品牌通稿",
+          "url": "https://www.cnu.com.cn/hotnews/202612/306131.html",
+          "role": "primary"
+        },
+        {
+          "name": "文汇独立活动报道",
+          "url": "https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1237659",
+          "role": "secondary"
+        }
+      ],
+      "id": "2026-12-28-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/evening-09.webp",
+        "alt": "安岚品牌活动现场放映《没有我的世界》片段",
+        "credit": "安岚度假村及酒店 / 美通社",
+        "sourcePage": "https://www.cnu.com.cn/hotnews/202612/306131.html",
+        "retrievedFrom": "https://mmx.prnasia.com/media/MS2058718/20261228001422EST_image_1.jpg?id=OA3144583&p=medium600",
+        "retrievedAt": "2026-12-28T12:09:41Z"
+      }
+    },
+    {
+      "headline": "可灵4.5动画挑战出现完整4分半心理恐怖短片《LIMEN》",
+      "standfirst": "一部以90年代日本动画为参考的日语心理恐怖故事。",
+      "paragraphs": [
+        "独立 AI 电影人 dwlsdigital 发布《LIMEN（リーメン）》作为 Kling 4.5 Preview Animation Challenge 参赛作品。约4分半的日语心理恐怖故事，以90年代日本动画为美学参考，描绘一位在通勤过程中不能公开表露情绪的普通职员 Hamada，曾经的失去只在梦境中出现。创作者把角色无法表达感情的制度性约束写入世界设定，而不是只使用模型生成视觉冲击。它提供了不同于短打戏和技术展示的连贯动画案例，尤其值得关注生成工具如何承载静默、心理和氛围等层次。官方原帖只确认参赛与模型，没有公开逐镜参考、生成次数、制作预算或其他模型的详细使用，不能将其描述为单模型独立完成。原帖公开镜像互动仅数百播放，不属于已证实的爆款。"
+      ],
+      "whyItMatters": "模型的表现力不仅体现于动作，也体现于沉默、哀伤和节奏。",
+      "figures": [
+        "约4分半；可灵4.5 Preview Animation Challenge参赛作品。"
+      ],
+      "caveats": [
+        "原帖公开播放数仅数百，不能称爆款；未披露全流程模型或成本。"
+      ],
+      "publishedAt": "2026-12-28T01:51:00+08:00",
+      "publishedAtNote": "原发日期：2026-12-28T01:51:00+08:00；以来源公开日期为准。",
+      "region": "海外",
+      "kickerEn": "SHORT FILM",
+      "sources": [
+        {
+          "name": "12月28日01:51官方X成片 / 参赛说明",
+          "url": "https://x.com/dwlsdigital/status/2137245062711148825",
+          "role": "primary"
+        },
+        {
+          "name": "原帖镜像，Dec27 17:51 UTC（非独立来源）",
+          "url": "https://nitter.gq/dwlsdigital/status/2137245062711148825",
+          "role": "secondary"
+        },
+        {
+          "name": "创作者完整发布入口",
+          "url": "https://www.youtube.com/watch?v=dEMbFGbITvQ",
+          "role": "secondary"
+        },
+        {
+          "name": "12月28日独立策展条目",
+          "url": "https://latentmatinee.com/films/limen-dwlsdigital/",
+          "role": "secondary"
+        }
+      ],
+      "id": "2026-12-28-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/evening-10.webp",
+        "alt": "可灵4.5动画挑战出现完整4分半心理恐怖短片《LIMEN》",
+        "credit": "dwlsdigital / YouTube 官方发布配图，Latent Matinee 标注",
+        "sourcePage": "https://latentmatinee.com/films/limen-dwlsdigital/",
+        "retrievedFrom": "https://latentmatinee.com/media/limen-dwlsdigital.jpg",
+        "retrievedAt": "2026-12-28T12:09:41Z"
+      }
+    }
+  ]
+}
