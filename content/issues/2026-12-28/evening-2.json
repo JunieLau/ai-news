@@ -1,0 +1,405 @@
+{
+  "issueDate": "2026-12-28",
+  "edition": "evening",
+  "sequence": 2,
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-28T20:45:00+08:00",
+  "retrievedThrough": "2026-12-28T20:40:00+08:00",
+  "slot": "20:00",
+  "slotNote": "12月28日20:00档电影晚报第二期。当天第一期已发布，本期另发，不覆盖第一期。优先近24小时，回看至12月26日20:20。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "10条新闻，6条主推。爆款 AI 动画、横店演员处境、阅文短漫剧成绩、好莱坞对已故演员 AI 表演的态度，以及整治后的 AI 短剧行业变化。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-28-2-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "POKEMON FAN FILM",
+      "headline": "宝可梦粉丝账号发布「Magikarp VS Charizard」，X 浏览约 752 万",
+      "standfirst": "约 45 秒短片，评论区大量把它当作 AI 动画讨论。",
+      "paragraphs": [
+        "粉丝账号 The PokéCenter Lounge 在 12 月 27 日 07:20 于 X 发布约 45 秒动画「Magikarp VS Charizard — You Shouldn't Have Done That」，鲤鱼王挑衅打盹的喷火龙。截至 12 月 28 日晚，原帖浏览约 752 万、点赞约 5.86 万。",
+        "原帖没有写明是否使用 AI，也没有写所用模型。评论区大量把它当作 AI 动画讨论。该账号 12 月 1 日曾发布并标注 fan-made, AI-assisted 的宝可梦短片。这是非官方粉丝作品。"
+      ],
+      "whyItMatters": "这条短片是近两天传播最广的宝可梦粉丝动画之一，观众同时在争论它是不是 AI、以及画面能否接近官方动画。",
+      "figures": [
+        "浏览约 7,523,315；点赞约 58,590；转发约 4,133。时长约 45 秒。"
+      ],
+      "caveats": [
+        "原帖未自称 AI。AI 属性来自评论区的普遍讨论，以及该账号此前对同类作品的标注。互动数为 12 月 28 日晚读取。"
+      ],
+      "publishedAt": "2026-12-27T07:20:51+08:00",
+      "publishedAtNote": "X 原帖 2026-12-26T23:20:51Z，合 12 月 27 日 07:20 Asia/Shanghai。",
+      "sources": [
+        {
+          "name": "The PokéCenter Lounge X 原帖",
+          "url": "https://x.com/pokeverse01/status/2136965495471677804",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/evening-2-01.jpg",
+        "alt": "鲤鱼王从水里跃起，面对趴在岸边的喷火龙。",
+        "credit": "X 原帖视频封面帧",
+        "sourcePage": "https://x.com/pokeverse01/status/2136965495471677804",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2136965439448317952/img/D99KnbVh8YpR45Ye.jpg",
+        "retrievedAt": "2026-12-28T12:30:00Z"
+      }
+    },
+    {
+      "id": "2026-12-28-2-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "HENGDIAN ACTORS",
+      "headline": "第一财经调查：AI 短剧冲击下，横店演员被「清场」",
+      "standfirst": "往年一部精品真人短剧演员预算四五十万元，如今整部演员总费用仅 2 万元。",
+      "paragraphs": [
+        "第一财经走访横店，报道大批演员在 AI 短剧冲击下离场。导演、影视公司负责人张敏判断，80% 以上群演会很快被 AI 替代。往年一部精品真人短剧光演员预算就有四五十万元，如今整部剧所有演员总费用仅 2 万元。",
+        "留下来的人出镜表演，成片上可能是 AI 生成的脸。报道称，演员把肖像授权给 AI 已成为拍戏前的常见动作。横店 2026 年第三季度竖屏剧组开机数同比下降 82.5%。"
+      ],
+      "whyItMatters": "AI 短剧的成本优势直接变成演员岗位减少和片酬下降，是普通人能感受到的行业变化。",
+      "figures": [
+        "整部演员总费用仅 2 万元；80% 以上群演或很快被 AI 替代；第三季度竖屏剧组开机数同比下降 82.5%。"
+      ],
+      "caveats": [
+        "80% 是受访导演的判断，不是官方统计。本文依据第一财经报道的网易订阅转载，转载页时间为 2026-12-28 17:12。"
+      ],
+      "publishedAt": "2026-12-28T17:12:07+08:00",
+      "publishedAtNote": "网易订阅转载页标注 2026-12-28 17:12:07，来源第一财经资讯。",
+      "sources": [
+        {
+          "name": "第一财经资讯（网易订阅转载）",
+          "url": "https://www.163.com/dy/article/LF8J44KE0519DDQ2.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/evening-2-02.jpg",
+        "alt": "横店一处影视基地内空置的摄影棚。",
+        "credit": "第一财经报道配图，经网易订阅转载",
+        "sourcePage": "https://www.163.com/dy/article/LF8J44KE0519DDQ2.html",
+        "retrievedAt": "2026-12-28T12:30:00Z",
+        "retrievedFrom": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2026%2F1228%2F85e54d98j00tqr08300qid200u000g9g00ui00gi.jpg&thumbnail=660x2147483647&quality=80&type=jpg"
+      }
+    },
+    {
+      "id": "2026-12-28-2-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "CHINA LITERATURE",
+      "headline": "阅文 2026 短漫剧播放量突破 2000 亿，约 200 部 AI 漫剧播放破亿",
+      "standfirst": "知情人士称，2027 年 1 月近百部阅文 AI 短剧将陆续登陆微信「绿泡泡」短剧。",
+      "paragraphs": [
+        "阅文集团 12 月 28 日发布 2026 年短漫剧成绩单。全年出品短漫剧整体播放量突破 2000 亿，其中 AI 漫剧播放量破亿作品约 200 部。《三千庇护》系列全网播放超 50 亿。",
+        "新腕儿援引接近阅文的知情人士称，2027 年 1 月将有近百部阅文出品的 AI 短剧陆续登陆微信「绿泡泡」短剧。「近百部」不是阅文官方成绩单原文。"
+      ],
+      "whyItMatters": "头部 IP 方公布 AI 漫剧的规模化播放成绩，并被指将向微信短剧生态批量供给。",
+      "figures": [
+        "播放量突破 2000 亿；约 200 部 AI 漫剧破亿；《三千庇护》系列超 50 亿。"
+      ],
+      "caveats": [
+        "播放量为阅文发布的成绩。「近百部上线绿泡泡」来自知情人士，不是官方成绩单原文。"
+      ],
+      "publishedAt": "2026-12-28T10:42:00+08:00",
+      "publishedAtNote": "投资界页面标注更新于 2026-12-28 10:42。新腕儿 15:16。",
+      "sources": [
+        {
+          "name": "投资界",
+          "url": "https://news.pedaily.cn/202612/573759.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "新腕儿（网易订阅）",
+          "url": "https://www.163.com/dy/article/LF8CFVT70531KHEM.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/evening-2-03.jpg",
+        "alt": "阅文短剧海报拼图，包括《完美时代白手起家》《老祖宗又美又飒》《定河山》。",
+        "credit": "新腕儿报道配图",
+        "sourcePage": "https://www.163.com/dy/article/LF8CFVT70531KHEM.html",
+        "retrievedAt": "2026-12-28T12:30:00Z",
+        "retrievedFrom": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2026%2F1228%2Fa924b722j00tqquv10135d200u000dyg011k00hg.jpg&thumbnail=660x2147483647&quality=80&type=jpg"
+      }
+    },
+    {
+      "id": "2026-12-28-2-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "HOLLYWOOD AI",
+      "headline": "AFP：好莱坞对 AI 从集体恐慌转向逐步接受",
+      "standfirst": "已故演员 Val Kilmer 的 AI 表演仍是争论焦点。",
+      "paragraphs": [
+        "AFP 12 月 28 日报道，今年 3 月片方宣布用 AI 让已故演员 Val Kilmer 在《As Deep as the Grave》中回归时，好莱坞一片反对。此后越来越多声音主张拥抱 AI。Kilmer 家属同意，遗产方获得补偿。",
+        "报道还提到，12 月竖屏应用 Shortical 上线的迷你剧中，出现经遗产方许可的 AI 版 Clark Gable 和 Bettie Page。这是年终综述，不是当天新片发布。"
+      ],
+      "whyItMatters": "已故明星能否继续以 AI 形象出演，直接关系到肖像授权、报酬和观众是否接受。",
+      "figures": [
+        "《As Deep as the Grave》预计 2027 年上映（Anadolu）。"
+      ],
+      "caveats": [
+        "AFP 页面标注 December 28, 2026 at 02:26，未注明时区。文章是回顾，不是新的授权公告。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "AFP 标注 Published on December 28, 2026 at 02:26，未注明时区，故不写入带时区的钟点。",
+      "sources": [
+        {
+          "name": "AFP",
+          "url": "https://www.afp.com/en/hollywood-inches-towards-acceptance-ai",
+          "role": "primary"
+        },
+        {
+          "name": "Anadolu Agency",
+          "url": "https://m.aa.com.tr/en/artificial-intelligence/late-hollywood-star-val-kilmer-s-ai-generated-performance-reignites-debate-over-future-of-cinema/4172879",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/evening-2-04.jpg",
+        "alt": "Val Kilmer 与另一名演员在街头持枪的电影剧照。",
+        "credit": "Anadolu Agency 报道主图",
+        "sourcePage": "https://m.aa.com.tr/en/artificial-intelligence/late-hollywood-star-val-kilmer-s-ai-generated-performance-reignites-debate-over-future-of-cinema/4172879",
+        "retrievedAt": "2026-12-28T12:30:00Z",
+        "retrievedFrom": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/28/thumbs_b_c_7f3127d0bf5c680ef2d67907769ef282.jpg"
+      }
+    },
+    {
+      "id": "2026-12-28-2-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "KLING 4.5",
+      "headline": "创作者 neon 用 Kling 4.5 制作《Solo Leveling》约 7 分钟 AI 动画",
+      "standfirst": "原帖浏览约 75 万，作者称动画保持连贯。",
+      "paragraphs": [
+        "创作者 neon 在 12 月 28 日 09:43 于 X 发布约 7 分钟 AI 动画，还原《Solo Leveling》中程肖宇与托马斯·安德烈的对决。他写道，这是在 Higgsfield 上用 Kling 4.5 制作的，并称约 7 分钟动画保持连贯。",
+        "截至 12 月 28 日晚，原帖浏览约 74.9 万、点赞约 1.1 万。这是非官方粉丝动画。"
+      ],
+      "whyItMatters": "较长时长仍被作者称为连贯的 AI 动漫战斗，成为讨论 AI 能否承担长篇动画场面的案例。",
+      "figures": [
+        "时长约 6 分 55 秒；浏览约 749,419；点赞约 11,060。"
+      ],
+      "caveats": [
+        "非官方粉丝改编。连贯性是作者自己的说法。互动数为 12 月 28 日晚读取。"
+      ],
+      "publishedAt": "2026-12-28T09:43:50+08:00",
+      "publishedAtNote": "X 原帖 2026-12-28T01:43:50Z，合 12 月 28 日 09:43 Asia/Shanghai。",
+      "sources": [
+        {
+          "name": "neon X 原帖",
+          "url": "https://x.com/neon_rbx/status/2137363867374174430",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/evening-2-05.jpg",
+        "alt": "《Solo Leveling》风格动画静帧，一名黑衣角色蹲在倒地的对手旁。",
+        "credit": "X 原帖视频封面帧",
+        "sourcePage": "https://x.com/neon_rbx/status/2137363867374174430",
+        "retrievedAt": "2026-12-28T12:30:00Z",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2137363326631870464/img/BIHDZPpxgn6-rj5z.jpg"
+      }
+    },
+    {
+      "id": "2026-12-28-2-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "SHORT DRAMA",
+      "headline": "极目调查：专项整治近一个月，AI 短剧行业大洗牌",
+      "standfirst": "「霸总」「重生」大幅减少，有小公司「一夜解散」。",
+      "paragraphs": [
+        "极目新闻 12 月 28 日 16:05 调查显示，12 月 1 日广电总局微短剧专项治理推进会后，AI 短剧「跑量」流水线停摆。杭州一家头部 AI 短剧公司一层楼从 200 多人减到 20 多人，西安一家 70 多人的分公司解散。",
+        "报道称，「霸总」「重生」类同质化短剧大幅减少。这与 12 月 25 日所报极目关于剧情台词雷同的调查不是同一篇，这次聚焦整治后的裁员和停摆。"
+      ],
+      "whyItMatters": "审核收紧已经落到具体公司的用工和产量上，AI 短剧从拼数量转向面对下架和裁员。",
+      "figures": [
+        "一层楼从 200 多人减到 20 多人；西安一家 70 多人的分公司解散。"
+      ],
+      "caveats": [
+        "裁员规模是报道中的个案，不代表全行业比例。部分受访者使用化名。"
+      ],
+      "publishedAt": "2026-12-28T16:05:14+08:00",
+      "publishedAtNote": "极目新闻页面标注 2026-12-28 16:05:14。",
+      "sources": [
+        {
+          "name": "极目新闻",
+          "url": "https://www.ctdsb.net/c1716_202612/2943694.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/evening-2-06.jpg",
+        "alt": "公司通知截图：因平台审核收紧，公司处于调整期，复工时间另行通知。",
+        "credit": "极目新闻报道中的公司通知截图",
+        "sourcePage": "https://www.ctdsb.net/c1716_202612/2943694.html",
+        "retrievedAt": "2026-12-28T12:30:00Z",
+        "retrievedFrom": "https://ctdsb.clouddiffuse.xyz/b0d971998546403f8322bae91c277e83.jpg"
+      }
+    },
+    {
+      "id": "2026-12-28-2-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "AIGC FUNDING",
+      "headline": "骨朵：上半年图片视频类 AIGC 融资约 596 亿元，红利集中在上游",
+      "standfirst": "文章认为效率红利更多留在算力和头部工具。",
+      "paragraphs": [
+        "骨朵 12 月 28 日 06:57 发布年度分析，援引 IT 桔子数据：2026 上半年国内图片视频类 AIGC 赛道共 84 起融资，总规模 596.05 亿元。",
+        "文章认为，工具带来的效率红利更多被算力和头部工具厂商留下，下游内容方和演员承担代价。596 亿元覆盖图片、数字人和影视工具，不只 AI 电影。"
+      ],
+      "whyItMatters": "融资规模很大，但钱主要流向工具和算力，并不等于下游影片和演员获得同等收益。",
+      "figures": [
+        "84 起融资、596.05 亿元；可灵 AI 增资交割实际到账约 198.02 亿元。"
+      ],
+      "caveats": [
+        "这是年度分析，不是当天新发生的融资。统计口径是图片视频类 AIGC，范围大于 AI 影视。"
+      ],
+      "publishedAt": "2026-12-28T06:57:00+08:00",
+      "publishedAtNote": "澎湃号页面标注 2026-12-28 06:57，来源骨朵。",
+      "sources": [
+        {
+          "name": "骨朵（澎湃号·湃客）",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34797855",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/evening-2-07.jpg",
+        "alt": "AI 视频制作平台界面，标有美术、导演、分镜和剪片等角色。",
+        "credit": "骨朵文章配图",
+        "sourcePage": "https://www.thepaper.cn/newsDetail_forward_34797855",
+        "retrievedAt": "2026-12-28T12:30:00Z",
+        "retrievedFrom": "https://imgpai.thepaper.cn/pphimage/20261227/230f6eda-ce2e-4e52-baac-d8ce2d986df6.jpg"
+      }
+    },
+    {
+      "id": "2026-12-28-2-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "GOSSIP GOBLIN",
+      "headline": "AI 电影作者 Gossip Goblin 发布新短片《Everybody's A Bot》",
+      "standfirst": "X 标题为「Everybody's A Bot (But Me)」，时长约 2 分 24 秒。",
+      "paragraphs": [
+        "知名 AI 电影作者 Gossip Goblin 在 12 月 28 日 00:21 于 X 发布新短片，标题为「Everybody’s A Bot (But Me)」。视频约 2 分 24 秒。截至当晚，X 原帖浏览约 3.35 万。",
+        "其长片《Gods Don't Give Gifts》此前已有 2027 年 1 月 22 日院线信息。本期记录的是这条新短片。"
+      ],
+      "whyItMatters": "代表性 AI 电影作者继续发布新短片，是创作者圈会跟进的作品更新。",
+      "figures": [
+        "时长约 144 秒；X 浏览约 33,547；点赞约 845。"
+      ],
+      "caveats": [
+        "播放数为读取时数据。未把此前已宣布的院线日期当作今天的新消息。"
+      ],
+      "publishedAt": "2026-12-28T00:21:38+08:00",
+      "publishedAtNote": "X 原帖 2026-12-27T16:21:38Z，合 12 月 28 日 00:21 Asia/Shanghai。",
+      "sources": [
+        {
+          "name": "Gossip Goblin X 原帖",
+          "url": "https://x.com/Gossip_Goblin/status/2137222381974540345",
+          "role": "primary"
+        },
+        {
+          "name": "YouTube Shorts",
+          "url": "https://www.youtube.com/shorts/viC4n8jYDKQ",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/evening-2-08.jpg",
+        "alt": "Gossip Goblin 短片静帧，一名戴粉色头巾的女子笑着举起酒杯。",
+        "credit": "X 原帖视频封面帧",
+        "sourcePage": "https://x.com/Gossip_Goblin/status/2137222381974540345",
+        "retrievedAt": "2026-12-28T12:30:00Z",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2137222194618851328/img/vMqiil8WLTu4puEY.jpg"
+      }
+    },
+    {
+      "id": "2026-12-28-2-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "SCREENWRITERS",
+      "headline": "扬子晚报调查：违规用 AI 写短剧或被大平台拉黑",
+      "standfirst": "国内低成本 AI 短剧很少单独请编剧。",
+      "paragraphs": [
+        "扬子晚报 12 月 28 日 19:12 采访多位短剧编剧。若剧本被判定主要由 AI 生成，会被一些大平台拉入黑名单。",
+        "报道称，国内低成本 AI 短剧多为公司内部闭环制作，整部成本只有十万八万时，基本不单独预留编剧费用。海外 AI 短剧项目更愿意花钱请编剧。受访者为化名。"
+      ],
+      "whyItMatters": "AI 短剧压低制作成本的同时，也压缩了编剧被单独雇用的空间。",
+      "figures": [
+        "报道称，低成本 AI 短剧整部成本只有十万八万时，基本不单独预留编剧费用。"
+      ],
+      "caveats": [
+        "这是个案采访，受访者使用化名，不能代表全部平台规则。"
+      ],
+      "publishedAt": "2026-12-28T19:12:00+08:00",
+      "publishedAtNote": "扬子晚报/紫牛新闻页面标注 2026-12-28 19:12:00。",
+      "sources": [
+        {
+          "name": "扬子晚报 / 紫牛新闻",
+          "url": "https://www.yzwb.net/news/txs/202612/t20261228_426939.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "报道页面配图是紫牛新闻台标，与事件本身无关，没有找到合格的新闻照片。"
+      }
+    },
+    {
+      "id": "2026-12-28-2-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "HIGGSFIELD",
+      "headline": "Higgsfield 推出 Genkai，把现有视频转换成动漫风格",
+      "standfirst": "官方称提供数十种动漫风格，部分国家新用户可免费试用。",
+      "paragraphs": [
+        "Higgsfield 在 12 月 28 日 05:18 于官方 X 发布 Genkai，称可将任意视频转成动漫。功能包括数十种动漫风格、自有角色和场景，以及新机位和冲击帧。",
+        "官方称部分国家新用户可免费试用，也可在 Claude 中通过 Higgsfield MCP 输入 /genkai 调用。截至当晚，该帖浏览约 6.4 万。"
+      ],
+      "whyItMatters": "视频转动漫降低了把现有素材改成动画风格的门槛，但效果仍以官方演示为主。",
+      "figures": [
+        "X 浏览约 64,212；点赞约 765。"
+      ],
+      "caveats": [
+        "工具发布，缺少独立评测。免费试用仅限部分国家的新用户。"
+      ],
+      "publishedAt": "2026-12-28T05:18:16+08:00",
+      "publishedAtNote": "X 原帖 2026-12-27T21:18:16Z，合 12 月 28 日 05:18 Asia/Shanghai。",
+      "sources": [
+        {
+          "name": "Higgsfield 官方 X",
+          "url": "https://x.com/higgsfield/status/2137297035049189542",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/evening-2-10.jpg",
+        "alt": "Higgsfield Genkai 发布视频封面，画面带 GENKAI 标题。",
+        "credit": "Higgsfield 官方发布视频封面帧",
+        "sourcePage": "https://x.com/higgsfield/status/2137297035049189542",
+        "retrievedAt": "2026-12-28T12:30:00Z",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2137295898942312449/img/h287qx2WjLttJUgx.jpg"
+      }
+    }
+  ]
+}
