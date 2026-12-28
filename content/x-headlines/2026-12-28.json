@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-28",
+  "measurement": "https://www.xtrends.today/en/?by=posts",
+  "note": "本期收录10条。2026-12-28 上海时间18:23查询 XTrends Worldwide 按帖子数；页面标注 Dec 28, 04:48 PM，未注明时区。Chiefs、Cowboys 补自同站较早快照（18:26上海时间查询，页面标注 Dec 28, 02:12 PM，未注明时区）。同事件多语言关键词去重，帖子数为第三方趋势快照，并非 X 官方全网精确统计；两时点并列仅作近似排序。站点追踪近24小时趋势，未披露各词完整计数窗口；非独立人数，代表帖不一定是首发。 配图10/10；无法核实或下载的图不伪造。",
+  "metricLabel": "XTrends Worldwide 关键词帖子数（第三方快照）",
+  "stories": [
+    {
+      "posts": 1663132,
+      "trend": "Cuba",
+      "headline": "美国称对古巴采取军事行动，国际关注升温",
+      "summary": "特朗普表示美国已对古巴采取军事行动。路透社报道其声明；相关说法仍待进一步独立确认。",
+      "post": "https://x.com/Reuters/status/2137449972337709169",
+      "primary": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/",
+      "preview": {
+        "text": "路透社报道特朗普关于古巴军事行动的声明。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-28/x-w01.webp",
+        "imageSource": "https://static.the-independent.com/2026/12/24/14/2310644171..?trim=10,0,10,0&width=1200&height=800&crop=1200:800",
+        "imageLabel": "The Independent｜12月24日报道的古巴街景资料图，非本次事件现场",
+        "alt": "古巴街景资料图"
+      }
+    },
+    {
+      "posts": 227170,
+      "trend": "仕事納め",
+      "headline": "日本迎来年内最后工作日",
+      "summary": "日本许多政府机关和企业于12月28日结束本年度工作，职员进行年末整理，部分机关翌年1月4日恢复办公。",
+      "post": "https://x.com/Sugawara_Miho/status/2137350886800433256",
+      "primary": "https://www.fnn.jp/articles/-/1180155",
+      "preview": {
+        "text": "日本地方议员向迎来最后一个工作日的人们致以年末问候。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://prod-iraw-app-data.s3.ap-northeast-1.amazonaws.com/newsdig_data/mwimgs_9_5_1200xm_img_9537b28f73b61f9c2fcefa2a6aec8cad396692.jpg",
+        "imageLabel": "RCC 广岛报道图",
+        "alt": "日本年末收工日",
+        "image": "2026-12-28/x-w02.webp"
+      }
+    },
+    {
+      "posts": 109723,
+      "trend": "Chiefs",
+      "headline": "堪萨斯城酋长队20比9击败旧金山49人队",
+      "summary": "酋长队在12月27日比赛获胜，Patrick Mahomes 两次传球达阵，终结49人队七连胜。热度来自较早快照 02:12 PM。",
+      "post": "https://x.com/KCStar/status/2137350338835341586",
+      "primary": "https://www.chiefs.com/game-day/2026/reg-week16/49ers-at-chiefs/",
+      "preview": {
+        "text": "Kansas City Star 报道酋长队20比9获胜与球迷反应。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://static.clubs.nfl.com/image/upload/f_auto/chiefs/kmnfa6yclw5apqvuyb5y.jpg",
+        "imageLabel": "Chiefs｜官方比赛画廊",
+        "alt": "堪萨斯城酋长队20比9击败旧金山49人队，Chiefs｜官方比赛画廊",
+        "image": "2026-12-28/x-w03.webp"
+      }
+    },
+    {
+      "posts": 103639,
+      "trend": "Bangladesh",
+      "headline": "孟加拉国前总理哈西娜称返国尝试受阻",
+      "summary": "美联社报道，流亡印度的孟加拉国前总理 Sheikh Hasina 称尝试返国时被拒，具体原因尚待确认。",
+      "post": "https://x.com/NELiveTV/status/2137430858453877227",
+      "primary": "https://apnews.com/article/0792fda17e9416a24e32b97669751553",
+      "preview": {
+        "text": "当地媒体报道哈西娜来到 Petrapole 边检中心；美联社后续报道其返国受阻。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://cf-images.assettype.com/outlookindia/2026-12-28/2ug8oz2s/SheikhHasina820261228.jpg",
+        "imageLabel": "美联社当日报道图经 Outlook India",
+        "alt": "哈西娜抵达边检中心",
+        "image": "2026-12-28/x-w04.webp"
+      }
+    },
+    {
+      "posts": 47743,
+      "trend": "死刑執行",
+      "headline": "日本公布执行死刑，律师团体重申反对立场",
+      "summary": "日本法务省公布执行死刑消息，日本律师联合会等呼吁停止死刑执行，国内再度讨论刑罚制度。",
+      "post": "https://x.com/JFBAsns/status/2137458914660847713",
+      "primary": "https://www.toben.or.jp/message/seimei/post-815.html",
+      "preview": {
+        "text": "日本律师联合会就死刑执行发出声明，呼吁停止执行。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://newsdig.ismcdn.jp/mwimgs/d/d/680mw/img_ddeaacc7f662a19b53f17dc1a8ff7e4c96634.jpg",
+        "imageLabel": "TBS｜同日日本法务报道图",
+        "alt": "日本法务相关发布会画面",
+        "image": "2026-12-28/x-w05.webp"
+      }
+    },
+    {
+      "posts": 45401,
+      "trend": "Taiwan",
+      "headline": "特朗普涉台社媒表述引发多方回应",
+      "summary": "路透社报道特朗普在讨论芯片法案时发表涉台表述，台湾方面回应反对，北京重申其既有立场。尚无迹象显示美国正式政策发生变化。",
+      "post": "https://x.com/Reuters/status/2137454784017842449",
+      "primary": "https://www.reuters.com/world/china/trump-calls-taiwan-part-china-social-media-post-2026-12-28/",
+      "preview": {
+        "text": "路透社报道特朗普关于台湾的社交媒体发言及相关回应。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://media.internazionale.it/images/2026/12/28/367218-md.jpeg",
+        "imageLabel": "路透社资料图（11月18日）",
+        "alt": "涉台新闻资料图",
+        "image": "2026-12-28/x-w06.webp"
+      }
+    },
+    {
+      "posts": 44915,
+      "trend": "Cowboys",
+      "headline": "美洲虎队30比24击败牛仔队",
+      "summary": "杰克逊维尔美洲虎队12月27日30比24赢下比赛，达拉斯牛仔队战绩降至5胜10负。热度来自较早快照 02:12 PM。",
+      "post": "https://x.com/NFL/status/2137408005478154653",
+      "primary": "https://www.dallascowboys.com/game-day/2026/season/jaguars-at-cowboys/",
+      "preview": {
+        "text": "NFL 官方公布本场比赛结果。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://static.clubs.nfl.com/image/upload/f_auto/jaguars/itwr6sec320tnaecqghz.jpg",
+        "imageLabel": "Jaguars｜官方比赛画廊",
+        "alt": "美洲虎队30比24击败牛仔队，Jaguars｜官方比赛画廊",
+        "image": "2026-12-28/x-w07.webp"
+      }
+    },
+    {
+      "posts": 25674,
+      "trend": "デレステ",
+      "headline": "《偶像大师 灰姑娘女孩 星光舞台》恢复服务",
+      "summary": "游戏在持续约三周紧急维护后，于12月28日中午日本时间恢复服务并公布补偿。",
+      "post": "https://x.com/imascg_stage/status/2137384206447853771",
+      "primary": "https://acgch.com/ja/news/idolmaster-starlight-stage-service-resumes-december-28-2026",
+      "preview": {
+        "text": "游戏官方账号宣布服务恢复。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://acgch.com/api/media/file/idolmaster-starlight-stage-service-resumes-december-28-2026-r5jdl6.jpg?prefix=media",
+        "imageLabel": "游戏官方公告截图经 ACGCH",
+        "alt": "星光舞台服务恢复公告",
+        "image": "2026-12-28/x-w08.webp"
+      }
+    },
+    {
+      "posts": 22565,
+      "trend": "任命責任",
+      "headline": "日本文部科学大臣辞职，首相回应任命责任",
+      "summary": "因政治筹款活动争议，关芳弘辞去文部科学大臣职务。高市早苗接受辞呈，并选任高阶惠美子接任，表示严肃看待任命责任。",
+      "post": "https://x.com/nhk_news/status/2137387280591663501",
+      "primary": "https://www.kantei.go.jp/jp/105/actions/202612/28daijin_ninmei.html",
+      "preview": {
+        "text": "NHK 报道日本文部科学大臣人事变动及首相回应。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://sp00sp.asahi.com/image/spimg/AS20261228001693_comm.jpg",
+        "imageLabel": "朝日新闻报道图",
+        "alt": "高阶惠美子进入首相官邸",
+        "image": "2026-12-28/x-w09.webp"
+      }
+    },
+    {
+      "posts": 19857,
+      "trend": "#今年イチバン聴いた歌",
+      "headline": "日本电视台年度音乐节目引发讨论",
+      "summary": "日本电视台于12月28日播出以 Spotify 年度收听数据为核心的音乐奖节目，由冈田准一、上白石萌音主持。",
+      "post": "https://x.com/musicday_ntv/status/2137477663648616538",
+      "primary": "https://www.ntv.co.jp/music-award/",
+      "preview": {
+        "text": "节目官方账号发布当日舞台后台照片。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-28/x-w10.webp",
+        "imageSource": "https://www.crank-in.net/img/db/267127249127341_1200.jpg",
+        "imageLabel": "Crank-in｜节目主持人官方宣传图（同一节目）",
+        "alt": "日本电视台年度音乐节目引发讨论，Crank-in｜节目主持人官方宣传图（同一节目）"
+      }
+    }
+  ]
+}
