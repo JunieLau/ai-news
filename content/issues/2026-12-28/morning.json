@@ -1,0 +1,465 @@
+{
+  "issueDate": "2026-12-28",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-28T08:40:00+08:00",
+  "retrievedThrough": "2026-12-28T08:20:00+08:00",
+  "slot": "10:00",
+  "slotNote": "北京时间08:00档启动，实际截稿见 retrievedThrough。",
+  "title": "AI新闻速报",
+  "editorsNote": "12月28日综合早报；10条（海外7条、国内3条），4条建议发送。正文已按网站规范精简。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-28-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "US chip export policy",
+      "headline": "特朗普改口：不签署《出口管制现代化法案》，但允许其成为法律",
+      "standfirst": "特朗普周日表示不会签署这项收紧先进 AI 芯片出口的法案，但会允许它生效，与此前“将签署”的表态相反。",
+      "paragraphs": [
+        "美国总统特朗普在 Truth Social 写道，他会允许这项“被误导的立法”继续推进，但不会签署，因为法案“如此糟糕且危险”。他还称法案会严重损害与中国的关系。",
+        "这是 12 月 25 日早报所报“他将签署”的后续。众议院和参议院此前均一致通过该法案。若总统在规定期限内既不签署也不否决，法案仍可成为法律。"
+      ],
+      "whyItMatters": "总统态度反转，直接影响对华先进 AI 芯片出口的国会立法如何落地。",
+      "caveats": [
+        "TechCrunch 报道的对台警告来自一份致共和党议员的信息；CNN 称相关信件是上周发出，不宜写成周日新发出。"
+      ],
+      "figures": [
+        "众议院和参议院此前均一致通过"
+      ],
+      "publishedAt": "2026-12-28T05:39:02+08:00",
+      "publishedAtNote": "CNN datePublished 2026-12-27T21:39:02Z，换算为 2026-12-28 05:39 UTC+8。",
+      "sources": [
+        {
+          "name": "CNN",
+          "url": "https://www.cnn.com/2026/12/27/politics/trump-ai-chip-bill",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+          "role": "secondary"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+          "role": "secondary"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/morning-01.webp",
+        "alt": "习近平与特朗普站在 MIAMI G20 2026 背景前",
+        "credit": "Getty Images / TechCrunch",
+        "sourcePage": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+        "retrievedFrom": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg",
+        "retrievedAt": "2026-12-28T08:15:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-28-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "AI-assisted payment attacks",
+      "headline": "财新：黑客借助 AI 攻击 50 多家第三方支付机构的银企直连结算账户",
+      "standfirst": "多位支付行业人士称，攻击者进入企业系统后通过银企直连下发划款指令，一家企业被盗划“大几百万元”。",
+      "paragraphs": [
+        "财新报道，50 多家第三方支付机构银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵。攻击者利用漏洞进入企业侧 ERP、OA 系统，修改代码后向银行下发划款指令。最近一波攻击发生在 12 月 24 日夜间。",
+        "财新称这是 2026 年 9 月末以来全球 AI 辅助金融攻击潮中的首个中国大陆案例。12 月 27 日，每日经济新闻报道多家支付机构证实近日确实受到攻击。"
+      ],
+      "whyItMatters": "攻击直接触及企业结算资金，并把全球 AI 辅助金融攻击带到中国大陆支付链条。",
+      "caveats": [
+        "依据是支付行业人士向财新的反映，不是监管部门统计。"
+      ],
+      "figures": [
+        "50 多家第三方支付机构",
+        "一家企业被盗划“大几百万元”",
+        "最近一波攻击在 12 月 24 日夜间"
+      ],
+      "publishedAt": "2026-12-26T18:56:42+08:00",
+      "publishedAtNote": "财新页面时间 2026-12-26 18:56:42，按 UTC+8。后续确认见 IT之家 2026-12-27 23:20。",
+      "sources": [
+        {
+          "name": "财新",
+          "url": "https://finance.caixin.com/2026-12-26/102519369.html",
+          "role": "primary"
+        },
+        {
+          "name": "联合早报",
+          "url": "https://www.zaobao.com.sg/news/china/story20261227-10210007",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/048/264.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "财新配图图注为视觉中国，是戴帽黑客示意图，属于图库素材。联合早报为默认占位图。"
+      }
+    },
+    {
+      "id": "2026-12-28-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "No Claude licence",
+      "headline": "多家中国企业和开发者采用“MIT + No Claude”许可，限制 Anthropic 使用其成果",
+      "standfirst": "包括蚂蚁集团 inclusionAI 在内的中国开发者，开始用 MITNC-1.0 限制 Anthropic 使用其软件、模型和内容。",
+      "paragraphs": [
+        "South China Morning Post 报道，蚂蚁集团 AI 研究团队 inclusionAI 于 12 月 22 日为表格基础模型 RefineICL-2 采用 MITNC-1.0，排除 Anthropic 及其关联方使用相关代码、权重和研究材料。",
+        "环球时报援引 MITNC.fyi：截至周日下午，该许可推出八天后，已有 4162 个账户的超过 17100 个公开 GitHub 仓库采用。媒体报道称，至少七家中国企业和平台已公开限制 Anthropic。"
+      ],
+      "whyItMatters": "中国开发者把对 Anthropic 限制外部研究和知识获取方式的不满，落实为开源许可上的反向限制。",
+      "caveats": [
+        "具体公司动作多在 12 月 22 日至 26 日，12 月 27 日形成集中报道。",
+        "“至少七家”来自媒体报道，不是官方名单。"
+      ],
+      "figures": [
+        "超过 17100 个公开 GitHub 仓库",
+        "4162 个账户",
+        "媒体报道称至少七家中国企业和平台"
+      ],
+      "publishedAt": "2026-12-27T16:59:17+08:00",
+      "publishedAtNote": "South China Morning Post article:published_time 2026-12-27T16:59:17+08:00。",
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+          "role": "primary"
+        },
+        {
+          "name": "环球时报",
+          "url": "https://www.globaltimes.cn/page/202612/1376993.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "环球时报",
+          "url": "https://www.globaltimes.cn/page/202612/1376962.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/morning-03.jpg",
+        "alt": "键盘上的 Claude 标志，带 South China Morning Post 水印",
+        "credit": "South China Morning Post",
+        "sourcePage": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+        "retrievedFrom": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/27/5ef49e1d-8b0e-4ab3-a245-35bcb7e32fc3_fa6059ed.jpg",
+        "retrievedAt": "2026-12-28T08:15:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-28-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Huawei AI chips",
+      "headline": "日经亚洲：DeepSeek、月之暗面等中国 AI 公司加深使用华为芯片",
+      "standfirst": "日经亚洲报道，DeepSeek 更新版 V4.1 Flash 已使用华为芯片训练，月之暗面的 Kimi K3.2 Flash 也支持国产芯片推理。",
+      "paragraphs": [
+        "DeepSeek 12 月 14 日公布更新版 V4.1 Flash 时表示，该模型使用英伟达及华为芯片训练。此前华为芯片主要用于推理，这次进入训练环节。月之暗面 12 月 22 日表示，Kimi K3.2 Flash 已支持包括华为在内的国产芯片推理。",
+        "中央社转述《中国经营报》10 月援引的 IDC 数据：今年上半年中国 AI 数据中心半导体市场，华为份额 28%，英伟达 34%。"
+      ],
+      "whyItMatters": "头部中国模型公司把华为芯片从推理推进到训练，是国产算力替代的产业信号。",
+      "caveats": [
+        "日经原文需订阅，细节以中央社转述为准。",
+        "两家公司的表态分别在 12 月 14 日和 12 月 22 日，本条事件是 12 月 28 日凌晨的日经报道。"
+      ],
+      "figures": [
+        "华为上半年份额 28%",
+        "英伟达上半年份额 34%",
+        "昇腾今年出货量已突破 100 万颗"
+      ],
+      "publishedAt": "2026-12-28T00:17:37+08:00",
+      "publishedAtNote": "Nikkei Asia datePublished 2026-12-27T16:17:37Z，换算为 2026-12-28 00:17 UTC+8。",
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshoot-ai-adopt-huawei-chips-to-cut-nvidia-reliance",
+          "role": "primary"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202612280005.aspx",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/morning-04.jpg",
+        "alt": "手机上的 DeepSeek 标志与背景中的华为标志",
+        "credit": "Nikkei Asia",
+        "sourcePage": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshoot-ai-adopt-huawei-chips-to-cut-nvidia-reliance",
+        "retrievedFrom": "https://cms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com/images/2/2/3/7/13677322-1-eng-GB/a242f40c0320-photo_SXM2026121800001752.jpg",
+        "retrievedAt": "2026-12-28T08:15:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-28-morning-05",
+      "rank": 5,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "OpenAI mathematics",
+      "headline": "OpenAI 宣称证明强 BSD 猜想，并扩展到数域上的阿贝尔簇",
+      "standfirst": "这是 12 月 21 日早报所报弱形式证明的后续。OpenAI 新一批手稿声称补上首项系数，并推广到阿贝尔簇。",
+      "paragraphs": [
+        "OpenAI 数学仓库新增一批手稿和 Lean 形式化，声称证明有理数域上椭圆曲线的强 BSD 猜想，并声称数域上阿贝尔簇的 L 函数在 1 处的首项系数等于 BSD 预测值。",
+        "仓库将该批次标注为 December 25, 2026，GitHub 公开提交时间为 2026-12-27 14:53 UTC+8。成果尚未经过同行评审。"
+      ],
+      "whyItMatters": "若宣称成立，将把此前只覆盖秩等式部分的结果推进到完整的 BSD 公式。",
+      "caveats": [
+        "这是 OpenAI 自行发布的宣称，尚未经过同行评审。",
+        "克雷数学研究所仍将 BSD 列为未解决。"
+      ],
+      "figures": [
+        "仓库批次标注 December 25, 2026",
+        "公开提交 2026-12-27 14:53 UTC+8"
+      ],
+      "publishedAt": "2026-12-27T14:53:23+08:00",
+      "publishedAtNote": "GitHub 提交 2026-12-27T06:53:23Z，即 2026-12-27 14:53 UTC+8。仓库 history 标注 December 25, 2026。",
+      "sources": [
+        {
+          "name": "OpenAI math",
+          "url": "https://github.com/openai/math",
+          "role": "primary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/048/260.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/morning-05.jpg",
+        "alt": "OpenAI 数学仓库历史页 December 25, 2026 新增结果截图",
+        "credit": "IT之家",
+        "sourcePage": "https://www.ithome.com/1/048/260.htm",
+        "retrievedFrom": "https://img.ithome.com/newsuploadfiles/2026/12/c0ee1bba-f12b-4be1-b8a3-805e9abe4584.jpg",
+        "retrievedAt": "2026-12-28T08:15:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-28-morning-06",
+      "rank": 6,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "AI memory chips",
+      "headline": "SK 海力士宣布完成 HBM4E 研发并开始量产",
+      "standfirst": "SK 海力士称已完成面向 AI 的下一代高带宽内存 HBM4E 开发，并提前启动 8 层、32GB 产品量产。",
+      "paragraphs": [
+        "官方称，8 层 HBM4E 单引脚速度超过 16Gbps，能效比 HBM4 提升超过 20%，采用 1c 制程 32Gb DRAM、12nm 基底芯片和 Advanced MR-MUF。",
+        "公司表示，提前量产是为了向多家全球客户提供可用于认证的量产级产品。"
+      ],
+      "whyItMatters": "HBM4E 是下一代 AI 加速器的关键内存，提前量产会影响客户认证和供应节奏。",
+      "caveats": [
+        "官方新闻稿只有日期 2026-12-27，没有具体时刻。"
+      ],
+      "figures": [
+        "8 层 32GB",
+        "单引脚超过 16Gbps",
+        "能效比 HBM4 提升超过 20%"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "官方页面标注 Seoul, December 27, 2026，未给出钟点。IT之家报道时间为 2026-12-27 08:13 UTC+8。",
+      "sources": [
+        {
+          "name": "SK hynix Newsroom",
+          "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+          "role": "primary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/048/009.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/morning-06.jpg",
+        "alt": "SK 海力士 HBM4E 产品图，两枚封装",
+        "credit": "SK hynix",
+        "sourcePage": "https://news.skhynix.com/en/mass-production-hbm4e/",
+        "retrievedFrom": "https://d18r0a86za96sg.cloudfront.net/wp-content/uploads/2026/12/24165321/HBM4_261224_thumb.jpg",
+        "retrievedAt": "2026-12-28T08:15:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-28-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Gemini safeguards",
+      "headline": "Google DeepMind 开始为最新 Gemini 模型部署密码分析防护",
+      "standfirst": "Google DeepMind 开始在最新 Gemini 模型上部署防护，阻止用户借助模型破解广泛使用的密码体系。",
+      "paragraphs": [
+        "官方博客称，防护目前部署在代号 Carbon 和 Neon 的最新 Gemini 模型上，并同步更新生成式 AI 禁止使用政策。",
+        "公司称会尽量减少对防御性安全、教育和科研的影响，预计只影响数量有限的特定请求，并承认可能出现不必要的拒绝。"
+      ],
+      "whyItMatters": "前沿模型开始把密码分析列为需要专门拦截的滥用场景。",
+      "caveats": [
+        "官方称防护仍可能误伤部分请求。"
+      ],
+      "figures": [
+        "目前涉及 Carbon 和 Neon"
+      ],
+      "publishedAt": "2026-12-27T22:50:31+08:00",
+      "publishedAtNote": "Google DeepMind article:published_time 2026-12-27T14:50:31Z，换算为 2026-12-27 22:50 UTC+8。",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "role": "primary"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/048/262.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/morning-07.webp",
+        "alt": "Google DeepMind 官方封面，标题 Dedicated cryptanalysis safeguards for Gemini",
+        "credit": "Google DeepMind",
+        "sourcePage": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "retrievedFrom": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw",
+        "retrievedAt": "2026-12-28T08:15:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-28-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Mistral security incident",
+      "headline": "法国 Mistral AI 通知客户：部分 Vibe 沙盒在 11 月遭未经授权访问",
+      "standfirst": "Mistral AI 在 12 月 24 日的客户邮件中称，身份不明的第三方访问了数量有限、创建于 11 月 3 日和 4 日的 Vibe 沙盒。",
+      "paragraphs": [
+        "IT之家援引 Cyberattaque 报道，事件涉及 Vibe Code 和 Vibe Work 的部分功能。公司无法确认被入侵环境存储了什么，也无法确认攻击者获取了什么。",
+        "可能涉及的内容包括 GitHub 项目源码、上传文档、聊天记录，以及登录凭据、API 密钥和令牌。公司建议受影响用户更换可能存储在这些环境中的凭据。"
+      ],
+      "whyItMatters": "面向编程和文档任务的智能体沙盒一旦被访问，可能暴露源码和密钥。",
+      "caveats": [
+        "事件发生在 11 月，客户邮件日期为 12 月 24 日，媒体报道在 12 月 27 日至 28 日。",
+        "Bloomberg 和 Liberation 原文未能直接打开，细节主要来自 IT之家转述。"
+      ],
+      "figures": [
+        "沙盒创建于 2026 年 11 月 3 日和 4 日",
+        "客户邮件日期 2026-12-24"
+      ],
+      "publishedAt": "2026-12-28T07:04:19+08:00",
+      "publishedAtNote": "IT之家页面时间 2026-12-28 07:04:19 UTC+8。Cyberattaque 报道日为 2026-12-27。客户邮件日期为 2026-12-24。",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/048/271.htm",
+          "role": "primary"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "IT之家报道未见事件配图。Mistral 官网品牌封面与事件无直接关系，且不是本条来源页。"
+      }
+    },
+    {
+      "id": "2026-12-28-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Singapore AI-enabled breaches",
+      "headline": "新加坡警方与网络安全局：近期多起数据泄露涉及 ARTEX 等 AI 代理式攻击框架",
+      "standfirst": "新加坡警察部队与网络安全局 12 月 27 日联合声明称，近期本地数据泄露涉及 AI 工具，包括代理式攻击框架。",
+      "paragraphs": [
+        "声明特别提到 ARTEX，并举例 CyberStrikeAI 和 Cairn。两部门认为相关工具由海外嫌疑人使用。警方已掌握部分可能相关人员的身份，并寻求外国执法部门协助。",
+        "声明称，这类框架被用于发现并利用暴露的凭据、配置错误的系统，以及防护不足的互联网应用和 API。"
+      ],
+      "whyItMatters": "监管机构公开把近期数据泄露与可自动执行攻击环节的 AI 框架联系起来。",
+      "caveats": [],
+      "figures": [
+        "点名 ARTEX",
+        "举例 CyberStrikeAI 和 Cairn"
+      ],
+      "publishedAt": "2026-12-27T10:54:05+08:00",
+      "publishedAtNote": "The Straits Times datePublished 2026-12-27T10:54:05+08:00。",
+      "sources": [
+        {
+          "name": "The Straits Times",
+          "url": "https://www.straitstimes.com/singapore/recent-data-breaches-involved-use-of-ai-agentic-offensive-frameworks-such-as-artex-police-csa",
+          "role": "primary"
+        },
+        {
+          "name": "联合早报",
+          "url": "https://www.zaobao.com.sg/news/singapore/story20261227-10209523",
+          "role": "secondary"
+        },
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "The Straits Times 配图是代码示意图，检索摘要标为 AI generated。CNA 配图不是本次声明现场。联合早报无可用事件图。"
+      }
+    },
+    {
+      "id": "2026-12-28-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "AI risk interview",
+      "headline": "Hinton 警告：若不控制 AI 风险，人类可能走向“非常黯淡的未来”",
+      "standfirst": "诺贝尔奖得主 Geoffrey Hinton 在 ABC 特别节目中说，若不妥善控制风险，未来会非常黯淡，并主张像监管药品一样监管 AI。",
+      "paragraphs": [
+        "Hinton 在 ABC《This Week》特别节目“AI: The Promise and the Peril”中提到网络攻击、AI 设计的生物病毒、大规模失业，以及 AI 超过人类后可能接管。",
+        "他主张参照美国食品药品监督管理局对药品的监管方式，要求公司证明 AI 产品利大于弊。"
+      ],
+      "whyItMatters": "这是知名研究者再次公开要求对前沿 AI 设置上市前审查式约束。",
+      "caveats": [
+        "这是访谈观点，不是新的监管决定。"
+      ],
+      "figures": [],
+      "publishedAt": "2026-12-27T18:14:00+08:00",
+      "publishedAtNote": "ABC News datePublished 2026-12-27T10:14:00Z，换算为 2026-12-27 18:14 UTC+8。",
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/morning-10.jpg",
+        "alt": "Geoffrey Hinton 肖像，2026 年 9 月 16 日美国国会简报会后资料照片",
+        "credit": "Roberto Schmidt/Getty Images, FILE / ABC News",
+        "sourcePage": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
+        "retrievedFrom": "https://i.abcnewsfe.com/a/cefbd987-9d2c-4dd9-b84d-6c7006c37182/geoffrey-hinton-gty-jt-261219_1797708114783_hpMain_16x9.jpg",
+        "retrievedAt": "2026-12-28T08:15:00+08:00"
+      }
+    }
+  ]
+}
