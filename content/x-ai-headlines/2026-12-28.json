@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-28",
+  "note": "本期收录7条经核实AI主题。18:23后上海时间查询 TechTwitter 当日02:00 PT（上海18:00）过去24小时精选样本120条帖子的 Top keywords。按同口径关键词帖子数降序；不是 X 全平台发帖量或独立人数。Toolhype仍显示12月24日数据，本期未重用。不同AI产品关键词可交叉，数字不相加；代表帖为同主题公开帖，不保证属于精选样本。更完整主题列表需登录，未将未核实的非AI热点或旧稿凑数。 配图7/7；无法核实或下载的图不伪造。",
+  "measurement": "https://www.techtwitter.com/twitter-trending",
+  "metricLabel": "帖 · 24h样本",
+  "stories": [
+    {
+      "posts": 14,
+      "trend": "Anthropic",
+      "headline": "芯片出口限制争论转向 Anthropic 的安全政策立场",
+      "summary": "开发者质疑 Anthropic 对芯片出口限制的立场；公司官方政策页面倡议强化出口管控，但不等于已核实其支持某项具体法案。Axios报道相关政策争议。",
+      "post": "https://x.com/thdxr/status/2137428144738988251",
+      "primary": "https://www.anthropic.com/policy",
+      "preview": {
+        "text": "开发者批评 Anthropic 的芯片出口管控立场。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+        "imageLabel": "Anthropic｜公司官方政策页面封面（背景图）",
+        "alt": "芯片出口限制争论转向 Anthropic 的安全政策立场，Anthropic｜公司官方政策页面封面（背景图）",
+        "image": "2026-12-28/x-a01.webp"
+      }
+    },
+    {
+      "posts": 10,
+      "trend": "Claude",
+      "headline": "Claude 3D Builds 引发创作者商业化讨论",
+      "summary": "Greg Isenberg 预测自然语言驱动的3D创作将带来新的商业机会；其关于创作者财富增长的说法属于个人预测，不是已经发生的数据。",
+      "post": "https://x.com/gregisenberg/status/2137236965057830913",
+      "primary": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "preview": {
+        "text": "Greg Isenberg 预测 Claude 3D Builds 将催生创作者创业机会。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://i.ytimg.com/vi/Y3W1Es5xiMo/hqdefault.jpg",
+        "imageLabel": "Greg Isenberg｜同主题公开视频封面",
+        "alt": "Claude 3D Builds 创作者商业机会视频封面",
+        "image": "2026-12-28/x-a02.webp"
+      }
+    },
+    {
+      "posts": 7,
+      "trend": "Claude Code",
+      "headline": "Google AI Studio 预告外部编程智能体部署能力",
+      "summary": "Google AI Studio 的 Logan Kilpatrick 提到 Claude Code、Codex、Antigravity、OpenCode 等外部编程工具将可部署至 AI Studio，当前为早期测试预告，免费额度与正式发布时间未确认。",
+      "post": "https://x.com/OfficialLoganK/status/2137237622418530322",
+      "primary": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-studio-io-2026/",
+      "preview": {
+        "text": "Logan 预告多个外部编程智能体连接 AI Studio 的部署能力。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://codelabs.developers.google.com/static/deploy-from-aistudio-to-run/img/snapshot.png",
+        "imageLabel": "Google Codelab｜现有部署界面示例，非预告新界面",
+        "alt": "Google AI Studio 部署界面",
+        "image": "2026-12-28/x-a03.webp"
+      }
+    },
+    {
+      "posts": 6,
+      "trend": "ChatGPT",
+      "headline": "实时视觉语音助手被用于健身动作反馈",
+      "summary": "创作者展示用手机摄像头与 ChatGPT 实时观察锻炼动作并给出反馈的体验。OpenAI GPT Live 官方说明亦有类似场景，但此个案不是临床验证或专业健身指导。",
+      "post": "https://x.com/pitdesi/status/2137250346791530583",
+      "primary": "https://openai.com/index/introducing-gpt-live-1-2",
+      "preview": {
+        "text": "手机摄像头连接 ChatGPT Live，实时观察动作。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+        "imageLabel": "OpenAI｜ChatGPT Voice 官方示意图，非该作者健身画面",
+        "alt": "ChatGPT Voice 视频功能示意图",
+        "image": "2026-12-28/x-a04.webp"
+      }
+    },
+    {
+      "posts": 6,
+      "trend": "Grok Bot",
+      "headline": "Grok Bot 本周更新回顾：消息、浏览器与工作流",
+      "summary": "XFreeze 整理 Grok Bot 一周功能变化，涉及 iMessage、Slack 与浏览器监控等。是过去一周功能回顾，非今日一次性全部发布。",
+      "post": "https://x.com/XFreeze/status/2137248494859780115",
+      "primary": "https://www.youtube.com/watch?v=3Gu4F8Py7yE",
+      "preview": {
+        "text": "本周 Grok Bot 更新回顾及多个服务接入。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://i.ytimg.com/vi/3Gu4F8Py7yE/hqdefault.jpg",
+        "imageLabel": "同周 Grok Bot 更新视频封面",
+        "alt": "Grok Bot 本周更新回顾视频",
+        "image": "2026-12-28/x-a05.webp"
+      }
+    },
+    {
+      "posts": 4,
+      "trend": "Grok",
+      "headline": "Grok 新版本预热持续，4.8 仍未确认正式上线",
+      "summary": "Musk 在X以单字 Grok 继续预热；媒体追踪到此前公开的内部评测，但 beta 的正式上线时间和第三方独立复核仍无确认，不将内部成绩当成正式发布。",
+      "post": "https://x.com/elonmusk/status/2137399881270530067",
+      "primary": "https://gigazine.net/gsc_news/en/20261228-grok-4-8-benchmark-score",
+      "preview": {
+        "text": "Musk 在12月28日再次发布 Grok 相关预热帖。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://i.gzn.jp/img/2026/12/28/grok-4-8-benchmark-score/00.jpg",
+        "imageLabel": "GIGAZINE｜同事件报道封面",
+        "alt": "Grok 新版本预热持续，4.8 仍未确认正式上线，GIGAZINE｜同事件报道封面",
+        "image": "2026-12-28/x-a06.webp"
+      }
+    },
+    {
+      "posts": 4,
+      "trend": "Codex",
+      "headline": "Codex 负责人暗示第三次节日期间额度重置开始",
+      "summary": "Tibo Sottiaux 在12月28日北京时间约08:04表示已启动操作，预计10至15分钟；第三方跟踪器称重置已开始。实际适用计划及个别用户额度仍以账户为准。",
+      "post": "https://x.com/thsottiaux/status/2137338978378641753",
+      "primary": "https://retroaitracker.com/codex-resets/2026-12-28-reset-completed",
+      "preview": {
+        "text": "Codex 负责人说明已启动节日额度重置相关操作。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://pub-ba5c43665e644241b633ec86c4967bb2.r2.dev/article-images/2026-12-28/openai-s-codex-lead-signals-third-holiday-reset-has-begun-0mcazgyb/body/external-2137338978378641753-20261228-013145-946.webp",
+        "imageLabel": "Zeniteq｜额度重置跟踪器截图，非个人账户余额",
+        "alt": "Codex 节日期间额度重置跟踪器",
+        "image": "2026-12-28/x-a07.webp"
+      }
+    }
+  ]
+}
