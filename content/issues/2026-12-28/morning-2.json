@@ -1,0 +1,529 @@
+{
+  "issueDate": "2026-12-28",
+  "edition": "morning",
+  "sequence": 2,
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-28T09:08:04+08:00",
+  "retrievedThrough": "2026-12-28T09:08:04+08:00",
+  "slot": "10:00",
+  "slotNote": "北京时间09:00档，第二版另发；原版不变。实际截稿见 retrievedThrough。",
+  "title": "AI新闻速报",
+  "editorsNote": "12月28日 2.0综合早报，核验过去约48小时，优先近24小时。十条（国内四条、海外六条），六条主推。配图为可信报道与官方资料；无可信图者标注缺图。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-28-2-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Chip export controls",
+      "headline": "特朗普改口不签也不否决芯片出口法案，两院通过后预计元旦生效",
+      "standfirst": "美国总统12月27日表示不签署限制先进芯片出口的法案，但会放任立法流程继续。",
+      "paragraphs": [
+        "总统此前公开表示将签署，周末改为拒绝签字也不行使否决。财新28日早晨报道，如果程序如期完成，法案预计在2027年1月1日成为法律。截至截稿，仍然是国会已通过、等待生效的阶段。",
+        "美国众议院外交委员会21日披露，该法案在众议院以331票赞成、0票反对通过，内容涉及限制最先进AI芯片、加强国会对出口许可的监督、远程算力访问以及芯片防转运管制。新的出口许可安排与实施细则仍须分别观察。"
+      ],
+      "whyItMatters": "先进AI算力的跨境配置越来越受法律制度而非单纯商业决策支配。",
+      "caveats": [
+        "不签字不等于否决，也不等于所有具体限制已即时生效。"
+      ],
+      "figures": [
+        "众议院331:0",
+        "预计2027年1月1日生效"
+      ],
+      "publishedAt": "2026-12-28T08:27:16+08:00",
+      "publishedAtNote": "财新28日08:27:16（北京时间）；特朗普表态为美东27日下午。",
+      "sources": [
+        {
+          "name": "财新",
+          "url": "https://international.caixin.com/2026-12-28/102519445.html",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+          "role": "secondary"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d",
+          "role": "secondary"
+        },
+        {
+          "name": "美国众议院外交委员会",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026",
+          "role": "secondary"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/morning-2-01.webp",
+        "alt": "资料图｜特朗普与习近平在2026迈阿密G20活动合影，非此次声明现场",
+        "credit": "Getty Images / TechCrunch（资料图）",
+        "sourcePage": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+        "retrievedFrom": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg",
+        "retrievedAt": "2026-12-28T09:08:04+08:00"
+      }
+    },
+    {
+      "id": "2026-12-28-2-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Gemini safeguards",
+      "headline": "Google为Gemini两款前沿模型增加密码分析防护，限制高风险研究",
+      "standfirst": "DeepMind 27日宣布Carbon及Neon模型开始部署专门针对密码分析的安全限制。",
+      "paragraphs": [
+        "谷歌将调整其生成式AI使用政策，明确禁止借模型削弱广泛采用的密码体系安全性，并已在Carbon和Neon上开始推行相应防护。公司指出，这是与防御方及美国政府沟通后采取的举措。",
+        "一般软件安全审查、加固代码和防御性研究仍应可以开展，但针对高风险密码分析的部分请求可能被拒绝。谷歌与多家科技企业本月初曾呼吁加速向抗量子密码体系过渡；模型带来的风险与防御能力发展正在同时发生。"
+      ],
+      "whyItMatters": "前沿模型的竞争不再只是能力大小，也涉及哪些研究能力可以公开提供。",
+      "caveats": [
+        "防护正在逐步部署，公司承认有误拒的可能；不代表现行加密已被普遍破解。"
+      ],
+      "figures": [
+        "Carbon、Neon两款模型"
+      ],
+      "publishedAt": "2026-12-27T22:50:31+08:00",
+      "publishedAtNote": "官方博客日期27日，原版核对元数据 UTC14:50:31。",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/",
+          "role": "secondary"
+        },
+        {
+          "name": "9to5Google",
+          "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
+          "role": "secondary"
+        },
+        {
+          "name": "Business Insider",
+          "url": "https://www.businessinsider.com/google-gemini-cryptography-research-restrictions-anthropic-openai-math-2026-12",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/morning-2-02.webp",
+        "alt": "Google DeepMind 官方博客发布封面，非演示现场",
+        "credit": "Google DeepMind",
+        "sourcePage": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "retrievedFrom": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw",
+        "retrievedAt": "2026-12-28T09:08:04+08:00"
+      }
+    },
+    {
+      "id": "2026-12-28-2-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Industrial humanoids",
+      "headline": "优必选累计5000台工业人形机器人下线，从1000台到5000台用一年",
+      "standfirst": "优必选26日在柳州宣布工业人形机器人累计下线突破5000台。",
+      "paragraphs": [
+        "据广州日报和广西新闻报道，第5000台产品是11月面世的Walker S3，下线仪式展示多台机器人自主出箱。此次统计范围包括Walker S系列、Cruzr S2及Cruzr Y1等多款机型，不只是最新一代。",
+        "2025年12月26日第1000台下线，今年9月配套万台级产能的柳州工厂开始投产。企业正面向汽车、物流、半导体等工业场景探索规模化作业，生产线产能释放与真实客户长期使用仍是两回事。"
+      ],
+      "whyItMatters": "衡量人形机器人产业化，不能只看演示视频；制造能力和客户实际持续部署才决定能否复制。",
+      "caveats": [
+        "5000是累计下线数量，不等于已经交付、产生收入或稳定运行的数量。"
+      ],
+      "figures": [
+        "累计下线5000台",
+        "一年前1000台",
+        "2026年9月工厂投产"
+      ],
+      "publishedAt": "2026-12-27T20:30:19+08:00",
+      "publishedAtNote": "广州日报页面原始元数据27日20:30:19；实际仪式26日。",
+      "sources": [
+        {
+          "name": "广州日报",
+          "url": "https://huacheng.gz-cmc.com/pages/2026/12/27/1514cff34b5e4aba9a28e48afdc99d63.html",
+          "role": "primary"
+        },
+        {
+          "name": "广西新闻 / 柳州1号",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34798369",
+          "role": "secondary"
+        },
+        {
+          "name": "上海证券报（记者向公司核实）",
+          "url": "https://finance.eastmoney.com/a/202612273965177420.html",
+          "role": "secondary"
+        },
+        {
+          "name": "证券时报",
+          "url": "https://www.stcn.com/article/detail/4397156.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/morning-2-03.webp",
+        "alt": "广州日报报道配图：柳州工厂机器人生产线",
+        "credit": "广州日报",
+        "sourcePage": "https://huacheng.gz-cmc.com/pages/2026/12/27/1514cff34b5e4aba9a28e48afdc99d63.html",
+        "retrievedFrom": "https://oss.gz-cmc.com/pgcr/root/huacheng/upload/news/image/2026/12/27/de72569efb6749a2adc2d706bf69fc67.png?x-oss-process=style/thumbnail",
+        "retrievedAt": "2026-12-28T09:08:04+08:00"
+      }
+    },
+    {
+      "id": "2026-12-28-2-morning-04",
+      "rank": 4,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Agent sandbox incident",
+      "headline": "Mistral确认部分Vibe云端工作环境被入侵，无法确定哪些数据被复制",
+      "standfirst": "法国AI公司Mistral对媒体确认，11月部分Vibe临时云环境出现未经授权访问。",
+      "paragraphs": [
+        "法国网络安全媒体Cyberattaque获得12月24日发给受影响客户的通知，并在27日披露。涉及的是11月3日和4日创建且在攻击期间活跃的有限数量沙盒，范围可能包括源码、上传文件、会话及访问凭据。",
+        "Mistral随后向法新社确认事件，称已在数小时内控制未经授权的访问、撤销被盗系统凭据并停用受影响环境。公司不能确证每个环境中的具体数据及实际复制了什么，受影响用户数量也未公布。"
+      ],
+      "whyItMatters": "AI智能体进入云端执行任务后，文件和服务访问凭据的安全性与模型能力同样重要。",
+      "caveats": [
+        "不能将潜在暴露视作已证实的全部数据泄露；攻击者身份未知。"
+      ],
+      "figures": [
+        "涉及11月3日及4日创建的部分环境",
+        "12月24日通知受影响客户"
+      ],
+      "publishedAt": "2026-12-27T19:42:00+08:00",
+      "publishedAtNote": "原发安全媒体标注法国当地27日12:42（CET，UTC+1）。",
+      "sources": [
+        {
+          "name": "Cyberattaque 原发调查",
+          "url": "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/",
+          "role": "primary"
+        },
+        {
+          "name": "AFP / Le Figaro",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/ia-incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-20261227",
+          "role": "secondary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/",
+          "role": "secondary"
+        },
+        {
+          "name": "Mistral Vibe 官方产品介绍",
+          "url": "https://mistral.ai/news/vibe-remote-agents-mistral-medium-3-5/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/morning-2-04.webp",
+        "alt": "资料图｜Mistral官方Vibe远程智能体产品品牌图，非入侵现场",
+        "credit": "Mistral AI（资料图）",
+        "sourcePage": "https://mistral.ai/news/vibe-remote-agents-mistral-medium-3-5/",
+        "retrievedFrom": "https://mistral.ai/cms-media/api/media/file/Thumbnail-Model-Medium.jpg",
+        "retrievedAt": "2026-12-28T09:08:04+08:00"
+      }
+    },
+    {
+      "id": "2026-12-28-2-morning-05",
+      "rank": 5,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Payment security",
+      "headline": "财新：逾50家第三方支付机构相关结算账户遭AI辅助入侵，有企业损失数百万元",
+      "standfirst": "支付行业人士称，AI辅助的攻击已经触及中国企业资金结算链条。",
+      "paragraphs": [
+        "财新26日晚报道，逾50家第三方支付机构银企直连业务端口的相关结算账户遭入侵；个别企业被盗划资金，至少一例损失据受访人士称达数百万元。最近一波袭击发生在12月24日晚间。",
+        "路透27日跟进报道，并归因于财新采访，提到监管部门据报道提醒金融机构加强网络安全防护。当前并未公开完整受影响机构名单，也没有监管部门公布的损失总额。企业的财务软件、支付服务和银行之间连接日益自动化，安全边界需要同步调整。"
+      ],
+      "whyItMatters": "企业应用AI引入效率的同时，金融结算也需要独立授权、异常监测及严格的权限控制。",
+      "caveats": [
+        "50多家为媒体采访口径，而非政府公布的完整清单；不将软件供应商认定为责任方。"
+      ],
+      "figures": [
+        "逾50家相关第三方支付机构",
+        "个别企业损失数百万元"
+      ],
+      "publishedAt": "2026-12-26T18:56:42+08:00",
+      "publishedAtNote": "财新原文26日18:56:42；路透27日报道引用该文，不重复计独立核实。",
+      "sources": [
+        {
+          "name": "财新",
+          "url": "https://finance.caixin.com/2026-12-26/102519369.html",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/",
+          "role": "secondary"
+        },
+        {
+          "name": "联合早报",
+          "url": "https://www.zaobao.com.sg/news/china/story20261227-10210007",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "没有公开受影响机构的可靠完整名单；财新为图库示意图，联合早报默认占位图，避免将其他公司照片误认作受害者。"
+      }
+    },
+    {
+      "id": "2026-12-28-2-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Source available licenses",
+      "headline": "中国开发者采用No Claude许可，追踪站称超1.71万个仓库已采用",
+      "standfirst": "蚂蚁研究团队等开发者使用限制Anthropic及关联方的新许可，引发源代码授权争论。",
+      "paragraphs": [
+        "南华早报27日报道，蚂蚁旗下InclusionAI在22日为表格数据模型RefineICL-2换上MITNC-1.0许可。官方许可文件可核对：限制覆盖团队本身拥有权利的代码、模型权重和研究材料；部分独立适配层仍按MIT许可。",
+        "环球时报引用MITNC.fyi统计称，至周日下午，逾17100个公共GitHub仓库、4162个账号采用该许可。该数字来自独立追踪站而非GitHub官方全量统计。MITNC属于附加对象限制的源码可见许可，不等同于传统无差别开放的MIT许可。"
+      ],
+      "whyItMatters": "AI研究能力和训练材料获取两端的限制正在改变开发者对开放源码的理解。",
+      "caveats": [
+        "统计可能随时间变化；不同版本许可及具体项目条款存在差异。"
+      ],
+      "figures": [
+        "超过17100个公共仓库",
+        "4162个账号（追踪站口径）"
+      ],
+      "publishedAt": "2026-12-27T16:59:17+08:00",
+      "publishedAtNote": "SCMP article:published_time 27日16:59:17；蚂蚁许可历史为22日。",
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+          "role": "primary"
+        },
+        {
+          "name": "InclusionAI 许可原文",
+          "url": "https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2/blob/main/LICENSE",
+          "role": "secondary"
+        },
+        {
+          "name": "环球时报",
+          "url": "https://www.globaltimes.cn/page/202612/1376993.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "MITNC.fyi",
+          "url": "https://mitnc.fyi/",
+          "role": "secondary"
+        },
+        {
+          "name": "MITNC-1.0 原文",
+          "url": "https://github.com/the-shop/mitnc/blob/main/versions/MITNC-1.0/LICENSE",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/morning-2-06.webp",
+        "alt": "资料图｜Reuters于12月21日拍摄的Claude标志及键盘",
+        "credit": "Reuters / South China Morning Post（资料图）",
+        "sourcePage": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+        "retrievedFrom": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/27/5ef49e1d-8b0e-4ab3-a245-35bcb7e32fc3_fa6059ed.jpg",
+        "retrievedAt": "2026-12-28T09:08:04+08:00"
+      }
+    },
+    {
+      "id": "2026-12-28-2-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Next-generation AI memory",
+      "headline": "SK海力士提前量产32GB HBM4E，官方称能效较上代提升20%以上",
+      "standfirst": "SK海力士27日宣布完成下一代AI高带宽内存开发，并提前启动8层版本量产。",
+      "paragraphs": [
+        "HBM是叠层高带宽内存，位于AI加速器周围，帮助处理器快速读写大量数据。此次产品由八层32Gb DRAM堆叠，提供32GB容量，公司称单引脚速率超过16Gbps，较上一代HBM4的能效提升超过20%。",
+        "公司此前在6月已开始送样12层48GB型号，当前提前量产则针对客户对8层型号的需求。公司称可向全球多家客户供应量产级样品用于认证，并随客户产品发布时间扩大供货。"
+      ],
+      "whyItMatters": "AI推理和训练瓶颈不仅取决于GPU核心，新一代内存容量、速度和供货节奏同样重要。",
+      "caveats": [
+        "性能为企业披露；提前量产不代表搭载该内存的AI加速器已大规模上市。"
+      ],
+      "figures": [
+        "8层32GB",
+        "超过16Gbps/引脚",
+        "能效提升超过20%"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "公司新闻稿为韩国当地12月27日，未注明具体时刻。",
+      "sources": [
+        {
+          "name": "SK hynix Newsroom",
+          "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/morning-2-07.webp",
+        "alt": "SK海力士官方HBM4E芯片正背面产品照",
+        "credit": "SK hynix",
+        "sourcePage": "https://news.skhynix.com/en/mass-production-hbm4e/",
+        "retrievedFrom": "https://d18r0a86za96sg.cloudfront.net/wp-content/uploads/2026/12/26101550/SK-hynix-Completes-Development-and-Begins-Mass-Production-of-HBM4E_photo_02.png",
+        "retrievedAt": "2026-12-28T09:08:04+08:00"
+      }
+    },
+    {
+      "id": "2026-12-28-2-morning-08",
+      "rank": 8,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "AI mathematics",
+      "headline": "OpenAI公开8篇数学手稿与形式化材料，声称证明完整BSD公式",
+      "standfirst": "OpenAI数学仓库27日合并新增八篇手稿，提出比此前弱形式更广的证明主张。",
+      "paragraphs": [
+        "GitHub的第11号合并请求说明，新一批论文涉及数域上阿贝尔簇的Birch–Swinnerton-Dyer（BSD）公式：不仅关乎相关L函数在特定点的零点阶数与有理点群秩的关系，还主张精确给出首项系数。",
+        "仓库同时公开Lean形式化材料，列出八篇手稿和十一项用于核对陈述的Comparator条目，并修订一处早期论文的证明细节。该项目使用未公开的内部模型。克雷数学研究所官网仍把BSD列为未解决的千禧年难题。"
+      ],
+      "whyItMatters": "如果证明经数学共同体检验成立，将是机器辅助基础数学研究的重要节点；公开原文也使外部检验成为可能。",
+      "caveats": [
+        "发布证明主张不等于整个结论已获数学界确认；不能据此宣称千禧年奖金已被获得。"
+      ],
+      "figures": [
+        "8篇手稿",
+        "11项Comparator陈述",
+        "GitHub PR #11"
+      ],
+      "publishedAt": "2026-12-27T15:10:00+08:00",
+      "publishedAtNote": "PR #11显示27日合并；公开合并时间07:10 UTC（15:10北京时间），手稿标注25日。",
+      "sources": [
+        {
+          "name": "OpenAI 数学仓库 PR #11",
+          "url": "https://github.com/openai/math/pull/11",
+          "role": "primary"
+        },
+        {
+          "name": "OpenAI 发布历史",
+          "url": "https://github.com/openai/math/blob/main/history.md",
+          "role": "secondary"
+        },
+        {
+          "name": "Clay Mathematics Institute",
+          "url": "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/morning-2-08.webp",
+        "alt": "资料图｜克雷数学研究所BSD猜想介绍页所载历史人物合影",
+        "credit": "Clay Mathematics Institute（资料图）",
+        "sourcePage": "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/",
+        "retrievedFrom": "https://www.claymath.org/wp-content/uploads/2022/05/birch-s-d2-e1653647903330.jpg",
+        "retrievedAt": "2026-12-28T09:08:04+08:00"
+      }
+    },
+    {
+      "id": "2026-12-28-2-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Public service AI",
+      "headline": "香港公布13个部门30项AI政务项目，车辆续牌通知最长10日缩至1日",
+      "standfirst": "香港政府27日公布第一批AI效能提升项目，近20项已推出。",
+      "paragraphs": [
+        "香港政府表示，相关项目覆盖运输牌照、文康设施、投诉处理、环境监测等公共服务。运输署以大语言模型辅助网上车辆续牌申请，续领通知书发出时间可由最多十个工作日缩至一个；公司注册处印本表格转化为登记册资料的准确度据政府披露从70%提升至97%。",
+        "其他已经推出的案例包括用视觉语言模型监测道路水浸、以无人机影像辅助楼宇外墙巡查。剩余首批项目计划于2027年陆续推出，第二批项目正在物色。"
+      ],
+      "whyItMatters": "公众能够直接感受到AI缩短行政等待时间，政务应用也可从试点进入实际服务。",
+      "caveats": [
+        "近20项已推出，并非全部30项完成；准确率为政府公布的对应流程指标。"
+      ],
+      "figures": [
+        "13个部门",
+        "30项首批项目，近20已推出",
+        "最长10工作日降至1工作日",
+        "准确率70%至97%"
+      ],
+      "publishedAt": "2026-12-27T12:19:00+08:00",
+      "publishedAtNote": "香港政府新闻网页路径及发布时间27日12:19，香港与北京时间一致。",
+      "sources": [
+        {
+          "name": "香港政府新闻处",
+          "url": "https://www.news.gov.hk/chi/2026/12/20261227/20261227_121904_148.html",
+          "role": "primary"
+        },
+        {
+          "name": "香港中通社",
+          "url": "https://www.hkcna.hk/h5/cn/content/s6b30cd67e4b08868105dbc1e.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/morning-2-09.webp",
+        "alt": "资料图｜香港政府总部建筑，官方报道所载",
+        "credit": "香港政府新闻处（资料图）",
+        "sourcePage": "https://www.news.gov.hk/chi/2026/12/20261227/20261227_121904_148.html",
+        "retrievedFrom": "https://www.news.gov.hk/chi/2026/12/20261227/20261227_121904_148/images/20261227132754235.jpg",
+        "retrievedAt": "2026-12-28T09:08:04+08:00"
+      }
+    },
+    {
+      "id": "2026-12-28-2-morning-10",
+      "rank": 10,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Agent app hosting",
+      "headline": "Google Antigravity发布全栈应用托管指引，合资格账户可托管10个应用",
+      "standfirst": "Antigravity官方26日进一步介绍，可从远程智能体对话直接部署全栈应用。",
+      "paragraphs": [
+        "Google Antigravity的Apps功能将代码生成、Cloud Run托管、HTTPS链接、Firestore数据和Google登录连接到一个工作流。官方文档显示，符合条件的个人Google AI Pro和Ultra账户可使用Starter Tier，无需信用卡，最多托管10个应用。",
+        "官方24日已发布交互式壁炉案例，26日官方账号再次公布完整部署能力。开发者可从远程对话、网页版、移动端和CLI发起应用部署，也可改用有计费功能的标准Google Cloud项目。"
+      ],
+      "whyItMatters": "对于独立创作者与小团队，智能体产出不仅能成为本地代码，还可以直接成为观众可打开的互动作品。",
+      "caveats": [
+        "26日为进一步公开介绍，非认定首次上线；免费托管有资格及资源限制，不含无限算力。"
+      ],
+      "figures": [
+        "合资格Starter Tier最多10个实时应用",
+        "支持Cloud Run与Firestore"
+      ],
+      "publishedAt": "2026-12-27T01:11:55+08:00",
+      "publishedAtNote": "官方X帖子时间为12月26日17:11:55 UTC；官方案例文章为24日。",
+      "sources": [
+        {
+          "name": "Google Antigravity 官方账号",
+          "url": "https://x.com/antigravity/status/2136872647807922298",
+          "role": "primary"
+        },
+        {
+          "name": "Google Antigravity 部署文档",
+          "url": "https://antigravity.google/docs/apps/",
+          "role": "secondary"
+        },
+        {
+          "name": "Google Antigravity 官方交互案例",
+          "url": "https://antigravity.google/blog/holiday-virtual-fireplace-with-antigravity-apps/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-28/morning-2-10.webp",
+        "alt": "Google Antigravity官方文档中的Apps部署管理界面及免费配额示例",
+        "credit": "Google Antigravity",
+        "sourcePage": "https://antigravity.google/docs/apps/",
+        "retrievedFrom": "https://antigravity.google/assets/image/docs/apps/apps-sidecar-live.png",
+        "retrievedAt": "2026-12-28T09:08:04+08:00"
+      }
+    }
+  ]
+}
