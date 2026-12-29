@@ -1,0 +1,469 @@
+{
+  "issueDate": "2026-12-29",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-29T20:08:03+08:00",
+  "retrievedThrough": "2026-12-29T20:08:03+08:00",
+  "slot": "20:00",
+  "slotNote": "北京时间12月29日20:00档。采写窗口12月27日20:00–12月29日20:00，优先近24小时；后续核验截至20:08。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "本期10条、6条主推；9条有真实来源图片，1条缺图如实标注。聚焦AI同人版权、短漫剧分发与盈利、演员数字授权、实时互动叙事、传统武学与影视征集。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "region": "海外",
+      "kickerEn": "FAN FILM COPYRIGHT",
+      "headline": "103分钟AI《鬼灭之刃》同人片遭版权下架，原帖浏览约1700万",
+      "standfirst": "单人制作长片只用了约五天；未经许可使用已有角色和情节，最终被版权方投诉。",
+      "paragraphs": [
+        "美国影视行业媒体TheWrap于12月28日披露，一部抢先改编《鬼灭之刃》漫画结局的103分钟AI同人动画因版权投诉被限制播放。创作者Ezjie自述独自制作约五天，使用Kling 4.5、Antigravity等工具，消耗近20万积分，成功生成1519个片段，未计失败生成。",
+        "Forbes当天较早报道称，YouTube版当时已被Sony Music Entertainment Japan下架，X仍能观看；稍后TheWrap报道X版也显示版权投诉提示，累计浏览约1700万（另一媒体记录约1690万）。创作者承认借用了不属于自己的角色及世界，称下一部作品要从原创故事做起。"
+      ],
+      "whyItMatters": "生成能力使个人接近长片规模，却没有自动解决改编权；创作成本与发行风险应一起估算。",
+      "figures": [
+        "103分钟；约五天；近20万积分；1519个成功生成片段；X浏览约1700万，点赞2.1万。"
+      ],
+      "caveats": [
+        "成本和制作量为创作者自述；观看量为媒体报道时的累计快照，并非独立观众数；版权申诉具体范围尚无当事公司公开说明。"
+      ],
+      "publishedAt": "2026-12-29T04:32:00+08:00",
+      "publishedAtNote": "TheWrap 12月28日12:32（美国太平洋时间，约北京时间29日04:32）；Forbes 28日08:26 EST（北京时间28日21:26）。",
+      "sources": [
+        {
+          "name": "TheWrap 原发报道",
+          "url": "https://www.thewrap.com/creative-content/movies/ai-generated-demon-slayer-movie-sony-copyright-takedown/",
+          "role": "primary"
+        },
+        {
+          "name": "Forbes 原发报道",
+          "url": "https://tollbit.forbes.com/sites/paultassi/2026/12/28/a-103-minute-ai-demon-slayer-movie-killed-by-sony-a-sign-of-things-to-come/",
+          "role": "secondary"
+        },
+        {
+          "name": "Ezjie 原帖（媒体引述，视频已下架）",
+          "url": "https://x.com/Ezjie2/status/2136947595197214846",
+          "role": "secondary"
+        },
+        {
+          "name": "Anime Corner（独立核对下架通知）",
+          "url": "https://animecorner.me/sony-demon-slayer-ai-film-taken-down/",
+          "role": "secondary"
+        },
+        {
+          "name": "Kotaku（独立报道）",
+          "url": "https://kotaku.com/103-minute-ai-generated-demon-slayer-movie-earns-over-a-million-views-before-being-nuked-by-sony-2001014169",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-29/evening-01.webp",
+        "alt": "官方《鬼灭之刃：无限城篇》人物持剑画面。",
+        "credit": "资料图｜Crunchyroll 官方动画剧照，经 TheWrap；不是同人AI影片画面。",
+        "sourcePage": "https://www.thewrap.com/creative-content/movies/ai-generated-demon-slayer-movie-sony-copyright-takedown/",
+        "retrievedFrom": "https://www.thewrap.com/wp-content/uploads/2025/09/rump-25.jpg?fit=bounds&height=557&width=990",
+        "retrievedAt": "2026-12-29T12:06:54Z"
+      },
+      "id": "2026-12-29-evening-01",
+      "rank": 1,
+      "tier": "send"
+    },
+    {
+      "region": "国内",
+      "kickerEn": "CHINA LITERATURE",
+      "headline": "阅文短漫剧年度播放突破2000亿，明年1月数十部AI短剧登陆火龙",
+      "standfirst": "12月28日公布年度数据，29日报道披露腾讯平台后续作品安排。",
+      "paragraphs": [
+        "12月28日，阅文集团公布年度短漫剧成绩：全年出品的真人短剧与漫剧合计播放量逾2000亿，其中约200部AI漫剧累计播放破亿。《三千庇护》系列全网播放超过50亿。12月29日投资界进一步报道，《武道》《文明乐园》《大明国师》等数十部AI短剧拟于2027年1月登陆腾讯旗下火龙漫剧。",
+        "阅文正在将已有网文的角色、世界观和读者基础转化为系列剧，并通过DramaBuddy衔接制作和发行。这意味着行业竞争开始从单次生成效率扩展至原创故事资产、续作生产与平台分发。相关成绩是阅文披露，计划上线作品尚未播出。"
+      ],
+      "whyItMatters": "高产并非竞争的全部，故事资源和发行渠道也成为AI影像商业化的核心资产。",
+      "figures": [
+        "全年短漫剧播放2000亿以上（含真人），约200部AI漫剧破亿；《三千庇护》系列超50亿。"
+      ],
+      "caveats": [
+        "公司披露的累计播放非独立审计的独立观影人数。1月片单为报道中的计划，具体档期以平台为准。"
+      ],
+      "publishedAt": "2026-12-28T10:42:00+08:00",
+      "publishedAtNote": "12月28日10:42原成绩报道；12月29日10:38投资界补充火龙计划；新浪科技12月28日18:17。",
+      "sources": [
+        {
+          "name": "投资界（阅文年度成绩）",
+          "url": "https://news.pedaily.cn/202612/573759.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "投资界（12月29日火龙片单）",
+          "url": "https://news.pedaily.cn/202612/573804.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "新浪科技（公司披露）",
+          "url": "https://finance.sina.com.cn/roll/2026-12-28/doc-inkfsswf0248752.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "新腕儿（报道配图）",
+          "url": "https://www.163.com/dy/article/LF8CFVT70531KHEM.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-29/evening-02.webp",
+        "alt": "阅文短剧《完美时代白手起家》《老祖宗又美又飒》《定河山》的海报拼图",
+        "credit": "新腕儿报道配图，资料图｜阅文短剧海报",
+        "sourcePage": "https://www.163.com/dy/article/LF8CFVT70531KHEM.html",
+        "retrievedFrom": "https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2026%2F1228%2Fa924b722j00tqquv10135d200u000dyg011k00hg.jpg&thumbnail=660x2147483647&quality=80&type=jpg",
+        "retrievedAt": "2026-12-28T12:30:00Z"
+      },
+      "id": "2026-12-29-evening-02",
+      "rank": 2,
+      "tier": "send"
+    },
+    {
+      "region": "海外",
+      "kickerEn": "DIGITAL PERFORMERS",
+      "headline": "AFP专访：从Val Kilmer数字表演到竖屏剧，遗产授权成关键",
+      "standfirst": "导演Coerte Voorhees谈家属同意后的合作方式，USC研究者提出探索混合制作。",
+      "paragraphs": [
+        "法新社12月28日的年终采访讨论了演员去世后以AI数字形象延续表演的争议。Coerte Voorhees和John Voorhees制作的《As Deep as the Grave》在Val Kilmer家属同意下使用数字替身，Kilmer生前已签约，但健康恶化令拍摄未完成。导演认为在伦理合规且协作的条件下，这类技术可扩展制作机会。",
+        "法新社还举出竖屏平台Shortical的12月迷你剧，已故明星Clark Gable与Bettie Page经各自遗产方允许，以AI形象亮相。USC娱乐技术中心负责人Ken Williams提出混合制作如何突破时间、成本与场景限制，而不是简单把制作人员拿掉。"
+      ],
+      "whyItMatters": "数字演员商业化首先涉及授权和制作规则，不能因算法能复制某张脸，就默认可以自由使用。",
+      "figures": [
+        "Kilmer于2025年去世；新片计划2027年上映（Anadolu报道）。"
+      ],
+      "caveats": [
+        "本次为原发年终采访及行业观点，并非12月28日新增授权或新片发布；已故演员再现涉及各地法律与合同。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "AFP页面标注12月28日02:26，时区未注明；按报道日期入窗，不猜具体时区。",
+      "sources": [
+        {
+          "name": "AFP 直接采访",
+          "url": "https://www.afp.com/en/hollywood-inches-towards-acceptance-ai",
+          "role": "primary"
+        },
+        {
+          "name": "Anadolu Agency 报道",
+          "url": "https://m.aa.com.tr/en/artificial-intelligence/late-hollywood-star-val-kilmer-s-ai-generated-performance-reignites-debate-over-future-of-cinema/4172879",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-29/evening-03.webp",
+        "alt": "Val Kilmer与另一位演员的旧电影剧照。",
+        "credit": "资料图｜Val Kilmer 旧电影剧照，Anadolu Agency 报道主图。",
+        "sourcePage": "https://m.aa.com.tr/en/artificial-intelligence/late-hollywood-star-val-kilmer-s-ai-generated-performance-reignites-debate-over-future-of-cinema/4172879",
+        "retrievedFrom": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/28/thumbs_b_c_7f3127d0bf5c680ef2d67907769ef282.jpg",
+        "retrievedAt": "2026-12-29T12:06:54Z"
+      },
+      "id": "2026-12-29-evening-03",
+      "rank": 3,
+      "tier": "send"
+    },
+    {
+      "id": "2026-12-29-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "JIAZI",
+      "headline": "制片方月产10分钟增至900分钟，AI短剧的销售单价却仅剩十分之一",
+      "standfirst": "甲子光年新采访揭示产能增长不等于创作者议价能力增强。",
+      "paragraphs": [
+        "甲子光年12月28日晚发表采访十余位业内人士、与二十余家展商交流后完成的调查。海外精品短剧制片方赛博朋友创始人张大蔚称，年初15人每月最多制作10分钟精品内容，如今150人可月产900分钟，但与2025年10月首部小语种短剧相比，销售单价只剩原来的十分之一。",
+        "报道还援引DataEye数据，活跃AI漫剧承制方从2026年一季度1216家减至二季度698家；行业从抢人变为裁员。上游版权、模型费用及下游分账和流量成本共同挤压承制方，技术效率提升未必能留在制作环节。"
+      ],
+      "whyItMatters": "对创作者而言，提高单位时间产量与建立独立IP、观众关系或稳定发行收入，是完全不同的问题。",
+      "figures": [
+        "赛博朋友15→150人，10→900分钟/月；销售单价为原先约10%。"
+      ],
+      "caveats": [
+        "生产效率、销售价格为受访公司自述个案，不可外推为全行业均值。报道中的承制方数量转述DataEye报告。"
+      ],
+      "publishedAt": "2026-12-28T20:17:22+08:00",
+      "publishedAtNote": "甲子光年凤凰号原发12月28日20:17:22；次日08:00在36氪转载。",
+      "sources": [
+        {
+          "name": "甲子光年署名原稿（凤凰号）",
+          "url": "https://tech.ifeng.com/c/8zDqOyIFDWC",
+          "role": "primary"
+        },
+        {
+          "name": "甲子光年·36氪同稿",
+          "url": "https://eu.36kr.com/zh/p/4132525039838977",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "采访中未提供赛博朋友团队或其制作现场的可核实配图；同文明星论坛照片不对应本条具体案例，故不填充。"
+      }
+    },
+    {
+      "region": "海外",
+      "kickerEn": "INTERACTIVE CINEMA",
+      "headline": "AI互动推理片《Whispers》今日安排台北场，133席观众可用手机改变剧情",
+      "standfirst": "不是传统预先分支的游戏电影，实时生成的场景受到集体观众反馈影响。",
+      "paragraphs": [
+        "由三次黄金时段艾美奖得主Bernie Su与Pickford团队创作的互动动画《Whispers》，按主办方日程于12月29日19时至21时在台北光点华山电影馆举行特别放映及映后座谈。活动设置133个座位，预计放映约60分钟，观众从手机输入线索。",
+        "团队公布的实现方法并非每隔几分钟让观众选预制分支，而是持续分析多人输入，筛选和合并相似建议，按约一分钟的段落推动角色行动。预设的侦探人格、伦理及查案目标仍约束生成，避免剧情被任意带离主线。作品此前已在悉尼等地放映，本次是新的巡回场次，并非首次发布。"
+      ],
+      "whyItMatters": "它把电影作者的工作扩展到角色规则和实时叙事边界的设计，而非只交付每帧固定画面。",
+      "figures": [
+        "台北场限133席；约60分钟放映；活动19:00–21:00。"
+      ],
+      "caveats": [
+        "依据官方活动日程；截至本期截稿尚未获该场实际放映效果及参与人数的独立确认。作品机制取自团队研究，不等于本场观众实测数据。"
+      ],
+      "publishedAt": "2026-12-29T19:00:00+08:00",
+      "publishedAtNote": "主办方 Luma 活动为12月29日19:00–21:00台北时间；这里记录当日排定的场次起始而非首次发表日期。",
+      "sources": [
+        {
+          "name": "Pickford官方台北场活动页",
+          "url": "https://luma.com/pickford-p92t",
+          "role": "primary"
+        },
+        {
+          "name": "Pickford官方研究与剧照",
+          "url": "https://research.pickford.ai/whispers/",
+          "role": "secondary"
+        },
+        {
+          "name": "技术导演Arthur Gao项目说明",
+          "url": "https://arthurgao.dev/projects/whispers",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-29/evening-05.webp",
+        "alt": "侦探Kent在楼梯上听见观众输入的文字线索",
+        "credit": "资料图｜Pickford官方研究中的《Whispers》实际剧照，非台北场现场照",
+        "sourcePage": "https://research.pickford.ai/whispers/",
+        "retrievedFrom": "https://research.pickford.ai/whispers/assets/still-whisper-overlay.webp",
+        "retrievedAt": "2026-12-29T12:07:00Z"
+      },
+      "id": "2026-12-29-evening-05",
+      "rank": 5,
+      "tier": "send"
+    },
+    {
+      "id": "2026-12-29-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "SEVEN",
+      "headline": "广州六人团队的 AI 武侠剧《七杀》三季累计播放量超过7亿",
+      "standfirst": "广州日报新采访披露，传统武学、真人配音与授权肖像进入同一制作流程。",
+      "paragraphs": [
+        "广州日报12月28日报道，《周天十四星之七杀》三季累计播放量已超过7亿。广州夜猫视界的核心制作团队有6人，包括大学教师、国画装裱师、曾做快递仓管的剪辑师及三名动画毕业生。团队花费数月研究传统武学、拆解动作并磨镜头，第三季以岭南为背景，融入粤剧、木棉和建筑。",
+        "导演夏伟泷表示，他们用分镜、视频参考、招式图、站位图、机位和轨道等方式表达动作逻辑。演员彭新智、丁玲免费授权肖像，并为数字角色真人配音。"
+      ],
+      "whyItMatters": "这不是单靠提示词批量生产的案例：功夫戏需要连续动作的因果、人物辨识度和合法素材，原有美术与表演经验仍有价值。",
+      "figures": [
+        "三季累计播放逾7亿；核心制作团队6人。"
+      ],
+      "caveats": [
+        "累计数字为广州日报报道口径，未披露分平台明细；不是12月28日单日播放量，也不是当日新片首发。"
+      ],
+      "publishedAt": "2026-12-28T17:37:00+08:00",
+      "publishedAtNote": "大洋网同一广州日报采访12月28日17:37刊出；采访具体时间未披露。",
+      "sources": [
+        {
+          "name": "广州日报·大洋网原报道",
+          "url": "https://news.dayoo.com/society/202612/28/140000_55037599.htm",
+          "role": "primary"
+        },
+        {
+          "name": "广州日报同稿纸版",
+          "url": "https://gzdaily.dayoo.com/pc/html/2026-12/28/content_872_919694.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-29/evening-06.webp",
+        "alt": "《周天十四星之七杀》团队在工作室合影",
+        "credit": "广州日报采访配图（团队合影）",
+        "sourcePage": "https://news.dayoo.com/society/202612/28/140000_55037599.htm",
+        "retrievedFrom": "https://dayooimg.dayoo.com/Society/202612/28/55037599_9d105eb3-b0ef-405f-8fd3-31a8f4c00949.jpg",
+        "retrievedAt": "2026-12-29T12:06:37Z"
+      }
+    },
+    {
+      "id": "2026-12-29-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "SAPPORO AI FESTIVAL",
+      "headline": "札幌国际 AI 电影节更新规则：关键画面文字也必须附英日字幕",
+      "standfirst": "12月28日起提交的作品需要遵从新增字幕规定。",
+      "paragraphs": [
+        "札幌国际 AI 电影节官网 12 月 28 日公示规则修改：新提交作品中，观众理解剧情所需的画面文字也应有英语和日语字幕。这包括信件、时间地点标示、必要的屏幕或招牌文字；背景中无需理解的文字不强制翻译。对白原语言为英、日语时，对应语言字幕可省略。",
+        "参赛电影长度仍为 3 至 15 分钟、16:9、至少 1080p，报名费每部 10 美元，最多两部。最终提交截止为太平洋时间 2027 年 2 月 27 日 23:59，上海时间为 2 月 28 日 15:59。官网同时允许由 AI 生成的代码或资料经 3D 软件渲染而成的影像；那是 12 月 25 日新增的规定，不应当作此次修改内容。"
+      ],
+      "whyItMatters": "创作者如果只有对白字幕，需在交付前逐镜核查关键文字；还须保留可编辑工程，便于入选后调整字幕。",
+      "figures": [
+        "3–15 分钟；$10/部；上海时间2027-02-28 15:59截止。"
+      ],
+      "caveats": [
+        "以日文正式规则和 FilmFreeway 显示为准。没有奖金，未承诺签证邀请或旅费。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "官网修订记录2026年12月28日（日本当地日期），未公开时间。",
+      "sources": [
+        {
+          "name": "札幌国际AI电影节官方规则（修订记录）",
+          "url": "https://www.sapporo-ai.com/en/guideline.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-29/evening-07.webp",
+        "alt": "札幌国际AI电影节官方视觉",
+        "credit": "资料图｜札幌国际AI电影节官方品牌图",
+        "sourcePage": "https://www.sapporo-ai.com/en/guideline.html",
+        "retrievedFrom": "https://www.sapporo-ai.com/assets/img/ogp-1200.jpg",
+        "retrievedAt": "2026-12-29T12:07:00Z"
+      }
+    },
+    {
+      "id": "2026-12-29-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "INTERACTIVE CINEMA",
+      "headline": "导演 Nadia Guo 的两部 AI 辅助悬疑游戏入驻画廊，观众亲手调整镜头找线索",
+      "standfirst": "将电影景别和声音时间差变成玩法。",
+      "paragraphs": [
+        "12 月 28 日，AI-ARTS 画廊公开展出独立导演 Nadia Guo 的两部 AI 辅助互动悬疑作品，并链接到浏览器游戏。第一部《Half a Second Early》让玩家重播一个 4.5 秒镜头，将窗户灯光变化与钟声对照，从三个窗口选出答案；游戏包含 24 个挑战及每日五题。",
+        "另一部《The Hand Beyond the Frame》以老影院失窃案为背景，玩家扮演电影剪辑师，改变景别、探索画面边缘、移动光束并回看录像。六个关卡各有一个问题。两部作品均有独立游戏页面；这次明确的新事件是画廊正式公开，而非断言两作当日首次上线。"
+      ],
+      "whyItMatters": "同一镜头不必改变内容，只让观众控制观看距离或声画顺序，就能把电影语言转化为互动叙事规则。",
+      "figures": [
+        "4.5 秒镜头；24 个挑战；另一作 6 关。"
+      ],
+      "caveats": [
+        "作品使用 AI 辅助，具体模型及成本未公布。画廊仅注明 12 月 28 日，无具体时间；网页入口已核实，未测试全部关卡。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "公开页面仅标注12月28日（日级精度），未提供发布时间；不推断具体时刻。",
+      "sources": [
+        {
+          "name": "AI-ARTS 画廊（公开记录及导演说明）",
+          "url": "https://ai-arts.org/galleries/ai-arts/nadia-studio-s-cinematic-mystery-series",
+          "role": "primary"
+        },
+        {
+          "name": "GameSpa：Half a Second Early",
+          "url": "https://gamespa.games/games/half-a-second/",
+          "role": "secondary"
+        },
+        {
+          "name": "GameSpa：The Hand Beyond the Frame",
+          "url": "https://gamespa.games/games/hand-beyond-frame/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-29/evening-08.webp",
+        "alt": "Half a Second Early 序章官方海报",
+        "credit": "© Nadia Guo / AI-ARTS 作品图",
+        "sourcePage": "https://ai-arts.org/galleries/ai-arts/nadia-studio-s-cinematic-mystery-series",
+        "retrievedFrom": "https://artworks-media.ai-arts.org/prod/organisations/ai-arts/4889bddb-a98a-426d-a997-b9a9663a9eb5/bdd103be-66d8-460b-b195-6c383ac9ac04/media/31d65c03-5cab-440a-9f36-8fe740d7e461/prologue-en.jpg",
+        "retrievedAt": "2026-12-29T12:07:00Z"
+      }
+    },
+    {
+      "id": "2026-12-29-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "EU",
+      "headline": "第九届中国—欧盟电影节宣布面向全球征集 AI 影像与未来叙事作品",
+      "standfirst": "在杭州举办的产业对话中正式发布新单元全球征集及国际合作。",
+      "paragraphs": [
+        "12月28日，“中国故事”AI影创产业高峰对话在杭州举行。中新网记者现场报道，第九届中国—欧盟电影节正式发布AI影像与未来叙事单元全球征集与国际合作，面向全球征集AI影像作品。当天还展映青年创作者的《雨霖铃》《弄潮儿》《热血大陈岛》《Ta说南宋》等作品。",
+        "作为新单元发布背景，杭州钱塘区方面介绍，当地已有国内十大微短剧头部企业中的6家入驻，产业上下游企业逾百家。当地两年核心企业营收年均增长超过74%。征集公告说明AI作品进入国际展映渠道获得制度性尝试。"
+      ],
+      "whyItMatters": "独立导演除了网络平台，也可关注电影节新设叙事单元的报名要求，尤其是跨文化叙事和作品授权标准。",
+      "figures": [
+        "第九届电影节；钱塘已聚集百余家上下游企业。"
+      ],
+      "caveats": [
+        "报道确认全球征集发布，但未公布该单元报名链接、截止日、费用、资格或完整规则。"
+      ],
+      "publishedAt": "2026-12-28T19:54:00+08:00",
+      "publishedAtNote": "中新网12月28日19:54现场报道。",
+      "sources": [
+        {
+          "name": "中国新闻网·现场原报道",
+          "url": "https://www.chinanews.com/cul/2026/12-28/10756178.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "中国新闻网·张巍现场演讲",
+          "url": "https://www.chinanews.com/cul/2026/12-28/10756264.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-29/evening-09.webp",
+        "alt": "12月28日杭州“中国故事”AI影创产业高峰对话现场",
+        "credit": "中新网 吴君毅 摄",
+        "sourcePage": "https://www.chinanews.com/cul/2026/12-28/10756178.shtml",
+        "retrievedFrom": "https://i2.chinanews.com.cn/simg/ypt/2026/261228/858710b2-55c0-4e33-ba7a-c641b78d3742_zsite.jpg",
+        "retrievedAt": "2026-12-29T12:06:37Z"
+      }
+    },
+    {
+      "region": "国内",
+      "kickerEn": "CMG SHORT FILMS",
+      "headline": "总台启动治水故事AIGC短片计划，35支团队将进行48小时创作",
+      "standfirst": "央视听3.0正式上线，同场推出面向传统文化影像的限时创作。",
+      "paragraphs": [
+        "12月28日，中央广播电视总台在北京发布人工智能与传媒技术创新成果，并宣布启动《中华河渠书》治水故事AIGC短片创作计划。35支创作团队将在48小时内围绕中国治水文化展开制作，使用当天正式上线的央视听大模型3.0平台。",
+        "官方称平台将文本、图像、音频与视频纳入同一生产体系，覆盖41类应用场景，包含视觉创作、声音创作、数字人、影视译制等12类专业平台。与单纯推出模型不同，限时创作将把能力落到具体的叙事任务中。对影视创作者而言，历史文化内容的来源追溯与跨镜头的一致性同样重要。目前尚无公开成片、交付质量评估或个人注册方式。"
+      ],
+      "whyItMatters": "传统文化影像从单次实验进入机构化的多人协作生产测试。",
+      "figures": [
+        "35支团队；48小时；41个应用场景；12类创作平台。"
+      ],
+      "caveats": [
+        "这是启动阶段，官方未公布实际成片数量、评测、版权条款及对普通个人开放的安排。"
+      ],
+      "publishedAt": "2026-12-28T14:54:00+08:00",
+      "publishedAtNote": "央视新闻原稿2026-12-28 14:54（北京时间）。",
+      "sources": [
+        {
+          "name": "央视新闻（总台官方）",
+          "url": "https://www.cctv.cn/2026/12/28/ARTIg8y3yHc8LTBI29YUP9iJ261228.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "观媒网",
+          "url": "https://guan.media/news/detail_83053.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-29/evening-10.webp",
+        "alt": "同场总台AI智能体矩阵发布环节，工作人员在现场合影",
+        "credit": "央视新闻｜12月28日同场AI智能体矩阵发布现场",
+        "sourcePage": "https://www.cctv.cn/2026/12/28/ARTIg8y3yHc8LTBI29YUP9iJ261228.shtml",
+        "retrievedFrom": "https://p2.img.cntv.cn/photoworkspace/contentimg/2026/12/28/2026122814474736089.jpg",
+        "retrievedAt": "2026-12-29T12:06:00Z"
+      },
+      "id": "2026-12-29-evening-10",
+      "rank": 10,
+      "tier": "alternate"
+    }
+  ]
+}
