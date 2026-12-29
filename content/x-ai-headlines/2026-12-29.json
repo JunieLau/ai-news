@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-29",
+  "note": "本期按 Toolhype 各工具条目核验2026年12月29日09:20 HKT（与上海同一时区）更新的过去24小时关键词发帖数（约12月28日09:20至12月29日09:20），按整数降序呈现10条。上海时间18:42–18:47采集；Toolhype 使用 X 帖子计数端点和每个工具的特定搜索词，去除转帖；品牌、模型与功能词之间可能重叠，本榜按不同已核实事件分列、不相加，不是全网独立讨论人数，也不是 X 官方全站榜。代表帖为同主题过去24小时公开帖，部分晚于热度统计截止，不能据此推断它们已计入数值或是热度主因。剔除详情页仍显示旧快照的工具，及无法找到过去24小时明确AI主题代表帖的宽泛品牌（Canva、Suno未凑数）。 配图10/10；无法核实或下载的图不伪造。",
+  "measurement": "https://toolhype.dev/buzz",
+  "metricLabel": "帖 · 24h关键词",
+  "stories": [
+    {
+      "posts": 68656,
+      "trend": "Grok",
+      "headline": "Grok Build 多智能体协作案例：用结构化约束管理项目",
+      "summary": "开发者 Lauren（@poteto）展示由 Grok Build 的主协调项目管理另外两个项目，并让四位协作者参与的工作方式。她强调尽量少依赖自由文本和技能文件，更多通过流程约束及提早验证来保证质量。这是自身项目的经验，不代表所有用户均可取得相同效果。",
+      "post": "https://x.com/poteto/status/2137749795133354178",
+      "primary": "https://www.techtwitter.com/tweet/ac696d1e-72eb-4fd1-b490-bd487176c97d",
+      "preview": {
+        "text": "Lauren 分享 Grok Build 多人项目及主协调智能体协作方式。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-29/x-a01.webp",
+        "imageSource": "https://pbs.twimg.com/media/HarDQeBW0AAAmNr.jpg?name=orig",
+        "imageLabel": "@poteto｜原帖项目统计图",
+        "alt": "Grok Build 多智能体协作案例：用结构化约束管理项目，@poteto｜原帖项目统计图"
+      }
+    },
+    {
+      "posts": 40858,
+      "trend": "ChatGPT",
+      "headline": "ChatGPT、Muse、Grokbot 共用 Notion 项目记忆",
+      "summary": "创作者 brea 分享把决策、项目知识与可复用指令放入 Notion，再通过 MCP 连接多个 AI 助手的八页指南。Notion 官号当天转发，官方设置文档支持这一共用上下文思路。这是工作流案例，并非 ChatGPT 新增跨平台同步功能。",
+      "post": "https://x.com/DigitalFleurie/status/2137575061607321844",
+      "primary": "https://developers.notion.com/prompts/setup",
+      "preview": {
+        "text": "brea 展示如何把 Notion 作为不同 AI 助手共享的上下文库。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-29/x-a02.webp",
+        "imageSource": "https://pbs.twimg.com/media/Haow-eLWIAABZpc.jpg?name=orig",
+        "imageLabel": "@DigitalFleurie｜原帖图文指南",
+        "alt": "ChatGPT、Muse、Grokbot 共用 Notion 项目记忆，@DigitalFleurie｜原帖图文指南"
+      }
+    },
+    {
+      "posts": 14672,
+      "trend": "Claude Code",
+      "headline": "多个编程智能体被用于 AI 视频剪辑",
+      "summary": "创作者 Riley Brown 发布长视频，展示以 T3 Code 统一调用 Claude Code、Codex、Antigravity 和 Grok Build 并进行创作分工。教程介绍以任务选择模型、移动端推进剪辑以及与视频工具整合的思路；实际剪辑效果和成本取决于项目与服务。",
+      "post": "https://x.com/rileybrown/status/2137649028879859923",
+      "primary": "https://www.techtwitter.com/tweet/1d27a73e-1a2a-4c3e-a0aa-1a27c0c2599f",
+      "preview": {
+        "text": "Riley Brown 分享用多个编码智能体辅助视频剪辑的实操视频。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-29/x-a03.webp",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2137647416467718144/img/WqEAHPYvIRWgISPL.jpg",
+        "imageLabel": "@rileybrown｜原帖视频封面",
+        "alt": "多个编程智能体被用于 AI 视频剪辑，@rileybrown｜原帖视频封面"
+      }
+    },
+    {
+      "posts": 12661,
+      "trend": "Claude",
+      "headline": "Claude Desktop 设备检查争议：Anthropic 员工公开道歉",
+      "summary": "Anthropic 员工 Addy Osmani 在 X 就未充分披露的设备指纹检查道歉，表示代码范围超过需要，测试已对所有用户停用，并承诺加强发布前审查。BleepingComputer 此前报道该模块用于部分账户的反欺诈测试；不要将测试等同于读取聊天内容或推定每个账户均受影响。",
+      "post": "https://x.com/addyosmani/status/2137782466043654191",
+      "primary": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "preview": {
+        "text": "Addy Osmani 就设备指纹检查缺乏透明度道歉，并表示测试已经停用。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-29/x-a04.webp",
+        "imageSource": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Claude.png",
+        "imageLabel": "Anthropic / SiliconANGLE｜同事件报道所载 Claude 桌面端资料图",
+        "alt": "Claude Desktop 设备检查争议：Anthropic 员工公开道歉，Anthropic / SiliconANGLE｜同事件报道所载 Claude 桌面端资料图"
+      }
+    },
+    {
+      "posts": 4776,
+      "trend": "GPT-6.3 Astra",
+      "headline": "Astra 用于短视频剪辑一致性评分和反复迭代",
+      "summary": "Riley Brown 在 X 展示用 Astra 对短片的开场与后续叙事是否连贯进行评分，并设定低于 8.5 分就再尝试的工作流。分数是其个人制作阈值，不是 OpenAI 官方基准，也不说明结果无需人工审片。",
+      "post": "https://x.com/rileybrown/status/2137681247430176814",
+      "primary": "https://www.techtwitter.com/tweet/c294024f-aa88-4124-bb2d-5385c924d826",
+      "preview": {
+        "text": "创作者用 Astra 评估视频从开场到结尾是否连贯，并在低分时再次尝试。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-29/x-a05.webp",
+        "imageSource": "https://pbs.twimg.com/media/HaqD0ygXAAA0jSn.jpg?name=orig",
+        "imageLabel": "@rileybrown｜原帖评分界面图",
+        "alt": "Astra 用于短视频剪辑一致性评分和反复迭代，@rileybrown｜原帖评分界面图"
+      }
+    },
+    {
+      "posts": 2265,
+      "trend": "Gemini",
+      "headline": "Gemini 官方演示用图片风格预设简化编辑",
+      "summary": "Gemini 官号介绍从 Images 标签或加号菜单的 Create images 进入图片工具选取风格，不必输入复杂提示词。Google 本月正式介绍过 Nano Banana 3 的图片模板、可复用风格和局部编辑功能；今天的内容是操作展示，非新的模型发布。",
+      "post": "https://x.com/GeminiApp/status/2137731721760227552",
+      "primary": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+      "preview": {
+        "text": "Gemini 官方演示在图片入口直接为照片应用视觉风格。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-29/x-a06.webp",
+        "imageSource": "https://pbs.twimg.com/media/Haq_ODHaoAAunAG.jpg",
+        "imageLabel": "@GeminiApp｜原帖视频封面",
+        "alt": "Gemini 官方演示用图片风格预设简化编辑，@GeminiApp｜原帖视频封面"
+      }
+    },
+    {
+      "posts": 2251,
+      "trend": "Gemini 4 Neon",
+      "headline": "Google Antigravity 再次重置 Gemini 额度，周刷新时间不变",
+      "summary": "Varun Mohan 在 X 表示面向 Antigravity 用户再次重置 Gemini 用量，不改变既有周刷新时间，鼓励用户在年末使用 Neon 与 Helium。具体账户可用额度仍以实际界面为准；与 ChatGPT/Codex 的独立额度无关。",
+      "post": "https://x.com/_mohansolo/status/2137657618319728735",
+      "primary": "https://www.techtwitter.com/tweet/fb371397-7b4c-4e8a-9c31-4af963efdf94",
+      "preview": {
+        "text": "Varun Mohan 公布 Antigravity Gemini 额度重置，并提示每周刷新时间不变。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-29/x-a07.webp",
+        "imageSource": "https://antigravity.google/og/index.jpg?v=692e696dc5",
+        "imageLabel": "Google Antigravity｜官方平台介绍图，非重置截图",
+        "alt": "Google Antigravity 再次重置 Gemini 额度，周刷新时间不变，Google Antigravity｜官方平台介绍图，非重置截图"
+      }
+    },
+    {
+      "posts": 939,
+      "trend": "Perplexity",
+      "headline": "Perplexity Academy 公开工作型 AI 智能体课程",
+      "summary": "Perplexity 宣传免费教学资源，涵盖设置 Teammates、编写技能、安排周期任务及连接工具。官方课程由短视频、文字说明和实例组成；免费课程并不意味着相关智能体服务的付费功能都免费。",
+      "post": "https://x.com/perplexity_ai/status/2137616924444078101",
+      "primary": "https://www.perplexity.ai/en-GB/hub/blog/perplexity-academy-practical-ai-skills-a-few-minutes-at-a-time",
+      "preview": {
+        "text": "Perplexity 官号介绍 Academy 免费教学视频、书面指南和案例。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-29/x-a08.webp",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2137616858803257345/img/29kpcIpZkCO1apak.jpg",
+        "imageLabel": "@perplexity_ai｜原帖视频封面",
+        "alt": "Perplexity Academy 公开工作型 AI 智能体课程，@perplexity_ai｜原帖视频封面"
+      }
+    },
+    {
+      "posts": 878,
+      "trend": "OpenAI Codex",
+      "headline": "Codex 负责人预告节日期间再一次用量重置",
+      "summary": "Codex 负责人 Tibo Sottiaux 在北京时间12月29日08:58发布回复，表示明天将再次重置；依其太平洋时间语境指12月29日当地、北京时间12月29日16:00至30日16:00之间。具体何时完成尚未确认，额度重置不等于赠送额外 Credits。",
+      "post": "https://x.com/thsottiaux/status/2137714741552595054",
+      "primary": "https://aihot.news/en/resets",
+      "preview": {
+        "text": "Tibo 表示还会再重置一次，未确认执行完成时刻。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-29/x-a09.webp",
+        "imageSource": "https://aihot.news/og/en/pages/codex-reset.png",
+        "imageLabel": "AIHOT｜Codex 额度重置追踪页封面，非个人余额截图",
+        "alt": "Codex 负责人预告节日期间再一次用量重置，AIHOT｜Codex 额度重置追踪页封面，非个人余额截图"
+      }
+    },
+    {
+      "posts": 821,
+      "trend": "Codex Cloud iOS Previews",
+      "headline": "Codex Cloud 支持在手机上预览 iPhone 与 iPad 应用",
+      "summary": "OpenAI Developers 介绍可在桌面或手机通过 Codex Cloud 描述 iOS 应用、在聊天旁打开实时预览并迭代，无需先在本地设置 Xcode。官方帮助文档列出适用计划与预览限制；这不等于可以绕过苹果签名或应用商店发布流程。",
+      "post": "https://x.com/OpenAIDevs/status/2137619257206976604",
+      "primary": "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+      "preview": {
+        "text": "OpenAI 官方演示直接从手机建立与测试 iOS 应用原型。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-29/x-a10.webp",
+        "imageSource": "https://pbs.twimg.com/media/Hapa11KawAA3nPI.jpg",
+        "imageLabel": "@OpenAIDevs｜原帖视频封面",
+        "alt": "Codex Cloud 支持在手机上预览 iPhone 与 iPad 应用，@OpenAIDevs｜原帖视频封面"
+      }
+    }
+  ]
+}
