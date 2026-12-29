@@ -1,0 +1,511 @@
+{
+  "issueDate": "2026-12-29",
+  "edition": "morning",
+  "sequence": 2,
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-29T09:05:25+08:00",
+  "retrievedThrough": "2026-12-29T09:00:00+08:00",
+  "slot": "10:00",
+  "slotNote": "同日早报2.0，09:00开始编发，仓库保留10:00档期代码。",
+  "title": "AI新闻速报",
+  "editorsNote": "早报2.0独立编刊；采集窗口为北京时间12月27日09:00至12月29日09:00，重点核实窗口内的报道及独立验证，共10个不同事件。保留同日首版；图片标明资料图与现场，缺图照常刊发。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "kickerEn": "Chip export controls",
+      "region": "海外",
+      "headline": "特朗普改口不签芯片出口法案，也不否决，预计元旦生效",
+      "standfirst": "美国总统表示，他将让两院通过的芯片出口法案在无签署的情况下成为法律。",
+      "paragraphs": [
+        "特朗普在美国当地时间12月27日发文，称不再签署《2026年出口管制现代化法案》，但同样不会否决。这一立场与他平安夜表示将签署的说法不同。该法案将按性能区分先进芯片与较低级别的受管制芯片，对前一类面向中国企业的出口许可证设限，并要求加强先进计算芯片跨境流向和云端访问的监管。众议院此前以331票赞成、零票反对通过法案。争议的核心不再只是英伟达某款产品如何获批，而是国会试图把长期出口政策从行政决定变成更稳定的法律框架。"
+      ],
+      "whyItMatters": "未来的跨国算力采购、云服务与模型部署，可能都要按更细的合规边界安排。",
+      "caveats": [
+        "总统已表示允许法案推进；具体生效及实施仍须依法律文本与监管细则。"
+      ],
+      "figures": [
+        "众议院331票赞成、0票反对",
+        "预计2027年1月1日生效"
+      ],
+      "publishedAt": "2026-12-28T09:35:00+08:00",
+      "publishedAtNote": "ABC 12月27日20:35美国东部时间，折算北京时间12月28日09:35。",
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+          "role": "primary"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/46ae492ad0c609810f270a41f8b913cd",
+          "role": "secondary"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "role": "secondary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+          "role": "secondary"
+        },
+        {
+          "name": "美国众议院外交委员会",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "alt": "资料图｜特朗普12月24日在海湖庄园讲话，非本次声明现场",
+        "credit": "Joe Raedle/Getty Images / ABC News",
+        "sourcePage": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+        "retrievedFrom": "https://i.abcnewsfe.com/a/93c18047-2738-406f-955a-9bb738774c6f/President-Donald-Trump-gty-sn-261227_1798412149191_hpMain_16x9.jpg?w=1600",
+        "retrievedAt": "2026-12-29T09:05:25+08:00",
+        "file": "2026-12-29/morning-2-01.webp"
+      },
+      "id": "2026-12-29-2-morning-01",
+      "rank": 1,
+      "tier": "send"
+    },
+    {
+      "kickerEn": "Codex Cloud",
+      "region": "海外",
+      "headline": "OpenAI为Codex Cloud加入iPhone与iPad应用实时预览",
+      "standfirst": "不需要先安装Xcode，就可以直接在浏览器中试用并迭代应用原型。",
+      "paragraphs": [
+        "OpenAI于12月28日宣布Codex Cloud支持iPhone和iPad应用的交互式预览。开发者可以在手机或桌面的ChatGPT描述需要的应用，在同一对话里体验原型并继续用自然语言修改。OpenAI帮助文档称功能面向具备Codex Cloud权限的Plus、Pro和Business用户，预览采用浏览器形式，支持部分SwiftUI界面组件。私人预览链接需要使用拥有云环境权限的账户打开。对于原本要先安装苹果开发工具、设置模拟器再验证界面的创作者，这将压缩从想法到可试用界面的步骤。"
+      ],
+      "whyItMatters": "不懂编程的创作者也能更快验证交互、游戏和空间叙事原型。",
+      "caveats": [
+        "预览不等于可安装的原生应用；实际编译、签名与安装仍需要Mac与Xcode。"
+      ],
+      "figures": [
+        "iPhone、iPad预览",
+        "Plus / Pro / Business，需具备Codex Cloud权限"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12月28日官方开发者公告及当天9to5Mac报道；具体钟点未采用。",
+      "sources": [
+        {
+          "name": "OpenAI 帮助中心",
+          "url": "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+          "role": "primary"
+        },
+        {
+          "name": "OpenAI 开发者社区",
+          "url": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446",
+          "role": "secondary"
+        },
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+          "role": "secondary"
+        },
+        {
+          "name": "iThinkDiff",
+          "url": "https://www.ithinkdiff.com/codex-cloud-iphone-app-preview/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "alt": "OpenAI演示中的Codex Cloud应用原型与修改指令",
+        "credit": "OpenAI 演示 / 9to5Mac",
+        "sourcePage": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+        "retrievedFrom": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/codex-cloud-iphone-app-previews.jpg?quality=82&strip=all&resize=1200,628",
+        "retrievedAt": "2026-12-29T09:05:25+08:00",
+        "file": "2026-12-29/morning-2-02.jpg"
+      },
+      "id": "2026-12-29-2-morning-02",
+      "rank": 2,
+      "tier": "send"
+    },
+    {
+      "kickerEn": "Gemini safeguards",
+      "region": "海外",
+      "headline": "Google为Gemini Carbon和Neon加装密码分析安全防护",
+      "standfirst": "Google DeepMind已经开始限制两款最新模型被用于削弱广泛使用的加密系统。",
+      "paragraphs": [
+        "Google DeepMind在12月27日公告称，已开始向Gemini Carbon及Neon推出针对密码分析风险的防护，并计划进一步明确生成式AI使用政策。新措施目标是防止模型被利用来削弱常用加密方案和相关数学安全假设。官方同时说明，防御性安全研究、教育与一般科学研究仍应尽量保持可用；例如将软件迁移至抗量子密码技术或检查自身系统安全仍属正常用途。此次收紧与此前多家公司提醒机构加快迁移加密体系有关，说明AI安全问题正在延伸至保护网上银行、通讯、软件更新的基础设施。"
+      ],
+      "whyItMatters": "模型越强，应用提供方越需要区分安全研究与危险滥用，防御能力本身也将变得重要。",
+      "caveats": [
+        "Google未声称现有常用加密已被全面破解，具体防护效果未获独立全面验证。"
+      ],
+      "figures": [
+        "涉及Carbon、Neon两款模型"
+      ],
+      "publishedAt": "2026-12-27T22:50:31+08:00",
+      "publishedAtNote": "官方博客12月27日发布；时间沿用已核验的早报来源。",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/",
+          "role": "secondary"
+        },
+        {
+          "name": "9to5Google",
+          "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
+          "role": "secondary"
+        },
+        {
+          "name": "Business Insider",
+          "url": "https://www.businessinsider.com/google-gemini-cryptography-research-restrictions-anthropic-openai-math-2026-12",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-29/morning-2-03.webp",
+        "alt": "Google DeepMind 官方博客发布封面，非演示现场",
+        "credit": "Google DeepMind",
+        "sourcePage": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "retrievedFrom": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw",
+        "retrievedAt": "2026-12-28T09:08:04+08:00"
+      },
+      "id": "2026-12-29-2-morning-03",
+      "rank": 3,
+      "tier": "send"
+    },
+    {
+      "kickerEn": "China AI law",
+      "region": "国内",
+      "headline": "中国人工智能法草案首次提请审议，6章81条拟建立分级监管",
+      "standfirst": "中国人工智能立法进入全国人大常委会首次审议阶段。",
+      "paragraphs": [
+        "12月28日，《中华人民共和国人工智能法（草案）》提交十四届全国人大常委会第二十六次会议进行初审。草案共有六章八十一条，提出在推动产业创新的同时建立贯穿研发、部署与使用过程的安全治理体系，包括按类别、风险程度实施治理。它还涉及人工智能安全义务、关键人工智能系统的特别规则、违反义务的法律责任，以及国家层面的协调机制。对开发模型、运营平台或把AI接入现有产品的企业而言，未来合规框架将不仅关注生成内容，也可能涉及从数据、评估到实际运行的各个阶段。"
+      ],
+      "whyItMatters": "这是全国层面AI专门立法的关键节点，创作者和平台需要关注后续审议内容。",
+      "caveats": [
+        "草案仍在初审，不能当作已经生效的法律或最终条文。"
+      ],
+      "figures": [
+        "6章81条",
+        "全国人大常委会首次审议"
+      ],
+      "publishedAt": "2026-12-28T10:09:09+08:00",
+      "publishedAtNote": "新华社12月28日发布，北京时间。",
+      "sources": [
+        {
+          "name": "新华社",
+          "url": "https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/",
+          "role": "secondary"
+        },
+        {
+          "name": "新华社会议现场照片",
+          "url": "https://www2.xinhuanet.com/politics/20261228/ac2cc3b5181b4316a48e48e3594f34de/c.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "alt": "12月28日上午全国人大常委会会议现场",
+        "credit": "新华社记者 庞兴雷",
+        "sourcePage": "https://www2.xinhuanet.com/politics/20261228/ac2cc3b5181b4316a48e48e3594f34de/c.html",
+        "retrievedFrom": "https://www2.xinhuanet.com/politics/20261228/ac2cc3b5181b4316a48e48e3594f34de/B95r9YMwJrNc2zIu.jpg",
+        "retrievedAt": "2026-12-29T09:05:25+08:00",
+        "file": "2026-12-29/morning-2-04.webp"
+      },
+      "id": "2026-12-29-2-morning-04",
+      "rank": 4,
+      "tier": "send"
+    },
+    {
+      "kickerEn": "Mistral security",
+      "region": "海外",
+      "headline": "Mistral确认部分Vibe云端沙箱曾遭入侵，已撤销相关凭据",
+      "standfirst": "法国AI公司确认受影响的隔离工作环境已停用，并通知相关客户。",
+      "paragraphs": [
+        "Mistral在12月27日公开确认，11月的一起安全事件影响了有限数量的云端沙箱。沙箱是开发者让AI编码智能体运行代码、处理项目数据的独立虚拟环境。公司表示事件在数小时内得到控制，受影响的凭据已撤销，相关沙箱已停用，并向客户发出通知。BleepingComputer向公司核实，部分源代码和会话历史存在潜在暴露风险，但Mistral无法确认攻击者实际复制了哪些数据。这说明远程编码环境与其他云端工作区一样，需要隔离权限、管理凭据和保留可核查记录。"
+      ],
+      "whyItMatters": "越来越多用户把代码、文件和工作任务交给AI智能体，云端安全已成为直接影响个人工作的风险。",
+      "caveats": [
+        "潜在暴露不等于已证实全部代码被窃取；没有公开受影响客户的完整数量。"
+      ],
+      "figures": [],
+      "publishedAt": "2026-12-28T07:58:00+08:00",
+      "publishedAtNote": "Reuters 12月27日23:58 UTC报道，折算北京时间12月28日07:58；事件发生于11月。",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/",
+          "role": "secondary"
+        },
+        {
+          "name": "AFP / Le Figaro",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/ia-incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-20261227",
+          "role": "secondary"
+        },
+        {
+          "name": "Mistral Vibe 官方介绍",
+          "url": "https://mistral.ai/news/vibe-remote-agents-mistral-medium-3-5/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-29/morning-2-05.webp",
+        "alt": "资料图｜Mistral官方Vibe远程智能体产品品牌图，非入侵现场",
+        "credit": "Mistral AI（资料图）",
+        "sourcePage": "https://mistral.ai/news/vibe-remote-agents-mistral-medium-3-5/",
+        "retrievedFrom": "https://mistral.ai/cms-media/api/media/file/Thumbnail-Model-Medium.jpg",
+        "retrievedAt": "2026-12-28T09:08:04+08:00"
+      },
+      "id": "2026-12-29-2-morning-05",
+      "rank": 5,
+      "tier": "send"
+    },
+    {
+      "kickerEn": "AI mathematics",
+      "region": "海外",
+      "headline": "OpenAI强BSD猜想形式化证明获独立机检，18108模块零编译错误",
+      "standfirst": "滑铁卢大学数学家更新了对OpenAI数学材料的独立机器验证结果。",
+      "paragraphs": [
+        "OpenAI于12月27日公开八份数学手稿及Lean形式化材料，声称证明包括强BSD猜想在内的一系列命题。12月29日北京时间08:55，数学家Michael Rubinstein的独立验证页面显示，18108个Lean模块已完成编译且没有错误，11个挑战与解答导出对通过指定版本的比较检查。页面同时列明仍有核验流程在运行。机器可验证给定形式化命题是否从标准公理推出，但数学家还需要检查这些定义是否忠实表达原来的猜想，以及证明体系的其他环节是否成立。这一步不能省略。"
+      ],
+      "whyItMatters": "AI数学研究正在从展示答案转向提供可独立检查的证明材料。",
+      "caveats": [
+        "尚不能称数学界已认可或千禧年大奖已经授予；人类数学审查仍必要。"
+      ],
+      "figures": [
+        "8份手稿",
+        "18,108个模块编译零错误",
+        "11/11指定比较检查通过"
+      ],
+      "publishedAt": "2026-12-29T08:55:00+08:00",
+      "publishedAtNote": "Rubinstein独立机检页面12月29日00:55 UTC更新，即北京时间08:55。",
+      "sources": [
+        {
+          "name": "Michael Rubinstein 独立核验",
+          "url": "https://www.math.uwaterloo.ca/~mrubinst/openai_bsd/",
+          "role": "primary"
+        },
+        {
+          "name": "OpenAI 数学仓库 PR #11",
+          "url": "https://github.com/openai/math/pull/11",
+          "role": "secondary"
+        },
+        {
+          "name": "Clay Mathematics Institute",
+          "url": "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-29/morning-2-06.webp",
+        "alt": "资料图｜克雷数学研究所BSD猜想介绍页所载历史人物合影",
+        "credit": "Clay Mathematics Institute（资料图）",
+        "sourcePage": "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/",
+        "retrievedFrom": "https://www.claymath.org/wp-content/uploads/2022/05/birch-s-d2-e1653647903330.jpg",
+        "retrievedAt": "2026-12-28T09:08:04+08:00"
+      },
+      "id": "2026-12-29-2-morning-06",
+      "rank": 6,
+      "tier": "send"
+    },
+    {
+      "kickerEn": "XPeng Turing",
+      "region": "国内",
+      "headline": "小鹏极睿智芯首次亮相，750 TOPS图灵芯片拓展重载运输",
+      "standfirst": "小鹏正式宣布芯片业务与两家产业伙伴达成三方合作。",
+      "paragraphs": [
+        "12月28日，小鹏集团公布旗下极睿智芯与斯年智驾、均联智行签署战略合作框架协议。各方拟开发面向重载运输和工业作业的计算控制平台，并首先在干线物流、封闭环境等场景推进商业部署。根据小鹏官方介绍，图灵芯片单颗有效算力为750 TOPS，即每秒可执行约750万亿次特定运算，并支持在设备端运行最高300亿参数的模型。极睿智芯负责算力平台，另外两方分别负责软硬件工程交付与具体场景验证。这表明车企积累的AI芯片能力开始向更多外部产业应用延伸。"
+      ],
+      "whyItMatters": "汽车公司的本地计算芯片未来可能出现在物流装备及工业机器人，而不局限于乘用车。",
+      "caveats": [
+        "签约属于框架协议，新增场景尚未证明批量交付或真实运营表现。"
+      ],
+      "figures": [
+        "750 TOPS（厂商口径）",
+        "端侧最高300亿参数模型"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "小鹏汽车官方12月28日新闻稿，未标具体发布时间。",
+      "sources": [
+        {
+          "name": "小鹏汽车官方",
+          "url": "https://www.xiaopeng.com/news/company_news/5635.html",
+          "role": "primary"
+        },
+        {
+          "name": "财联社",
+          "url": "https://www.cls.cn/detail/2573940",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://m.ithome.com/mip/html/1048293.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "上海证券报",
+          "url": "https://finance.sina.com.cn/roll/2026-12-28/doc-inkfsnqk6027695.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "alt": "三方战略合作签约仪式，企业代表手持协议",
+        "credit": "小鹏汽车官方",
+        "sourcePage": "https://www.xiaopeng.com/news/company_news/5635.html",
+        "retrievedFrom": "https://xps01.xiaopeng.com/cms/content/pic/2026/12-28/10-57-020672-1951956349.jpg",
+        "retrievedAt": "2026-12-29T09:05:25+08:00",
+        "file": "2026-12-29/morning-2-07.webp"
+      },
+      "id": "2026-12-29-2-morning-07",
+      "rank": 7,
+      "tier": "alternate"
+    },
+    {
+      "kickerEn": "Robot tea shop",
+      "region": "国内",
+      "headline": "优必选携手茉莉奶白开设深圳机器人茶饮旗舰店，三台机械臂制茶",
+      "standfirst": "人形机器人从展台演示走到真实营业的消费门店。",
+      "paragraphs": [
+        "12月28日，优必选与茶饮品牌茉莉奶白在深圳开设具身智能机器人旗舰店。店内多种机器人承担不同任务：Walker C1用于迎宾和导览，U1 Pro提供交互，Cruzr负责导引，三台机械臂参与标准化制作饮品。现场仍有人类员工承担基本出杯等工作，并非完全无人经营。实体门店的意义在于顾客互动及操作流程会持续产生现实使用数据，让机器人团队可以根据真实运营情况调整部署方案。茶饮门店是否能将这种模式复制到更多地点，仍取决于设备成本、维护效率、产出稳定性与顾客体验。"
+      ],
+      "whyItMatters": "具身智能开始面对日常经营的现实检验，而不只是发布会展示。",
+      "caveats": [
+        "首店营业不等于模式已规模盈利，也未公开完整运营成本及吞吐量。"
+      ],
+      "figures": [
+        "3台机械臂参与制作"
+      ],
+      "publishedAt": "2026-12-28T12:06:00+08:00",
+      "publishedAtNote": "36氪记者黄楠12月28日12:06原发，北京时间。",
+      "sources": [
+        {
+          "name": "36氪（黄楠）",
+          "url": "https://eu.36kr.com/zh/p/4131369112790528",
+          "role": "primary"
+        },
+        {
+          "name": "扬子晚报",
+          "url": "https://www.yzwb.net/news/sh/202612/t20261228_426767.html",
+          "role": "secondary"
+        },
+        {
+          "name": "北京商报",
+          "url": "https://finance.eastmoney.com/a/202612283965532247.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "alt": "旗舰店内Walker C1与机械臂提供服务",
+        "credit": "企业提供图片 / 36氪",
+        "sourcePage": "https://eu.36kr.com/zh/p/4131369112790528",
+        "retrievedFrom": "https://img.36krcdn.com/hsossms/20261228/v2_14c614a294fa4a9bb8dcad80ddb43bbd%406022551_oswg351870oswg638oswg426_img_png?x-oss-process=image%2Fquality%2Cq_100%2Fformat%2Cjpg%2Finterlace%2C1",
+        "retrievedAt": "2026-12-29T09:05:25+08:00",
+        "file": "2026-12-29/morning-2-08.webp"
+      },
+      "id": "2026-12-29-2-morning-08",
+      "rank": 8,
+      "tier": "alternate"
+    },
+    {
+      "kickerEn": "Hunyuan Hypa",
+      "region": "国内",
+      "headline": "腾讯混元发布Hypa，仿真机器人操作成功率从34%升至64.7%",
+      "standfirst": "腾讯探索让现有通用智能体在真实世界任务中发挥作用。",
+      "paragraphs": [
+        "12月28日腾讯混元公布物理世界智能体Hypa及面向机器人操作的Hy4-Hypa模型。研究方向是把原本用于代码和数字工具的推理、规划、观察与执行能力迁移到机器人，而非从头建立完全割裂的系统。团队将通用智能体交互轨迹与机器人操作轨迹结合训练。在两项双臂桌面操作仿真基准中，官方报告平均成功率由34%提高至64.7%，每个任务的词元成本从1.28美元降至0.52美元。另外，不曾针对移动单臂厨房场景训练的模型也在仿真中有一定提升。"
+      ],
+      "whyItMatters": "未来开发一个智能体可能既能处理数字任务，也能与多种机器人进行交互。",
+      "caveats": [
+        "所有引用的成功率均是腾讯公布的仿真测试，真实机器人上的表现仍待验证。"
+      ],
+      "figures": [
+        "34.0%→64.7%仿真任务成功率",
+        "1.28→0.52美元单任务成本"
+      ],
+      "publishedAt": "2026-12-28T22:47:01+08:00",
+      "publishedAtNote": "IT之家12月28日22:47:01，北京时间。",
+      "sources": [
+        {
+          "name": "腾讯混元研究",
+          "url": "https://hy.tencent.com/research/hypa?langVersion=zh",
+          "role": "primary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/048/787.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "新浪科技",
+          "url": "https://finance.sina.com.cn/tech/digi/2026-12-28/doc-inkftcmz0192799.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-29/morning-2-09.png",
+        "alt": "腾讯混元 Hypa：Scaling Agent into Physical Worlds",
+        "credit": "Tencent Hy / 新浪科技",
+        "sourcePage": "https://finance.sina.com.cn/tech/digi/2026-12-28/doc-inkftcmz0192799.shtml",
+        "retrievedFrom": "https://n.sinaimg.cn/spider20261228/398/w778h420/20261228/29ef-4d6751112aeff7861a96138897937d78.png",
+        "retrievedAt": "2026-12-29T08:05:00+08:00"
+      },
+      "id": "2026-12-29-2-morning-09",
+      "rank": 9,
+      "tier": "alternate"
+    },
+    {
+      "kickerEn": "China bank security",
+      "region": "国内",
+      "headline": "路透：工农建三大国有银行拟将2027年网络安全开支增10%至15%",
+      "standfirst": "中国大型银行为应对AI辅助攻击与下一代加密需求，正计划扩大安全预算。",
+      "paragraphs": [
+        "路透社12月28日援引三名知情人士报道，工商银行、农业银行和建设银行拟在2027年将网络安全预算提高约10%至15%，用于系统升级、权限控制及抗量子加密试点。报道还指出，有一家未具名的大型股份制银行计划从较低的基数增加逾50%的AI相关安全预算。这与近期金融机构面临更多自动化攻击、加密体系面临长期更换成本有关，不能简单归为单一厂商的商业订单。银行在采用AI提高办公和服务效率的同时，必须持续投入基础防护和运维。"
+      ],
+      "whyItMatters": "当AI降低网络攻击成本，防御开支也可能增长，企业不能只看生产力节省。",
+      "caveats": [
+        "预算计划来自匿名知情人士，相关银行及监管机构未正式公布最终预算。"
+      ],
+      "figures": [
+        "三大国有银行拟增10%–15%",
+        "一家股份行相关安全预算拟增逾50%"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Reuters 12月28日独家报道；未采用未核准的钟点。",
+      "sources": [
+        {
+          "name": "Reuters 原发",
+          "url": "https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters 全球银行独立专题",
+          "url": "https://www.reuters.com/legal/government/global-banks-focusing-tech-resources-on-cyber-defenses-ai-fuels-hacking-threats-2026-12-28/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "路透转载照片是中国国旗与北京城市建筑，并非三家银行现场或相关官方照片，避免误配。"
+      },
+      "id": "2026-12-29-2-morning-10",
+      "rank": 10,
+      "tier": "alternate"
+    }
+  ]
+}
