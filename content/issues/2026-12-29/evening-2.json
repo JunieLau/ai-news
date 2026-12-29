@@ -1,0 +1,415 @@
+{
+  "issueDate": "2026-12-29",
+  "edition": "evening",
+  "sequence": 2,
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-29T20:35:00+08:00",
+  "retrievedThrough": "2026-12-29T20:25:00+08:00",
+  "slot": "20:00",
+  "slotNote": "12月29日20:00档电影晚报第二期。当天第一期已发布，本期另发，不覆盖第一期。优先近24小时，回看至12月27日20:20。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "10条新闻，5条主推。Sony下架AI《鬼灭之刃》同人片、刷屏的《唐宋好声音》、Garfield邀请OpenAI员工观影，以及AI短剧的赚钱账和抖音治理执行。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-29-2-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "SONY TAKEDOWN",
+      "headline": "Sony下架103分钟AI《鬼灭之刃》同人片，创作者承认借用了别人的角色",
+      "standfirst": "下架前X原帖浏览超过1700万。创作者说有点刺痛，但责任在自己。",
+      "paragraphs": [
+        "Sony Music Entertainment Japan以版权为由，使创作者Ezjie的103分钟AI《鬼灭之刃》同人片从YouTube下架，X上的版本也被停用。YouTube通知写明投诉方为Sony Music Entertainment (Japan) Inc.。",
+        "Ezjie在12月29日03:06回应，称连续五天和一笔自己的钱之后下架有点刺痛，但「I borrowed a world and characters that aren't mine, so that's completely on me」。影片改编漫画结局「日出倒计时」，官方动画尚未改编这一段。他此前称独自制作约5天，生成1,519个片段。"
+      ],
+      "whyItMatters": "一部靠粉丝传播的AI长片被权利方拿下，创作者也公开认责。这会直接影响同类同人改编还能不能继续挂在平台上。",
+      "figures": [
+        "片长103分钟；约5天；1,519个片段；下架前X浏览超过1,700万。Variety写约2,000美元积分。"
+      ],
+      "caveats": [
+        "12月27日晚报已报影片发布。本期只写Sony下架和创作者回应。Sony未立即回应Variety置评请求。"
+      ],
+      "publishedAt": "2026-12-29T03:06:31+08:00",
+      "publishedAtNote": "Ezjie回应帖2026-12-28T19:06:31Z，合12月29日03:06 Asia/Shanghai。Variety为12月28日11:34 PT。",
+      "sources": [
+        {
+          "name": "Ezjie 下架说明",
+          "url": "https://x.com/Ezjie2/status/2137626265913905273",
+          "role": "primary"
+        },
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/film/news/sony-pictures-takes-down-demon-slayer-ai-fan-movie-1236985222/",
+          "role": "secondary"
+        },
+        {
+          "name": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/culture/2026/12/29/entertainment-news/sony-demon-slayer-ai-movie/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-29/evening-2-01.jpg",
+        "alt": "日式房间里一把收在布套中的刀靠墙，门外是樱花庭院。",
+        "credit": "Ezjie 下架说明帖视频封面帧",
+        "sourcePage": "https://x.com/Ezjie2/status/2137626265913905273",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2137620769886650368/img/b6xhgKAzvrV7xHQ4.jpg",
+        "retrievedAt": "2026-12-29T12:25:00Z"
+      }
+    },
+    {
+      "id": "2026-12-29-2-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "TANG SONG AI VIDEO",
+      "headline": "六神磊磊的AI视频《唐宋好声音》刷屏，把诗词做成说唱和摇滚",
+      "standfirst": "上观评论称这两天刷屏朋友圈，收束句是「唐宋不老，因为你还在听」。",
+      "paragraphs": [
+        "上观新闻12月28日20:51刊发评论，称知名自媒体人六神磊磊用AI制作的视频《唐宋好声音》这两天刷屏朋友圈。视频让唐宋名家在AI生成的舞台上唱摇滚，把「海内存知己」做成说唱节奏。",
+        "评论认为，这条视频传播靠的是创作者对诗词的理解，而不是单纯堆视觉奇观，并用说唱、摇滚和演唱会形式降低古典诗词的距离感。"
+      ],
+      "whyItMatters": "这是普通人会转发讨论的AI视频，讨论点落在传统文化能不能被AI重新讲给年轻人听。",
+      "figures": [
+        "未见可核对的官方播放量。"
+      ],
+      "caveats": [
+        "播放量未核实，不写入数字。搜狐同日标题提到六神磊磊称写词花了2天，访谈正文未打开，不采用其中细节。"
+      ],
+      "publishedAt": "2026-12-28T20:51:00+08:00",
+      "publishedAtNote": "上观新闻标注2026-12-28 20:51。网易转载标注2026-12-29 10:03。",
+      "sources": [
+        {
+          "name": "上观新闻",
+          "url": "https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1238643",
+          "role": "primary"
+        },
+        {
+          "name": "网易转载上观",
+          "url": "https://www.163.com/dy/article/LFAD04AH055040N3.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-29/evening-2-02.jpg",
+        "alt": "古装人物在舞台上合影，字幕写着「唐宋不老，因为你还在听」。",
+        "credit": "上观评论配图，视频截图，经网易转载页",
+        "sourcePage": "https://www.163.com/dy/article/LFAD04AH055040N3.html",
+        "retrievedFrom": "https://dingyue.ws.126.net/2026/1229/059b04a0j00tqsail001xd000p000dzg.jpg",
+        "retrievedAt": "2026-12-29T12:25:00Z"
+      }
+    },
+    {
+      "id": "2026-12-29-2-evening-03",
+      "rank": 3,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "MAGI-2 OPEN WEIGHTS",
+      "headline": "MAGI-2开放权重，Higgsfield同时推出仅限其平台的MAGI-2.5",
+      "standfirst": "权重可下载，但许可仅限非商业使用，本地运行需要8张高显存GPU。",
+      "paragraphs": [
+        "Higgsfield在12月29日00:00发帖称，MAGI-2已完全开源，权重可在发布当日下载，MAGI-2.5则仅在Higgsfield上线。帖文称MAGI-2约480B参数。",
+        "SandBase同日说明，权重和推理代码公开，但适用仅限非商业使用的社区许可；营利组织即使只做内部评估，也需要另行书面许可。bf16 transformer约965 GB，官方配置为8张约240 GB显存的GPU。Higgsfield随后发布后训练模型MAGI-2 Pro，并称其开放权重即将到来。"
+      ],
+      "whyItMatters": "前沿视频模型的权重公开，但硬件和许可门槛决定多数创作者仍只能通过托管平台使用。",
+      "figures": [
+        "约480B/482B参数；transformer约965 GB；8张约240 GB显存GPU；Higgsfield称71,000+盲投后其Video Arena排第4。"
+      ],
+      "caveats": [
+        "「开源」不等于可自由商用。参数写法在帖文中为480B，说明文章写482B。"
+      ],
+      "publishedAt": "2026-12-29T00:00:00+08:00",
+      "publishedAtNote": "Higgsfield帖2026-12-28T16:00:00Z，合12月29日00:00 Asia/Shanghai。",
+      "sources": [
+        {
+          "name": "Higgsfield 开源帖",
+          "url": "https://x.com/higgsfield/status/2137579325780271563",
+          "role": "primary"
+        },
+        {
+          "name": "SandBase 权重与许可说明",
+          "url": "https://www.sandbase.ai/blog/magi-2-open-weights-hardware-license-2026/",
+          "role": "secondary"
+        },
+        {
+          "name": "Higgsfield MAGI-2 Pro",
+          "url": "https://x.com/higgsfield_ai/status/2137721918732337594",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-29/evening-2-03.jpg",
+        "alt": "网球选手在蓝色球场上救球，画面一侧有MAGI字样。",
+        "credit": "Higgsfield 开源公告帖视频封面帧",
+        "sourcePage": "https://x.com/higgsfield/status/2137579325780271563",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2137578818789576705/img/uaTzMcQE5BOUm_sg.jpg",
+        "retrievedAt": "2026-12-29T12:25:00Z"
+      }
+    },
+    {
+      "id": "2026-12-29-2-evening-04",
+      "rank": 4,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "HIGGSFIELD MCP 3.0",
+      "headline": "Higgsfield MCP 3.0可在Claude对话里做影片、游戏和音乐",
+      "standfirst": "从剧本、照片或想法开始，用斜杠命令调用动画、3D、Roblox和声音。",
+      "paragraphs": [
+        "Higgsfield在12月28日02:02发布MCP 3.0，称可在Claude对话中制作影片、游戏和音乐。/anime把剧本做成长篇动画，/3d从照片生成3D模型，/use-roblox搭建Roblox游戏，/music和/sfx加入声音。",
+        "AlphaSignal补充，同一连接器也可用于ChatGPT、Cursor、Claude Code和Codex。渲染仍消耗Higgsfield积分。"
+      ],
+      "whyItMatters": "视频和动画生成被放进聊天工具，创作者可以不离开对话就调用生成流程。",
+      "figures": [
+        "官方帖浏览约1,939,236，点赞约4,498。"
+      ],
+      "caveats": [
+        "互动数为12月29日晚读取。功能描述来自官方帖和AlphaSignal，未逐项实测。"
+      ],
+      "publishedAt": "2026-12-28T02:02:36+08:00",
+      "publishedAtNote": "X created_at 2026-12-27T18:02:36Z，合12月28日02:02 Asia/Shanghai。",
+      "sources": [
+        {
+          "name": "Higgsfield MCP 3.0 官方帖",
+          "url": "https://x.com/higgsfield_ai/status/2137247790925578361",
+          "role": "primary"
+        },
+        {
+          "name": "AlphaSignal",
+          "url": "https://alphasignal.ai/news/higgsfield-brings-anime-3d-and-roblox-generation-directly-into-claude",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-29/evening-2-04.jpg",
+        "alt": "一架飞行器在蓝天中解体，零件向外散开。",
+        "credit": "Higgsfield MCP 3.0 官方帖视频封面帧",
+        "sourcePage": "https://x.com/higgsfield_ai/status/2137247790925578361",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2137247551527276544/img/BFKQpkU_IbRJtRr7.jpg",
+        "retrievedAt": "2026-12-29T12:25:00Z"
+      }
+    },
+    {
+      "id": "2026-12-29-2-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "ARTIFICIAL SCREENING",
+      "headline": "Andrew Garfield邀请OpenAI员工观看影片《Artificial》",
+      "standfirst": "发行方Neon发布邀请视频。放映定于1月4日旧金山AMC Metreon。",
+      "paragraphs": [
+        "Business Insider报道，发行方Neon在X发布视频，由饰演Sam Altman的Andrew Garfield和编剧Simon Rich邀请AI从业者、尤其是OpenAI员工来看《Artificial》并交流。",
+        "视频说明放映时间为1月4日18:30，地点是旧金山AMC Metreon。报道指出预告和影评显示影片对Altman并不友善。OpenAI发言人未回应置评请求。这是关于OpenAI的真人电影，不是AI生成影片。"
+      ],
+      "whyItMatters": "片方主动把一部讽刺OpenAI负责人的电影送到对方员工面前，名人邀约本身就会引发讨论。",
+      "figures": [
+        "放映：1月4日18:30，旧金山AMC Metreon。BI称片长约两个半小时。"
+      ],
+      "caveats": [
+        "12月25日晚报已报Amazon放弃发行。本期新事实是片方点名邀请OpenAI员工观影。"
+      ],
+      "publishedAt": "2026-12-29T05:00:12+08:00",
+      "publishedAtNote": "Business Insider 2026-12-28T21:00:12Z，合12月29日05:00 Asia/Shanghai。",
+      "sources": [
+        {
+          "name": "Business Insider",
+          "url": "https://www.businessinsider.com/openai-artificial-movie-sam-altman-andrew-garfield-invites-employees-screening-2026-12",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-29/evening-2-05.jpg",
+        "alt": "Andrew Garfield与Sam Altman的照片并置。",
+        "credit": "Business Insider 报道配图，Getty Images",
+        "sourcePage": "https://www.businessinsider.com/openai-artificial-movie-sam-altman-andrew-garfield-invites-employees-screening-2026-12",
+        "retrievedFrom": "https://i.insider.com/6b32c4be0d57e526fdfcf23f?width=1200&format=jpeg",
+        "retrievedAt": "2026-12-29T12:25:00Z"
+      }
+    },
+    {
+      "id": "2026-12-29-2-evening-06",
+      "rank": 6,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "BERLINALE AI",
+      "headline": "柏林电影节主席Tricia Tuttle说，整场AI戏看起来像电子游戏",
+      "standfirst": "她说电影节原则上不反对AI，但担心就业和新导演的成长机会。",
+      "paragraphs": [
+        "柏林国际电影节主席Tricia Tuttle在第77届开幕前接受dpa采访。她说自己看过很多糟糕的AI用法。小的实际修补若不打断叙事还可以接受，但整场戏用AI会显得奇怪，「It feels like you're in a video game.」",
+        "她表示，如果AI能降低成本并帮助导演实现艺术构想，电影节不会本能排斥。她担心的是就业，以及刚入行、需要积累经验的新导演。投稿不要求具体说明如何使用AI，但要说明是否使用。第77届于2027年2月10日至21日举行。"
+      ],
+      "whyItMatters": "主要电影节负责人公开评价AI场面的观感，并说明投稿仍要申报是否使用AI。",
+      "figures": [
+        "第77届柏林电影节：2027年2月10日至21日。连续第二年询问投稿是否使用AI。"
+      ],
+      "caveats": [
+        "这是采访表态，不是新的参赛禁令。"
+      ],
+      "publishedAt": "2026-12-29T19:46:31+08:00",
+      "publishedAtNote": "dpa标注29.12.2026 12:46，页面结构化时间为2026-12-29T12:46:31+01:00，合19:46 Asia/Shanghai。",
+      "sources": [
+        {
+          "name": "dpa international",
+          "url": "https://dpa-international.com/culture-and-science/urn:newsml:dpa.com:20090101:261229-930-214079/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "dpa原文页未找到可核实的事件照片或人物照片，故不填充。"
+      }
+    },
+    {
+      "id": "2026-12-29-2-evening-07",
+      "rank": 7,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "AI DRAMA MONEY",
+      "headline": "第一财经年度观察：约90%的AI短剧不赚钱，收益更多流向投流和IP",
+      "standfirst": "制作门槛下降后，投流和优质IP成为更高的门槛。",
+      "paragraphs": [
+        "第一财经年度观察《别被「一夜暴富」骗了：AI短剧的钱到底被谁赚走了？》写到，几千块成本、一台电脑就能入局的故事被放大，但报道称90%的AI短剧不赚钱。大量普通创作者没有赚到钱。",
+        "华福商社首席姚婧称，头部机构整体收入里大约70%用于投流。文章认为赚钱机会集中在上游IP和下游流量，中间制作方机会最低。普通网文IP约1万至3万元，顶级IP10万元起。"
+      ],
+      "whyItMatters": "它直接回答普通人关心的问题：AI短剧成本降了，钱是不是落到做剧的人手里。",
+      "figures": [
+        "约90%的AI短剧不赚钱；一季度全国上线AI短剧12.2万部；头部机构收入约70%用于投流。"
+      ],
+      "caveats": [
+        "第一财经原页本次未能打开。正文依据同题转载页，转载页标注2026-12-29 18:11:53；Google News列出的第一财经时间为12月29日17:11。90%是报道判断，不是逐部审计。"
+      ],
+      "publishedAt": "2026-12-29T17:11:26+08:00",
+      "publishedAtNote": "Google News列出第一财经2026-12-29 09:11:26 GMT，合17:11 Asia/Shanghai。",
+      "sources": [
+        {
+          "name": "第一财经年度观察转载",
+          "url": "https://www.jinguxun.com/article/news/11330383",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "转载页封面标注为AI生成，不采用；未找到其他合格新闻照片。"
+      }
+    },
+    {
+      "id": "2026-12-29-2-evening-08",
+      "rank": 8,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "DOUYIN AI DRAMA RULES",
+      "headline": "抖音同质化AI剧治理12月28日起执行，关联主体纳入连带处罚",
+      "standfirst": "平台向符合判定标准的账号发出首批治理站内信。",
+      "paragraphs": [
+        "证券日报报道，抖音集团短剧创作者中心的《同质化AI剧治理公告》于12月28日进入执行阶段，平台向符合判定标准的账号发出首批治理站内信。",
+        "公告限制严重同质化内容集中账号的当月AI短剧上新数量，并把关联主体和关联账号纳入识别范围，禁止换主体、换号规避。DataEye研究院总监刘尊称，不少团队现在需要预留一个月审核周期。"
+      ],
+      "whyItMatters": "治理从公告变成执行后，靠矩阵铺号批量上线的制作方式会直接受限。",
+      "figures": [
+        "红果热播榜前100名中，剧名带「重生」「穿越」的作品从11月14日的10部降至12月14日的0部。刘尊估计2027年月度上新或回落至5万部左右。"
+      ],
+      "caveats": [
+        "12月26日晚报已报公告发布。本期新事实是12月28日进入执行、首批站内信发出。榜单变化统计截至12月14日，早于本次执行。"
+      ],
+      "publishedAt": "2026-12-29T12:02:00+08:00",
+      "publishedAtNote": "新浪财经转载证券日报，标注2026年12月29日12:02。",
+      "sources": [
+        {
+          "name": "证券日报，新浪财经转载",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfumfs1907617.shtml",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "转载页未见对应事件照片，故不填充。"
+      }
+    },
+    {
+      "id": "2026-12-29-2-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "JIA ZHANGKE",
+      "headline": "贾樟柯支持红果AI公益短剧创作大赛，称不必等条件成熟",
+      "standfirst": "页面描述称他主张技术只是辅助，核心在于人物和情感。",
+      "paragraphs": [
+        "新浪页面12月28日转述，导演贾樟柯支持红果AI公益短剧创作大赛，主张技术只是辅助，核心在于人物和情感，鼓励用AI记录生活里的善意，不必等待条件成熟。",
+        "页面展示的正文片段写到，他在此前说自己在看红果之后，继续思考短剧为何走进很多人的生活。后文在页面上被截断。大赛本身于12月23日启动，设置200万元现金奖励。"
+      ],
+      "whyItMatters": "知名导演公开鼓励普通人用AI拍短剧，会带动平台活动之外的讨论。",
+      "figures": [
+        "大赛现金奖励200万元，12月23日启动。"
+      ],
+      "caveats": [
+        "完整原话在抓取页面中被截断。表述依据页面标题、描述和可见片段，不补写未见原文。"
+      ],
+      "publishedAt": "2026-12-28T10:00:40+08:00",
+      "publishedAtNote": "页面内相关帖时间2026-12-28 10:00:40。新浪页面标注12.28 10:59。",
+      "sources": [
+        {
+          "name": "新浪新闻转述",
+          "url": "https://www.sina.cn/news/detail/5381054246424060.html",
+          "role": "primary"
+        },
+        {
+          "name": "新浪娱乐转述",
+          "url": "https://k.sina.cn/article_3946228785_eb36ac31040022f7u.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-29/evening-2-09.jpg",
+        "alt": "贾樟柯坐在书架前，一手托着下巴。",
+        "credit": "新浪娱乐转述页配图",
+        "sourcePage": "https://k.sina.cn/article_3946228785_eb36ac31040022f7u.html",
+        "retrievedFrom": "https://n.sinaimg.cn/sinakd/sni/678/w844h634/20261228/cc99-1065d0c8e9693800484519a8d9fbec3c.jpg",
+        "retrievedAt": "2026-12-29T12:25:00Z"
+      }
+    },
+    {
+      "id": "2026-12-29-2-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "SEEDANCE 2.6 TEST",
+      "headline": "36氪测评：Seedance 2.6完整版比Flash贵160%，家庭文戏未必需要完整版",
+      "standfirst": "同一场15秒母女戏里，测评认为更贵的完整版没有明显优势。",
+      "paragraphs": [
+        "36氪AI测评比较字节跳动Seedance 2.6完整版与Flash，测试一场以母女关系为核心的15秒家庭戏。测评认为完整版表演自然克制，Flash主动加入反应镜头，放大母亲欲言又止的神情。",
+        "测评整理了抖音、B站和小红书共4,258条公开主评论，筛出230条直接提及2.6的讨论。其中37条涉及价格、积分与性价比。"
+      ],
+      "whyItMatters": "创作者开始按镜头类型决定要不要为更贵的版本付钱，而不只比较样片观感。",
+      "figures": [
+        "完整版比Flash贵160%；4,258条公开主评论；230条核心讨论中37条涉及价格，占16.1%。"
+      ],
+      "caveats": [
+        "这是媒体测评，不是模型新发布。结论限于这次家庭文戏测试。"
+      ],
+      "publishedAt": "2026-12-29T18:29:12+08:00",
+      "publishedAtNote": "网易订阅转载36氪，标注2026-12-29 18:29:12。",
+      "sources": [
+        {
+          "name": "36氪测评，网易转载",
+          "url": "https://www.163.com/dy/article/LFB9U07L05118DFD.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-29/evening-2-10.jpg",
+        "alt": "Seedance 2.6测评封面，宇航员漂浮在地球与碎石之间。",
+        "credit": "36氪测评封面，网易转载页",
+        "sourcePage": "https://www.163.com/dy/article/LFB9U07L05118DFD.html",
+        "retrievedFrom": "https://dingyue.ws.126.net/2026/1229/9945b0c6j00tqsy2j0013d000p000ang.jpg",
+        "retrievedAt": "2026-12-29T12:25:00Z"
+      }
+    }
+  ]
+}
