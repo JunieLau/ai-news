@@ -1,0 +1,413 @@
+{
+  "issueDate": "2026-12-29",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-29T08:20:00+08:00",
+  "retrievedThrough": "2026-12-29T08:10:00+08:00",
+  "slot": "10:00",
+  "slotNote": "北京时间08:00档启动，实际截稿见 retrievedThrough。",
+  "title": "AI新闻速报",
+  "editorsNote": "12月29日综合早报；10条（海外5条、国内5条），4条建议发送。正文已按网站规范精简。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-29-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "China AI law",
+      "headline": "《人工智能法（草案）》提请全国人大常委会初次审议，共6章81条",
+      "standfirst": "新华社报道，《中华人民共和国人工智能法（草案）》12月28日提请十四届全国人大常委会第二十六次会议初次审议。",
+      "paragraphs": [
+        "草案是我国人工智能领域的基础性、综合性立法，从发展、治理和国际合作等方面作出规定，并为各行业应用预留制度空间。",
+        "草案提出建立国家人工智能协调机制，构建覆盖全生命周期的安全风险防治体系，建立分级分类治理机制，并对关键人工智能的治理作出特别规定。对不履行安全义务、导致安全风险或严重后果，以及危害人工智能自身安全等行为，草案明确法律责任。"
+      ],
+      "whyItMatters": "这是中国首部综合性人工智能法进入全国人大常委会审议程序，将影响国内研发、应用和安全责任的基本规则。",
+      "figures": [
+        "共6章81条"
+      ],
+      "caveats": [
+        "这是初次审议，草案文本全文和“关键人工智能”的具体范围尚未在新华社通稿中公布。"
+      ],
+      "publishedAt": "2026-12-28T10:09:09+08:00",
+      "publishedAtNote": "新华网页面标注 2026-12-28 10:09:09。",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+          "role": "primary"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law",
+          "role": "secondary"
+        },
+        {
+          "name": "联合早报",
+          "url": "https://www.zaobao.com.sg/news/china/story20261228-10212384",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-29/morning-01.webp",
+        "alt": "联合早报报道中国人工智能法草案初审时使用的大型 AI 灯光装置",
+        "credit": "联合早报",
+        "sourcePage": "https://www.zaobao.com.sg/news/china/story20261228-10212384",
+        "retrievedFrom": "https://cassette.sphdigital.com.sg/image/zaobao/16121a475ffaafe0b43baaafd10e0e1c59514aa986249beca6569e4dd3f1b215",
+        "retrievedAt": "2026-12-29T08:05:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-29-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Nvidia chip case",
+      "headline": "新加坡起诉 Megaspeed，成为首个对该公司提起刑事指控的国家",
+      "standfirst": "新加坡周一以涉嫌转移含 Nvidia 芯片的服务器，对 Megaspeed 提出两项与犯罪所得转移相关的指控。",
+      "paragraphs": [
+        "BBC 报道，法院文件称 Megaspeed 与 Aperia International 被指在 2024 年合谋，转移通过犯罪方式取得的计算机服务器。新加坡警方称，相关合谋涉及非法转移 576 台含 Nvidia 芯片的服务器，价值约 1.62 亿美元，接收方是另一家新加坡注册公司 Superphi。",
+        "警方称 Megaspeed 是新加坡这起 Nvidia 芯片调查中第 7 家被起诉的公司，另有 5 人被起诉。美国也在调查 Megaspeed 是否违反出口管制、协助把 Nvidia 芯片运往中国。案件休庭八周。"
+      ],
+      "whyItMatters": "这是 Nvidia 芯片转运丑闻中首次有国家对 Megaspeed 本身提出刑事指控，直接关系到先进 AI 芯片流向中国的执法。",
+      "figures": [
+        "576 台服务器",
+        "约 1.62 亿美元",
+        "第 7 家被起诉公司",
+        "另有 5 人被起诉"
+      ],
+      "caveats": [
+        "指控尚未经审判认定。Megaspeed 律师称，此前送达的传票没有附上指控。"
+      ],
+      "publishedAt": "2026-12-28T11:37:58+08:00",
+      "publishedAtNote": "BBC 页面标注 28 December 2026，未给具体时刻；Google News 收录的 BBC 条目时间为 2026-12-28 03:37:58 GMT，即 11:37（UTC+8）。",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-29/morning-02.jpg",
+        "alt": "Megaspeed International Pte. Ltd. 的公司标识",
+        "credit": "AFP via Getty Images / BBC News",
+        "sourcePage": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+        "retrievedFrom": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+        "retrievedAt": "2026-12-29T08:05:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-29-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Claude Desktop privacy",
+      "headline": "Anthropic 移除 Claude Desktop 中收集设备信息的 Umber Finch 模块",
+      "standfirst": "用户质疑 Claude Desktop 内置设备检测后，Anthropic 表示这是识别账号农场和转售访问的测试，并已关闭该模块。",
+      "paragraphs": [
+        "SiliconANGLE 报道，这个被称作 Umber Finch 的模块据报收集了 130 多项数据，包括国家代码、时区、默认语言和网络配置，并检查是否有程序监听常用于代理的 7890 端口，以及 TPM 和 Secure Boot 设置。模块以加密文件形式存在，由 Anthropic 后端下发解密指令后激活。",
+        "Anthropic 技术人员 Addy Osmani 在 X 上说，该模块用于发现账号农场和转售 Claude 访问的人，只在部分 Claude Desktop 安装上运行，并且没有读取聊天内容。公司当天通过更新，在 Windows、macOS 和 Linux 上关闭该功能。"
+      ],
+      "whyItMatters": "桌面客户端在用户不知情时采集设备信息，触及普通用户对 AI 应用隐私和账号风控边界的讨论。",
+      "figures": [
+        "据报收集 130 多项数据"
+      ],
+      "caveats": [
+        "采集范围主要来自开源工具 LiteLoaderCC 的分析，以及媒体转述；Anthropic 称模块未读取聊天。"
+      ],
+      "publishedAt": "2026-12-29T07:14:00+08:00",
+      "publishedAtNote": "SiliconANGLE 标注 UPDATED 18:14 EST / DECEMBER 28 2026，即 2026-12-29 07:14（UTC+8）。事件在美国时间 12 月 28 日披露并处理。",
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-29/morning-03.png",
+        "alt": "Claude 桌面应用界面",
+        "credit": "Anthropic / SiliconANGLE",
+        "sourcePage": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+        "retrievedFrom": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Claude.png",
+        "retrievedAt": "2026-12-29T08:05:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-29-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "OpenAI finances",
+      "headline": "《金融时报》：OpenAI 第四季度业绩低于内部目标，当季现金消耗 135 亿美元",
+      "standfirst": "《金融时报》周一报道，OpenAI 第四季度业绩低于内部目标，收入增速在夏季之后放缓，投资者要求公司在上市前控制开支。",
+      "paragraphs": [
+        "报道称，OpenAI 在 2026 年夏季达到 500 亿美元年化收入，此后增速放缓；最近一个季度现金消耗为 135 亿美元，同时计划到 2030 年在算力和基础设施上投入约 6000 亿美元。",
+        "据报道，总裁 Greg Brockman 告诉员工，收入增长和运营效率将优先于增加用户数。公司据报瞄准 2027 年上半年上市，投资者质疑其能否支撑超过 1 万亿美元的估值。多家报道称，相关消息公布后 Nebius、CoreWeave 等算力相关股票下跌。"
+      ],
+      "whyItMatters": "OpenAI 的收入和现金消耗直接关系到其上市估值，以及资本市场对 AI 算力开支能否持续的判断。",
+      "figures": [
+        "当季现金消耗 135 亿美元",
+        "夏季年化收入 500 亿美元",
+        "到 2030 年约 6000 亿美元基础设施投入",
+        "估值讨论超过 1 万亿美元"
+      ],
+      "caveats": [
+        "数字来自《金融时报》援引知情人士的报道，OpenAI 未公开完整季度财务。关于明年对外销售自研芯片的说法，目前主要见于转述，未核到《金融时报》原文。"
+      ],
+      "publishedAt": "2026-12-28T22:12:09+08:00",
+      "publishedAtNote": "《金融时报》周一 12 月 28 日报道。Yahoo Finance 跟进稿时间为 2026-12-28 14:12:09 GMT，即 22:12（UTC+8）。",
+      "sources": [
+        {
+          "name": "Technosports 转述 Financial Times",
+          "url": "https://technosports.co.in/openai-q4-results-miss-internal-targets-ft-report/",
+          "role": "primary"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-29/morning-04.png",
+        "alt": "OpenAI 官方网站品牌图",
+        "credit": "OpenAI",
+        "sourcePage": "https://openai.com/",
+        "retrievedFrom": "https://images.ctfassets.net/kftzwdyauwt9/6iFRMxhUWyxFR6zpThf2Am/1f826b5095ca8854064989ecec465049/SEO_Banner_2400x1350_04.png?w=1600&h=900&fit=fill",
+        "retrievedAt": "2026-12-29T08:06:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-29-morning-05",
+      "rank": 5,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Korea public AI",
+      "headline": "韩国总统府：正全力修复政府支持的公共 AI 服务“AI for All”的错误",
+      "standfirst": "韩国总统府高级官员周一表示，政府正全力处理免费公共 AI 服务“AI for All”被用户指出的错误。",
+      "paragraphs": [
+        "这项本月推出的服务由 Kakao、SK Telecom 和 KT 等组成的联合体用国内技术开发，目标是让公众广泛使用 AI 智能体。科学部周日说，模型对 9.11 和 9.9 哪个更大这类简单问题给出了错误答案，也会在通过语音指令拨打电话前，尝试验证用户分享给服务的电话号码。",
+        "总统府 AI 与未来规划高级秘书 Lee Haimin 说，该服务并不打算与包括美国公司在内的全球服务商竞争。一组志愿者正在测试模型，并计划在周三前反馈。"
+      ],
+      "whyItMatters": "韩国把主权 AI 做成面向公众的免费服务后，基础问答错误直接影响这项国家项目的可信度。",
+      "figures": [
+        "志愿者反馈截止周三"
+      ],
+      "caveats": [
+        "官员称过去两周使用情况“不算差”，但没有给出具体数字。"
+      ],
+      "publishedAt": "2026-12-28T18:02:00+08:00",
+      "publishedAtNote": "Khaleej Times 转载 Reuters，页面标注 Mon 28 Dec 2026, 2:02 PM。该报位于阿联酋，按当地时间 UTC+4 换算为 18:02（UTC+8）。",
+      "sources": [
+        {
+          "name": "Khaleej Times / Reuters",
+          "url": "https://www.khaleejtimes.com/business/south-korea-mounts-all-out-efforts-to-fix-errors-in-homegrown-ai-service",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/south-korea-mounts-all-out-efforts-fix-errors-homegrown-ai-service-2026-12-28/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "转载页配图无法下载，且页面图为较早的资料图，未能确认是该事件本身的照片。"
+      }
+    },
+    {
+      "id": "2026-12-29-morning-06",
+      "rank": 6,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Kimi API",
+      "headline": "Kimi K3.2 Flash 的 API 上线开放平台，支持 100 万 token 上下文",
+      "standfirst": "BlockBeats 报道，12 月 28 日 Kimi K3.2 Flash 模型 API 正式上线 Kimi 开放平台。",
+      "paragraphs": [
+        "该 API 支持 low、medium、high、xhigh 和 max 五档推理强度。定价为每百万 token 输入 2 元、输出 8 元，命中缓存的输入为 0.04 元。",
+        "Kimi K3.2 Flash 是月之暗面首款 Flash 模型，拥有 100 万 token 上下文，并原生支持图片和视频输入。报道称，API 在模型发布 6 天后上线，12 月 22 日承诺的模型权重仍未开放。"
+      ],
+      "whyItMatters": "长上下文和较低的缓存命中价格，会影响开发者调用轻量模型做编程和智能体任务的成本。",
+      "figures": [
+        "100 万 token 上下文",
+        "输入每百万 token 2 元",
+        "输出每百万 token 8 元",
+        "缓存命中输入 0.04 元"
+      ],
+      "caveats": [
+        "价格和能力来自平台上线报道。模型本身此前已发布，本条写的是 12 月 28 日 API 上线。"
+      ],
+      "publishedAt": "2026-12-28T22:17:00+08:00",
+      "publishedAtNote": "BlockBeats 页面标注 2026-12-28 22:17。",
+      "sources": [
+        {
+          "name": "BlockBeats",
+          "url": "https://www.theblockbeats.info/flash/385093",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "开放平台首页分享图是 Moonshot AI 欢迎页，不是 K3.2 Flash 发布图；快讯页未能取得该事件配图。"
+      }
+    },
+    {
+      "id": "2026-12-29-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Tencent Hunyuan robotics",
+      "headline": "腾讯混元发布物理世界智能体 Hypa，并训练面向机器人操作的 Hy4-Hypa",
+      "standfirst": "腾讯混元 12 月 28 日公布物理世界智能体研究成果 Hypa，探索把通用 AI 智能体从数字世界扩展到机器人操作。",
+      "paragraphs": [
+        "团队基于 Hy4 基座，混合使用 30 万条通用智能体交互轨迹和 10 万条机器人操作轨迹，训练出 Hy4-Hypa。Hypa 复用 Claude Code、Codex 等编程智能体的运行框架，通过基础接口操控机器人，且不向模型提供仿真器中的精确物体位置。",
+        "腾讯公布的测试称，在两项双臂桌面操作仿真基准中，Hy4-Hypa 的平均任务成功率比原版 Hy4 提升 30.7 个百分点，Token 消耗减少约 66%。在未经针对性训练的移动单臂厨房仿真任务中，整体成功率从 23% 提升至 46%。"
+      ],
+      "whyItMatters": "把已有编程智能体接到机器人上，是降低机器人操作开发门槛的一条路径，但目前结果主要来自仿真。",
+      "figures": [
+        "平均任务成功率提升 30.7 个百分点",
+        "Token 消耗减少约 66%",
+        "厨房仿真成功率从 23% 到 46%"
+      ],
+      "caveats": [
+        "成绩来自腾讯公布的仿真测试。团队表示下一步才推进真实机器人验证。"
+      ],
+      "publishedAt": "2026-12-28T22:47:00+08:00",
+      "publishedAtNote": "新浪科技转载 IT之家，标注 2026年12月28日 22:47。",
+      "sources": [
+        {
+          "name": "新浪科技 / IT之家",
+          "url": "https://finance.sina.com.cn/tech/digi/2026-12-28/doc-inkftcmz0192799.shtml",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-29/morning-07.png",
+        "alt": "腾讯混元 Hypa：Scaling Agent into Physical Worlds",
+        "credit": "Tencent Hy / 新浪科技",
+        "sourcePage": "https://finance.sina.com.cn/tech/digi/2026-12-28/doc-inkftcmz0192799.shtml",
+        "retrievedFrom": "https://n.sinaimg.cn/spider20261228/398/w778h420/20261228/29ef-4d6751112aeff7861a96138897937d78.png",
+        "retrievedAt": "2026-12-29T08:05:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-29-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "AI agents governance",
+      "headline": "微软 CEO Satya Nadella 发文：AI 智能体应有独立身份，并设置紧急刹车",
+      "standfirst": "Nadella 周日发表文章《A Golden Age for the Living》，要求企业把 AI 模型和智能体当作内部风险来管理。",
+      "paragraphs": [
+        "他写道，每个智能体应有自己的身份，访问权限限于任务所需，并留下人类可读的操作记录，同时设置任何获授权的人都能拉动的紧急刹车。",
+        "GeekWire 报道，他还写道，有时会怀疑这些进展是否真的会让人们过得更好，并主张 AI 应改善当下活着的人的生活，而不只是让后人惊叹。"
+      ],
+      "whyItMatters": "微软 CEO 公开要求给智能体加身份、权限和紧急停止机制，会影响企业如何部署可自主操作的 AI。",
+      "figures": [],
+      "caveats": [
+        "这是 CEO 的公开文章，不是新的产品发布或监管规定。"
+      ],
+      "publishedAt": "2026-12-28T04:11:00+08:00",
+      "publishedAtNote": "文章发表于美国时间周日 12 月 27 日。GeekWire 报道时间为 Dec 28, 2026 at 12:11 pm；若为太平洋时间，即 2026-12-29 04:11（UTC+8）。",
+      "sources": [
+        {
+          "name": "GeekWire",
+          "url": "https://www.geekwire.com/2026/satya-nadellas-unease-about-ai-microsoft-ceo-openly-wonders-if-people-will-be-better-off/",
+          "role": "primary"
+        },
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/28/microsoft-ceo-satya-nadella-wants-an-emergency-brake-on-ai-agents/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "GeekWire 配图为 Nadella 活动照片，但图片地址拒绝下载，未能存档。"
+      }
+    },
+    {
+      "id": "2026-12-29-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "AI development malware",
+      "headline": "国家计算机病毒应急处理中心：境内发现针对 Windows 人工智能开发环境的木马",
+      "standfirst": "国家计算机病毒应急处理中心等机构近日在我国境内发现针对 Windows 平台人工智能开发环境的木马病毒。",
+      "paragraphs": [
+        "IT之家 12 月 28 日报道，该木马伪装成 Windows 系统服务长期驻留，利用本机 CPU 和 GPU 挖矿，并意图窃取人工智能编程助手以及浏览器中存储的登录凭据。",
+        "通报称，木马支持在后台执行 7 款主流挖矿程序，可挖掘 30 余个币种，并窃取流行人工智能编程助手、即时通信软件，以及 18 款主流浏览器中保存的登录凭据。"
+      ],
+      "whyItMatters": "面向 AI 开发环境的木马同时盗用算力和登录凭据，直接影响开发者和所在单位的账号与数据安全。",
+      "figures": [
+        "7 款主流挖矿程序",
+        "30 余个币种",
+        "18 款主流浏览器"
+      ],
+      "caveats": [
+        "通报未公布感染数量。"
+      ],
+      "publishedAt": "2026-12-28T11:41:59+08:00",
+      "publishedAtNote": "IT之家页面标注 2026/12/28 11:41:59。",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/048/361.htm",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-29/morning-09.png",
+        "alt": "IT之家刊出的木马加载与远控流程示意图",
+        "credit": "国家计算机病毒协同分析平台相关样本图 / IT之家",
+        "sourcePage": "https://www.ithome.com/1/048/361.htm",
+        "retrievedFrom": "https://img.ithome.com/newsuploadfiles/2026/12/54e149ab-6cbf-4a0c-b9f4-7edd145e3c3f.png",
+        "retrievedAt": "2026-12-29T08:05:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-29-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Model usage ranking",
+      "headline": "OpenRouter 周调用量：前五名中四款是中国大模型，DeepSeek 三款合计占平台 56.25%",
+      "standfirst": "每日经济新闻根据 OpenRouter 数据测算，12 月 21 日至 27 日全球调用量前五的 AI 大模型中，有四款来自中国。",
+      "paragraphs": [
+        "上周全球 AI 大模型总调用量为 280 万亿 Token，环比下滑 9.09%。上榜中国模型周调用量 183.12 万亿 Token，美国模型为 19.18 万亿 Token。中国大模型周调用量连续 35 周超过美国。",
+        "DeepSeek V4.1 Flash 1214 连续两周排名第一，周调用量 118 万亿 Token。三款上榜 DeepSeek 模型合计 157.5 万亿 Token，占平台总调用量 56.25%。12 月 24 日发布并开源的腾讯 Hy4.1 flash 进入前三，周调用量 13.9 万亿 Token。"
+      ],
+      "whyItMatters": "调用量榜显示中国模型在全球开发者调用中的份额仍然很高，也显示头部模型之间的周度波动。",
+      "figures": [
+        "全球周调用量 280 万亿 Token",
+        "前五名中四款中国模型",
+        "三款 DeepSeek 合计占 56.25%",
+        "连续 35 周超过美国"
+      ],
+      "caveats": [
+        "数据是每日经济新闻根据 OpenRouter 测算，反映该平台调用，不等于全部市场。"
+      ],
+      "publishedAt": "2026-12-28T10:28:00+08:00",
+      "publishedAtNote": "每日经济新闻页面标注 2026年12月28日 10:28。",
+      "sources": [
+        {
+          "name": "每日经济新闻",
+          "url": "https://www.mrjjxw.com/articles/2026-12-28/4688824.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "报道封面是通用多模态模型示意图，不是该榜单本身的图表，未采用。"
+      }
+    }
+  ]
+}
