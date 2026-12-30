@@ -1,0 +1,504 @@
+{
+  "issueDate": "2026-12-30",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-30T20:06:07+08:00",
+  "retrievedThrough": "2026-12-30T20:06:07+08:00",
+  "slot": "20:00",
+  "slotNote": "北京时间12月30日20:00档，取材窗口12月28日20:00至12月30日20:00；截稿后补充核验，不计窗外事件。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "本期10条，6条主推；国内4条、海外6条。重点关注AI精品中剧、合成广告标注、独立动画长片、将影片重建为互动世界，以及真实制作中反复生成与剪辑的工作量。10条均配真实来源照片或原版作品海报，明确区分现场和资料图。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-30-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "AI SERIES",
+      "headline": "柳翠虎AI中剧《同行相轻》主创披露一周站内近5000万播放",
+      "standfirst": "13集现实题材AI中剧的新数据及制作经验，提供了不同于幻想短剧的观察。",
+      "paragraphs": [
+        "12月30日，《每日经济新闻》刊发对《同行相轻》编剧兼总导演柳翠虎与StoReel创始人范世鹏的专访。范世鹏称，该剧播出约一周后，芒果TV站内播放近5000万次，全网相关话题累计超过2亿。12月29日湖南日报和长沙晚报也报道主创在长沙分享的2亿话题数据。剧集于12月15日独播，共13集。",
+        "柳翠虎将长剧创作流程移植到AI制作：先立人物小传、围读剧本，要求AI导演演绎场次，再逐镜确认表演与资产。她说楼梯搬沙发反而比幻想大场面难做，因为空间关系稳定性不足。这比单纯比较生成模型的参数，是更接近剧集工业化的实际经验。"
+      ],
+      "whyItMatters": "长内容的竞争在故事、表演控制与协作机制，而不仅仅是每分钟生成价格。",
+      "figures": [
+        "13集；约一周站内播放近5000万，话题累计逾2亿。"
+      ],
+      "caveats": [
+        "数字为受访团队自述，不是独立审计；话题量不等于正片观看次数。"
+      ],
+      "publishedAt": "2026-12-30T17:44:08+08:00",
+      "publishedAtNote": "每日经济新闻12月30日17:44；湖南日报12月29日17:19；长沙晚报12月29日。原剧12月15日上线。",
+      "sources": [
+        {
+          "name": "每日经济新闻直接采访",
+          "url": "https://www.nbd.com.cn/articles/2026-12-30/4691445.html",
+          "role": "primary"
+        },
+        {
+          "name": "湖南日报新湖南独立报道",
+          "url": "https://www.hunantoday.cn/news/xhn/202612/34643188.html",
+          "role": "secondary"
+        },
+        {
+          "name": "长沙晚报研讨会报道",
+          "url": "https://www.icswb.com/h/153/20261229/1010583.html",
+          "role": "secondary"
+        },
+        {
+          "name": "柳翠虎原微博发布海报",
+          "url": "https://sina.cn/news/detail/5374894235453259.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/evening-01.webp",
+        "alt": "《同行相轻》男女主人公城市背景定档海报。",
+        "credit": "资料图｜柳翠虎本人12月11日发布、芒果TV与StoReel作品海报。",
+        "sourcePage": "https://sina.cn/news/detail/5374894235453259.html",
+        "retrievedFrom": "https://wx2.sinaimg.cn/middle/86a6e286ly1ijwr65qbv7j20gw0u0ad1.jpg",
+        "retrievedAt": "2026-12-30T12:06:07Z"
+      }
+    },
+    {
+      "id": "2026-12-30-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "AD DISCLOSURE",
+      "headline": "印度AI广告标识规则12月29日生效，合成代言与产品演示须披露",
+      "standfirst": "印度广告行业自律机构按误导消费者的风险区分AI使用，而非要求所有AI画面打标签。",
+      "paragraphs": [
+        "印度广告标准委员会（ASCI）的合成内容广告准则在9月29日公开，规定三个月后适用；印度行业媒体12月29日报道新规则生效。虚拟代言人、经许可克隆的真人面孔或声音用于个性化广告、可能改变消费者对产品理解的虚构场景、尚不存在的产品演示，都属于应明确标识的情形。",
+        "普通调色、降噪、字幕、翻译以及不影响产品承诺的装饰背景和明显幻想效果不要求贴AI标签。未经授权使用真人肖像或版权作品、假冒真实消费者的背书等行为，即使标注AI也不能因此变为合规。广告制作方需要在生成与交付前区分创意表达和可能误导的产品事实。"
+      ],
+      "whyItMatters": "给品牌制作AI广告时，披露应围绕观众是否被误导，而不仅是是否用了生成工具。",
+      "figures": [
+        "12月29日施行；准则公开后三个月实施。"
+      ],
+      "caveats": [
+        "ASCI是印度广告行业自律机构，不等于所有国家的法定规则；具体内容仍须符合当地法律。"
+      ],
+      "publishedAt": "2026-12-29T12:14:00+08:00",
+      "publishedAtNote": "exchange4media 12月29日09:44印度时间（北京时间12:14）；ASCI准则正文署期9月17日，9月29日公开。",
+      "sources": [
+        {
+          "name": "ASCI 官方准则",
+          "url": "https://www.ascionline.in/the-asci-code-guidelines/",
+          "role": "primary"
+        },
+        {
+          "name": "exchange4media 生效报道",
+          "url": "https://www.exchange4media.com/advertising-news/ascis-new-ai-ad-rules-kick-in-today-mandating-labels-for-select-synthetic-content-161752.html",
+          "role": "secondary"
+        },
+        {
+          "name": "BestMediaInfo 独立解释",
+          "url": "https://bestmediainfo.com/mediainfo/advertising/ascis-ai-ad-labelling-rules-take-effect-tomorrow-what-brands-need-to-know-12955726",
+          "role": "secondary"
+        },
+        {
+          "name": "ASCI 官方2026峰会人物资料",
+          "url": "https://www.ascionline.in/asci-adtrust-summit-2026/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/evening-02.webp",
+        "alt": "ASCI首席执行官兼秘书长Manisha Kapoor官方肖像。",
+        "credit": "资料图｜ASCI 2026 AdTrust Summit 官方人物照，非准则发布现场。",
+        "sourcePage": "https://www.ascionline.in/asci-adtrust-summit-2026/",
+        "retrievedFrom": "https://www.ascionline.in/wp-content/themes/asci-global/images/panelists/Manisha%20Kapoor%20%28CEO%20and%20Secretary%20General%2C%20ASCI%29.png",
+        "retrievedAt": "2026-12-30T12:06:07Z"
+      }
+    },
+    {
+      "id": "2026-12-30-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "INDEPENDENT FEATURE",
+      "headline": "独立作者发布90分钟《神曲·地狱》动画，自述3天与约900美元算力",
+      "standfirst": "作者还公开了制作智能体插件；资金数字只包括API及算力，不是全成本。",
+      "paragraphs": [
+        "独立创作者makevoid于北京时间12月29日晚发布约90分钟动画《Dante’s Divine Comedy — HELL》，正片在YouTube可观看。作者披露，项目由一人进行导演与组织，制作过程不到三天，约2600个生成片段汇集为593个镜头，API和算力支出约900美元。他还公开了用于组织动画生成的Claude插件代码。",
+        "以但丁古典作品为故事框架，项目展示了个人通过批量生成、分镜组织、素材筛选与多镜结构完成长内容的可能性。12月30日晚核对原生YouTube页面，正片累计约985次播放和30次点赞，说明发布已实际发生，但目前不能视为破圈作品。"
+      ],
+      "whyItMatters": "长片规模不再只是大公司才有能力尝试，组织镜头、会计成本和创作授权仍需单独评估。",
+      "figures": [
+        "90分15秒；593个镜头；约2600个片段；约900美元API及算力；985次累计播放。"
+      ],
+      "caveats": [
+        "制作时长、片段数和花费是作者自述；不含人力和其他费用，不能代表全部成本。"
+      ],
+      "publishedAt": "2026-12-29T23:32:19+08:00",
+      "publishedAtNote": "YouTube原生发布时间换算北京时间；观看数据为12月30日晚采样。",
+      "sources": [
+        {
+          "name": "作者YouTube正片及制作说明",
+          "url": "https://www.youtube.com/watch?v=RCLezaxDSVw",
+          "role": "primary"
+        },
+        {
+          "name": "作者X原帖",
+          "url": "https://x.com/makevoid/status/2137934109787713988",
+          "role": "secondary"
+        },
+        {
+          "name": "作者公开插件源码",
+          "url": "https://github.com/makevoid/claude-make-an-anime",
+          "role": "secondary"
+        },
+        {
+          "name": "Latent Matinee 独立收录",
+          "url": "https://latentmatinee.com/films/dantes-divine-comedy-hell/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/evening-03.webp",
+        "alt": "动画电影原始YouTube封面，红袍但丁与地狱主题图像。",
+        "credit": "作品原封面｜makevoid，AI动画宣传画面，不是实拍新闻照片。",
+        "sourcePage": "https://www.youtube.com/watch?v=RCLezaxDSVw",
+        "retrievedFrom": "https://i.ytimg.com/vi/RCLezaxDSVw/maxresdefault.jpg",
+        "retrievedAt": "2026-12-30T12:06:07Z"
+      }
+    },
+    {
+      "id": "2026-12-30-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "TENCENT PREMIERE",
+      "headline": "奥斯卡摄影得主鲍德熹监制导演AI悬疑剧《傀戏》，腾讯视频正式开播",
+      "standfirst": "腾讯以专业编导演团队和自研智能创作平台探索系列化内容。",
+      "paragraphs": [
+        "12月30日，腾讯视频出品、万年影业联合出品的古装悬疑AIGC中剧《傀戏》正式登陆腾讯视频。南方娱乐网当日报道，上线当天SVIP可看全集，VIP可先看两集。北京大视听此前发布的片单确认鲍德熹担任监制、导演，陈汗、史赫然与鲍德熹编剧，杨亮、徐旷来、周锴担任AI导演。",
+        "报道介绍，团队使用腾讯自研WorkRally智能创作平台衔接审美方向、制作执行与画面品控。故事借传统傀儡、戏曲与志怪文化展开，将机关、奇幻场景和人物关系纳入连续剧情，而不是孤立展示生成画面。上线意味着它进入真实观众和会员发行体系，可用完成度及追剧表现评估。"
+      ],
+      "whyItMatters": "有传统电影经验的创作者正以完整剧集检验AI平台的叙事能力。",
+      "figures": [
+        "12月30日开播；VIP首日开放1–2集，SVIP可看全集。"
+      ],
+      "caveats": [
+        "当日报道为发行信息与宣传介绍；实际播放、收入及素材一致性尚未见独立数据。"
+      ],
+      "publishedAt": "2026-12-30T17:42:00+08:00",
+      "publishedAtNote": "南方娱乐网12月30日17:42报道开播；北京大视听早前片单确认日期。",
+      "sources": [
+        {
+          "name": "南方娱乐网开播报道",
+          "url": "https://kandian.sina.cn/article_2721691601_a239b7d102001dbus.html",
+          "role": "primary"
+        },
+        {
+          "name": "北京大视听片单，北京日报发布",
+          "url": "https://mobile.bjd.com.cn/pages/bjh/bjhdetail?id=s6b210c30e4b0e42f8f042d4e",
+          "role": "secondary"
+        },
+        {
+          "name": "微博重点项目官方预告",
+          "url": "https://weibo.com/2/detail/5376720821551776",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/evening-04.webp",
+        "alt": "《傀戏》红丝线与人物的腾讯视频定档海报。",
+        "credit": "资料图｜北京大视听片单中的腾讯视频原版定档海报。",
+        "sourcePage": "https://mobile.bjd.com.cn/pages/bjh/bjhdetail?id=s6b210c30e4b0e42f8f042d4e",
+        "retrievedFrom": "https://static.bjd.com.cn/dams-res-external/mps/image/202612/15/6b20e573d5de433b7d982a5d.jpg",
+        "retrievedAt": "2026-12-30T12:06:07Z"
+      }
+    },
+    {
+      "id": "2026-12-30-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "INTERACTIVE FILM",
+      "headline": "48秒小行星短片变成可玩三维世界，Codex借视频理解重构镜头空间",
+      "standfirst": "Thomas Ricouard把DreW的代码渲染短片转化为浏览器可探索的互动作品。",
+      "paragraphs": [
+        "作者DreW于北京时间12月29日凌晨展示48秒、4K60帧的微型星球动画，自述使用69个Python脚本、约6000行代码，借多智能体并行完成。12月29日晚，Thomas Ricouard发布第二项独立创作：使用GPT-6.3 Astra在Codex Cloud中读取影片并构建可玩的Little Acre浏览器版本。",
+        "作品实际提供实时三维场景、驾驶割草机、切换视角和触屏操作，观众不再只能沿着原影片的固定镜头观看。BrowserGaming的体验报道指出采用Three.js与WebGPU，首次加载约13.5MB；项目网页可以直接访问。这个案例的意义不是将视频逐像素转换成游戏，而是从已完成的影像出发重建可交互世界。"
+      ],
+      "whyItMatters": "导演可以把成片中的空间另行转化为互动体验，并把构图、动作与世界探索连接起来。",
+      "figures": [
+        "原片48秒，4K60fps；69个Python脚本（作者自述）；游戏首次加载约13.5MB（第三方测试）。"
+      ],
+      "caveats": [
+        "创作者描述的是具体项目，不证明能自动把所有影片忠实转成游戏；运行效果依设备而异。"
+      ],
+      "publishedAt": "2026-12-29T20:07:38+08:00",
+      "publishedAtNote": "X原帖时间由帖ID换算北京时间；原影片29日00:54。",
+      "sources": [
+        {
+          "name": "Thomas Ricouard X原帖",
+          "url": "https://x.com/Dimillian/status/2137883236172800044",
+          "role": "primary"
+        },
+        {
+          "name": "DreW原影片X帖",
+          "url": "https://x.com/devteamdrew/status/2137593048309563437",
+          "role": "secondary"
+        },
+        {
+          "name": "Little Acre实际体验",
+          "url": "https://little-acre-orbit.dimillian.chatgpt.site/",
+          "role": "secondary"
+        },
+        {
+          "name": "BrowserGaming实际体验报道",
+          "url": "https://browsergaming.com/games/little-acre/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/evening-05.webp",
+        "alt": "红色骑乘割草机在微型球形草地上经过白色住宅。",
+        "credit": "BrowserGaming / Thomas Ricouard 实机游戏画面，非实拍新闻照片。",
+        "sourcePage": "https://browsergaming.com/games/little-acre/",
+        "retrievedFrom": "https://browsergaming.com/_astro/little-acre.fmyQnIwx_Ic9hk.webp",
+        "retrievedAt": "2026-12-30T12:06:07Z"
+      }
+    },
+    {
+      "id": "2026-12-30-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "MAGNIFIC ORIGINALS",
+      "headline": "Magnific公布原创剧《The Black Box》第3集：3247次生成保留200镜",
+      "standfirst": "近十分钟叙事成片公开，生成次数与最终镜头数说明筛选、剪辑及团队分工仍重要。",
+      "paragraphs": [
+        "Magnific Originals于北京时间12月29日晚在YouTube发布《The Black Box》第三集《The Desert》，随后在官方LinkedIn披露制作数据：9分58秒的正片，累计生成3247次，成片为200个镜头。导演兼剪辑、声音设计Iván Jiménez与编剧、美术、世界设定、AI视觉、制片分工合作。",
+        "这一集涉及卡波耶拉动作和摩托车沙漠追逐，团队披露使用Seedance 2.5 Pro以及Nano Banana 2、Nano Banana Pro参与视觉制作。即使以最终镜头数量粗略相除，约16次生成才对应一镜成片，说明制作过程需要为多轮尝试与选片保留预算。不是所有生成都必然是失败，也不是每镜均需要相同次数。"
+      ],
+      "whyItMatters": "真实剧集生产中，模型选择只是一环，编导、美术、声音、剪辑与取舍同样耗费资源。",
+      "figures": [
+        "9分58秒；3247次生成；最终200镜；约16.2次生成/成片镜头。"
+      ],
+      "caveats": [
+        "数据为Magnific自述，未披露总人力工时、成本或不同镜头成功率。"
+      ],
+      "publishedAt": "2026-12-30T00:00:29+08:00",
+      "publishedAtNote": "Magnific LinkedIn原帖ID时间换算；YouTube正片先于该帖发布。",
+      "sources": [
+        {
+          "name": "Magnific官方制作披露",
+          "url": "https://www.linkedin.com/posts/magnific_the-morning-after-his-fight-with-kraken-activity-7543707526169632768-JS0f",
+          "role": "primary"
+        },
+        {
+          "name": "Magnific Originals正片",
+          "url": "https://www.youtube.com/watch?v=N5-Bxdi6T-Q",
+          "role": "secondary"
+        },
+        {
+          "name": "Latent Matinee独立收录",
+          "url": "https://latentmatinee.com/films/the-black-box/episodes/3/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/evening-06.webp",
+        "alt": "《The Black Box》第3集沙漠摩托车场景原版海报。",
+        "credit": "作品原封面｜Magnific Originals，非实拍新闻照片。",
+        "sourcePage": "https://www.youtube.com/watch?v=N5-Bxdi6T-Q",
+        "retrievedFrom": "https://i.ytimg.com/vi/N5-Bxdi6T-Q/maxresdefault.jpg",
+        "retrievedAt": "2026-12-30T12:06:07Z"
+      }
+    },
+    {
+      "id": "2026-12-30-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "YOUKU AI AWARDS",
+      "headline": "虎鲸文娱鲸锐AI创作大赛公布奖单，《承天寺夜游》获最高人才奖",
+      "standfirst": "原创IP、创作者人才计划和平台展映构成赛事后的产业入口。",
+      "paragraphs": [
+        "12月30日披露的鲸锐AI创作大赛获奖名单显示，神经视觉的《承天寺夜游》取得最高等级鲸锐人才奖，《人生有解》（2XLabs）、《围猎》（NUARC）、《洋坝街大哥大》《惊梦》获得最佳原创IP奖。官方规则为最高奖200万元、最佳原创IP奖各50万元，赛事整体奖池1000万元。",
+        "报道还介绍265组入选鲸锐人才计划，以及优酷AI专区展映安排。此次赛制面向10分钟以上原创作品，加入平台传播与后续合作的机制。开放创作机会与作品授权是同一份商业安排的两面：创作者不只需要理解奖项，也需逐项阅读期限、独家传播与合作权约定。"
+      ],
+      "whyItMatters": "大型内容平台正在通过比赛建立AI原创作品和创作者供给，而不只是销售生成工具。",
+      "figures": [
+        "官方规则总奖池1000万元、最高200万元；四部最佳原创IP奖各50万元；265组人才计划。"
+      ],
+      "caveats": [
+        "奖项金额按官方规则列示，不等于款项已到账；具体合作权益以合同为准。"
+      ],
+      "publishedAt": "2026-12-30T15:31:00+08:00",
+      "publishedAtNote": "TechWeb授权转载标注12月30日15:31；当天报道附官方奖单。",
+      "sources": [
+        {
+          "name": "12月30日报道及官方奖单海报",
+          "url": "https://kandian.sina.cn/article_7879924010_1d5ae192a02002e226.html?from=ent",
+          "role": "primary"
+        },
+        {
+          "name": "鲸锐大赛官方竞赛规则",
+          "url": "https://jingrui-ai-competition.youku.com/?view=rules",
+          "role": "secondary"
+        },
+        {
+          "name": "TechWeb授权转载原报道",
+          "url": "https://www.ai-club.cn/news-article/93113",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/evening-07.webp",
+        "alt": "虎鲸文娱比赛官方获奖海报，列示《承天寺夜游》及鲸锐人才奖。",
+        "credit": "虎鲸文娱官方奖单海报，经12月30日报道。",
+        "sourcePage": "https://kandian.sina.cn/article_7879924010_1d5ae192a02002e226.html?from=ent",
+        "retrievedFrom": "https://n.sinaimg.cn/sinakd20261230s/132/w740h992/20261230/49ec-ec95e7cfe40a884d420bfbda22643970.webp",
+        "retrievedAt": "2026-12-30T12:06:07Z"
+      }
+    },
+    {
+      "id": "2026-12-30-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "SIAMA AWARDS",
+      "headline": "首届首尔国际AI媒体奖揭晓13部获奖作品，德国导演获电影首奖",
+      "standfirst": "官方发布五个类别名单及评审声明，强调叙事和导演决策。",
+      "paragraphs": [
+        "首届Seoul International AI Media Awards（SIAMA）于12月29日在韩国首尔MONOPLEX放映并颁奖，主办方网站现公布13部获奖作品。德国Mark Wachholz凭《Five Minutes of Spring》获AI电影首奖，美国Greg Jonkajtys凭《Moon Owl》获第二；韩国Jihwan Park的《SUMBI》获动画首奖。中德创作者Zuxin Hou与Mark Wachholz合作的《A Message for the Butterfly》获实验影像首奖。",
+        "本届分电影、动画、广告品牌、音乐视频及实验影像五类，官方入围名单共21部。评审声明明确关注角色差异、真实运动和表情、灯光构图、叙事深度、情感以及创作者独特视觉语言，而非以生成工具本身作为评价终点。"
+      ],
+      "whyItMatters": "已经达成发布能力的AI影片，仍然需要以导演视野、表演、镜头和艺术语言作竞争。",
+      "figures": [
+        "5类、21部入围、13部获奖；前四类各三名，实验影像一名。"
+      ],
+      "caveats": [
+        "这是首届独立节展的官方奖单，不代表其他电影节的评价标准或行业排名。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "官方颁奖日期12月29日，首尔时间18:00–21:00（北京时间17:00–20:00），具体奖单上线时刻未给出。",
+      "sources": [
+        {
+          "name": "SIAMA官方获奖名单及颁奖相册",
+          "url": "https://kaifilm.org/siama",
+          "role": "primary"
+        },
+        {
+          "name": "官方入围名单",
+          "url": "https://kaifilm.org/siama/official-selection",
+          "role": "secondary"
+        },
+        {
+          "name": "官方评审声明",
+          "url": "https://kaifilm.org/siama/jury-statement",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/evening-08.webp",
+        "alt": "获奖者与颁奖人同持证书的颁奖现场。",
+        "credit": "SIAMA主办方12月29日现场照片。",
+        "sourcePage": "https://kaifilm.org/siama",
+        "retrievedFrom": "https://kaifilm.org/siama/night-2026/awards.webp",
+        "retrievedAt": "2026-12-30T12:06:07Z"
+      }
+    },
+    {
+      "id": "2026-12-30-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "TV BROADCAST",
+      "headline": "浙江卫视自制全流程AI古装剧《山河志·霜火同行》进入电视排播",
+      "standfirst": "浙江卫视与Z视介把本台AI原创剧带到实际播出场景。",
+      "paragraphs": [
+        "按浙江卫视官方定档信息及都市快报开播报道，自制全流程AI古装玄幻剧《山河志·霜火同行》于12月28日晚23时进入浙江卫视排播，Z视介同步。该剧由浙江卫视志狼工作室创作，智媒果平台提供技术支持，故事以少年将军辛瑜为主角，串联家国情感、传统武侠与玄幻元素。",
+        "这次播出不是首次在网络上放出一段AI演示，而是从完整故事、角色与美术设定走到电视排播。对于内容创作者，电视台从生成技术尝试进入成片交付，意味着镜头衔接、声音、叙事和节目播出标准都成为需要解决的问题。公开信息暂未披露全剧集数和实际收视。"
+      ],
+      "whyItMatters": "电视台的AI原创内容试验正在从预告片进入面向普通观众的实际播出。",
+      "figures": [
+        "12月28日23:00浙江卫视及Z视介上线档期。"
+      ],
+      "caveats": [
+        "为浙江卫视首部此类自制剧，并非全国首部；未独立取得回看视频或收视率、成本数据。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "浙江卫视及都市快报早前定档；实际排播节点为北京时间12月28日23:00，落在本期48小时内。",
+      "sources": [
+        {
+          "name": "浙江卫视官方节目定档",
+          "url": "https://www.cztv.com/newsDetail/925929",
+          "role": "primary"
+        },
+        {
+          "name": "都市快报报道及剧照",
+          "url": "https://www.dskb.cn/articles/2026-12-28/1ji_T0L9iqY",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/evening-09.webp",
+        "alt": "《山河志·霜火同行》山水悬崖双人远景。",
+        "credit": "作品原剧照｜都市快报报道配图，非实拍新闻照片。",
+        "sourcePage": "https://www.dskb.cn/articles/2026-12-28/1ji_T0L9iqY",
+        "retrievedFrom": "https://oss-kbw.hbjt.com.cn/front-upload/image/png/1a6a1b5c-19b9-4343-91ec-682a31324385.png?1366*586=&x-oss-process=style/tb_720",
+        "retrievedAt": "2026-12-30T12:06:07Z"
+      }
+    },
+    {
+      "id": "2026-12-30-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "PROMPTR WORKFLOW",
+      "headline": "德国导演披露跨年讽刺短片工作流：151次生成剪成两分半",
+      "standfirst": "Simon Meyer把虚拟选角、实景参照和粗剪视频用作下一轮生成条件。",
+      "paragraphs": [
+        "德国PROMPTR Studios于北京时间12月30日凌晨分享跨年讽刺短片工作流，导演Simon Meyer在公开制作记录中介绍，前后用8天完成写作、导演和剪辑，约151次生成得到50分钟素材，最终选择约两分半。制作中先以一段12秒视频生成六位候选女性形象，再选中第一位，继而把选角结果用于角色延续。",
+        "他强调角色的微妙表演，重复利用同一沙发镜头制作年龄变化，还把前一轮粗剪作为下一轮生成参考，让悬疑倒数更克制、场面更连贯。大量生成素材最终没有进入正片；这些具体方法比直接给模型一个长提示词，更容易理解导演如何逐次控制节奏及角色一致性。"
+      ],
+      "whyItMatters": "AI制作依然有选角、拍摄与剪辑的多个决策阶段。尤其是带情绪的跨年叙事，粗剪可以反过来指导生成。",
+      "figures": [
+        "151次生成；约50分钟素材，成片约2分半；8天（创作者自述）。"
+      ],
+      "caveats": [
+        "数据为工作室制作复盘；未披露算力成本、独立播放数据及所有素材授权细节。"
+      ],
+      "publishedAt": "2026-12-30T01:02:23+08:00",
+      "publishedAtNote": "PROMPTR官方LinkedIn帖子ID时间换算北京时间。",
+      "sources": [
+        {
+          "name": "PROMPTR Studios 官方工作流",
+          "url": "https://www.linkedin.com/posts/promptrstudios_making-films-with-ai-is-just-one-prompt-activity-7543723103458197504-HhHY",
+          "role": "primary"
+        },
+        {
+          "name": "导演正片视频",
+          "url": "https://www.youtube.com/watch?v=ARTV8VrRKGU",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/evening-10.webp",
+        "alt": "Simon Meyer跨年短片原版封面，人物Dieter与烟花。",
+        "credit": "作品原封面｜Simon Meyer / PROMPTR，非实拍新闻照片。",
+        "sourcePage": "https://www.youtube.com/watch?v=ARTV8VrRKGU",
+        "retrievedFrom": "https://i.ytimg.com/vi/ARTV8VrRKGU/maxresdefault.jpg",
+        "retrievedAt": "2026-12-30T12:06:07Z"
+      }
+    }
+  ]
+}
