@@ -1,0 +1,457 @@
+{
+  "issueDate": "2026-12-30",
+  "edition": "evening",
+  "sequence": 2,
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-30T20:40:00+08:00",
+  "retrievedThrough": "2026-12-30T20:28:00+08:00",
+  "slot": "20:00",
+  "slotNote": "12月30日20:00档电影晚报第二期。当天第一期已发布，本期另发，不覆盖第一期。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "10条新闻，7条主推。Seedance收入争议、Jumanji结尾镜头的AI质疑、抖音AI剧分成调整，以及两部AI辅助剧集当日上线。当天第一期已发布，本期另发，不覆盖第一期。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-30-2-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "SEEDANCE",
+      "headline": "晚点称Seedance年化收入一度接近45亿美元，字节回应称完全错误",
+      "standfirst": "报道同时说，字节计划在2027年春节前后推出参数更大的Seedance 3.0。",
+      "paragraphs": [
+        "《晚点 LatePost》12月30日独家报道，字节跳动视频生成模型Seedance的年化经常性收入在下半年一度接近45亿美元，约为6月的两倍多，目前已经回落；今年年初这一数字只有8000万美元。报道还称，Seedance一半以上收入来自海外。",
+        "晚点称，字节计划在2027年春节前后推出Seedance 3.0，参数规模在视频模型中前所未见，并强化Agent能力。用户生成后可以通过对话逐处修改。按公开报价，文字生成1080P视频时，阿里HappyWan每秒1.2元，是Seedance 2.5的三分之一。",
+        "第一财经当晚援引字节跳动方面称，关于Seedance年化收入接近45亿美元的信息完全错误，与实际差距较大；字节最近获得的国产算力没有用于Seedance推理。字节没有给出实际收入数字。"
+      ],
+      "whyItMatters": "视频生成已经是短剧和广告的生产成本。收入数字被当事方公开否认，读者需要同时看到报道和回应，才能判断这条赛道现在有多赚钱。",
+      "figures": [
+        "晚点：下半年年化收入一度接近45亿美元；年初约8000万美元。字节称该说法完全错误。"
+      ],
+      "caveats": [
+        "年化收入数字来自晚点援引的知情人士，字节明确否认。Seedance 3.0的时间是晚点报道的计划，字节没有公开确认具体日期。12月29日晚报写过Seedance 2.6测评，不是同一事件。"
+      ],
+      "publishedAt": "2026-12-30T15:47:28+08:00",
+      "publishedAtNote": "晚点官方X帖 created_at 2026-12-30T07:47:28Z，合15:47 Asia/Shanghai。第一财经回应稿搜狐转载页标注2026-12-30 18:32。",
+      "sources": [
+        {
+          "name": "晚点 LatePost 官方帖",
+          "url": "https://x.com/latepostnews/status/2138180153037512783",
+          "role": "primary"
+        },
+        {
+          "name": "腾讯新闻·晚点原文",
+          "url": "https://news.qq.com/rain/a/20261230A0DCCU00",
+          "role": "secondary"
+        },
+        {
+          "name": "第一财经回应稿，搜狐转载",
+          "url": "https://m.sohu.com/a/1121969479_114986",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/evening-2-01.jpg",
+        "alt": "字节跳动办公楼外的公司标识，前景有行人经过。",
+        "credit": "腾讯新闻转载晚点报道的文章配图，字节跳动标识。",
+        "sourcePage": "https://news.qq.com/rain/a/20261230A0DCCU00",
+        "retrievedFrom": "https://inews.gtimg.com/news_ls/OUN6AOSOKn4hDqZdUXsPpDjUelb3kyD9UNeQzarMzmFksAA/0",
+        "retrievedAt": "2026-12-30T12:28:00Z"
+      }
+    },
+    {
+      "id": "2026-12-30-2-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "JUMANJI",
+      "headline": "《Jumanji: Open World》结尾镜头被观众指像AI，Sony尚未确认或否认",
+      "standfirst": "正在院线上映的影片全球票房已超过1.2亿美元。报道写明，目前没有确凿证据证明用了生成式AI。",
+      "paragraphs": [
+        "正在院线上映的Sony影片《Jumanji: Open World》结尾，主角把游戏机扔进河里，游戏机再浮上来时变成了1995年的桌游。Reddit讨论和流传片段认为，入水水花、水的物理效果和浮上来的盒子的塑料感，像生成式AI。也有人认为只是做得差、赶工的视觉特效。",
+        "Kotaku等报道写明，没有确凿证据证明这个镜头用了生成式AI。截至12月29日，Sony Pictures既没有确认也没有否认。片尾有禁止将作品用于训练人工智能的声明，这只能说明影片禁止被用于训练，不能证明制作时用了AI。",
+        "Dark Horizons和A.V. Club说，影片全球票房已超过1.2亿美元。"
+      ],
+      "whyItMatters": "院线大片的一个结尾镜头，已经足以让普通观众公开争论画面是不是AI做的。片方不回应，争论就会继续停在观感上。",
+      "figures": [
+        "全球票房超过1.2亿美元。争议集中在影片最后一个镜头。"
+      ],
+      "caveats": [
+        "这是观众和媒体对画面的质疑，不是片方承认使用AI。配图是影片剧照，不是被争议的那个镜头本身。"
+      ],
+      "publishedAt": "2026-12-30T09:01:25+08:00",
+      "publishedAtNote": "Dark Horizons 元数据 2026-12-30T01:01:25Z，合09:01 Asia/Shanghai。Kotaku页面日期为December 29, 2026。",
+      "sources": [
+        {
+          "name": "Dark Horizons",
+          "url": "https://www.darkhorizons.com/is-the-jumanji-open-world-final-shot-ai/",
+          "role": "primary"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/jumanji-open-world-final-shot-ending-ai-generated-cg-animation-2001014451",
+          "role": "secondary"
+        },
+        {
+          "name": "A.V. Club",
+          "url": "https://www.avclub.com/viewers-spot-potential-ai-in-jumanji-open-world",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/evening-2-02.jpg",
+        "alt": "丛林中，Dwayne Johnson扶着受伤的Kevin Hart。",
+        "credit": "Dark Horizons该报道主图，影片剧照，不是被争议的结尾镜头。",
+        "sourcePage": "https://www.darkhorizons.com/is-the-jumanji-open-world-final-shot-ai/",
+        "retrievedFrom": "https://cdndark.darkhorizons.com/wp-content/uploads/2026/12/is-the-jumanji-open-world-final-shot-ai.jpg",
+        "retrievedAt": "2026-12-30T12:28:00Z"
+      }
+    },
+    {
+      "id": "2026-12-30-2-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "DOUYIN SPLIT",
+      "headline": "抖音调整AI剧分成：60至120分钟全版权作品的版权系数由1.2升至1.5",
+      "standfirst": "同一天还披露2027年一季度重点品类激励，入围作品可在原分成上额外获得10%。",
+      "paragraphs": [
+        "12月30日，抖音集团短剧版权中心宣布调整AI剧分成系数。单部有效时长60至120分钟的全版权作品，版权系数由1.2上调至1.5；120分钟以上的全版权作品维持最高档系数2。60分钟以上非全版权首发作品的版权系数由1上调至1.2。",
+        "华尔街见闻认为，这次调整缩小了两个时长档位的分成差距，减少制作方为拿更高分成而人为拉长剧集的动力，也提高平台作为首发渠道的吸引力。短剧自习室称，新规则自2027年1月起生效，适用于红果短剧等平台的免费分成结算。",
+        "同一天披露的重点品类限时激励，活动期为2027年1月1日至3月31日。成长、爱情、奇幻三大品类下的10个细分题材，若在红果短剧APP最高热度值超过4000万，可额外获得10%激励，周期60天。"
+      ],
+      "whyItMatters": "分成系数直接决定AI剧制作方能拿到多少钱。平台在同质化治理之后，又用收益规则奖励全版权、首发和指定题材。",
+      "figures": [
+        "60–120分钟全版权：版权系数1.2升至1.5。60分钟以上非全版权首发：1升至1.2。重点品类额外激励10%。"
+      ],
+      "caveats": [
+        "官方公告原文这次没有直接打开，内容依据媒体转述。这与此前报道的同质化治理不是同一项规则。"
+      ],
+      "publishedAt": "2026-12-30T11:09:00+08:00",
+      "publishedAtNote": "华尔街见闻/全天候科技页面写发表于2026年12月30日11:09。",
+      "sources": [
+        {
+          "name": "全天候科技",
+          "url": "https://awtmt.com/articles/3789229",
+          "role": "primary"
+        },
+        {
+          "name": "网易转载",
+          "url": "https://www.163.com/dy/article/LFE00Q5M05198NMR.html",
+          "role": "secondary"
+        },
+        {
+          "name": "流媒体网重点品类激励",
+          "url": "https://lmtw.com/mzw/content/detail/id/261483/keyword_id/-1",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/evening-2-03.jpg",
+        "alt": "AI剧重点品类表，列出成长类下的现代成长、年代成长、女性成长和星光璀璨等品类定义。",
+        "credit": "流媒体网重点品类激励报道中的品类表。",
+        "sourcePage": "https://lmtw.com/mzw/content/detail/id/261483/keyword_id/-1",
+        "retrievedFrom": "https://img.lmtw.com/m/d/file/home/微短剧/dongtai11/20261230/5368a2a9de8a51efdab3b7e8c6390a65.jpg",
+        "retrievedAt": "2026-12-30T12:28:00Z"
+      }
+    },
+    {
+      "id": "2026-12-30-2-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "AI SERIES",
+      "headline": "芒果TV AI中剧《同行相轻》主创称成本约为传统中剧的十分之一",
+      "standfirst": "范世鹏说，播出一周左右站内播放近5000万次，全网话题超过2亿。",
+      "paragraphs": [
+        "《每日经济新闻》12月30日专访芒果TV 13集AI中剧《同行相轻》主创。该剧由《装腔启示录》原著作者柳翠虎和前柠萌影视短剧业务负责人范世鹏共同打造，12月15日播出。",
+        "范世鹏说，同体量中剧真人实拍至少是千万元级，这个项目成本约为传统方式的十分之一。他称播出一周左右，站内播放量近5000万次，全网累计话题量超过2亿，同时表示这不意味着该剧能成为《花千骨》那样的现象级作品。",
+        "他说剧中有品牌植入，团队为了保证连贯、不影响审核，婉拒了一些想投放的广告商，并认为AI剧已经开始分流广告商。"
+      ],
+      "whyItMatters": "成本和播放数字如果成立，会改变平台和广告商怎么给AI长内容定价。数字来自主创自述。",
+      "figures": [
+        "13集；成本约为传统中剧的十分之一；约一周站内播放近5000万，话题累计超过2亿。"
+      ],
+      "caveats": [
+        "成本和播放数字为受访团队自述，不是独立审计。话题量不等于正片观看次数。"
+      ],
+      "publishedAt": "2026-12-30T17:44:08+08:00",
+      "publishedAtNote": "每经网页面标注2026-12-30 17:44:08。",
+      "sources": [
+        {
+          "name": "每日经济新闻",
+          "url": "https://www.nbd.com.cn/articles/2026-12-30/4691445.html",
+          "role": "primary"
+        },
+        {
+          "name": "柳翠虎原微博发布海报",
+          "url": "https://sina.cn/news/detail/5374894235453259.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/evening-2-04.webp",
+        "alt": "《同行相轻》男女主人公城市背景定档海报。",
+        "credit": "资料图｜柳翠虎本人发布、芒果TV与StoReel作品海报。",
+        "sourcePage": "https://sina.cn/news/detail/5374894235453259.html",
+        "retrievedFrom": "https://wx2.sinaimg.cn/middle/86a6e286ly1ijwr65qbv7j20gw0u0ad1.jpg",
+        "retrievedAt": "2026-12-30T12:28:00Z"
+      }
+    },
+    {
+      "id": "2026-12-30-2-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "IQIYI PREMIERE",
+      "headline": "爱奇艺混合AI剧《不羡鸳鸯只羡仙》12月30日上线，英文通稿称第一季17集",
+      "standfirst": "演员表演在片场实拍，仙宫、秘境和仙魔大战等场景由AI辅助生成。",
+      "paragraphs": [
+        "爱奇艺12月30日发布英文通稿，宣布首部完整篇幅的混合AI多季剧《Immortals Over Mortal Love》当天在爱奇艺和iQIYI International同步上线。角色黄豆豆与陆阳、双魂共身的设定，与国内此前报道的《不羡鸳鸯只羡仙》一致。通稿没有写出中文剧名。",
+        "通稿说全剧三季，第一季17集，每集约20分钟，每天北京时间18:00更新。演员的情绪和相互交流在片场实拍，奇幻场景和视觉效应用爱奇艺自研的NadouPro生成。爱奇艺称，这是业内首部把真人4D捕捉与AI辅助制作结合的商业长篇剧集，这是公司自己的说法。",
+        "12月27日晚报报道过导演韦正回应这部剧“全AI生成”的传言。本期新事实是12月30日正式上线。"
+      ],
+      "whyItMatters": "平台把真人表演加AI场景的长剧推上线，观众可以直接看到这种做法能不能撑起连续剧情。",
+      "figures": [
+        "12月30日上线；通稿写三季，第一季17集，每集约20分钟。"
+      ],
+      "caveats": [
+        "英文通稿未写中文剧名，对应关系依据角色名和情节。此前中文报道曾写16集，与通稿的17集不一致，此处按通稿。"
+      ],
+      "publishedAt": "2026-12-30T17:47:00+08:00",
+      "publishedAtNote": "PR Newswire 写 Dec 30, 2026, 04:47 ET，合17:47 Asia/Shanghai。",
+      "sources": [
+        {
+          "name": "iQIYI via PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/iqiyi-advances-ai-assisted-long-form-storytelling-with-the-premiere-of-immortals-over-mortal-love-302976312.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/evening-2-05.jpg",
+        "alt": "《Immortals Over Mortal Love》英文海报，白发女子与红衣男子相对。",
+        "credit": "PR Newswire通稿原图，剧集英文海报。",
+        "sourcePage": "https://www.prnewswire.com/news-releases/iqiyi-advances-ai-assisted-long-form-storytelling-with-the-premiere-of-immortals-over-mortal-love-302976312.html",
+        "retrievedFrom": "https://mmx.prnewswire.com/media/MS2059320/20261230024523EST_image_1.jpg?id=OA3146233&p=original",
+        "retrievedAt": "2026-12-30T12:28:00Z"
+      }
+    },
+    {
+      "id": "2026-12-30-2-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "TENCENT PREMIERE",
+      "headline": "鲍德熹监制导演的AI悬疑剧《傀戏》12月30日登陆腾讯视频",
+      "standfirst": "上线当天，SVIP可看全集，VIP可先看第1至2集。",
+      "paragraphs": [
+        "南方娱乐网12月30日报道，腾讯视频出品、万年影业联合出品的古装悬疑AI剧集《傀戏》当天正式登陆腾讯视频。上线当日，SVIP会员可直接观看全集，VIP会员率先解锁1至2集。",
+        "奥斯卡最佳摄影得主鲍德熹担任监制与导演。报道称，剧集依托腾讯自研WorkRally智能创作平台，由主创定调审美，工具落地执行，并校准画面质感。故事以傀儡、戏曲和志怪展开。"
+      ],
+      "whyItMatters": "有传统电影摄影经验的导演，把一部AI悬疑剧送进会员发行。之后可以用完成度和追剧表现来检验，而不只看预告。",
+      "figures": [
+        "12月30日开播；VIP首日开放1–2集，SVIP可看全集。"
+      ],
+      "caveats": [
+        "当日报道是发行信息，实际播放和收入尚未见独立数据。"
+      ],
+      "publishedAt": "2026-12-30T17:42:00+08:00",
+      "publishedAtNote": "南方娱乐网页面标注12月30日17:42。",
+      "sources": [
+        {
+          "name": "南方娱乐网开播报道",
+          "url": "https://kandian.sina.cn/article_2721691601_a239b7d102001dbus.html",
+          "role": "primary"
+        },
+        {
+          "name": "北京大视听片单，北京日报发布",
+          "url": "https://mobile.bjd.com.cn/pages/bjh/bjhdetail?id=s6b210c30e4b0e42f8f042d4e",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/evening-2-06.webp",
+        "alt": "《傀戏》红丝线与人物的腾讯视频定档海报。",
+        "credit": "资料图｜北京大视听片单中的腾讯视频原版定档海报。",
+        "sourcePage": "https://mobile.bjd.com.cn/pages/bjh/bjhdetail?id=s6b210c30e4b0e42f8f042d4e",
+        "retrievedFrom": "https://static.bjd.com.cn/dams-res-external/mps/image/202612/15/6b20e573d5de433b7d982a5d.jpg",
+        "retrievedAt": "2026-12-30T12:28:00Z"
+      }
+    },
+    {
+      "id": "2026-12-30-2-evening-07",
+      "rank": 7,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "TANG SONG",
+      "headline": "红星新闻：六神磊磊《唐宋好声音》不到24小时播放量破2000万",
+      "standfirst": "他确认作品用HappyWan制作，并计划继续做第二季、第三季。",
+      "paragraphs": [
+        "红星新闻12月30日报道，六神磊磊12月28日发布的约11分钟AI视频《唐宋好声音》，发布后不到24小时播放量突破2000万。12月29日晚报已报这部作品刷屏，当时没有可核对的播放量。",
+        "六神磊磊说，作品由他和另外3位同事完成，使用HappyWan。他主要负责编词编曲，视频制作花了两到三周，共生成7首歌。他说提示词过万字。因为AI人物容易和明星撞脸，主持人的脸融合成他本人。",
+        "他提到成片有瑕疵，例如苏轼演唱部分把“出嫁了”的“了”读错。李贺、韩愈、杜牧等人这次没有呈现，他计划继续制作第二季、第三季。"
+      ],
+      "whyItMatters": "一部诗词题材的AI视频拿出了可核对的播放数字，也说明爆款背后是几天写词、两三周制作，而不是一次生成。",
+      "figures": [
+        "约11分钟；不到24小时播放量破2000万；四人团队；7首歌。"
+      ],
+      "caveats": [
+        "播放量是报道转述，不是平台后台的独立审计。这是12月29日已报事件的后续，新事实是播放数字、HappyWan和续集计划。"
+      ],
+      "publishedAt": "2026-12-30T18:16:12+08:00",
+      "publishedAtNote": "新浪转载红星新闻，article:published_time 2026-12-30 18:16:12。",
+      "sources": [
+        {
+          "name": "红星新闻，新浪转载",
+          "url": "https://k.sina.com.cn/article_6105713761_16bedcc6102002hogl.html",
+          "role": "primary"
+        },
+        {
+          "name": "网易转载视频截图",
+          "url": "https://www.163.com/dy/article/LFAD04AH055040N3.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/evening-2-07.jpg",
+        "alt": "《唐宋好声音》视频画面，唐宋人物在舞台上，字幕写“唐宋不老，因为你还在听”。",
+        "credit": "网易转载页配图，视频截图，无播放键。",
+        "sourcePage": "https://www.163.com/dy/article/LFAD04AH055040N3.html",
+        "retrievedFrom": "https://www.163.com/dy/article/LFAD04AH055040N3.html",
+        "retrievedAt": "2026-12-30T12:28:00Z"
+      }
+    },
+    {
+      "id": "2026-12-30-2-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "DUNE",
+      "headline": "Timothée Chalamet在《Dune: Part Three》幕后片中说，人们渴望真正拍出来的好电影",
+      "standfirst": "Variety认为，这句话让人想起他最近在Saturday Night Live结束时对AI的批评。",
+      "paragraphs": [
+        "Variety 12月30日独家获得《Dune: Part Three》幕后宣传片。Timothée Chalamet在片中说：“People are yearning for great movies made real.”",
+        "Variety写道，这句话让人想起他最近主持Saturday Night Live结束时对AI的批评。文章还说，Denis Villeneuve最近谈过第三部不使用AI技术。宣传片展示的是阿布扎比实景拍摄。"
+      ],
+      "whyItMatters": "一线明星把“真正拍出来的电影”放进续集宣传，等于把AI争论带进一部大制作的发行话语。",
+      "figures": [
+        "Variety独家幕后片，2026年12月30日发布。"
+      ],
+      "caveats": [
+        "Chalamet这句话没有直接说出AI一词。与AI的联系是Variety根据他此前的SNL发言作出的解读。"
+      ],
+      "publishedAt": "2026-12-30T18:16:36+08:00",
+      "publishedAtNote": "Variety 元数据 2026-12-30T10:16:36Z，合18:16 Asia/Shanghai。",
+      "sources": [
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/film/global/timothee-chalamet-dune-part-three-behind-the-scenes-video-1236985448/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/evening-2-08.jpg",
+        "alt": "沙漠片场上，Denis Villeneuve指向远方，身旁是Timothée Chalamet。",
+        "credit": "Variety该报道主图，幕后片场照片。",
+        "sourcePage": "https://variety.com/2026/film/global/timothee-chalamet-dune-part-three-behind-the-scenes-video-1236985448/",
+        "retrievedFrom": "https://variety.com/wp-content/uploads/2026/12/DUNE-3-1000.jpg?w=1000&h=563&crop=1",
+        "retrievedAt": "2026-12-30T12:28:00Z"
+      }
+    },
+    {
+      "id": "2026-12-30-2-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "HIGGSFIELD",
+      "headline": "Higgsfield启动50万美元动画比赛，一等奖15万美元",
+      "standfirst": "参赛作品须为3至20分钟的原创独立影片。官方称可能出资制作入围短片的下一章。",
+      "paragraphs": [
+        "Higgsfield宣布奖金池50万美元的动画比赛，共25个现金奖项，一等奖15万美元。官方页面列出：二等奖7.5万美元，三等奖5.5万美元，观众选择奖5.5万美元，12个单项奖各1万美元，9个荣誉提名各5000美元。",
+        "作品须为3至20分钟的原创独立影片，动画风格不限。页面时间线为12月29日开启，1月15日开放提交，1月26日截止。官方补充帖称，可能通过单独协议全额资助若干部入围影片的下一章。"
+      ],
+      "whyItMatters": "对独立AI动画作者，这是一笔能改变制作预算的奖金，也把比赛和后续制作绑在一起。",
+      "figures": [
+        "奖金池50万美元；一等奖15万美元；25个现金奖项；片长3至20分钟。"
+      ],
+      "caveats": [
+        "资助续集是官方所说的可能，不是已经签约。暂未看到主流媒体跟进。"
+      ],
+      "publishedAt": "2026-12-30T06:11:25+08:00",
+      "publishedAtNote": "Higgsfield官方X帖 created_at 2026-12-29T22:11:25Z，合12月30日06:11 Asia/Shanghai。",
+      "sources": [
+        {
+          "name": "Higgsfield 官方比赛页",
+          "url": "https://higgsfield.ai/contests/animation-contest",
+          "role": "primary"
+        },
+        {
+          "name": "Higgsfield 官方X帖",
+          "url": "https://x.com/higgsfield/status/2138035185526751415",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/evening-2-09.webp",
+        "alt": "橙色背景上两个黑色侧面人像相对，是Higgsfield动画比赛页的主视觉。",
+        "credit": "Higgsfield官方动画比赛页主视觉。",
+        "sourcePage": "https://higgsfield.ai/contests/animation-contest",
+        "retrievedFrom": "https://static.higgsfield.ai/contests-animation-contest/hero/film-16x9-hq-poster.webp",
+        "retrievedAt": "2026-12-30T12:28:00Z"
+      }
+    },
+    {
+      "id": "2026-12-30-2-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "MAGI-2.5",
+      "headline": "Sand.ai正式发布MAGI-2.5，参考素材上限从20个增至70个，价格不变",
+      "standfirst": "个人创作者即日起可通过VidMuse体验，国内API平台已支持。",
+      "paragraphs": [
+        "IT之家12月30日报道，三呆科技Sand.ai当天发布MAGI-2.5视频生成模型。官方称，相比MAGI-2，新模型画面更稳定，人物皮肤更细腻，声音层次提升，也更适合Agent调用。",
+        "单次生成可用的参考素材从20个增加到70个。1080p即时生成API输出价格维持0.5元/秒。报道称，个人创作者可通过VidMuse体验，国内API平台已支持。",
+        "12月29日晚报写过MAGI-2开放权重，以及Higgsfield称MAGI-2.5仅在其平台提供。本期新事实是Sand.ai正式发布并开放使用。"
+      ],
+      "whyItMatters": "参考素材数量和单价，决定创作者能不能用同一套角色和场景连续做片子。",
+      "figures": [
+        "参考素材从20个增至70个；1080p即时生成API输出0.5元/秒。"
+      ],
+      "caveats": [
+        "画质和声音提升是官方说法。配图是官方主视觉。"
+      ],
+      "publishedAt": "2026-12-30T14:38:00+08:00",
+      "publishedAtNote": "新浪科技转载IT之家，页面显示2026年12月30日14:38。",
+      "sources": [
+        {
+          "name": "IT之家，新浪科技转载",
+          "url": "https://finance.sina.com.cn/tech/digi/2026-12-30/doc-inkfwyun1369047.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "凤凰网科技",
+          "url": "https://tech.ifeng.com/c/8zHHHjA5yjC",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/evening-2-10.png",
+        "alt": "MAGI-2.5官方主视觉，一个人漂浮在环形光带和地球之间。",
+        "credit": "新浪科技转载页配图，MAGI-2.5官方主视觉。",
+        "sourcePage": "https://finance.sina.com.cn/tech/digi/2026-12-30/doc-inkfwyun1369047.shtml",
+        "retrievedFrom": "https://n.sinaimg.cn/spider20261230/483/w1440h643/20261230/7128-2aa1fa2df7337c292bf2e449b882f419.png",
+        "retrievedAt": "2026-12-30T12:28:00Z"
+      }
+    }
+  ]
+}
