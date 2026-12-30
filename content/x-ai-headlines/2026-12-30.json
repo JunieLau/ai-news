@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-30",
+  "measurement": "https://www.techtwitter.com/topics",
+  "note": "本期实际核实7条、配图7/7。Toolhype 仍停留在12月29日09:20 HKT，未将昨天数字冒充今天。上海时间12月30日18:11访问 TechTwitter Topics 页面 Sparking now 的 24h 栏，同一观察快照按相关精选科技 X 帖子数降序；网站自行筛选，不代表X全站或独立人数，主题可能有交叉。Anthropic/Claude 等同一组话题不累加，Gemini 相关名词亦不累加；剔除含义不清或非AI的关键词。代表帖不一定是首发，也不能代表所有计数。原帖配图、官方产品图及报道资料图均明确标注。",
+  "metricLabel": "TechTwitter 精选科技 X 样本｜24h主题帖子数",
+  "stories": [
+    {
+      "posts": 23,
+      "trend": "Anthropic",
+      "headline": "Claude 安全边界与设备检查引发讨论",
+      "summary": "筛选样本中，用户讨论 Claude 的拒答行为及 Anthropic 此前设备检查实验。Anthropic 官方称已撤除12月15至27日的反欺诈测试；不到10%的符合条件设备受到影响，按其说明没有读取聊天、文档或键入内容。个人经验不代表普遍表现。",
+      "post": "https://x.com/GergelyOrosz/status/2137977101223371166",
+      "primary": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "preview": {
+        "text": "开发者分享自身拒答体验；设备检查是同公司另一个相关讨论，见官方说明。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-30/x-a01.webp",
+        "imageSource": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?crop=0%2C0%2C100%2C100&quality=90&strip=all&w=2400",
+        "imageLabel": "The Verge｜Claude 设备检查报道的插图",
+        "alt": "Claude 安全边界与设备检查引发讨论｜The Verge｜Claude 设备检查报道的插图"
+      }
+    },
+    {
+      "posts": 9,
+      "trend": "ChatGPT",
+      "headline": "开发者分享让 ChatGPT 推荐应用的曝光经验",
+      "summary": "创作者 Jacob Rodriguez 发布图文，讨论如何改善应用被 AI 助手推荐的机会；属于个人经验，不是平台官方排名规则或曝光保证。",
+      "post": "https://x.com/jacobrodri_/status/2137944393701363854",
+      "primary": "https://www.techtwitter.com/tweet/8a041906-263e-46c8-a368-ba25bc07be20",
+      "preview": {
+        "text": "作者分享应用在 ChatGPT 推荐中获得曝光的方法。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-30/x-a02.webp",
+        "imageSource": "https://pbs.twimg.com/media/HapFP8BWsAA1MPp.jpg",
+        "imageLabel": "@jacobrodri_｜原帖图文",
+        "alt": "开发者分享让 ChatGPT 推荐应用的曝光经验｜@jacobrodri_｜原帖图文"
+      }
+    },
+    {
+      "posts": 7,
+      "trend": "T3 Code",
+      "headline": "T3 Code 开发者谈应用商店审核风险",
+      "summary": "Theo 公开展示应用商店审核相关界面并称面临下架风险，尚无法确认应用已被移除。样本内此关键词的七条帖均来自同一作者，不代表广泛独立意见。",
+      "post": "https://x.com/theo/status/2138016006954193180",
+      "primary": "https://www.techtwitter.com/tweet/9c67287f-3a01-4f29-b8b9-c262cfe06af6",
+      "preview": {
+        "text": "Theo 发布审核截图，讨论其应用的潜在分发风险。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-30/x-a03.webp",
+        "imageSource": "https://pbs.twimg.com/media/HavBUZ2agAACj65.jpg",
+        "imageLabel": "@theo｜原帖相关审核界面",
+        "alt": "T3 Code 开发者谈应用商店审核风险｜@theo｜原帖相关审核界面"
+      }
+    },
+    {
+      "posts": 6,
+      "trend": "Alexandr Wang",
+      "headline": "Meta AI 负责人 Alexandr Wang 就私人活动发言道歉",
+      "summary": "Wang 在 X 就此前小范围私人活动中的用语道歉，称当时被要求探讨未来 AI 的假设性情境，并认为报道引用缺少上下文。这是其本人对事件的解释。",
+      "post": "https://x.com/alexandr_wang/status/2138041488231879045",
+      "primary": "https://www.thewrap.com/industry-news/tech/meta-ai-chief-alexandr-wang-apologizes-for-calling-humans-slur-stupid-at-tech-retreat/",
+      "preview": {
+        "text": "Wang 道歉，并表示仍认为 AI 风险值得严肃讨论。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-30/x-a04.webp",
+        "imageSource": "https://www.thewrap.com/wp-content/uploads/2026/12/alexandr-wang.jpg?fit=bounds&height=557&width=990",
+        "imageLabel": "Getty Images｜TheWrap 报道资料照",
+        "alt": "Meta AI 负责人 Alexandr Wang 就私人活动发言道歉｜Getty Images｜TheWrap 报道资料照"
+      }
+    },
+    {
+      "posts": 6,
+      "trend": "Gemini 4 Carbon",
+      "headline": "谷歌确认两款 Gemini 4 公开模型代码被盗",
+      "summary": "谷歌称12月24至25日未经授权的访问者取得 Gemini 4 Hydrogen 和 Carbon 部分版本代码副本；尚无客户、训练数据或完整权重泄露的确认。相关 Gemini 热词不累加。",
+      "post": "https://x.com/TheHackersNews/status/2137946821276397902",
+      "primary": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "preview": {
+        "text": "The Hacker News 报道谷歌安全团队披露的代码泄露事件。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-30/x-a05.webp",
+        "imageSource": "https://i.guim.co.uk/img/media/82c6f54c2122e4ef8aa03af395d78ddc07bbd4dc/180_0_6830_5464/master/6830.jpg?width=1000&dpr=1&s=none&crop=none",
+        "imageLabel": "Bloomberg/Getty Images｜The Guardian 资料图，非被入侵环境",
+        "alt": "谷歌确认两款 Gemini 4 公开模型代码被盗｜Bloomberg/Getty Images｜The Guardian 资料图，非被入侵环境"
+      }
+    },
+    {
+      "posts": 5,
+      "trend": "Skydive",
+      "headline": "开发者以 Skydive 语音操作 3D 打印软件",
+      "summary": "Simon Willison 分享使用 OpenAI Skydive 以语音操作 Bambu Studio、制作小型打印模型的个人尝试；不是对所有软件兼容性的保证。",
+      "post": "https://x.com/simonw/status/2138085313545457866",
+      "primary": "https://simonwillison.net/2026/Dec/30/",
+      "preview": {
+        "text": "Willison 分享语音操作 3D 打印流程的个案。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-30/x-a06.webp",
+        "imageSource": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+        "imageLabel": "OpenAI｜Skydive 产品发布图，非个案截图",
+        "alt": "开发者以 Skydive 语音操作 3D 打印软件｜OpenAI｜Skydive 产品发布图，非个案截图"
+      }
+    },
+    {
+      "posts": 5,
+      "trend": "Grok Bot",
+      "headline": "创作者展示 Grok Bot 辅助网站与搜索优化",
+      "summary": "创作者 Rasmic 发帖称自己使用 Grok Bot 处理网站与 SEO 工作，并展示统计界面；不能据此确认流量变化由 AI 导致或保证其他人获得相同结果。",
+      "post": "https://x.com/Rasmic/status/2138078546480218229",
+      "primary": "https://www.techtwitter.com/tweet/b23287f3-781e-4850-a3b3-2c01d281d3fb",
+      "preview": {
+        "text": "创作者分享网站指标及 Grok Bot 工作案例。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2026-12-30/x-a07.webp",
+        "imageSource": "https://pbs.twimg.com/media/Hav7BV9XoAAhUBB.jpg",
+        "imageLabel": "@Rasmic｜原帖网站统计图",
+        "alt": "创作者展示 Grok Bot 辅助网站与搜索优化｜@Rasmic｜原帖网站统计图"
+      }
+    }
+  ]
+}
