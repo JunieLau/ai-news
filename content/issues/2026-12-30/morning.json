@@ -1,0 +1,440 @@
+{
+  "issueDate": "2026-12-30",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-30T08:20:00+08:00",
+  "retrievedThrough": "2026-12-30T08:13:00+08:00",
+  "slot": "10:00",
+  "slotNote": "北京时间08:00档启动，实际截稿见 retrievedThrough。",
+  "title": "AI新闻速报",
+  "editorsNote": "12月30日综合早报；10条（海外5条、国内5条），5条建议发送。正文已按网站规范精简。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-30-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Google Gemini",
+      "headline": "谷歌披露攻击者窃取 Gemini 4 Hydrogen 和 Carbon 部分代码",
+      "standfirst": "谷歌称，12月24日至25日，一个托管 Gemini 模型的独立云端测试环境遭入侵，攻击者获取了两款已公开模型的部分代码副本。",
+      "paragraphs": [
+        "谷歌安全工程副总裁 Heather Adkins 与 Google Cloud 首席信息安全官 Chris Betz 发文说，攻击者利用涉及员工凭据的漏洞，获得了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 部分版本的代码副本。",
+        "谷歌称安全团队已阻断访问，没有发现模型被篡改、内部人员参与，或客户、用户和训练数据被访问，也没有迹象显示未发布的下一代模型被访问。公司正配合执法部门调查。"
+      ],
+      "whyItMatters": "前沿模型代码被从测试环境带走，说明针对 AI 公司内部系统的入侵已经落到已公开的主力模型上。",
+      "figures": [
+        "入侵发生在 2026 年 12 月 24 日至 25 日",
+        "涉及 Gemini 4 Hydrogen 和 Gemini 4 Carbon"
+      ],
+      "caveats": [
+        "谷歌没有说明被复制的是模型权重还是其他代码，也没有公布攻击者身份。FBI 参与调查来自媒体报道。"
+      ],
+      "publishedAt": "2026-12-29T22:00:00+08:00",
+      "publishedAtNote": "Google Blog RSS 发布时间 2026-12-29 14:00 UTC，即北京时间 22:00。",
+      "sources": [
+        {
+          "name": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "role": "primary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/049/450.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/049/424.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/morning-01.jpg",
+        "alt": "IT之家刊出的谷歌官方声明页面截图，标题为 Unauthorized exfiltration from a testing environment",
+        "credit": "Google 官方声明截图，刊于 IT之家",
+        "sourcePage": "https://www.ithome.com/1/049/424.htm",
+        "retrievedFrom": "https://img.ithome.com/newsuploadfiles/2026/12/9ad96243-ef2d-4c23-9b8e-146cf49a18c4.jpg",
+        "retrievedAt": "2026-12-30T08:12:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-30-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Meta",
+      "headline": "Meta 首席 AI 官 Alexandr Wang 被曝私下称“人类太蠢了”，本人称部分言论遭断章取义",
+      "standfirst": "《纽约时报》获得的录音显示，Alexandr Wang 在一场闭门活动中说人类太蠢，AI 在创办企业方面会比人类更出色。",
+      "paragraphs": [
+        "The Verge 援引《纽约时报》报道，Meta 首席 AI 官 Alexandr Wang 在 Greenoaks 的闭门活动中说：“我们真是一群弱智，人类太蠢了。AI 在创办企业方面肯定会比人类更出色。”他还谈到 AI 将取代人类劳动者，政府可以对 AI 创造的财富进行再分配。",
+        "Wang 回应称，这些话是本着辩论精神探讨有争议的未来情景，部分言论遭明显断章取义。他随后表示，为去年夏天私人活动上使用的措辞道歉。"
+      ],
+      "whyItMatters": "Meta 对外讲述的 AI 叙事，与其首席 AI 官在闭门场合的说法形成对照，引发对 AI 替代工作和财富分配的讨论。",
+      "figures": [
+        "录音来自一场约 45 分钟的闭门谈话"
+      ],
+      "caveats": [
+        "Wang 称相关言论被断章取义。投资人 Neil Mehta 说，这是一场要求他讨论令人不安的未来情景的内部活动。"
+      ],
+      "publishedAt": "2026-12-30T06:44:41+08:00",
+      "publishedAtNote": "The Verge 页面时间 2026-12-29 22:44 UTC，即北京时间 12 月 30 日 06:44。",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "role": "primary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/049/445.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/morning-02.jpg",
+        "alt": "Alexandr Wang 于 2026 年 6 月 4 日在旧金山 Bloomberg Tech 大会上发言",
+        "credit": "Bloomberg via Getty Images，刊于 The Verge",
+        "sourcePage": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+        "retrievedFrom": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&w=1200",
+        "retrievedAt": "2026-12-30T08:12:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-30-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "US Congress",
+      "headline": "马斯克、奥尔特曼、阿莫迪、扎克伯格、皮查伊将于 2027 年 2 月 9 日出席美国众议院 AI 安全听证",
+      "standfirst": "众议院能源与商务委员会即将就任的主席 Frank Pallone 宣布，五家前沿 AI 公司的负责人将在 2027 年 2 月 9 日出席听证会。",
+      "paragraphs": [
+        "委员会新闻稿列出的证人是 Anthropic 的 Dario Amodei、Google 和 Alphabet 的 Sundar Pichai、Meta 的 Mark Zuckerberg、OpenAI 的 Sam Altman，以及 SpaceX 的 Elon Musk。",
+        "Pallone 说，美国民众希望国会为 AI 制定规则，委员会准备给出严格且可执行的保障。报道称，五人在未收到传票的情况下同意出席。"
+      ],
+      "whyItMatters": "民主党即将主导的国会把主要 AI 公司负责人召到同一场听证，监管讨论将直接面对这些公司的最高负责人。",
+      "figures": [
+        "5 位 CEO",
+        "听证日期 2027 年 2 月 9 日"
+      ],
+      "caveats": [
+        "这是听证安排，不是已经举行的听证，也还不是一项已通过的监管法案。"
+      ],
+      "publishedAt": "2026-12-29T23:31:38+08:00",
+      "publishedAtNote": "委员会新闻稿时间 2026-12-29 10:31 EST，即北京时间 23:31。",
+      "sources": [
+        {
+          "name": "House Energy and Commerce Committee Democrats",
+          "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+          "role": "primary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/049/449.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/morning-03.jpg",
+        "alt": "众议院听证会议室全景，屏幕上是一位发言者。这不是 2027 年 2 月 9 日听证会现场",
+        "credit": "美国众议院能源与商务委员会民主党新闻稿页面图片",
+        "sourcePage": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+        "retrievedFrom": "https://democrats-energycommerce.house.gov/sites/evo-subsites/democrats-energycommerce.house.gov/files/styles/wide/public/evo-media-image/fullroom_pallonescreenarmsupedited_0.jpg?h=e5aec6c8&itok=Fd2Pe5si",
+        "retrievedAt": "2026-12-30T08:12:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-30-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Robbyant",
+      "headline": "蚂蚁灵波完成 60 亿元 A 轮融资，用于具身原生基础模型研发和商业化",
+      "standfirst": "蚂蚁集团旗下蚂蚁灵波科技 12 月 29 日宣布完成 60 亿元 A 轮融资，20 余家产业和财务投资机构参投。",
+      "paragraphs": [
+        "澎湃新闻报道，本轮资金主要用于具身原生基础模型研发以及商业化落地。参投方包括中国电信人工智能基金、汇川产投、蓝思科技等产业资本，以及深创投、君联资本、春华资本、中信证券投资等财务投资者，蚂蚁集团持续参投。",
+        "CEO 朱兴在全员信中说，具身智能正在从技术验证走向场景交付，公司要扎实搭建商业化体系。"
+      ],
+      "whyItMatters": "在具身智能融资整体放缓的背景下，这笔 A 轮融资规模突出，显示产业资本仍在押注机器人基础模型。",
+      "figures": [
+        "60 亿元人民币",
+        "20 余家机构参投"
+      ],
+      "caveats": [
+        "公司没有在澎湃报道中公布投后估值。"
+      ],
+      "publishedAt": "2026-12-29T11:02:00+08:00",
+      "publishedAtNote": "澎湃新闻页面标注 2026-12-29 11:02。",
+      "sources": [
+        {
+          "name": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34806506",
+          "role": "primary"
+        },
+        {
+          "name": "联合早报",
+          "url": "https://www.zaobao.com.sg/news/china/story20261229-10218690",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "澎湃该报道配图是计算器、硬币和算盘，属于通用财经示意图，不是蚂蚁灵波或其机器人本身，未采用。"
+      }
+    },
+    {
+      "id": "2026-12-30-morning-05",
+      "rank": 5,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Shanghai",
+      "headline": "上海发布“模塑申城”2.0，提出到 2028 年人工智能产业规模超 8500 亿元",
+      "standfirst": "上海正式发布深入推进“模塑申城”、加快智能经济发展的实施方案，提出到 2028 年人工智能产业规模超 8500 亿元。",
+      "paragraphs": [
+        "澎湃新闻从 12 月 29 日上午的上海市政府新闻通气会获悉，该方案又称“模塑申城 2.0”。到 2028 年，上海提出重点领域智能体应用普及率达 85%，推动 2 万台具身智能机器人实景应用。",
+        "方案围绕基础支撑、智能原生新业态、“人工智能+”应用和创新生态提出 16 项重点任务，包括攻关十万亿参数级基础模型、建设词元工厂。"
+      ],
+      "whyItMatters": "这是上海人工智能产业的阶段性量化目标，涉及算力、模型、智能体和具身智能的地方政策安排。",
+      "figures": [
+        "到 2028 年产业规模超 8500 亿元",
+        "重点领域智能体应用普及率 85%",
+        "推动 2 万台具身智能机器人实景应用",
+        "16 项重点任务"
+      ],
+      "caveats": [
+        "这些是到 2028 年的目标，不是已经完成的产业规模。"
+      ],
+      "publishedAt": "2026-12-29T11:55:00+08:00",
+      "publishedAtNote": "澎湃新闻页面标注 2026-12-29 11:55。",
+      "sources": [
+        {
+          "name": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34807005",
+          "role": "primary"
+        },
+        {
+          "name": "联合早报",
+          "url": "https://www.zaobao.com.sg/news/china/story20261229-10218277",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/morning-05.jpg",
+        "alt": "上海陆家嘴及黄浦江航拍",
+        "credit": "澎湃新闻报道配图",
+        "sourcePage": "https://www.thepaper.cn/newsDetail_forward_34807005",
+        "retrievedFrom": "https://imgpai.thepaper.cn/newpai/image/media/1798514089896_x6ptzp_1798514090139.png",
+        "retrievedAt": "2026-12-30T08:12:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-30-morning-06",
+      "rank": 6,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Moore Threads",
+      "headline": "摩尔线程发布旗舰 GPU MTT S6000，并推出夸娥十万卡级智算集群方案",
+      "standfirst": "摩尔线程 12 月 29 日在 MUSA 开发者大会发布新一代旗舰 GPU MTT S6000，并推出面向十万亿参数模型训练的十万卡级集群方案。",
+      "paragraphs": [
+        "澎湃新闻报道，MTT S6000 原生支持 FP4 至 FP64 全精度计算，AI 算力达到上一代 S5000 的 3 倍。公司同步发布基于它打造的服务器和超节点 MTT C256。",
+        "夸娥十万卡级智算集群方案的 AI 总算力为 240 EFLOPS。当天摩尔线程还宣布全国产化“庐山”工程，并发布推理 GPU MTT T1000。"
+      ],
+      "whyItMatters": "国产 GPU 公司把单卡、超节点和十万卡集群一起推出，并强调从设计到集群的全链条国产化。",
+      "figures": [
+        "S6000 AI 算力为上一代 S5000 的 3 倍",
+        "C256 单层全互联 256 颗 GPU",
+        "夸娥集群 AI 总算力 240 EFLOPS"
+      ],
+      "caveats": [
+        "算力倍数和集群指标来自公司在发布会上的介绍。"
+      ],
+      "publishedAt": "2026-12-29T11:08:00+08:00",
+      "publishedAtNote": "澎湃新闻页面标注 2026-12-29 11:08。",
+      "sources": [
+        {
+          "name": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34806615",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/morning-06.jpg",
+        "alt": "摩尔线程 MUSA 开发者大会舞台，大屏展示 MTT S6000",
+        "credit": "澎湃新闻报道现场图",
+        "sourcePage": "https://www.thepaper.cn/newsDetail_forward_34806615",
+        "retrievedFrom": "https://imgpai.thepaper.cn/newpai/image/media/1798512340856_iijx1R_1798512362718.jpg",
+        "retrievedAt": "2026-12-30T08:12:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-30-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Google TPU",
+      "headline": "路透：谷歌预计明年自研 AI 芯片产量与英伟达大致持平，客户更多考虑 Google 和 AMD",
+      "standfirst": "路透援引知情人士称，谷歌正在扩大自研 TPU 的对外销售，并预计明年在台积电等代工厂的产量与英伟达大致持平。",
+      "paragraphs": [
+        "报道称，经历一个月的高管动荡和政治审查后，大型云和 AI 客户更公开地评估 Google 和 AMD 的替代芯片。过去买家担心因此影响英伟达供货。",
+        "英伟达此前预计下一财年营收增长 75%，届时营收有望超过 7000 亿美元。报道认为，这些变化对英伟达短期财务的影响有限。"
+      ],
+      "whyItMatters": "如果谷歌的芯片产量接近英伟达，AI 算力采购会多一个可规模供应的选择。",
+      "figures": [
+        "谷歌预计明年产量与英伟达大致持平",
+        "英伟达预计下一财年营收增长 75%"
+      ],
+      "caveats": [
+        "产量预期来自知情人士，谷歌拒绝置评。Meta 租用 TPU 算力此前已有报道，本条不把它当作新宣布。"
+      ],
+      "publishedAt": "2026-12-30T05:30:00+08:00",
+      "publishedAtNote": "Yahoo Finance 转载 Reuters，标注 December 29, 2026 at 4:30 PM EST，即北京时间 12 月 30 日 05:30。",
+      "sources": [
+        {
+          "name": "Reuters via Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html",
+          "role": "primary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/049/442.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/morning-07.png",
+        "alt": "数据中心加速卡电路板，刊于 IT之家对该路透报道的转述",
+        "credit": "IT之家报道配图",
+        "sourcePage": "https://www.ithome.com/1/049/442.htm",
+        "retrievedFrom": "https://img.ithome.com/newsuploadfiles/2026/12/45dd88f4-38dc-48ee-a2d2-f685ef341cf4.png",
+        "retrievedAt": "2026-12-30T08:12:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-30-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "CXMT",
+      "headline": "美国国防部将长鑫存储移出“中国军事企业”名单，但保留日后重新列入的权利",
+      "standfirst": "根据刊登在《美国联邦公报》上的通知，美国国防部将长鑫存储从所谓与中国军方有关联的实体名单中移除。",
+      "paragraphs": [
+        "澎湃新闻报道，五角大楼称此举是为遵守美国哥伦比亚特区巡回上诉法院 2026 年 8 月 18 日在禾赛科技诉国防部一案中的裁决。",
+        "通知同时写明，移除不影响日后以额外或补充理由重新列入。长鑫存储此前表示，自己不是军事企业，产品用于商业及民用领域。"
+      ],
+      "whyItMatters": "长鑫存储是全球第四大 DRAM 制造商，移出名单减轻了一项声誉和商业不确定性，但不等于相关限制全部取消。",
+      "figures": [
+        "长鑫存储为全球第四大 DRAM 制造商"
+      ],
+      "caveats": [
+        "这是程序性移出，五角大楼没有撤回此前的指控，也保留重新列入的权利。"
+      ],
+      "publishedAt": "2026-12-29T10:25:00+08:00",
+      "publishedAtNote": "澎湃新闻页面标注 2026-12-29 10:25。",
+      "sources": [
+        {
+          "name": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34806416",
+          "role": "primary"
+        },
+        {
+          "name": "eWeek",
+          "url": "https://www.eweek.com/news/cxmt-pentagon-list-procurement-restrictions/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/morning-08.jpg",
+        "alt": "长鑫存储办公楼外立面及 cxmt 标识",
+        "credit": "澎湃新闻报道配图",
+        "sourcePage": "https://www.thepaper.cn/newsDetail_forward_34806416",
+        "retrievedFrom": "https://imgpai.thepaper.cn/newpai/image/media/1798510273334_7ktxSK_1798510273510.png",
+        "retrievedAt": "2026-12-30T08:12:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-30-morning-09",
+      "rank": 9,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "PlayStation",
+      "headline": "Sony 通知 PlayStation 用户，个人数据可用于训练 AI，政策已于 9 月 29 日生效",
+      "standfirst": "The Verge 报道，Sony 通知 PlayStation 用户，更新后的隐私政策允许用个人信息开发和训练人工智能与机器学习模型。",
+      "paragraphs": [
+        "通知写明，这项变更自 2026 年 9 月 29 日生效。存档页面显示，与 AI 训练相关的条款在 9 月已经加入，但用户直到上周才收到通知。",
+        "报道称，Sony 没有提供让用户把个人信息排除在 AI 训练数据之外的明确方式。"
+      ],
+      "whyItMatters": "大量普通玩家的账户数据可能已被用于训练 AI，而且通知晚于政策生效，退出方式也不清楚。",
+      "figures": [
+        "隐私政策自 2026 年 9 月 29 日生效"
+      ],
+      "caveats": [
+        "Sony 是否允许用户选择退出，The Verge 发稿时仍在询问，报道未给出公司答复。"
+      ],
+      "publishedAt": "2026-12-29T21:57:14+08:00",
+      "publishedAtNote": "The Verge 页面时间 2026-12-29 13:57 UTC，即北京时间 21:57。",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/morning-09.jpg",
+        "alt": "PlayStation 5 主机与手柄插画",
+        "credit": "Alex Castro / The Verge",
+        "sourcePage": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+        "retrievedFrom": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&w=1200",
+        "retrievedAt": "2026-12-30T08:12:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-30-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Zeroth",
+      "headline": "元点机器人宣布第 5000 台消费级人形机器人 M1 量产下线交付",
+      "standfirst": "乐享科技旗下元点机器人 12 月 29 日在苏州举行量产下线交付仪式，官方称 M1 成为全球首款达成 5000 台量产规模的消费级人形机器人。",
+      "paragraphs": [
+        "IT之家报道，元点机器人同时向媒体开放自建量产工厂。工厂约 2000 平方米，日产能超过 100 台。",
+        "M1 高约 38.1 厘米，定位家庭陪伴，可用于桌面或地面，并提供提醒、跌倒检测等功能。"
+      ],
+      "whyItMatters": "消费级人形机器人给出了 5000 台量产交付节点，可以对照其他公司仍停留在展示或小批量阶段的进度。",
+      "figures": [
+        "5000 台",
+        "自建工厂约 2000 平方米",
+        "日产能超过 100 台"
+      ],
+      "caveats": [
+        "“全球首款”是元点机器人官方说法。"
+      ],
+      "publishedAt": "2026-12-29T22:56:05+08:00",
+      "publishedAtNote": "IT之家页面标注 2026-12-29 22:56:05。",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/049/430.htm",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/morning-10.png",
+        "alt": "多台元点 M1 人形机器人列队，画面标注 zeroth 元点机器人",
+        "credit": "IT之家报道配图",
+        "sourcePage": "https://www.ithome.com/1/049/430.htm",
+        "retrievedFrom": "https://img.ithome.com/newsuploadfiles/2026/12/b6c843d7-4491-48bf-8001-26569dffa7c9.png",
+        "retrievedAt": "2026-12-30T08:12:00+08:00"
+      }
+    }
+  ]
+}
