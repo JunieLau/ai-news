@@ -1,0 +1,577 @@
+{
+  "issueDate": "2026-12-30",
+  "edition": "morning",
+  "sequence": 2,
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-30T09:10:12+08:00",
+  "retrievedThrough": "2026-12-30T09:10:12+08:00",
+  "slot": "10:00",
+  "slotNote": "同日早报2.0，09:00开始编发；仓库保留10:00档期代码。",
+  "title": "AI新闻速报",
+  "editorsNote": "早报2.0独立编刊；北京时间12月28日上午至12月30日截稿的48小时内，10个不同事件（国内5条、海外5条），6条建议发送。保留同日首版，允许窗口内事件再报道；图片明确标注资料图。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-30-2-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "AI security",
+      "headline": "谷歌证实两款 Gemini 4 模型代码被窃，泄露范围仍待调查",
+      "standfirst": "攻击者从独立云端测试环境取得 Hydrogen 和 Carbon 部分版本的代码。",
+      "paragraphs": [
+        "12月29日，谷歌在官方安全博客及母公司Alphabet的监管披露中确认，12月24至25日，一个未经授权的外部访问者利用与员工凭据有关的漏洞，取得已公开使用的Gemini 4 Hydrogen和Carbon两个模型版本的代码副本。谷歌称已切断访问，并正在配合执法调查；目前没有发现模型被篡改、其他未发布模型被访问，或客户、用户及训练数据被非法读取的迹象。独立安全研究人员指出，代码与完整模型权重并非同一资产，风险取决于实际泄露内容。谷歌未披露被复制的具体文件、数量或攻击者身份；现有产品正常运行。"
+      ],
+      "whyItMatters": "最先进模型的竞争不仅取决于性能，也取决于训练成果和部署环境能否被保护。",
+      "caveats": [
+        "尚不能据此判断权重泄露、数据泄露或实际攻击者身份。"
+      ],
+      "figures": [
+        "2款公开模型",
+        "12月24–25日入侵；12月29日披露"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Google 12月29日官方公告；SEC同日披露，事发12月24–25日。",
+      "sources": [
+        {
+          "name": "Google 官方安全博客",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "role": "primary"
+        },
+        {
+          "name": "SEC 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+          "role": "secondary"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+          "role": "secondary"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+          "role": "secondary"
+        },
+        {
+          "name": "Business Insider",
+          "url": "https://www.businessinsider.com/google-hack-christmas-gemini-4-ai-models-code-copies-2026-12",
+          "role": "secondary"
+        },
+        {
+          "name": "CyberScoop",
+          "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/morning-2-01.webp",
+        "alt": "资料图｜德国哈瑙 Google Cloud 数据中心，非此次被入侵环境",
+        "credit": "The Guardian 报道配图，Bloomberg/Getty Images",
+        "sourcePage": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+        "retrievedFrom": "https://i.guim.co.uk/img/media/82c6f54c2122e4ef8aa03af395d78ddc07bbd4dc/180_0_6830_5464/master/6830.jpg?width=1000&dpr=1&s=none&crop=none",
+        "retrievedAt": "2026-12-30T09:10:12+08:00"
+      }
+    },
+    {
+      "id": "2026-12-30-2-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "US Congress",
+      "headline": "美国众议院公布2月9日听证安排，五位前沿AI公司CEO将同台作证",
+      "standfirst": "OpenAI、Anthropic、Google、Meta与SpaceX的负责人将公开接受国会议员问询。",
+      "paragraphs": [
+        "美国当地12月29日，即将担任众议院能源与商务委员会主席的Frank Pallone宣布，委员会计划于2027年2月9日举行前沿人工智能公司负责人听证会，并公布证人名单。出席者包括OpenAI的Sam Altman、Anthropic的Dario Amodei、Google与Alphabet的Sundar Pichai、Meta的Mark Zuckerberg及SpaceX的Elon Musk。根据路透社和美联社报道，听证将发生在新一届国会开会后，民主党议员希望推动更明确、可执行的人工智能安全监管。五位高管此前曾分别在国会谈及人工智能，但这次同台可让公众直接比较各家对于研发责任、风险和监管的立场。"
+      ],
+      "whyItMatters": "公众有机会看到技术竞赛之外，五家企业愿意承担何种安全责任。",
+      "caveats": [
+        "目前只是官方公布的听证计划，不等于新法律已表决通过。"
+      ],
+      "figures": [
+        "5位CEO",
+        "2027年2月9日（美国当地）"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "委员会12月29日发布；Reuters当地同日独立报道。",
+      "sources": [
+        {
+          "name": "美国众议院能源与商务委员会民主党",
+          "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/",
+          "role": "secondary"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/b4fd384c4003a33f806ebacef25f53f0",
+          "role": "secondary"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/ai-ceos-to-testify-before-congress-in-february/",
+          "role": "secondary"
+        },
+        {
+          "name": "Politico",
+          "url": "https://www.politico.com/news/2026/12/29/house-democrats-ai-ceos-hearing-01229229",
+          "role": "secondary"
+        },
+        {
+          "name": "TIME",
+          "url": "https://time.com/article/2026/12/29/democrats-set-blockbuster-hearing-with-musk-altman-amodei-zuckerberg-testifying/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/morning-2-02.webp",
+        "alt": "众议院听证会议室全景，屏幕上是一位发言者。这不是 2027 年 2 月 9 日听证会现场",
+        "credit": "美国众议院能源与商务委员会民主党新闻稿页面图片",
+        "sourcePage": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+        "retrievedFrom": "https://democrats-energycommerce.house.gov/sites/evo-subsites/democrats-energycommerce.house.gov/files/styles/wide/public/evo-media-image/fullroom_pallonescreenarmsupedited_0.jpg?h=e5aec6c8&itok=Fd2Pe5si",
+        "retrievedAt": "2026-12-30T09:10:12+08:00"
+      }
+    },
+    {
+      "id": "2026-12-30-2-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Embodied AI funding",
+      "headline": "蚂蚁灵波完成60亿元A轮融资，20余家机构投资机器人通用大脑",
+      "standfirst": "大额研发资金将投向具身基础模型和从试点走向实际交付。",
+      "paragraphs": [
+        "12月29日，蚂蚁集团旗下具身智能公司蚂蚁灵波对外公布60亿元A轮融资，超20家机构参加，蚂蚁集团继续投入。具身智能是让模型理解真实空间并控制机器人行动的技术；这家公司主攻适配多种机器人本体的通用模型，而非只卖一种硬件。此次投资者包括中国电信人工智能基金、汇川产投、君联资本及深创投等。CEO朱兴的内部信强调，融资将推动基础模型研发并建设商业交付体系。公司已报告在工业上下料、物流分拣、线束整理和生活服务等领域的合作验证，但大量应用仍处于早期。融资有助于支撑从研究到现场数据和交付的长期投入。"
+      ],
+      "whyItMatters": "机器人公司的竞争正从单一硬件转向能跨设备使用的智能系统。",
+      "caveats": [
+        "估值、持股比例与稳定规模化收入尚未披露。"
+      ],
+      "figures": [
+        "60亿元人民币A轮",
+        "20余家参投机构"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "亿邦动力12月29日原发并公开CEO全员信；多家独立媒体同日报道。",
+      "sources": [
+        {
+          "name": "亿邦动力（CEO全员信）",
+          "url": "https://www.ebrun.com/20261229/733597.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "新华财经",
+          "url": "https://www.cnfin.com/gs-lb/detail/20261229/4515233_1.html",
+          "role": "secondary"
+        },
+        {
+          "name": "财新",
+          "url": "https://companies.caixin.com/m/2026-12-29/102520279.html",
+          "role": "secondary"
+        },
+        {
+          "name": "新京报",
+          "url": "https://www.bjnews.com.cn/detail/1798513550129409.html",
+          "role": "secondary"
+        },
+        {
+          "name": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34806506",
+          "role": "secondary"
+        },
+        {
+          "name": "经济参考报",
+          "url": "https://www.jjckb.cn/20261229/7908d832d4174b2cbac23532ff4de745/c.html",
+          "role": "secondary"
+        },
+        {
+          "name": "蚂蚁灵波官网（资料图）",
+          "url": "https://www.robbyant.com/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/morning-2-03.webp",
+        "alt": "资料图｜蚂蚁灵波官网机器人产品宣传画面，非融资现场",
+        "credit": "蚂蚁灵波官方网站",
+        "sourcePage": "https://www.robbyant.com/",
+        "retrievedFrom": "https://mdn.alipayobjects.com/huamei_u94ywh/afts/img/fkaZRp3UjWwAAAAAgBAAAAgADkxfAQFr/original.png",
+        "retrievedAt": "2026-12-30T09:10:12+08:00"
+      }
+    },
+    {
+      "id": "2026-12-30-2-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Personal agents",
+      "headline": "腾讯个人AI助手小元登陆安卓商店，能点外卖叫车和管理日程",
+      "standfirst": "独立应用扩大分发，但现阶段仍须邀请码使用。",
+      "paragraphs": [
+        "腾讯旗下元宝团队的个人AI助手“小元”于12月29日被确认上架多家安卓应用商店，苹果App Store此前于25日已提供下载。它不是只回答问题的聊天工具：开发者在应用商店说明中列出找餐厅、外卖、叫车、比价和航班筛选等生活服务，以及整理资料、设置待办、编辑会议、提取会议纪要等工作任务。产品可记忆用户偏好，并在用户授权后处理日历等信息；下单和拨打电话前要求确认。据当天报道，下载不代表已经开放使用，目前仍需邀请码。相继出现的独立个人智能体意味着互联网平台开始竞争用户日常事务的入口，而非仅让模型在聊天窗口中作答。"
+      ],
+      "whyItMatters": "普通用户开始以目标而非具体菜单来操作一系列服务，但也必须关注权限边界和撤回方式。",
+      "caveats": [
+        "功能清单是开发者描述，邀请码覆盖规模、实际成功率尚未公开。"
+      ],
+      "figures": [
+        "12月25日 iOS 上架",
+        "12月29日安卓商店上架"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "IT之家12月29日报道安卓进展，苹果商店开发者页面核对功能。",
+      "sources": [
+        {
+          "name": "Apple App Store（腾讯开发者）",
+          "url": "https://apps.apple.com/cn/app/%E5%B0%8F%E5%85%83-%E4%BD%A0%E7%9A%84%E4%B8%AA%E4%BA%BAai/id6826061699",
+          "role": "primary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/049/362.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "凤凰网科技",
+          "url": "https://tech.ifeng.com/c/8zG1KRqBFgc",
+          "role": "secondary"
+        },
+        {
+          "name": "快科技",
+          "url": "https://news.mydrivers.com/1/1176/1176847.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/morning-2-04.webp",
+        "alt": "资料图｜小元官方App Store应用图标",
+        "credit": "腾讯开发者 / Apple App Store",
+        "sourcePage": "https://apps.apple.com/cn/app/%E5%B0%8F%E5%85%83-%E4%BD%A0%E7%9A%84%E4%B8%AA%E4%BA%BAai/id6826061699",
+        "retrievedFrom": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/c7/08/c0c708c4-ecf5-33b5-cedc-bb04d9dea003/Placeholder.mill/1200x630wa.jpg",
+        "retrievedAt": "2026-12-30T09:10:12+08:00"
+      }
+    },
+    {
+      "id": "2026-12-30-2-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "GPU launch",
+      "headline": "摩尔线程发布训练推理GPU，更面向个人推出96GB显存全功能显卡",
+      "standfirst": "2026 MUSA大会公布云端、桌面与专业渲染产品，量产进度仍待验证。",
+      "paragraphs": [
+        "12月29日，摩尔线程在MUSA开发者大会上公布旗舰GPU MTT S6000、数据中心推理GPU MTT T1000，以及个人使用的MTT S180和专业显卡MTT X500。现场报道显示，厂商称S180具备96GB显存、920GB/s显存带宽，支持硬件光线追踪、专业图形渲染和端侧模型推理。它还发布夸娥十万卡级智算集群技术方案，目标覆盖超大规模模型训练。相对只提供单一算力卡，统一计算与图形架构可能给本地AI、三维制作及工业仿真带来更多硬件选择。公司自愿披露公告表示产品正在与重点客户对接和沟通订单需求，尚未形成销售收入。"
+      ],
+      "whyItMatters": "对于希望在本地运行大模型又兼顾3D创作的用户，大显存和工具兼容性比单一峰值更值得关注。",
+      "caveats": [
+        "厂商性能数据与十万卡方案尚需实际供货、软件兼容和独立测试验证。"
+      ],
+      "figures": [
+        "MTT S180 96GB显存",
+        "十万卡级集群为技术方案"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12月29日大会现场报道与同日公司公告。",
+      "sources": [
+        {
+          "name": "科创板日报（大会现场）",
+          "url": "https://api3.cls.cn/share/article/2575576?app=stib&os=android&sv=227",
+          "role": "primary"
+        },
+        {
+          "name": "证券时报公司公告",
+          "url": "https://epaper.stcn.com/att/202612/29/ZQ29B169-QQ-ZN_eBook.pdf#page=1",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家现场",
+          "url": "https://www.ithome.com/1/048/941.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "澎湃新闻（现场图）",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34806615",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/morning-2-05.webp",
+        "alt": "摩尔线程 MUSA 开发者大会舞台，大屏展示 MTT S6000",
+        "credit": "澎湃新闻报道现场图",
+        "sourcePage": "https://www.thepaper.cn/newsDetail_forward_34806615",
+        "retrievedFrom": "https://imgpai.thepaper.cn/newpai/image/media/1798512340856_iijx1R_1798512362718.jpg",
+        "retrievedAt": "2026-12-30T09:10:12+08:00"
+      }
+    },
+    {
+      "id": "2026-12-30-2-morning-06",
+      "rank": 6,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Agent safety",
+      "headline": "亚马逊Health AI被安全团队发现权限与内部信息泄露隐患，双方对影响存异议",
+      "standfirst": "研究人员称测试发现系统信息不当暴露，亚马逊称用户数据防护未被突破。",
+      "paragraphs": [
+        "12月29日《金融时报》报道，安全研究机构Rein Security在针对Amazon Health AI的测试中，发现医疗助手可能在对话中暴露不应向普通用户展示的内部信息。该助手服务于One Medical和Amazon Pharmacy，可帮助用户理解健康信息、管理处方和安排医疗服务，因此数据与操作权限格外敏感。Rein的研究页面列出约58项内部工具说明和五项其定为高严重性的发现，并表示亚马逊已修复相关问题。Quartz同日跟进报道，亚马逊对研究结果所描述的风险程度提出异议，称已有措施阻止用户资料受到侵害；没有公开证据表明真实患者记录因此泄露。事件凸显代理访问医疗系统时必须具备明确而独立的权限控制。"
+      ],
+      "whyItMatters": "医疗助手的安全性不能仅看聊天内容，还要检查实际操作和数据访问。",
+      "caveats": [
+        "研究为测试条件下的发现，不能等同真实用户个人资料已遭泄露。"
+      ],
+      "figures": [
+        "研究方称约58个内部工具",
+        "5项其认定高严重性问题"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "金融时报及Quartz 12月29日报道；Rein作为测试方提供报告。",
+      "sources": [
+        {
+          "name": "Quartz（12月29日报道）",
+          "url": "https://qz.com/amazon-health-ai-assistant-researchers-code-patch-122926",
+          "role": "primary"
+        },
+        {
+          "name": "Rein Security研究页",
+          "url": "https://reinsec.io/amazon-health-ai/",
+          "role": "secondary"
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b",
+          "role": "secondary"
+        },
+        {
+          "name": "Amazon One Medical官方产品介绍",
+          "url": "https://www.aboutamazon.com/news/retail/one-medical-ai-health-assistant",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/morning-2-06.webp",
+        "alt": "资料图｜亚马逊 One Medical 的 Health AI 手机界面，非此次安全测试现场",
+        "credit": "Amazon官方新闻室",
+        "sourcePage": "https://www.aboutamazon.com/news/retail/one-medical-ai-health-assistant",
+        "retrievedFrom": "https://assets.aboutamazon.com/df/0d/27ec45df40d383d372169251e588/4-health-ai-assistant-amazon-news-wl-01202026.jpg",
+        "retrievedAt": "2026-12-30T09:10:12+08:00"
+      }
+    },
+    {
+      "id": "2026-12-30-2-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "AI agent finance",
+      "headline": "英国金融监管局调查：12%受访成人愿意让AI代理无需逐笔批准投资",
+      "standfirst": "当个人智能体从建议走向执行，金融权限与风险需要更明确的边界。",
+      "paragraphs": [
+        "英国金融行为监管局FCA于12月29日发布一项面向667名英国成年人的调查。在假设持有100英镑可投资资金的情境里，12%愿意让个人AI智能体无需逐笔确认就替他们投资，其中8%要求在预设限额内行动，4%愿意不设限额。18至24岁受访者中30%表示用过个人智能体，高于所有成年受访者的16%。与此同时，约半数不愿让AI代自己在账户间转账。FCA提醒用户了解代理可访问的数据和自行执行的操作，不分享银行密码，事前明确限额和停止授权的方式。路透社另指出，部分银行已有禁止代理访问账户或操作网银的条款。"
+      ],
+      "whyItMatters": "用户不仅要判断AI说得对不对，还要决定它能够代自己做什么、谁承担错误后果。",
+      "caveats": [
+        "这是英国样本的假设性意愿调查，并非实际投资行为或投资建议。"
+      ],
+      "figures": [
+        "667人",
+        "12%愿无需逐笔批准",
+        "18–24岁中30%使用过"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "FCA 12月29日官方调查；Reuters同日报道。",
+      "sources": [
+        {
+          "name": "英国FCA",
+          "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/uk-watchdog-tells-consumers-not-share-bank-details-with-ai-agents-2026-12-29/",
+          "role": "secondary"
+        },
+        {
+          "name": "FCA官方媒体库",
+          "url": "https://www.fca.org.uk/multimedia/financial-conduct-authority-fca-london-office-entrance",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/morning-2-07.webp",
+        "alt": "资料图｜英国FCA伦敦办公楼入口",
+        "credit": "FCA官方媒体库（可供记者下载）",
+        "sourcePage": "https://www.fca.org.uk/multimedia/financial-conduct-authority-fca-london-office-entrance",
+        "retrievedFrom": "https://www.fca.org.uk/sites/default/files/styles/multimedia_default_desktop/public/media/images/fca-london-two.jpg.jpg?itok=oPu4G6Ux",
+        "retrievedAt": "2026-12-30T09:10:12+08:00"
+      }
+    },
+    {
+      "id": "2026-12-30-2-morning-08",
+      "rank": 8,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "China AI legislation",
+      "headline": "中国人工智能法草案初次审议，6章81条尝试统一发展和风险治理",
+      "standfirst": "全国人大常委会正式进入人工智能综合法律的初审程序。",
+      "paragraphs": [
+        "12月28日，《中华人民共和国人工智能法（草案）》提交十四届全国人大常委会第二十六次会议初次审议。新华社当日披露草案为6章81条，涉及促进发展、风险治理、国际合作与法律责任等内容，提出建立国家层面的人工智能协调机制、覆盖系统全生命周期的风险防治体系及分级分类治理机制，并对关键人工智能设置特别治理要求。与已经针对算法推荐、深度合成和生成式服务的具体规则不同，这次尝试建立更广泛的法律框架，并为不同行业保留适应空间。从创作到部署，未来合规关注点可能不止生成内容本身，还包括模型与服务的开发、运行及责任分配。"
+      ],
+      "whyItMatters": "综合立法可能改变国内开发者和用户对AI产品风险及责任的判断。",
+      "caveats": [
+        "仍为初审草案，不能将概要中的方向写成已生效的具体义务。"
+      ],
+      "figures": [
+        "6章81条",
+        "12月28日首次审议"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "新华社12月28日现场原发；北京市人大网站及次日人民日报交叉核对。",
+      "sources": [
+        {
+          "name": "新华社",
+          "url": "https://www1.xinhuanet.com/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+          "role": "primary"
+        },
+        {
+          "name": "北京市人大（会议议程）",
+          "url": "https://www.bjrd.gov.cn/xwzx/fzlt/202612/t20261228_5022666.html",
+          "role": "secondary"
+        },
+        {
+          "name": "人民日报",
+          "url": "https://politics.people.com.cn/n1/2026/1229/c1024-40859462.html",
+          "role": "secondary"
+        },
+        {
+          "name": "新华社（会议现场图）",
+          "url": "https://www2.xinhuanet.com/politics/20261228/ac2cc3b5181b4316a48e48e3594f34de/c.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/morning-2-08.webp",
+        "alt": "12月28日上午全国人大常委会会议现场",
+        "credit": "新华社记者 庞兴雷",
+        "sourcePage": "https://www2.xinhuanet.com/politics/20261228/ac2cc3b5181b4316a48e48e3594f34de/c.html",
+        "retrievedFrom": "https://www2.xinhuanet.com/politics/20261228/ac2cc3b5181b4316a48e48e3594f34de/B95r9YMwJrNc2zIu.jpg",
+        "retrievedAt": "2026-12-30T09:10:12+08:00"
+      }
+    },
+    {
+      "id": "2026-12-30-2-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Open speech model",
+      "headline": "蚂蚁开源中英双工语音模型LLaDA3.0-Live，支持边说边调用助手",
+      "standfirst": "模型允许用户打断和修正，并让后台智能体并行执行工作。",
+      "paragraphs": [
+        "12月28日，Inclusion AI、AntAfu与Venus团队公开LLaDA3.0-Live模型权重、推理代码与技术报告。传统语音助手往往要等用户说完再回答，双工语音则允许模型一边发声、一边监听用户的停顿和插话。该系统使用70多亿参数的混合专家语言骨干，单次推理激活约13亿参数，把实时对话和外部工具的后台执行分开；当用户要求查询信息时，它可以继续对话并在结果返回后补充。团队报告称其在Artificial Analysis对话动态基准中得94.3分，测得600毫秒打断响应及990毫秒恢复延迟。技术报告还提供训练架构、部署代码和演示，便于其他开发者验证。"
+      ],
+      "whyItMatters": "实时语音交互适合陪伴式角色与交互叙事，使观众能在角色说话时改变任务。",
+      "caveats": [
+        "基准来自作者报告；不含全部网络延迟，复杂任务仍受小模型能力与工具可靠性限制。"
+      ],
+      "figures": [
+        "7.9B参数/1.3B激活",
+        "94.3分",
+        "600ms打断"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "arXiv 12月28日12:01 UTC，上海20:01；代码与权重页面同日发布记录。",
+      "sources": [
+        {
+          "name": "arXiv团队技术报告",
+          "url": "https://arxiv.org/abs/2612.44721",
+          "role": "primary"
+        },
+        {
+          "name": "GitHub官方实现",
+          "url": "https://github.com/inclusionAI/LLaDA3.0-Live",
+          "role": "secondary"
+        },
+        {
+          "name": "Hugging Face权重",
+          "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live",
+          "role": "secondary"
+        },
+        {
+          "name": "Inclusion AI 官方博客",
+          "url": "https://www.inclusion-ai.org/LLaDA-Research/blog/llada3-live/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/morning-2-09.webp",
+        "alt": "资料图｜LLaDA3.0-Live官方语音与任务委托演示界面",
+        "credit": "Inclusion AI / LLaDA Research官方项目页",
+        "sourcePage": "https://www.inclusion-ai.org/LLaDA-Research/blog/llada3-live/",
+        "retrievedFrom": "https://inclusionai.github.io/LLaDA-Research/research/llada3-live/search.webp",
+        "retrievedAt": "2026-12-30T09:10:12+08:00"
+      }
+    },
+    {
+      "id": "2026-12-30-2-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "AI oversight lawsuit",
+      "headline": "路透披露七位AI研究员宣誓证词，OpenAI与Anthropic反驳安全争议指控",
+      "standfirst": "美国四州的AI安全诉讼中出现更多关于内部安全审查的细节。",
+      "paragraphs": [
+        "路透社12月28日报道，在美国四州总检察长于本月提起的人工智能安全诉讼中，七名在头部AI公司任职或今年离职的研究者提供的宣誓陈述，进一步描述了有关内部风险评估、模型发布和安全标准执行的争议。诉讼早在12月16日提出，原告寻求独立的安全评估及对新高风险模型训练和发布的限制，而非要求全面停止现有商用AI。OpenAI与Anthropic对前员工关于仓促发布和忽视安全意见的指控作出广泛反驳，Meta拒绝置评。路透也说明无法独立核实全部陈述的准确性。新的细节反映出企业内部审查与外部监督之间的分歧，并不代表法院已经认定违法。"
+      ],
+      "whyItMatters": "如何独立检验前沿模型安全，正从行业内部原则变成现实法律争议。",
+      "caveats": [
+        "宣誓证词与诉状主张不等于裁判认定，本次为对既有诉讼文件的新增报道。"
+      ],
+      "figures": [
+        "7名研究人员的宣誓陈述",
+        "4州总检察长参与诉讼"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Reuters 12月28日新增细节报道；诉讼本身于12月16日正式提起。",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/",
+          "role": "primary"
+        },
+        {
+          "name": "新墨西哥州司法部（12月16日案件资料）",
+          "url": "https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/",
+          "role": "secondary"
+        },
+        {
+          "name": "罗得岛州总检察长办公室",
+          "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-30/morning-2-10.webp",
+        "alt": "资料图｜新墨西哥州总检察长 Raúl Torrez 官方肖像",
+        "credit": "新墨西哥州司法部",
+        "sourcePage": "https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/",
+        "retrievedFrom": "https://nmdoj.gov/wp-content/uploads/2023/12/Raul-Torrez.png",
+        "retrievedAt": "2026-12-30T09:10:12+08:00"
+      }
+    }
+  ]
+}
