@@ -1,0 +1,616 @@
+{
+  "issueDate": "2026-12-31",
+  "edition": "morning",
+  "sequence": 2,
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-31T09:05:56+08:00",
+  "retrievedThrough": "2026-12-31T09:05:56+08:00",
+  "slot": "10:00",
+  "slotNote": "北京时间09:00任务触发，2.0另刊，实际截稿见 retrievedThrough。",
+  "title": "AI新闻速报",
+  "editorsNote": "12月31日早报2.0，聚焦近48小时可核实的10个综合AI事件，原版保持不变。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "kickerEn": "Google",
+      "region": "海外",
+      "headline": "谷歌确认 Gemini 4 两款模型代码遭窃，Anthropic 据报同期阻止类似入侵企图",
+      "standfirst": "Google 确认圣诞期间隔离测试系统遇到入侵，攻击者复制了两款已公开 Gemini 4 模型的相关代码。",
+      "paragraphs": [
+        "12月29日，Google 在官方说明及监管披露中确认，12月24至25日的未经授权访问涉及 Hydrogen 与 Carbon 两个版本。公司称没有发现模型被篡改、内部人员参与，或用户、客户、训练数据及未发布模型被访问的迹象，但没有公开说明被复制代码的完整范围。",
+        "12月30日路透进一步报道称，Anthropic 在相近时期也发现并阻止过类似企图，知情人士表示未发现源代码、权重或数据被盗。这是报道中的另一宗安全事件，尚不能判断是否同一攻击者所为。"
+      ],
+      "whyItMatters": "最有价值的模型资产正变成直接攻击目标，实验室需要同时保障开发环境、客户数据与模型供应链。",
+      "figures": [
+        "2款 Gemini 4 模型；Google 12月29日对外披露",
+        "Anthropic 相关说法由路透援引知情人士"
+      ],
+      "caveats": [
+        "代码被复制不等于模型权重泄露；Anthropic 尚未公开确认相关报道。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Google 官方12月29日披露；12月30日路透新增报道，均在本刊窗口内。",
+      "sources": [
+        {
+          "name": "Google 官方安全博客",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "role": "primary"
+        },
+        {
+          "name": "SEC 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+          "role": "secondary"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+          "role": "secondary"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+          "role": "secondary"
+        },
+        {
+          "name": "Business Insider",
+          "url": "https://www.businessinsider.com/google-hack-christmas-gemini-4-ai-models-code-copies-2026-12",
+          "role": "secondary"
+        },
+        {
+          "name": "CyberScoop",
+          "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
+          "role": "secondary"
+        },
+        {
+          "name": "Reuters — Anthropic",
+          "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
+          "role": "secondary"
+        },
+        {
+          "name": "官方资料图",
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ironwood-google-tpu-things-to-know/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedFrom": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Ironwood_superpod.width-1200.format-webp.webp",
+        "sourcePage": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ironwood-google-tpu-things-to-know/",
+        "alt": "资料图｜Google Ironwood超算集群机架，非此次受侵环境",
+        "credit": "Google 官方产品资料",
+        "retrievedAt": "2026-12-31T09:05:56+08:00",
+        "file": "2026-12-31/morning-2-01.webp"
+      },
+      "id": "2026-12-31-2-morning-01",
+      "rank": 1,
+      "tier": "send"
+    },
+    {
+      "kickerEn": "US Congress",
+      "region": "海外",
+      "headline": "美国众议院安排五大AI公司CEO于2月9日同台听证，焦点为安全与监管",
+      "standfirst": "美国众议院能源与商务委员会民主党宣布，计划于2027年2月9日举行前沿人工智能公司高管听证。",
+      "paragraphs": [
+        "12月29日公告所列出席者包括 OpenAI 的 Sam Altman、Anthropic 的 Dario Amodei、Alphabet 的 Sundar Pichai、Meta 的 Mark Zuckerberg 和 SpaceX 的 Elon Musk。五位高管将面对有关技术风险、公司治理与国家安全的询问。",
+        "参议院方面，Bernie Sanders 也提出另一场邀请，包括微软 CEO Satya Nadella；参议院邀请和众议院日期不能混为一谈。此时尚没有据此产生新的法律条文或强制要求。"
+      ],
+      "whyItMatters": "五家主要实验室的领导人同台接受询问，公众有机会比对他们对安全边界与外部监督的承诺。",
+      "figures": [
+        "5位企业高管；计划日期2027年2月9日"
+      ],
+      "caveats": [
+        "这是公布的听证安排，并非新法律已通过或保证所有出席者最终到场。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "委员会公告和独立媒体报道为12月29日美国当地时间。",
+      "sources": [
+        {
+          "name": "美国众议院能源与商务委员会民主党",
+          "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/",
+          "role": "secondary"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/b4fd384c4003a33f806ebacef25f53f0",
+          "role": "secondary"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/ai-ceos-to-testify-before-congress-in-february/",
+          "role": "secondary"
+        },
+        {
+          "name": "Politico",
+          "url": "https://www.politico.com/news/2026/12/29/house-democrats-ai-ceos-hearing-01229229",
+          "role": "secondary"
+        },
+        {
+          "name": "TIME",
+          "url": "https://time.com/article/2026/12/29/democrats-set-blockbuster-hearing-with-musk-altman-amodei-zuckerberg-testifying/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/morning-2-02.webp",
+        "alt": "众议院听证会议室全景，屏幕上是一位发言者。这不是 2027 年 2 月 9 日听证会现场",
+        "credit": "美国众议院能源与商务委员会民主党新闻稿页面图片",
+        "sourcePage": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+        "retrievedFrom": "https://democrats-energycommerce.house.gov/sites/evo-subsites/democrats-energycommerce.house.gov/files/styles/wide/public/evo-media-image/fullroom_pallonescreenarmsupedited_0.jpg?h=e5aec6c8&itok=Fd2Pe5si",
+        "retrievedAt": "2026-12-30T09:10:12+08:00"
+      },
+      "id": "2026-12-31-2-morning-02",
+      "rank": 2,
+      "tier": "send"
+    },
+    {
+      "kickerEn": "RobbyAnt",
+      "region": "国内",
+      "headline": "蚂蚁灵波完成60亿元A轮融资，二十余家机构押注机器人通用大脑",
+      "standfirst": "蚂蚁灵波12月29日确认完成60亿元A轮融资，资本重点投向机器人基础模型，而非单纯扩大机器人本体产量。",
+      "paragraphs": [
+        "中国电信人工智能基金、蓝思科技、深创投、君联资本、春华资本等产业和财务机构参与，蚂蚁集团持续参投。公司称新资金将用于具身原生基础模型研发及商业化。",
+        "公司正在推动模型在工业上下料、线束整理、物流分拣与生活服务等场景落地。具身智能是让机器借传感器理解环境并开展物理动作的技术，灵波的定位是给不同本体提供可复用的智能能力。实际生产部署的规模和经济性仍需由订单、稳定性和运营数据检验。"
+      ],
+      "whyItMatters": "这一轮大型融资表明，机器人产业的价值竞争正在从单一硬件扩展到可移植的模型与持续交付能力。",
+      "figures": [
+        "人民币60亿元；20余家机构参投"
+      ],
+      "caveats": [
+        "融资规模不等于收入或量产规模；公司未公布本轮正式估值。"
+      ],
+      "publishedAt": "2026-12-29T10:04:00+08:00",
+      "publishedAtNote": "路透12月29日北京时间10:04，国内媒体同日独立报道。",
+      "sources": [
+        {
+          "name": "亿邦动力（CEO全员信）",
+          "url": "https://www.ebrun.com/20261229/733597.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "新华财经",
+          "url": "https://www.cnfin.com/gs-lb/detail/20261229/4515233_1.html",
+          "role": "secondary"
+        },
+        {
+          "name": "财新",
+          "url": "https://companies.caixin.com/m/2026-12-29/102520279.html",
+          "role": "secondary"
+        },
+        {
+          "name": "新京报",
+          "url": "https://www.bjnews.com.cn/detail/1798513550129409.html",
+          "role": "secondary"
+        },
+        {
+          "name": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34806506",
+          "role": "secondary"
+        },
+        {
+          "name": "经济参考报",
+          "url": "https://www.jjckb.cn/20261229/7908d832d4174b2cbac23532ff4de745/c.html",
+          "role": "secondary"
+        },
+        {
+          "name": "蚂蚁灵波官网（资料图）",
+          "url": "https://www.robbyant.com/",
+          "role": "secondary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/",
+          "role": "secondary"
+        },
+        {
+          "name": "上海证券报",
+          "url": "https://www.cnstock.com/commonDetail/848936",
+          "role": "secondary"
+        },
+        {
+          "name": "蚂蚁灵波官方网站",
+          "url": "https://www.robbyant.com/about-robby?robbyant_lang=en-US",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/morning-2-03.webp",
+        "alt": "资料图｜蚂蚁灵波CEO Xing Zhu官方团队肖像",
+        "credit": "蚂蚁灵波官方网站",
+        "sourcePage": "https://www.robbyant.com/about-robby?robbyant_lang=en-US",
+        "retrievedFrom": "https://mdn.alipayobjects.com/huamei_u94ywh/afts/img/Y8CwSqfltWEAAAAAXHAAAAgADkxfAQFr/original",
+        "retrievedAt": "2026-12-31T01:06:31.346828+00:00"
+      },
+      "id": "2026-12-31-2-morning-03",
+      "rank": 3,
+      "tier": "send"
+    },
+    {
+      "kickerEn": "Oracle",
+      "region": "海外",
+      "headline": "媒体披露Oracle拟从Broadcom借最高157亿美元购买OpenAI定制推理芯片",
+      "standfirst": "The Information 报道，Oracle 计划以供应商融资采购 OpenAI 与 Broadcom 联合开发的 Jalapeño 推理芯片，额度最高157亿美元。",
+      "paragraphs": [
+        "据报道，Broadcom 将提供分期借款，Oracle 可能购得并持有设备，再向 OpenAI 提供使用能力。Jalapeño 是面向模型回答请求的推理芯片，与大模型训练硬件用途有所区别。",
+        "Oracle 早前提交的监管文件已披露最高157亿美元的供应商融资额度，但没有点名供应商，并称截至11月30日尚未有余额。此次新增的报道将融资供应方与 OpenAI 设备采购联系起来。这个区别很重要：额度上限不是实际支出，持有设备也不代表已经全部交付。"
+      ],
+      "whyItMatters": "AI算力竞争不仅是芯片性能竞赛，设备供应商也参与融资，改变了数据中心资金和风险的分配。",
+      "figures": [
+        "融资额度上限157亿美元；早期披露截至11月30日尚无借款余额"
+      ],
+      "caveats": [
+        "具体交易对象和芯片用途来自媒体援引匿名人士；不将额度视为已完成采购。"
+      ],
+      "publishedAt": "2026-12-30T10:51:00+08:00",
+      "publishedAtNote": "Reuters报道在12月30日02:51 UTC；The Information 首发美国当地12月29日。",
+      "sources": [
+        {
+          "name": "The Information",
+          "url": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/",
+          "role": "secondary"
+        },
+        {
+          "name": "Oracle SEC 文件",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/R13.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "OpenAI 官方资料",
+          "url": "https://openai.com/index/jalapeno-first-results/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedFrom": "https://images.ctfassets.net/kftzwdyauwt9/3zePuVBRvgyZ4IgOwnI0jI/65ba02edadf6a0a1c33d2c2abf260fab/Jalapeno-chip-final.jpg?fm=webp&q=90&w=3840",
+        "sourcePage": "https://openai.com/index/jalapeno-first-results/",
+        "alt": "资料图｜OpenAI 2026年8月公开的Jalapeño推理芯片",
+        "credit": "OpenAI 官方资料",
+        "retrievedAt": "2026-12-31T09:05:56+08:00",
+        "file": "2026-12-31/morning-2-04.webp"
+      },
+      "id": "2026-12-31-2-morning-04",
+      "rank": 4,
+      "tier": "send"
+    },
+    {
+      "kickerEn": "NRG Energy",
+      "region": "海外",
+      "headline": "NRG签署15年供电协议，拟建32亿美元天然气电站支持AI数据中心",
+      "standfirst": "美国能源企业 NRG 12月30日公布长期供电协议，将在得州为一家未披露名称的云服务客户建设发电设施。",
+      "paragraphs": [
+        "根据公司提交给 SEC 的公告，电站设计规模约1.2GW，投资预计32亿美元，客户将在15年协议下获得约1GW能力，剩余约200MW进入电网。第一批机组预计2029年底开始投产，全部项目目标为2030年初。",
+        "这类把计算设施与新增发电能力配套的安排，与仅在既有电网申请接入不同。公司亦披露有关额外2.4GW项目的讨论，但没有宣布已签合同。项目建设、审批和设备交付仍有时间及成本风险。"
+      ],
+      "whyItMatters": "电力供应正在成为大型AI服务的硬约束，数据中心客户越来越需要通过长期协议支持新增电源。",
+      "figures": [
+        "15年；1.2GW设计容量；约32亿美元"
+      ],
+      "caveats": [
+        "未公布客户名称；项目投资和投产时间属于公司预计，不等于已建成。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "NRG于12月30日公布监管文件与公告。",
+      "sources": [
+        {
+          "name": "NRG SEC公告",
+          "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_ex99-1.htm",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/",
+          "role": "secondary"
+        },
+        {
+          "name": "POWER Magazine",
+          "url": "https://www.powermag.com/nrg-energys-first-bring-your-own-power-gas-fired-plant-to-supply-ai-hyperscaler-in-texas/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedFrom": "https://www.powermag.com/wp-content/uploads/2026/12/nrg-gas-fired-greens-bayou-power-plant.jpg",
+        "sourcePage": "https://www.powermag.com/nrg-energys-first-bring-your-own-power-gas-fired-plant-to-supply-ai-hyperscaler-in-texas/",
+        "alt": "资料图｜NRG Greens Bayou天然气电站，非此次拟建Donie电站",
+        "credit": "POWER Magazine 报道配图",
+        "retrievedAt": "2026-12-31T09:05:56+08:00",
+        "file": "2026-12-31/morning-2-05.webp"
+      },
+      "id": "2026-12-31-2-morning-05",
+      "rank": 5,
+      "tier": "send"
+    },
+    {
+      "kickerEn": "Xiaomi Robotics",
+      "region": "国内",
+      "headline": "小米发布具身模型XR2，两台机器人20小时完成3294次折箱任务",
+      "standfirst": "小米12月30日公布新一代具身智能模型 Xiaomi-Robotics-2（XR2），展示真实工厂和开放任务测试。",
+      "paragraphs": [
+        "公司称，在工厂纸箱折叠实验中，两台机器人合计20小时完成3294箱。模型可以根据环境感知开展多类任务，研究团队展示了少量针对新场景的训练数据仍能带来改善的结果。",
+        "在96项开放任务评估中，52项完全成功，即54.2%。这比单看演示视频更有参考价值：同一套模型可以尝试许多不同任务，但连续稳定完成任务仍有明显差距。官方计划在后续公开模型相关资源，并未表示所有权重现在已经开放。"
+      ],
+      "whyItMatters": "真实机器人从实验室走进工厂，衡量标准是可重复的任务成功率、周期和维护成本。",
+      "figures": [
+        "两台机器人、20小时、3294箱；开放任务成功52/96"
+      ],
+      "caveats": [
+        "均为小米报告的测试结果，暂无独立复现；并非200多个任务全部完成。"
+      ],
+      "publishedAt": "2026-12-30T14:54:00+08:00",
+      "publishedAtNote": "小米官方项目页日期12月30日，凤凰科技14:54报道。",
+      "sources": [
+        {
+          "name": "Xiaomi Robotics",
+          "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+          "role": "primary"
+        },
+        {
+          "name": "凤凰科技",
+          "url": "https://tech.ifeng.com/c/8zHFajioMdB",
+          "role": "secondary"
+        },
+        {
+          "name": "快科技",
+          "url": "https://news.mydrivers.com/1/1177/1177026.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/049/685.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedFrom": "https://robotics.xiaomi.com/robot-static-resource/media/xr2/g17/03A.webp?v=6aa2533e",
+        "sourcePage": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+        "alt": "小米XR2官方演示，机械手叠盘任务",
+        "credit": "Xiaomi Robotics 官方项目页",
+        "retrievedAt": "2026-12-31T09:05:56+08:00",
+        "file": "2026-12-31/morning-2-06.webp"
+      },
+      "id": "2026-12-31-2-morning-06",
+      "rank": 6,
+      "tier": "send"
+    },
+    {
+      "kickerEn": "SK hynix",
+      "region": "海外",
+      "headline": "SK海力士董事会批准约65亿欧元ASML深紫外光刻设备采购计划",
+      "standfirst": "面对存储芯片需求，SK海力士12月30日披露计划采购ASML深紫外光刻扫描设备。",
+      "paragraphs": [
+        "监管文件显示拟采购设备价值约65.3亿欧元，按公司测算约9.313万亿韩元，相当于其2025年资产的5.3%。计划按设备交付付款，预计到2028年末完成；具体合同及交付安排尚可能调整。",
+        "深紫外光刻（DUV）用于多种半导体制造工序，关注这项目不能将其误写成极紫外EUV设备订单。AI服务器对高带宽存储和其他内存的需求正推动生产投资，但采购决议不是产能立即释放。"
+      ],
+      "whyItMatters": "供应设备的交付周期影响内存扩产速度，AI基础设施瓶颈不仅发生在GPU。",
+      "figures": [
+        "约65.3亿欧元；约9.313万亿韩元；目标2028年底"
+      ],
+      "caveats": [
+        "董事会批准的采购安排，金额和交付时间可随合同调整。"
+      ],
+      "publishedAt": "2026-12-30T16:11:00+08:00",
+      "publishedAtNote": "SEC 6-K 12月30日；Reuters 16:11北京时间。",
+      "sources": [
+        {
+          "name": "SK hynix SEC 6-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526513909/d525747d6k.htm",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-acquire-duv-scanners-asml-69-billion-2026-12-30/",
+          "role": "secondary"
+        },
+        {
+          "name": "WSJ",
+          "url": "https://www.wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762",
+          "role": "secondary"
+        },
+        {
+          "name": "ASML官方资料",
+          "url": "https://www.asml.com/en/en/products/duv-lithography-systems",
+          "role": "secondary"
+        },
+        {
+          "name": "官方资料图",
+          "url": "https://www.asml.com/en/products/duv-lithography-systems/twinscan-nxt-2150i",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedFrom": "https://edge.sitecorecloud.io/asmlnetherlaaea-asmlcom-prd-5369/media/project/asmlcom/asmlcom/asml/images/technology/cleanroom/46984-asml-cleanroom-assembly.jpg?h=512&iar=0&w=768",
+        "sourcePage": "https://www.asml.com/en/en/products/duv-lithography-systems",
+        "alt": "资料图｜ASML洁净室设备组装，非本次采购现场或具体型号",
+        "credit": "ASML官网资料",
+        "retrievedAt": "2026-12-31T01:06:31.313330+00:00",
+        "file": "2026-12-31/morning-2-07.webp"
+      },
+      "id": "2026-12-31-2-morning-07",
+      "rank": 7,
+      "tier": "alternate"
+    },
+    {
+      "kickerEn": "1X",
+      "region": "海外",
+      "headline": "1X开始向亲友预订者交付NEO人形机器人，普通家庭交付日期仍未确定",
+      "standfirst": "1X在12月29日年终更新中确认，NEO 已开始交付，但目前仅限团队亲友中的预订用户。",
+      "paragraphs": [
+        "公司计划第二阶段从2027年向获批准的开发者发货，先覆盖旧金山湾区，再向洛杉矶扩展，普通家庭随后开放。CEO称第一批用户提供反馈，服务中心的距离也是发货排序因素。",
+        "今年公司移除核心产品对远程操作的依赖，改用机身搭载的世界模型与导航系统处理指令、空间与动作。公司仍明确说任务成功率受环境和任务复杂度影响，未公布普通家庭交付时间和独立成功率。"
+      ],
+      "whyItMatters": "这是家用人形机器人从展示进入早期实际使用的一个节点，但仍未证明普通消费者购买后能够稳定完成家务。",
+      "figures": [
+        "首批亲友预订者；开发者计划2027年；普通消费者日期待定"
+      ],
+      "caveats": [
+        "自主能力为公司声明；初期交付规模未公布，也未全面公开销售。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "1X官方交付更新12月29日；Business Insider 12月30日07:08北京时间。",
+      "sources": [
+        {
+          "name": "1X官方交付更新",
+          "url": "https://www.1x.tech/discover/1x-delivery-update",
+          "role": "primary"
+        },
+        {
+          "name": "1X年报更新",
+          "url": "https://www.1x.tech/discover/1x-2026-update",
+          "role": "secondary"
+        },
+        {
+          "name": "Business Insider",
+          "url": "https://www.businessinsider.com/1x-shipping-household-neo-robot-to-friends-and-family-teleoperation-2026-12",
+          "role": "secondary"
+        },
+        {
+          "name": "官方资料图",
+          "url": "https://www.humanoidsdaily.com/news/1x-neo-deliveries-start-friends-family-developers-2027",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedFrom": "https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/1x-neo-first-delivery-living-room-WL61ZR9RaDVux9VQudRor64wat2sxo.webp",
+        "sourcePage": "https://www.humanoidsdaily.com/news/1x-neo-deliveries-start-friends-family-developers-2027",
+        "alt": "NEO首批交付视频画面，机器人位于室内纸箱旁",
+        "credit": "1X 官方交付视频，经 Humanoids Daily 报道",
+        "retrievedAt": "2026-12-31T09:05:56+08:00",
+        "file": "2026-12-31/morning-2-08.webp"
+      },
+      "id": "2026-12-31-2-morning-08",
+      "rank": 8,
+      "tier": "alternate"
+    },
+    {
+      "kickerEn": "MiniCPM-o",
+      "region": "国内",
+      "headline": "面壁智能开放MiniCPM-o 5.5权重及Mac桌面方案，尝试让全模态助手本地运行",
+      "standfirst": "MiniCPM-o 5.5 公开权重与推理资料，并补充面向 Apple Silicon 的桌面部署方案。",
+      "paragraphs": [
+        "这套35B总参数、约3B激活参数的模型支持全双工互动，可以在持续听取和观察输入时进行语音交互、推理与工具调用。官方模型卡列出权重、示例和部署说明。",
+        "12月30日项目发布了Mac桌面方案，针对量化模型提供本地部署与工具连接；推荐配置为32GB内存。团队披露在M4 iPad上的优化实验降低了内存使用及延迟，但这不等于所有设备和任务有同样性能。"
+      ],
+      "whyItMatters": "开放权重与本地推理为低延迟的个人机器人、摄像头助手和互动应用提供另一条不完全依赖在线API的路线。",
+      "figures": [
+        "总参数35B、激活约3B；Mac量化方案推荐32GB"
+      ],
+      "caveats": [
+        "设备、量化与实际应用会影响结果；性能为发布方实验，不是独立实测。"
+      ],
+      "publishedAt": "2026-12-30T16:19:00+08:00",
+      "publishedAtNote": "项目12月23日首次亮相，12月29日发布权重，12月30日16:19 IT之家报道部署。",
+      "sources": [
+        {
+          "name": "OpenBMB GitHub",
+          "url": "https://github.com/OpenBMB/MiniCPM-o",
+          "role": "primary"
+        },
+        {
+          "name": "Hugging Face 模型卡",
+          "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+          "role": "secondary"
+        },
+        {
+          "name": "CPM-o Desktop",
+          "url": "https://github.com/OpenBMB/CPM-o-Desktop",
+          "role": "secondary"
+        },
+        {
+          "name": "官方资料图",
+          "url": "https://finance.sina.com.cn/wm/2026-12-24/doc-inkffwtw7355534.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://m.ithome.com/html/1049823.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "retrievedFrom": "https://n.sinaimg.cn/sinakd20261224s/200/w1080h720/20261224/2844-034cc68a9e91b049aee06f4518206e60.png",
+        "sourcePage": "https://finance.sina.com.cn/wm/2026-12-24/doc-inkffwtw7355534.shtml",
+        "alt": "资料图｜面壁智能2026年12月23日TechDay发布会姚远演讲",
+        "credit": "面壁智能 / 媒体刊载活动照片",
+        "retrievedAt": "2026-12-31T09:05:56+08:00",
+        "file": "2026-12-31/morning-2-09.webp"
+      },
+      "id": "2026-12-31-2-morning-09",
+      "rank": 9,
+      "tier": "alternate"
+    },
+    {
+      "kickerEn": "Shanghai AI",
+      "region": "国内",
+      "headline": "上海发布模塑申城2.0方案，2028年拟实现2万台机器人实景应用",
+      "standfirst": "上海12月29日公开新版人工智能产业发展行动方案，把模型能力、产业应用和具身智能列入量化目标。",
+      "paragraphs": [
+        "该方案于12月14日印发，目标包括到2028年人工智能产业规模超8500亿元，重点领域智能体普及率达85%，推动2万台具身智能机器人在真实场景投入应用，同时开展更大规模基础模型技术攻关。",
+        "文件还提出支持算力券、模型券、智能体开发及一人公司（OPC）社区，尝试降低企业和个人使用AI的成本。政策能否转化为产业成果，需要看后续具体项目、资金、评估口径及落地情况。"
+      ],
+      "whyItMatters": "相比泛泛的AI产业口号，应用率和部署规模给未来验收提供了可观察指标。",
+      "figures": [
+        "2028年产业规模目标超8500亿元；85%智能体普及目标；2万台机器人应用目标"
+      ],
+      "caveats": [
+        "12月29日是公开日，政策目标不是已经达成的结果。"
+      ],
+      "publishedAt": "2026-12-29T11:55:00+08:00",
+      "publishedAtNote": "上海政府官网12月29日公开，澎湃新闻11:55报道。",
+      "sources": [
+        {
+          "name": "上海市政府",
+          "url": "https://www.shanghai.gov.cn/nw12344/20261229/05b8f85283d14f2388db7a39b6034ad9.html",
+          "role": "primary"
+        },
+        {
+          "name": "上海政府政策解读",
+          "url": "https://www.shanghai.gov.cn/zhengce/detail?id=959b119c9d2e41358db91b67f0c92050&key=relates",
+          "role": "secondary"
+        },
+        {
+          "name": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34807005",
+          "role": "secondary"
+        },
+        {
+          "name": "联合早报",
+          "url": "https://www.zaobao.com.sg/news/china/story20261229-10218277",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/morning-2-10.jpg",
+        "alt": "资料图｜上海陆家嘴黄浦江航拍，非此次发布会现场",
+        "credit": "澎湃新闻报道所用上海资料图",
+        "sourcePage": "https://www.thepaper.cn/newsDetail_forward_34807005",
+        "retrievedFrom": "https://imgpai.thepaper.cn/newpai/image/media/1798514089896_x6ptzp_1798514090139.png",
+        "retrievedAt": "2026-12-30T08:12:00+08:00"
+      },
+      "id": "2026-12-31-2-morning-10",
+      "rank": 10,
+      "tier": "alternate"
+    }
+  ]
+}
