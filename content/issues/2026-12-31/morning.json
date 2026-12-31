@@ -1,0 +1,451 @@
+{
+  "issueDate": "2026-12-31",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-31T08:25:00+08:00",
+  "retrievedThrough": "2026-12-31T08:16:00+08:00",
+  "slot": "10:00",
+  "slotNote": "北京时间08:00档启动，实际截稿见 retrievedThrough。",
+  "title": "AI新闻速报",
+  "editorsNote": "12月31日综合早报；10条（海外6条、国内4条），5条建议发送。正文已按网站规范精简。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-31-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "SpaceX",
+      "headline": "《纽约时报》：SpaceX 工程师一年多来秘密用 Anthropic 的 Claude 训练 Grok，马斯克回应称是自己暂停了访问",
+      "standfirst": "《纽约时报》称，SpaceX 工程师一年多来用 Anthropic 的模型改进 Grok，有时直接把 Claude 的回答用于训练。马斯克说，是他自己因数据争议短暂暂停了访问。",
+      "paragraphs": [
+        "报道援引多名现任和前任员工称，这种用一个模型的回答训练另一个模型的做法叫蒸馏，Anthropic 的服务条款不允许。报道还称，Anthropic 切断访问后，SpaceX 曾改用个人账号和第三方服务。",
+        "上个月，SpaceX 和 Tesla 的工程师收到 Anthropic 模型“disabled effective immediately”的通知。Tesla 数日后恢复访问，SpaceX 中负责训练 Grok 的工程师被永久切断，Anthropic 获得审计 SpaceX 使用其模型的权利。",
+        "马斯克在 X 上说，暂停源于一场关于“tainted data”的争议，几天内已经解决。他指责《纽约时报》散布“half-truths and outright lies”，但没有明确否认 SpaceX 用过 Anthropic 的模型训练 Grok，并说 Tesla 上周与 Anthropic 签了长期使用协议。"
+      ],
+      "whyItMatters": "两家既互相提供算力、又在模型上竞争的公司，因蒸馏和访问权限公开争执，直接影响模型服务条款怎么执行。",
+      "figures": [
+        "报道称相关做法持续一年多",
+        "《纽约时报》称 Anthropic 预计每月向 SpaceX 支付约 30 亿美元租用算力",
+        "马斯克称 Grok 用约 130 万亿 token 训练"
+      ],
+      "caveats": [
+        "报道基于匿名消息源。SpaceX 和 Tesla 未回应《纽约时报》，Anthropic 拒绝置评。马斯克对谁暂停访问的说法与报道不同。"
+      ],
+      "publishedAt": "2026-12-31T00:08:00+08:00",
+      "publishedAtNote": "Electrek 发布时间 2026-12-30 8:08 am PT，即北京时间 12 月 31 日 00:08。波士顿环球报转载《纽约时报》稿为北京时间 02:16。",
+      "sources": [
+        {
+          "name": "Boston Globe / The New York Times",
+          "url": "https://www.bostonglobe.com/2026/12/30/business/musk-spacex-anthropic-ai/",
+          "role": "primary"
+        },
+        {
+          "name": "Electrek",
+          "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
+          "role": "secondary"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/musk-reveals-long-term-tesla-deal-with-anthropic-after-report-spacex-secretly-used-its-ai-to-train-grok-185059921.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/morning-01.jpg",
+        "alt": "旧金山 Code w/ Claude 活动现场的 Anthropic 标志，前景是人影",
+        "credit": "波士顿环球报转载《纽约时报》稿配图，Jason Henry/NYT",
+        "sourcePage": "https://www.bostonglobe.com/2026/12/30/business/musk-spacex-anthropic-ai/",
+        "retrievedFrom": "https://bostonglobe-prod.cdn.arcpublishing.com/resizer/v2/FKE7SDBD3Q4UEDRFIQNHDTVYGU.jpg?auth=9ac45585dee3833b5d34d69b24e0551e8ff9daad9ad6a5f1a7535208b257afd1&width=1440",
+        "retrievedAt": "2026-12-31T08:13:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-31-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Anthropic",
+      "headline": "路透：Anthropic 在谷歌模型代码被盗前后，发现并阻止了类似的入侵企图",
+      "standfirst": "路透援引一名知情人士称，大约在谷歌遭攻击的同一时间，Anthropic 发现并阻止了针对其系统的类似入侵企图，没有迹象显示有东西被盗。",
+      "paragraphs": [
+        "消息人士称，Anthropic 的源代码、模型和模型权重，以及客户和员工数据都没有受影响。路透无法确定两起事件是否为同一攻击者所为。",
+        "Anthropic 没有公开说明这些企图。这是另一家公司的新报道，不是谷歌此前披露的那次代码被盗本身。"
+      ],
+      "whyItMatters": "如果前沿实验室在同一时期都遇到针对模型资产的入侵企图，安全问题就不只落在一家公司。",
+      "figures": [
+        "消息来源为一名知情人士",
+        "没有迹象显示源代码、模型、权重或客户和员工数据被盗"
+      ],
+      "caveats": [
+        "只有一名匿名消息人士，Anthropic 未公开确认。"
+      ],
+      "publishedAt": "2026-12-31T06:24:00+08:00",
+      "publishedAtNote": "SiliconANGLE 更新时间 17:24 EST / December 30 2026，即北京时间 12 月 31 日 06:24。",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
+          "role": "primary"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/30/anthropic-reportedly-fends-off-intrusion-attempts-after-google-model-theft/",
+          "role": "secondary"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/anthropic-hacking-attempts-google-gemini-theft-reuters",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/morning-02.jpg",
+        "alt": "Anthropic 标志与行人剪影",
+        "credit": "The Next Web 报道配图，PhotoGranary02 / Shutterstock",
+        "sourcePage": "https://thenextweb.com/news/anthropic-hacking-attempts-google-gemini-theft-reuters",
+        "retrievedFrom": "https://media.thenextweb.com/2026/11/anthropic-logo-screen-silhouettes-black-white.jpg",
+        "retrievedAt": "2026-12-31T08:13:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-31-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "MiniMax",
+      "headline": "港股大模型股收跌：MiniMax 跌 16.01%，智谱跌 11.96%",
+      "standfirst": "12 月 30 日港股收市，MiniMax 挫 16.01%，报 191 港元；智谱收跌 11.96%，报 349 港元。当天恒指收升 1.01%。",
+      "paragraphs": [
+        "巴士的报称，当天是期指结算兼 2026 年最后一个完整交易日，恒指收升 227 点，解禁股成为重灾区。两只 AI 大模型股智谱与 MiniMax 均录得双位数跌幅。",
+        "报道把两股下跌与下月上市满一周年前后的解禁联系起来。盘中报道曾写 MiniMax 跌超 17%、智谱跌超 10%，这里采用收盘数字。"
+      ],
+      "whyItMatters": "两家已上市的中国大模型公司在大盘上涨的同一天大幅收跌，资本市场对解禁和商业化的定价会被继续讨论。",
+      "figures": [
+        "MiniMax 收跌 16.01%，报 191 港元",
+        "智谱收跌 11.96%，报 349 港元",
+        "恒指收升 227 点或 1.01%"
+      ],
+      "caveats": [
+        "下跌原因是媒体归纳，不是公司公告。"
+      ],
+      "publishedAt": "2026-12-30T16:16:00+08:00",
+      "publishedAtNote": "巴士的报收市稿时间 2026-12-30 16:16，最后更新 16:33。",
+      "sources": [
+        {
+          "name": "巴士的报",
+          "url": "https://www.bastillepost.com/hongkong/article/17493511-%e5%85%a8%e6%97%a5%e6%94%b6%e5%b8%82%ef%b8%b1%e6%9c%9f%e6%8c%87%e7%b5%90%e7%ae%97-%e6%81%92%e6%8c%87%e6%94%b6%e5%8d%87227%e9%bb%9e%e5%a0%b122723%e9%bb%9e-%e6%99%ba%e8%ad%9c%e3%80%81minimax%e9%bd%8a%e9%8c%84%e9%9b%99%e4%bd%8d%e6%95%b8%e8%b7%8c%e5%b9%85",
+          "role": "primary"
+        },
+        {
+          "name": "21财经",
+          "url": "https://m.21jingji.com/article/20261230/herald/1fcce752b03d907be0135b8a21375458.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/morning-03.webp",
+        "alt": "智谱 AI 标志",
+        "credit": "巴士的报该收市稿配图，页面标注图片来源为智谱官网",
+        "sourcePage": "https://www.bastillepost.com/hongkong/article/17493511-%e5%85%a8%e6%97%a5%e6%94%b6%e5%b8%82%ef%b8%b1%e6%9c%9f%e6%8c%87%e7%b5%90%e7%ae%97-%e6%81%92%e6%8c%87%e6%94%b6%e5%8d%87227%e9%bb%9e%e5%a0%b122723%e9%bb%9e-%e6%99%ba%e8%ad%9c%e3%80%81minimax%e9%bd%8a%e9%8c%84%e9%9b%99%e4%bd%8d%e6%95%b8%e8%b7%8c%e5%b9%85",
+        "retrievedFrom": "https://image.bastillepost.com/704x/wp-content/uploads/hongkong/2025/12/20251211_FI_source-web_Zhipu-1.jpg.webp",
+        "retrievedAt": "2026-12-31T08:14:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-31-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "NSA",
+      "headline": "美国官员首次列出受 AI 新发现威胁的加密算法，P-256 和 Ed25519 在列",
+      "standfirst": "美国官员 12 月 30 日敦促各机构尽快处理四类被认为容易受到 AI 实验室近期数学发现影响的加密方法，其中包括常用的 P-256 和 Ed25519。",
+      "paragraphs": [
+        "Nextgov 报道，需要优先处理的是数字签名算法 DSA、部分过时的 Diffie-Hellman，以及基于配对的密码学。第四类包括更常用的椭圆曲线方法，如 P-256 和 Ed25519。",
+        "报道称，这是官方首次共同列出受这些发现威胁的具体加密方法。NIST 同一天更新时间表：2027 年 12 月 31 日之后，不再批准 P-256、Ed25519 等小型曲线用于新用途。"
+      ],
+      "whyItMatters": "名单把此前笼统的警告落实到具体算法，通讯、网页和部分金融系统需要据此安排迁移。",
+      "figures": [
+        "四类算法",
+        "2027 年 12 月 31 日之后，NIST 不再批准 P-256、Ed25519 等小型曲线用于新用途"
+      ],
+      "caveats": [
+        "官员表示，自 12 月 2 日首次警告以来，他们对风险的看法没有改变。这不是说这些算法已经被公开破解。"
+      ],
+      "publishedAt": "2026-12-31T06:00:00+08:00",
+      "publishedAtNote": "Nextgov 发布时间 December 30, 2026 05:00 PM ET，即北京时间 12 月 31 日 06:00。",
+      "sources": [
+        {
+          "name": "Nextgov",
+          "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/morning-04.jpg",
+        "alt": "蓝色盾牌与数字图形，Nextgov 报道所用的网络安全示意配图",
+        "credit": "Nextgov 报道配图，J Studios/Getty Images",
+        "sourcePage": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/",
+        "retrievedFrom": "https://cdn.nextgov.com/media/img/cd/2026/12/30/GettyImages_2283773175/open-graph.jpg",
+        "retrievedAt": "2026-12-31T08:13:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-31-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Spain DGT",
+      "headline": "西班牙逮捕涉嫌用 AI 工具攻击国家交通总局的男子，当地媒体称其为 21 岁中国籍",
+      "standfirst": "西班牙内政部称，警方在巴塞罗那逮捕一名男子，怀疑他使用 AI 工具攻击国家交通总局。当地媒体援引知情人士称，嫌疑人是一名 21 岁的中国籍男子。",
+      "paragraphs": [
+        "这起攻击于 12 月 21 日公布，导致交通总局的网上门户和手机应用无法正常使用。内政部称，嫌疑人使用了一种能够自动完成攻击多个阶段的 AI 工具。",
+        "COPE 报道，巴塞罗那一家法院决定对其不予保释、临时羁押。"
+      ],
+      "whyItMatters": "执法部门明确指认用 AI 工具实施攻击并逮捕嫌疑人，而且当地媒体称嫌疑人是中国籍，国内读者会关注。",
+      "figures": [
+        "当地媒体称嫌疑人 21 岁",
+        "攻击于 12 月 21 日公布"
+      ],
+      "caveats": [
+        "官方没有公布嫌疑人身份。国籍来自西班牙媒体援引的消息人士。中国驻西班牙使馆表示不知晓此事。所用 AI 工具没有被点名。"
+      ],
+      "publishedAt": "2026-12-30T15:36:00+08:00",
+      "publishedAtNote": "CNA 转载路透，标注 30 Dec 2026 03:36PM，按新加坡时间即北京时间 15:36。",
+      "sources": [
+        {
+          "name": "CNA / Reuters",
+          "url": "https://www.channelnewsasia.com/business/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-6742736",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+          "role": "secondary"
+        },
+        {
+          "name": "COPE",
+          "url": "https://www.cope.es/emisoras/catalunya/barcelona-provincia/barcelona/noticias/prision-fianza-detenido-barcelona-ciberataque-dgt-20261230_3502064.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/morning-05.jpg",
+        "alt": "西班牙 Guardia Civil 人员押送一名面部被遮挡的男子",
+        "credit": "COPE 报道配图，EFE",
+        "sourcePage": "https://www.cope.es/emisoras/catalunya/barcelona-provincia/barcelona/noticias/prision-fianza-detenido-barcelona-ciberataque-dgt-20261230_3502064.html",
+        "retrievedFrom": "https://www.cope.es/files/og_thumbnail/uploads/2026/12/30/6b35354090a34.jpeg",
+        "retrievedAt": "2026-12-31T08:13:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-31-morning-06",
+      "rank": 6,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "France",
+      "headline": "法国总理勒科尔尼称法国面临“前所未见”的 AI 驱动网络攻击浪潮，国民议会网站被篡改",
+      "standfirst": "法国国民议会网站 12 月 30 日遭攻击后无法访问。总理 Sébastien Lecornu 说，法国正面临规模和强度都前所未见的网络攻击浪潮，人工智能使攻击得以按工业规模进行。",
+      "paragraphs": [
+        "提供议会选举信息的 elections-legislatives.fr 当天也遭攻击下线。France 24 称，议会网站页面曾被改成黑底并写着“Defaced by 0xRuby”；该媒体配图显示的是网站维护提示。"
+      ],
+      "whyItMatters": "一国总理公开把网络攻击浪潮归因于 AI，而且被攻击的是议会和选举信息网站。",
+      "figures": [
+        "国民议会网站和选举信息网站当天无法访问"
+      ],
+      "caveats": [
+        "把攻击浪潮归因于 AI 是总理的公开说法。"
+      ],
+      "publishedAt": "2026-12-30T23:29:00+08:00",
+      "publishedAtNote": "联合早报 2026-12-30 23:29。France 24 标注 30/12/2026 17:12，未注明时区。",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
+          "role": "primary"
+        },
+        {
+          "name": "联合早报",
+          "url": "https://www.zaobao.com.sg/news/world/story20261230-10227452",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/morning-06.jpg",
+        "alt": "屏幕上的法国国民议会标志，以及“Le site est actuellement en maintenance”",
+        "credit": "France 24 报道配图，Jean-Marc Barrère, Hans Lucas via AFP",
+        "sourcePage": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
+        "retrievedFrom": "https://s.france24.com/media/display/15c0324c-0468-11f2-8cbb-595a5dbdf734/w:1280/p:16x9/AFP-20261230-HL-JMBARRERE-3430616-v1-MidRes-CyberattackHackingNationalAssembly.jpg",
+        "retrievedAt": "2026-12-31T08:13:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-31-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "DABUS",
+      "headline": "最高法知识产权法庭终审：人工智能系统不能作为专利法意义上的发明人",
+      "standfirst": "最高人民法院知识产权法庭作出终审判决，明确人工智能系统不能被认定为专利法意义上的发明人。",
+      "paragraphs": [
+        "史蒂芬·L·泰勒要求把其人工智能系统 DABUS 登记为发明人。法院认为，发明人原则上指自然人；人工智能系统不属于自然人、法人或非法人组织。",
+        "法院同时指出，这并不意味着人工智能完成的发明不能获得专利。申请人可以在专利文件中说明人工智能的使用情况。法院称这一认定与目前全球大部分法域的认定结果相同。"
+      ],
+      "whyItMatters": "中国最高司法机关对人工智能能否成为专利发明人作出终审认定。",
+      "figures": [
+        "案号（2025）最高法知行终 1112 号",
+        "泰勒曾向全球 18 个主要法域提出同族申请"
+      ],
+      "caveats": [
+        "这是司法判决，不是《人工智能法（草案）》本身。"
+      ],
+      "publishedAt": "2026-12-30T16:38:00+08:00",
+      "publishedAtNote": "最高人民法院知识产权法庭官网发布时间 2026-12-30 16:38:23。",
+      "sources": [
+        {
+          "name": "最高人民法院知识产权法庭",
+          "url": "https://ipc.court.gov.cn/zh-cn/news/view-6410.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "法院官网页面只有法院标识和二维码，未找到与该判决直接相关的合格新闻照片。"
+      }
+    },
+    {
+      "id": "2026-12-31-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Korea",
+      "headline": "韩国启动前沿 AI 开发计划，政企合计投入逾 9 万亿韩元，目标挑战 10 万亿参数模型",
+      "standfirst": "韩国政府将与民间合作投入逾 9 万亿韩元，启动前沿 AI 开发计划，最终挑战 10 万亿参数级模型。",
+      "paragraphs": [
+        "韩国副总理兼科学技术信息通信部长官裴庆勋 30 日介绍这一计划。IT之家按现汇率折算，逾 9 万亿韩元约合 449.91 亿元人民币。",
+        "计划于明年 7 月组建公私合营企业，初期目标 2 万亿至 4 万亿参数。原有“自主 AI 基础模型”项目将转向产业和公共领域应用。"
+      ],
+      "whyItMatters": "韩国以政府与民间共同投入，押注超大参数前沿模型。",
+      "figures": [
+        "逾 9 万亿韩元，约合 449.91 亿元人民币",
+        "初期目标 2 万亿至 4 万亿参数，最终挑战 10 万亿参数"
+      ],
+      "caveats": [
+        "这是推进计划，第一阶段结果最早要到明年年底。"
+      ],
+      "publishedAt": "2026-12-30T17:56:00+08:00",
+      "publishedAtNote": "IT之家发布时间 2026-12-30 17:56:50，援引韩联社韩国时间 12 月 30 日报道。",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/049/956.htm",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "IT之家该报道页面没有可用的事件图片，也未找到其他合格配图。"
+      }
+    },
+    {
+      "id": "2026-12-31-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Qwen-Audio-4",
+      "headline": "阿里发布 Qwen-Audio-4，TTS 登顶 Artificial Analysis 语音合成与声音复刻榜",
+      "standfirst": "阿里巴巴 12 月 30 日发布 Qwen-Audio-4 系列，包括实时交互、语音合成和语音识别三款模型。IT之家称，其中 TTS 在 Artificial Analysis 的语音合成和声音复刻榜上均列第一。",
+      "paragraphs": [
+        "部分后训练在阿里自研的平头哥真武 AI 芯片上完成。三款模型均已通过千问 AI 平台提供 API，实时交互模型每分钟低至 0.18 元。",
+        "TTS 支持 138 种语言、24 种方言。语音识别模型可识别 153 种语言。"
+      ],
+      "whyItMatters": "国产语音模型在国际盲测榜单上领先，部分后训练还用上了自研芯片。",
+      "figures": [
+        "Live 每分钟低至 0.18 元",
+        "TTS 支持 138 种语言、24 种方言",
+        "ASR 可识别 153 种语言"
+      ],
+      "caveats": [
+        "榜单名次以 IT之家援引的 Artificial Analysis 最新数据为准。"
+      ],
+      "publishedAt": "2026-12-30T12:20:00+08:00",
+      "publishedAtNote": "IT之家发布时间 2026-12-30 12:20:19。",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/049/656.htm",
+          "role": "primary"
+        },
+        {
+          "name": "TechNode",
+          "url": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/morning-09.jpg",
+        "alt": "Artificial Analysis 的 Provider Voice Arena Preference Elo 榜单，Qwen-Audio-4-TTS 居前",
+        "credit": "IT之家该报道配图",
+        "sourcePage": "https://www.ithome.com/1/049/656.htm",
+        "retrievedFrom": "https://img.ithome.com/newsuploadfiles/2026/12/bb7dadfe-25e9-43cb-b1d1-350a2a1e109f.jpg",
+        "retrievedAt": "2026-12-31T08:13:00+08:00"
+      }
+    },
+    {
+      "id": "2026-12-31-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Qwen-Image-3.5",
+      "headline": "阿里千问发布 Qwen-Image-3.5，支持上百轮连续编辑和最多 10 张参考图",
+      "standfirst": "阿里千问 12 月 30 日发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮连续编辑。",
+      "paragraphs": [
+        "官方称，指定区域以外的部分在连续上百轮编辑后仍可保持一致。模型单次最多输入 10 张参考图，支持原生生成 RGBA 透明图像，并支持多语言文字渲染。",
+        "凤凰网科技援引官方称，在 Arena 最新单图编辑榜单中，该模型以 1481 分位列全球第二、国产模型第一。用户可通过阿里云百炼及千问 AI 平台体验。"
+      ],
+      "whyItMatters": "连续编辑和多图融合直接关系到电商、广告和设计里反复改图的流程。",
+      "figures": [
+        "单次最多 10 张参考图",
+        "Arena 单图编辑榜 1481 分，全球第二、国产模型第一"
+      ],
+      "caveats": [
+        "这是图像生成与编辑，不是视频生成。"
+      ],
+      "publishedAt": "2026-12-30T16:55:00+08:00",
+      "publishedAtNote": "凤凰网科技发布时间 2026-12-30 16:55:51。官方博客日期为 2026/12/30，未注明钟点。",
+      "sources": [
+        {
+          "name": "Qwen",
+          "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+          "role": "primary"
+        },
+        {
+          "name": "凤凰网科技",
+          "url": "https://tech.ifeng.com/c/8zHMluOTLww",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/morning-10.png",
+        "alt": "Qwen-Image-3.5 发布封面，文字为“链式编辑 持续迭代”",
+        "credit": "凤凰网科技该报道封面，带标题文字的发布图",
+        "sourcePage": "https://tech.ifeng.com/c/8zHMluOTLww",
+        "retrievedFrom": "https://x0.ifengimg.com/ucms/2026_01/D824469A5F3C2030C89455B51681A3FE0FC31245_size280_w1080_h608.png",
+        "retrievedAt": "2026-12-31T08:13:00+08:00"
+      }
+    }
+  ]
+}
