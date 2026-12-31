@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-31",
+  "measurement": "https://www.xtrends.today/en/?by=posts",
+  "note": "本期实际核实8条，配图8/8。上海时间12月31日18:17查询，XTrends Worldwide 页面标注更新 Dec 31 08:42 AM（时区未注明）。同一次 Tweets 栏快照按帖子数降序；未披露每个热词完整计数时间窗。高位热词无法核实唯一含义或代表帖的未收录；活动同义词、成员热词不叠加。非 X 官方全站排名，非独立人数，亦不能将所有发帖归因于所选代表事件或代表帖。配图为真实官方或关联来源，均标注。",
+  "metricLabel": "XTrends Worldwide 关键词帖子数（第三方快照）",
+  "stories": [
+    {
+      "posts": 103348,
+      "trend": "年越しそば",
+      "headline": "日本年末荞麦面承载迎新祝愿",
+      "summary": "日本在公历12月31日吃跨年荞麦面，寓意长寿；另一写法年越し蕎麦不叠加计数。",
+      "post": "https://x.com/wni_jp/status/2138365061395796396",
+      "primary": "https://weathernews.jp/news/202612/280261/",
+      "preview": {
+        "text": "Weathernews 解释荞麦面及各类配料所寄托的祝愿。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://i.ytimg.com/vi/EGoJq71DRic/hqdefault.jpg",
+        "imageLabel": "macaroni 美食频道12月30日跨年荞麦面教程封面｜关联内容",
+        "alt": "跨年荞麦面食谱",
+        "image": "2026-12-31/x-w01.webp"
+      }
+    },
+    {
+      "posts": 88979,
+      "trend": "#ももいろ歌合戦",
+      "headline": "第十届桃色歌合战在东京举行",
+      "summary": "12月31日桃色幸运草Z主办的年度歌合战在有明竞技场举行，由ABEMA直播。以活动精确标签计数，不与成员热词累加。",
+      "post": "https://x.com/c_on_official/status/2128746227030446118",
+      "primary": "https://www.momoclo.net/momoiroutagassen_10/",
+      "preview": {
+        "text": "参演团体CiON发布出演活动信息。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://www.momoclo.net/momoiroutagassen_10/images/cast/cast_18.jpg",
+        "imageLabel": "活动官方参演名单 CiON 照片",
+        "alt": "桃色歌合战参演团体CiON",
+        "image": "2026-12-31/x-w02.webp"
+      }
+    },
+    {
+      "posts": 85739,
+      "trend": "CDTV",
+      "headline": "TBS 跨年音乐节目汇集75组艺人",
+      "summary": "TBS发布12月31日晚23:45至翌日5点节目安排。",
+      "post": "https://x.com/TBSCDTV/status/2138153117325635860",
+      "primary": "https://www.tbs.co.jp/tv/20261231_CC9C.html",
+      "preview": {
+        "text": "CDTV官方预告FRUITS ZIPPER等音乐人参与年末表演。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://i.ytimg.com/vi/fVjUF0zvr9Q/hqdefault.jpg",
+        "imageLabel": "CDTV 官方跨年预告片封面｜非该代表帖",
+        "alt": "CDTV跨年节目宣传",
+        "image": "2026-12-31/x-w03.webp"
+      }
+    },
+    {
+      "posts": 56099,
+      "trend": "除夜の鐘",
+      "headline": "京都知恩院将直播跨年钟声",
+      "summary": "寺方安排12月31日夜间敲钟108次，17位僧人合力并通过官方YouTube直播。",
+      "post": "https://x.com/chion_in/status/2138424905863708885",
+      "primary": "https://www.chion-in.or.jp/special/joya/",
+      "preview": {
+        "text": "知恩院公布敲钟法会及线上直播信息。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://i.ytimg.com/vi/3aMcrTGyrcQ/hqdefault.jpg",
+        "imageLabel": "知恩院官方12月31日直播封面",
+        "alt": "知恩院跨年钟声直播",
+        "image": "2026-12-31/x-w04.webp"
+      }
+    },
+    {
+      "posts": 51787,
+      "trend": "年越し配信",
+      "headline": "日本跨年直播热议，Hololive推出12小时直播",
+      "summary": "年越し配信意为跨年直播。以Hololive为例，12月31日的综艺与倒数演唱会合并直播，超过40名虚拟艺人参加。计数并非Hololive独占。",
+      "post": "https://x.com/hololivetv/status/2138228614281974154",
+      "primary": "https://hololivepro.com/news/20261120-02-37/",
+      "preview": {
+        "text": "Hololive官方预告12小时连续直播。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://i.ytimg.com/vi/1hEmuJOxNTI/hqdefault.jpg",
+        "imageLabel": "Hololive官方跨年直播封面",
+        "alt": "Hololive直播节目宣传",
+        "image": "2026-12-31/x-w05.webp"
+      }
+    },
+    {
+      "posts": 49046,
+      "trend": "カウコン",
+      "headline": "STARTO 跨年演唱会首次全球同步直播",
+      "summary": "活动30周年之际，Netflix将在190多个国家和地区独家直播。本次直播节目从日本当地12月31日20时起。",
+      "post": "https://x.com/startocountdown/status/2126951798368014674",
+      "primary": "https://about.netflix.com/ja/news/countdown-concert-2026-2027-starto-to-world-artists-trailer",
+      "preview": {
+        "text": "主办方X账号发布Netflix特别节目时间表。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://i.ytimg.com/vi/FDuQXTufNvQ/hqdefault.jpg",
+        "imageLabel": "Netflix官方预告片封面",
+        "alt": "STARTO跨年演唱会Netflix预告",
+        "image": "2026-12-31/x-w06.webp"
+      }
+    },
+    {
+      "posts": 19659,
+      "trend": "#超RIZIN6",
+      "headline": "日本超RIZIN.6 年末综合格斗赛事在名古屋召开",
+      "summary": "12月31日赛事在名古屋巨蛋举行；原定路易斯·古斯塔沃对朝仓未来的比赛已由主办方宣布取消，不把原赛程当已举行。",
+      "post": "https://x.com/rizin_PR/status/2132764569219354683",
+      "primary": "https://jp.rizinff.com/_ct/17884406?ct=rel&fr=wg",
+      "preview": {
+        "text": "赛事官号公布梅野源治与井原良太郎赛程。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://i.ytimg.com/vi/sH1MTh4jOTE/hqdefault.jpg",
+        "imageLabel": "RIZIN官方赛事预告封面｜非代表帖所示比赛",
+        "alt": "超RIZIN6官方赛事预告",
+        "image": "2026-12-31/x-w07.webp"
+      }
+    },
+    {
+      "posts": 17690,
+      "trend": "初日の出",
+      "headline": "日本迎来2027年第一缕日出预测",
+      "summary": "Weathernews于12月31日预测元旦关东多地有望观赏日出，但强风等天气可能影响出行。",
+      "post": "https://x.com/wni_jp/status/2138402252457234766",
+      "primary": "https://weathernews.jp/news/202612/300131/",
+      "preview": {
+        "text": "Weathernews发布关东日出与强风预报。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://i.ytimg.com/vi/OzqoVm9NZOs/hqdefault.jpg",
+        "imageLabel": "读卖电视台2027年初日出直播封面｜关联内容非预测地图",
+        "alt": "日本2027年元旦日出直播",
+        "image": "2026-12-31/x-w08.webp"
+      }
+    }
+  ]
+}

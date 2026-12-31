@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-31",
+  "measurement": "https://www.techtwitter.com/twitter-trending",
+  "note": "本期实际核实9条，配图5/9。本期使用12月31日17:00上海时间（1:00 AM PT）TechTwitter 120条精选科技 X 帖的24小时话题统计，按帖子数降序。Toolhype仍停留在12月29日09:20 HKT，未使用过期数据。此统计是精选科技作者样本，非 X 全站；不同主题计数可以交叉，不作累加，代表帖不一定首发。无法核实的图片不伪造。",
+  "metricLabel": "TechTwitter 精选科技 X 样本｜24h主题帖子数",
+  "stories": [
+    {
+      "posts": 25,
+      "trend": "Anthropic",
+      "headline": "Anthropic 将安全列为新年首要任务",
+      "summary": "CEO Dario Amodei 表示，即使影响模型研发速度，也将扩大安全投入。他称本周针对公司的攻击未能得逞；Reuters亦报道相关未遂攻击，尚未确认与谷歌入侵由同一方实施。",
+      "post": "https://x.com/DarioAmodei/status/2138418069097906601",
+      "primary": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
+      "preview": {
+        "text": "Amodei公开讨论提高安全优先级、扩大人员投入的计划。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://www.reuters.com/resizer/v2/QSKWEUGTZ5MTJCVV4GYK7DGZPA.jpg?auth=4c67e493540627a65c34017fa66c45801db8d8efbb327903620febd37fc857e8&quality=80&width=1920",
+        "imageLabel": "REUTERS/Shannon Stapleton｜Anthropic IPO资料照，非入侵画面",
+        "alt": "Anthropic 将安全列为新年首要任务｜REUTERS/Shannon Stapleton｜Anthropic IPO资料照，非入侵画面",
+        "image": "2026-12-31/x-a01.webp"
+      }
+    },
+    {
+      "posts": 21,
+      "trend": "Claude",
+      "headline": "创作者回顾 Claude 多 Google 账号接入",
+      "summary": "Advent of Claude 系列介绍多Google账号连接，可在同一对话搜索多个邮箱或查找共同空闲时间。Anthropic官方说明该功能于12月16日进入测试阶段，并非12月31日新发布。",
+      "post": "https://x.com/adocomplete/status/2138364510226596167",
+      "primary": "https://claude.com/changelog/connect-multiple-google-accounts",
+      "preview": {
+        "text": "作者介绍个人与工作Gmail、Calendar和Drive并行连接的用法。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖"
+      }
+    },
+    {
+      "posts": 10,
+      "trend": "Codex",
+      "headline": "Codex 负责人透露另一次额度重置已经安排",
+      "summary": "Tibo 发帖解释12月多次额度调整由人工决定，并透露此前宣布最后一次重置时已安排下一次。尚未确认下一次重置具体时间、适用套餐及额度范围。",
+      "post": "https://x.com/thsottiaux/status/2138488687654748540",
+      "primary": "https://www.techtwitter.com/tweet/8c2f2c01-7043-4f20-a7ec-10e0cc914e90",
+      "preview": {
+        "text": "Tibo解释多次手动调整使用额度的背景，并预告下一次调整。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖"
+      }
+    },
+    {
+      "posts": 10,
+      "trend": "Claude Code",
+      "headline": "Riley Brown 展示 AI 视频剪辑工作流",
+      "summary": "Riley Brown称过去61天编辑了411条视频，使用v2video保存提示词、版本和反馈，并可配合Claude Code等工具。该数据来自创作者本人，并非独立审计。",
+      "post": "https://x.com/rileybrown/status/2138505258796191940",
+      "primary": "https://www.techtwitter.com/tweet/ee66be10-2bf6-43cc-8b17-18d22990e155",
+      "preview": {
+        "text": "作者介绍以提示词日志、版本记录和多模型协作为核心的视频制作流程。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://i.ytimg.com/vi/r-36rTcO_h4/hqdefault.jpg",
+        "imageLabel": "Riley Brown｜12月28日同一工作流教程封面，非原帖",
+        "alt": "Riley Brown 多模型视频编辑教程封面",
+        "image": "2026-12-31/x-a04.webp"
+      }
+    },
+    {
+      "posts": 8,
+      "trend": "GPT-6.3 Astra",
+      "headline": "Meng To 发布 Astra 3D 动态设计教程",
+      "summary": "设计师Meng To分享39分钟教程，展示利用Astra 6.3及相关技能、3D工具制作动态设计的工作流，并提供技能资源。",
+      "post": "https://x.com/MengTo/status/2138281403376881841",
+      "primary": "https://youtu.be/49QZK0-BCqk",
+      "preview": {
+        "text": "作者演示Astra辅助的3D动态设计制作过程。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://i.ytimg.com/vi/49QZK0-BCqk/hqdefault.jpg",
+        "imageLabel": "Meng To｜原教程视频封面",
+        "alt": "Meng To 发布 Astra 3D 动态设计教程｜Meng To｜原教程视频封面",
+        "image": "2026-12-31/x-a05.webp"
+      }
+    },
+    {
+      "posts": 8,
+      "trend": "Skydive",
+      "headline": "用户尝试以 Skydive 缩短小企业记账流程",
+      "summary": "Nathan Baschez分享家人使用Skydive协助处理小企业记账和账单的个案，称原需约30分钟的任务约5分钟完成。此为个人经验，不是受控实验或普遍效率保证。",
+      "post": "https://x.com/nbaschez/status/2138354500138353141",
+      "primary": "https://www.techtwitter.com/tweet/0b7da4d9-d10a-40be-8e62-f4c4d76a0a35",
+      "preview": {
+        "text": "用户分享实际家庭商业事务的语音电脑操作案例。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+        "imageLabel": "OpenAI｜Skydive官方产品图，非个案截图",
+        "alt": "用户尝试以 Skydive 缩短小企业记账流程｜OpenAI｜Skydive官方产品图，非个案截图",
+        "image": "2026-12-31/x-a06.webp"
+      }
+    },
+    {
+      "posts": 7,
+      "trend": "Opus 5.6",
+      "headline": "多智能体协作制作 Unreal Engine 科幻短片",
+      "summary": "Perplexity CEO称Astra 6.3协调Claude Opus 5.6智能体，借助Nano Banana 3概念设计和Tripo H3.5模型制作，在Unreal Engine 5.9中制作约两分钟科幻影片。相关制作细节来自其本人介绍。",
+      "post": "https://x.com/AravSrinivas/status/2138488237668934141",
+      "primary": "https://www.techtwitter.com/tweet/5b2a1715-bfb3-4f40-a59f-1d5a0b512958",
+      "preview": {
+        "text": "作者介绍宇航员降落外星、发现山峰其实是活体巨人的多模型协作科幻短片。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖"
+      }
+    },
+    {
+      "posts": 7,
+      "trend": "ChatGPT",
+      "headline": "Cloudflare 分享 ChatGPT Sites 的 Git 版本历史",
+      "summary": "Cloudflare开发者账号发帖介绍ChatGPT Sites编辑会产生Git提交，方便查看版本及选择部署版本。官方文档亦说明Sites与Git版本的关联。",
+      "post": "https://x.com/CloudflareDev/status/2138297307024257450",
+      "primary": "https://learn.chatgpt.com/docs/sites/managing-a-site",
+      "preview": {
+        "text": "Cloudflare开发者展示网站编辑历史和部署版本选择。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖"
+      }
+    },
+    {
+      "posts": 7,
+      "trend": "T3 Code",
+      "headline": "T3 Code 创始人称智能体发送的提示已超过人工",
+      "summary": "创始人Theo晒出统计图，称自12月23日起产品中多数提示来自智能体而非人类。此为单一产品自报数据，并非全行业统计。",
+      "post": "https://x.com/theo/status/2138081478995300518",
+      "primary": "https://www.techtwitter.com/tweet/12c9e180-237e-43a6-832d-18805b067477",
+      "preview": {
+        "text": "Theo展示其产品内智能体和人类提示发送情况的统计图。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://pbs.twimg.com/media/Hav9svjbsAAyGSy.jpg",
+        "imageLabel": "@theo｜原帖统计图",
+        "alt": "T3 Code 创始人称智能体发送的提示已超过人工｜@theo｜原帖统计图",
+        "image": "2026-12-31/x-a09.webp"
+      }
+    }
+  ]
+}
