@@ -1,0 +1,474 @@
+{
+  "issueDate": "2026-12-31",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-31T20:09:06+08:00",
+  "retrievedThrough": "2026-12-31T20:09:06+08:00",
+  "slot": "20:00",
+  "slotNote": "12月31日20:00档，实际核对及编发晚于档期。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "按北京时间过去48小时的已核实原始出处取材，优先当天；前列优先独立来源覆盖度，竞赛、片单、产业案例和实际作品均按不同事件处理。播放数据分别标注口径并保留限制。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-31-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "YOUKU",
+      "headline": "鲸锐AI创作大赛揭晓265部获奖作品，《承天寺夜游》夺最高奖",
+      "standfirst": "优酷设立获奖作品展映专区，最高奖和四部原创IP奖出炉。",
+      "paragraphs": [
+        "12月30日，虎鲸文娱公布鲸锐AI创作大赛的获奖结果。中国青年网记者报道，由神经视觉团队制作的《承天寺夜游》获最高奖项“鲸锐人才奖”，《人生有解》《围猎》《洋坝街大哥大》《惊梦》获最佳原创IP奖。",
+        "赛事官网显示总奖金池1000万元，并设置265个获奖名额。获奖作品将陆续进入优酷AI专区，观众可直接观看。《承天寺夜游》由科幻化大宋世界观发展而来；《惊梦》则把AI生成六指的常见缺陷变成视觉线索。"
+      ],
+      "whyItMatters": "这让原本在社交平台流通的AI短片获得长视频平台展示入口，也将原创IP与叙事放到评审和商业开发的中心。",
+      "figures": [
+        "265部获奖作品；赛事官网列示总奖金池1000万元。"
+      ],
+      "caveats": [
+        "265部作品为获奖数量，并非已逐部核实上线；奖金池不等于每部作品实际领取金额。"
+      ],
+      "publishedAt": "2026-12-30T15:15:00+08:00",
+      "publishedAtNote": "中国青年网发稿北京时间15:15。",
+      "sources": [
+        {
+          "name": "中国青年网记者孙丹丹",
+          "url": "https://fun.youth.cn/gnzx/202612/t20261230_17040586.htm",
+          "role": "primary"
+        },
+        {
+          "name": "鲸锐AI创作大赛官网",
+          "url": "https://jingrui-ai-competition.youku.com/",
+          "role": "secondary"
+        },
+        {
+          "name": "环球网报道",
+          "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfxfae5135024.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/evening-01.webp",
+        "alt": "获奖短片《承天寺夜游》的海报",
+        "credit": "环球网报道｜赛事最高奖《承天寺夜游》官方宣传图",
+        "sourcePage": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfxfae5135024.shtml",
+        "retrievedFrom": "https://n.sinaimg.cn/spider20261230/468/w543h725/20261230/3d29-aefbe69afd3d130f9852f683b8ffd4a2.png",
+        "retrievedAt": "2026-12-31T12:09:09Z"
+      }
+    },
+    {
+      "id": "2026-12-31-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "NRTA",
+      "headline": "广电总局遴选《持械入宋》等示范微短剧，AI剧进入行业标杆名单",
+      "standfirst": "主管部门将文化、艺术与市场反馈纳入示范作品推荐标准。",
+      "paragraphs": [
+        "广电总局12月30日晚发布29日微短剧繁荣发展推进会的消息，明确以文化内涵、艺术品质和社会价值为重要标准，综合平台推荐、市场数据与口碑，遴选《持械入宋》《家里家外》等示范作品。",
+        "北京日报12月31日报道，《持械入宋》是一部AI微短剧，主创代表在推进会上交流。政策部署还包括推动平台建立激励机制，做好项目指导，促进常态化行业治理。该剧将历史小说改编与AI影像结合，提示生产技术并非唯一评价尺度。"
+      ],
+      "whyItMatters": "对从业者而言，平台推荐和作品评价的重点正在从产量和流量扩展到叙事、文化质量及合规；AI制作形式并未被排除在示范名单之外。",
+      "figures": [
+        "会议举行于12月29日；12月30日22:00发布官方消息。"
+      ],
+      "caveats": [
+        "示范入选并不等于其他AI剧可以免去审核，亦非一个新的统一补贴政策。"
+      ],
+      "publishedAt": "2026-12-30T22:00:00+08:00",
+      "publishedAtNote": "广电总局公示时间，会议举行于29日。",
+      "sources": [
+        {
+          "name": "国家广播电视总局",
+          "url": "https://www.nrta.gov.cn/col/col112/art/2026/art_59e8da877b07471489f6fafb41122982.html",
+          "role": "primary"
+        },
+        {
+          "name": "北京日报",
+          "url": "https://xinwen.bjd.com.cn/content/5b1a1310e4b03aa54d764015/s6b35adc6e4b0e42f8f04d37e.html",
+          "role": "secondary"
+        },
+        {
+          "name": "第一财经",
+          "url": "https://www.yicai.com/brief/103514373.html",
+          "role": "secondary"
+        },
+        {
+          "name": "TIME",
+          "url": "https://time.com/article/2026/12/31/china-microdrama-boom-ai-regulation-addiction/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/evening-02.webp",
+        "alt": "何秀山在推进会发言",
+        "credit": "北京日报｜《持械入宋》总导演、编剧何秀山在会议交流",
+        "sourcePage": "https://xinwen.bjd.com.cn/content/5b1a1310e4b03aa54d764015/s6b35adc6e4b0e42f8f04d37e.html",
+        "retrievedFrom": "https://static.bjd.com.cn/dams-res/editing/image/202612/31/zc8kcokmqcbpya3t0cyykmjb_m.jpg",
+        "retrievedAt": "2026-12-31T12:09:10Z"
+      }
+    },
+    {
+      "id": "2026-12-31-evening-03",
+      "rank": 3,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "WANG WENJIAO",
+      "headline": "中印尼合作推出100集AI微短剧《追风少年·王文教》",
+      "standfirst": "该历史人物剧已上线红果短剧，总时长超过200分钟。",
+      "paragraphs": [
+        "中国网12月31日报道，中印尼合作AI微短剧《追风少年·王文教》12月30日零点10分上线。剧集以羽毛球运动员、教练王文教为原型，由福建省广播影视集团、红果短剧等出品，印尼国家电视台参与联合出品。",
+        "剧集为100集、超过200分钟。制作采取AI辅助人物、年代实景、跨国场景及音效执行，编剧和审核团队逐集把关史实、人物轨迹和关键台词，后期仍有人工精修。此前福建省广播电视局已预告播出安排。"
+      ],
+      "whyItMatters": "这一案例把AI制作从幻想奇观扩展到跨国年代题材，也显示真实人物传记需要人工史实校验和连续角色控制。",
+      "figures": [
+        "100集；超过200分钟；12月30日00:10上线。"
+      ],
+      "caveats": [
+        "尚未公布独立核实的播放量、实际预算和相对传统拍摄节省比例。"
+      ],
+      "publishedAt": "2026-12-30T00:10:00+08:00",
+      "publishedAtNote": "中国网12月31日报道的实际上线时间；福建广电此前公告作辅证。",
+      "sources": [
+        {
+          "name": "中国网海峡频道",
+          "url": "https://fj.china.com.cn/2026-12/31/content_43515384.htm",
+          "role": "primary"
+        },
+        {
+          "name": "福建省广播电视局",
+          "url": "https://gdj.fj.gov.cn/xw/sjgz/202612/t20261229_7273910.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "东南卫视出品方账号",
+          "url": "https://kandian.sina.cn/article_1592146353_5ee639b101901gniw.html?from=ent",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/evening-03.webp",
+        "alt": "剧集宣传画面，两名少年在室内交谈。",
+        "credit": "东南卫视｜剧组供图《追风少年·王文教》",
+        "sourcePage": "https://kandian.sina.cn/article_1592146353_5ee639b101901gniw.html?from=ent",
+        "retrievedFrom": "https://n.sinaimg.cn/sinakd20261230s/88/w1080h608/20261230/bcc5-e553e2c85f0170db1b18c185ece97b9a.jpg",
+        "retrievedAt": "2026-12-31T12:09:09Z"
+      }
+    },
+    {
+      "id": "2026-12-31-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "CAPCUT",
+      "headline": "50多位创作者十周制作三部圣诞动画，CapCut出资而制作方保留权利",
+      "standfirst": "导演与制作人向Forbes披露三部圣诞影片的混合生产模式。",
+      "paragraphs": [
+        "Forbes 12月31日刊出对制作人Todd Garner和Reza Sixo Safai的采访。三部22至28分钟的圣诞动画约用十周制作，参与者包括50余位艺术家、编剧、演员和音乐人；成片已在圣诞前夜通过Fairground于Roku免费播出。",
+        "据采访，团队先由人完成传统角色设计，再以Seedance 2.5转为类似木偶的动画角色，并遵循SAG-AFTRA相关安排。Safai表示CapCut为项目提供资金，而电影制作方保留作品所有权，创意负责人有权益分配。"
+      ],
+      "whyItMatters": "对独立创作者，这种模式将AI平台出资、专业人员协作和作品权利放在同一商业结构里；比“一个人生成一部长片”的指标更接近可持续制作。",
+      "figures": [
+        "3部22–28分钟动画；制作约10周；超过50名参与者。"
+      ],
+      "caveats": [
+        "制作规模、权利和工期为受访制作方披露，尚无独立预算、收视或详细分配数据。"
+      ],
+      "publishedAt": "2026-12-31T18:35:00+08:00",
+      "publishedAtNote": "Forbes 12月31日05:35 EST（北京时间18:35）；不是当日首播。",
+      "sources": [
+        {
+          "name": "Forbes｜Maureen Kerr专访",
+          "url": "https://www.forbes.com/sites/maureenkerr/2026/12/31/how-hollywood-craft-and-ai-came-together-in-three-old-school-christmas-films/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/evening-04.webp",
+        "alt": "两位制作人人像",
+        "credit": "Forbes｜Todd Garner、Reza Sixo Safai提供的人像照",
+        "sourcePage": "https://www.forbes.com/sites/maureenkerr/2026/12/31/how-hollywood-craft-and-ai-came-together-in-three-old-school-christmas-films/",
+        "retrievedFrom": "https://imageio.forbes.com/specials-images/imageserve/6b36241e289844714bea0448/Headshots-of-Todd-Garner-and-Reza-Sixo-Safai/0x0.jpg?crop=1544%2C867%2Cx0%2Cy0%2Csafe&width=960",
+        "retrievedAt": "2026-12-31T12:09:10Z"
+      }
+    },
+    {
+      "id": "2026-12-31-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "WUHAN",
+      "headline": "武汉50人团队转型AI短剧，报道自10月起累计播放达10.2亿",
+      "standfirst": "长江日报披露一家影视公司的人力结构变化、自制分账和生产经验。",
+      "paragraphs": [
+        "长江日报12月30日采访有品（武汉）新媒体技术有限公司，武汉市政府网站31日转载。创始人陈诚介绍，团队五十余人，四个月内出品15部自制AI短剧，其中13部达到报道援引的行业播放盈亏平衡参考线。自10月1日起单一平台剧集累计播放10.2亿次，收藏超过290万。",
+        "其表示，《最野救世小队，在线肘击世界！》系列截至30日全网播放超过9亿，且制作模式由承制向自制改编与分账转移。团队设置集中美术资产部门，合并生成和剪辑工作岗位，将角色造型和视觉连续性纳入统一流程。 受访者另称，一部约120分钟剧集由5至6人制作7至10天，单部算力成本为2万多元。"
+      ],
+      "whyItMatters": "案例说明竞争正在从单镜头生成扩展到长期IP运营、资产复用、叙事和分账管理；量产不自动等于盈利。",
+      "figures": [
+        "50余人；4个月15部自制剧，其中13部过线；单平台累计10.2亿播放，290万收藏。"
+      ],
+      "caveats": [
+        "播放及收益口径来自报道中的公司或平台数据，非市场全体、非独立审计；公司单平台总量与单系列全网累计不能相加。"
+      ],
+      "publishedAt": "2026-12-30T15:42:00+08:00",
+      "publishedAtNote": "长江网转载长江日报原稿15:42；政府网站12月31日11:13转载。",
+      "sources": [
+        {
+          "name": "长江日报原发",
+          "url": "https://news.cjn.cn/whpd/yw_19947/202612/t5373884.htm",
+          "role": "primary"
+        },
+        {
+          "name": "武汉市政府转载",
+          "url": "https://www.wuhan.gov.cn/zjwh/whrw/202612/t20261231_2905663.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "原发报道及政府转载均有现场照片；图片下载返回503，原发页面访问返回403，暂未核实可归档替代图。"
+      }
+    },
+    {
+      "id": "2026-12-31-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "HIGGSFIELD",
+      "headline": "Higgsfield展示53分钟动画合集，称8人团队3天生成场景、花费约6万美元",
+      "standfirst": "四个童话单元的整片已经公开，平台首次给出这次制作的工期与花费口径。",
+      "paragraphs": [
+        "北京时间12月31日凌晨，Higgsfield在X发布其圣诞动画制作案例，将《小红帽》《白雪公主》《汉赛尔与格莱特》《胡桃夹子与鼠王》组成53分钟的动画合集。官方公开视频提供了可直接观看的成片。",
+        "平台称8人团队通过Claude Opus 5.6配合Higgsfield Anime Studio，三天内自动生成所有场景，总支出约6万美元。自动化场景制作与整片从筹备、剪辑、配音到完成的周期是两个不同指标，不能把三天当成全片生产周期。"
+      ],
+      "whyItMatters": "公开成本和成片长度使创作者能够讨论长篇动画的真实投入，而不仅比较单张生成图像或几秒演示。",
+      "figures": [
+        "53分钟；8人；3天自动生成场景；约6万美元（厂商自报）。"
+      ],
+      "caveats": [
+        "支出构成、人工后期耗时与预算覆盖范围未独立核实；不应外推为普通电影的成本。"
+      ],
+      "publishedAt": "2026-12-31T04:33:00+08:00",
+      "publishedAtNote": "官方X帖12月30日20:33 UTC，换算北京时间31日04:33。",
+      "sources": [
+        {
+          "name": "Higgsfield官方X",
+          "url": "https://x.com/higgsfield_ai/status/2138372924419826000",
+          "role": "primary"
+        },
+        {
+          "name": "Higgsfield官方完整影片",
+          "url": "https://www.youtube.com/watch?v=HkTPwAtEvs0",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/evening-06.webp",
+        "alt": "圣诞童话动画合集官方封面",
+        "credit": "Higgsfield｜公开动画合集视频封面",
+        "sourcePage": "https://www.youtube.com/watch?v=HkTPwAtEvs0",
+        "retrievedFrom": "https://i.ytimg.com/vi/HkTPwAtEvs0/hqdefault.jpg",
+        "retrievedAt": "2026-12-31T12:09:08Z"
+      }
+    },
+    {
+      "id": "2026-12-31-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "GROK ODYSSEY",
+      "headline": "马斯克承诺年底推出AI版《奥德赛》，媒体追踪尚未见完整长片",
+      "standfirst": "Wonder Studios与Grok Imagine此前公开首集；最新采访关注交付进度。",
+      "paragraphs": [
+        "Business Insider于12月30日回顾马斯克7月提出的目标，即年底前推出AI制作的完整版《奥德赛》。媒体核对发现，Grok Imagine、Wonder Studios和导演Dev Walker曾于10月23日公开约7分钟的首集，并采用连续剧形式。",
+        "Business Insider 31日晚再度总结相关公开进度；报道称当时尚未见完整作品。制作团队曾披露3至5名创作者参与，但这不是对整部项目完整人员、预算或交付情况的独立审计。"
+      ],
+      "whyItMatters": "高调发布目标与实际公开作品之间的差异提醒影视业，AI能快速生成镜头，并不意味着长篇项目就能像软件版本一样按期出片。",
+      "figures": [
+        "公开首集约7分钟；制作团队曾自述3至5位创作者。"
+      ],
+      "caveats": [
+        "截至报道时年底期限仍未结束，不能宣称已经违约；后续上传与内部制作状态未知。"
+      ],
+      "publishedAt": "2026-12-30T20:00:27+08:00",
+      "publishedAtNote": "Business Insider原报道12月30日12:00:27 UTC；31日18:30北京时间同媒体补充。",
+      "sources": [
+        {
+          "name": "Business Insider",
+          "url": "https://www.businessinsider.com/elon-musk-promised-full-length-ai-version-the-odyssey-2026-12",
+          "role": "primary"
+        },
+        {
+          "name": "Business Insider 12月31日报道",
+          "url": "https://www.businessinsider.com/elon-musk-online-fights-in-2026-month-by-month-2026-12",
+          "role": "secondary"
+        },
+        {
+          "name": "Grok Imagine原帖",
+          "url": "https://x.com/imagine/status/2113712964419063911",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/evening-07.webp",
+        "alt": "马斯克身穿礼服出席活动的人像资料照。",
+        "credit": "Chandan Khanna/AFP/Getty Images｜Musk于12月14日出席活动的资料照，非电影剧照",
+        "sourcePage": "https://www.businessinsider.com/elon-musk-promised-full-length-ai-version-the-odyssey-2026-12",
+        "retrievedFrom": "https://i.insider.com/6b34e768616bd8d572a46e50?width=700",
+        "retrievedAt": "2026-12-31T12:09:09Z"
+      }
+    },
+    {
+      "id": "2026-12-31-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "GUIZHOU TV",
+      "headline": "贵州卫视播出4K真人与AIGC古籍微短剧《啖影集·龙宫闹考》",
+      "standfirst": "地方文学改编从网络竖屏扩展到省级电视与4K超高清频道。",
+      "paragraphs": [
+        "12月29日晚21:30，贵州卫视及其4K超高清频道播出《啖影集·龙宫闹考》，并同步上线微信视频号折耳根短剧场。作品由贵州广播电视台卫视中心出品，贵州省文化馆等参与联合制作。",
+        "影片将地方文言志怪小说中的龙宫科举故事改编为微短剧，保留考试与揭弊的主要冲突，把贵州地貌、地方非遗和古生物材料融入AIGC场景，采用真人与生成式影像结合方式。12月31日的流媒体行业周报独立记录播出信息。"
+      ],
+      "whyItMatters": "混合实拍的地域文化剧进入电视超高清播映，说明AI影像也可以是文化改编和传统电视分发的生产手段，而不是仅面向手机短视频。",
+      "figures": [
+        "12月29日21:30播出；4K超高清、电视与视频号播映。"
+      ],
+      "caveats": [
+        "播出标识和格式来自出品方及行业报道；未核实收视率、制作成本，也不使用未经独立验证的“国内首部”措辞。"
+      ],
+      "publishedAt": "2026-12-29T21:30:00+08:00",
+      "publishedAtNote": "行业报道核对播出时间；出品方此前发布预告，12月31日报道复核。",
+      "sources": [
+        {
+          "name": "贵州政务发布",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34810051",
+          "role": "primary"
+        },
+        {
+          "name": "行业报道｜卫视AI短剧",
+          "url": "https://t.cj.sina.com.cn/articles/view/2368187283/8d27ab9302701sovq",
+          "role": "secondary"
+        },
+        {
+          "name": "流媒体网",
+          "url": "https://lmtw.com/mzw/content/detail/id/261519/keyword_id/-1",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/evening-08.webp",
+        "alt": "《啖影集·龙宫闹考》宣传图",
+        "credit": "贵州广播电视台卫视中心｜原宣传图，澎湃号政务发布",
+        "sourcePage": "https://www.thepaper.cn/newsDetail_forward_34810051",
+        "retrievedFrom": "https://imgpai.thepaper.cn/pphimage/20261229/f1182a2b-812e-4df6-8c07-bd4af505ef14.jpg",
+        "retrievedAt": "2026-12-31T12:09:12Z"
+      }
+    },
+    {
+      "id": "2026-12-31-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "PERPLEXITY",
+      "headline": "Perplexity展示两分钟Unreal科幻短片，多个智能体分工制作3D资产",
+      "standfirst": "CEO公布一部太空科幻影片，展示概念设计、3D建模和引擎制作的协作。",
+      "paragraphs": [
+        "北京时间12月31日，Perplexity首席执行官Aravind Srinivas在X公开约两分钟的科幻短片：宇航员抵达外星，发现远处的山峰其实是一名巨人。",
+        "他介绍，项目在Unreal Engine 5.9中制作，Astra 6.3负责协调Claude Opus 5.6智能体，Nano Banana 3生成概念图，Tripo H3.5把参考图转成高分辨率三维资产。该流程不等于单纯文生视频，而是把多个模型串接到三维制作体系。"
+      ],
+      "whyItMatters": "对制作团队，这提供了从概念图走向可编辑三维资产与引擎化场景的一种方向，也让影片生成与真实三维空间的关系变得更具体。",
+      "figures": [
+        "约2分钟；作者X帖公开播放快照约2.26万（观察时累计）。"
+      ],
+      "caveats": [
+        "片方未公开完整工程、实际成本、耗时、人类介入程度或资产在其他视角的质量。"
+      ],
+      "publishedAt": "2026-12-31T12:11:00+08:00",
+      "publishedAtNote": "创始人X帖12月31日04:11 UTC。",
+      "sources": [
+        {
+          "name": "Aravind Srinivas原帖",
+          "url": "https://x.com/AravSrinivas/status/2138488237668934141",
+          "role": "primary"
+        },
+        {
+          "name": "公开镜像（用于核对帖文及统计快照）",
+          "url": "https://www.xitter.cf/AravSrinivas/status/2138488237668934141",
+          "role": "secondary"
+        },
+        {
+          "name": "Perplexity官方发布帖镜像",
+          "url": "https://threadreaderapp.com/thread/2026695550771540489",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/evening-09.webp",
+        "alt": "Perplexity Computer界面展示并行安排研究、图像、视频和网页制作任务",
+        "credit": "资料图｜Perplexity 官方2月发布视频中的多智能体项目计划界面，非本次科幻短片画面",
+        "sourcePage": "https://threadreaderapp.com/thread/2026695550771540489",
+        "retrievedFrom": "https://pbs.twimg.com/amplify_video_thumb/2026695563748749312/img/XBh48-t62eKtDZ43.jpg",
+        "retrievedAt": "2026-12-31T12:09:10Z"
+      }
+    },
+    {
+      "id": "2026-12-31-evening-10",
+      "rank": 10,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "RILEY BROWN",
+      "headline": "Riley Brown公开26秒实拍CG短片及5个版本，连工程与验证脚本一并释出",
+      "standfirst": "短片《Broadway, 2090》把AI剪辑过程变成可查看、可复用的制作档案。",
+      "paragraphs": [
+        "12月31日，Riley Brown公开短片《Broadway, 2090》及完整项目记录。作品时长26.56秒，将实拍演员与三维街景、车辆和替身结合。项目页面保留同日五个版本、提示词日志、Blender场景和离线重建及验证脚本。",
+        "制作说明显示，团队以Sony实拍为基础，结合iPhone见证视角、Blender Cycles场景、绑好骨骼的替身等完成虚拟特技，并采用人脸标记点处理灯光合成。片尾转回真实工作室画面，主动把制作过程展示给观众。"
+      ],
+      "whyItMatters": "比只有精修成片的演示更有价值的是，观众可以追溯各版本和素材选择，导演也可以把类似的项目版本管理方式用于自己的AI剪辑流程。",
+      "figures": [
+        "26.56秒；公开5个版本；X原帖累计约2.24万次浏览（观察快照）。"
+      ],
+      "caveats": [
+        "播放数字为公开镜像快照；制作过程来自创作者提供的项目说明，未独立运行全部工程。"
+      ],
+      "publishedAt": "2026-12-31T12:21:00+08:00",
+      "publishedAtNote": "作者X帖12月31日04:21 UTC，换算北京时间。",
+      "sources": [
+        {
+          "name": "Riley Brown原创项目",
+          "url": "https://v2.video/riley/broadway-2090/about",
+          "role": "primary"
+        },
+        {
+          "name": "完整成片",
+          "url": "https://v2.video/riley/broadway-2090",
+          "role": "secondary"
+        },
+        {
+          "name": "创作者X原帖",
+          "url": "https://x.com/rileybrown/status/2138490606544384333",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/evening-10.webp",
+        "alt": "《Broadway, 2090》短片的原始播放器封面",
+        "credit": "Riley Brown｜v2.video《Broadway, 2090》原片第5版播放器封面",
+        "sourcePage": "https://v2.video/riley/broadway-2090",
+        "retrievedFrom": "https://festive-scorpion-564.convex.site/blob/76f31653279efe61aee7fd4418a03c27ff7b170c529b6dafb5c68e0ef6d40104?p=mx7emkaqttn4r2z890y7d0yr3h8n4nk0&sig=3302ca099c94b74ce5e1af2072fa4315",
+        "retrievedAt": "2026-12-31T12:09:11Z"
+      }
+    }
+  ]
+}
