@@ -1,0 +1,433 @@
+{
+  "issueDate": "2026-12-31",
+  "edition": "evening",
+  "sequence": 2,
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-31T20:40:00+08:00",
+  "retrievedThrough": "2026-12-31T20:34:00+08:00",
+  "slot": "20:00",
+  "slotNote": "12月31日20:00档电影晚报第二期。当天第一期已发布，本期另发，不覆盖第一期。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "10条新闻，7条主推。复仇者联盟AI同人、爱奇艺AI跨年节目单、广电总局示范标杆、韩国全AI偶像选秀和战锤社区抵制。当天第一期已发布，本期另发，不覆盖第一期。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2026-12-31-2-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "AVENGERS",
+      "headline": "《复仇者联盟：毁灭日》AI同人重制走红，律师提示版权风险",
+      "standfirst": "截至12月30日中午，这段约4分钟的同人视频在B站超过523万次观看，在X超过1150万次。",
+      "paragraphs": [
+        "环球时报12月31日报道，对《复仇者联盟：毁灭日》不满的部分中国粉丝，用AI视频工具做了替代结局。B站账号“Special Effects Guy Studio”于12月27日发布约4分钟同人视频。截至周三中午，B站超过523万次观看，X超过1150万次。",
+        "报道称，海内外不少观众认为同人比原片更好。影片12月16日内地首日票房2.6亿元。上海观察称，预测总票房从超过22亿元下调至约14亿元。",
+        "北京泰和泰律师事务所合伙人李广12月30日对环球时报表示，未经原权利人授权的此类重制，一旦使用原作角色或角色形象，可能侵犯作品版权，并可能侵害演员肖像权。"
+      ],
+      "whyItMatters": "院线大片口碑下滑后，粉丝用AI重做结局并获得百万级观看。传播越广，版权和演员肖像权的问题越难回避。",
+      "figures": [
+        "约4分钟；B站超过523万次观看，X超过1150万次。内地首日票房2.6亿元。"
+      ],
+      "caveats": [
+        "视频12月27日已发布，本期新闻事件是12月31日的报道和律师意见。未见漫威或片方就该同人采取新动作。报道未写明使用了哪款视频模型。"
+      ],
+      "publishedAt": "2026-12-31T12:19:00+08:00",
+      "publishedAtNote": "环球时报页面写明 Published: Dec 31, 2026 12:19 PM，按北京时间记录。",
+      "sources": [
+        {
+          "name": "环球时报",
+          "url": "https://www.globaltimes.cn/page/202612/1377235.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "环球时报官方X帖",
+          "url": "https://x.com/globaltimesnews/status/2138490966122303688",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/evening-2-01.jpg",
+        "alt": "影院银幕上的《复仇者联盟5：毁灭日》海报，右侧有Give Me 5字样。",
+        "credit": "环球时报页面配图，图注署 Photo: VCG。这是该片院线宣传画面，不是AI同人视频截图。",
+        "sourcePage": "https://www.globaltimes.cn/page/202612/1377235.shtml",
+        "retrievedFrom": "https://www.globaltimes.cn/Portals/0/attachment/2026/2026-12-17/5efb19f4-1aae-4bae-9966-f31937753a81.jpeg",
+        "retrievedAt": "2026-12-31T12:29:00Z"
+      }
+    },
+    {
+      "id": "2026-12-31-2-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "IQIYI",
+      "headline": "爱奇艺跨年晚会节目单揭晓：主持人用AI形象，筷子兄弟等也以AI形象出现",
+      "standfirst": "节目单写明直播时间为12月31日20:00，并注明本晚会所有AI形象均获授权。",
+      "paragraphs": [
+        "新浪综艺12月31日13:57发布爱奇艺跨年晚会节目单。节目单写明主持人杨亘（AI形象）、芮佩怡（AI形象）；特约主持人花木兰、关公、李清照、苏轼。",
+        "《小苹果》表演者为筷子兄弟肖央（AI形象）、王太利（AI形象）。节目单底部写：“本晚会所有AI形象均获授权”。",
+        "页面标题写“花木兰关公当主持”。节目单原文把花木兰、关公列为特约主持人，主持人栏是杨亘、芮佩怡的AI形象。"
+      ],
+      "whyItMatters": "跨年夜的平台晚会把AI形象主持和经典人物放进节目单，普通观众当晚就能看到这些形象是否上台。",
+      "figures": [
+        "直播时间2026年12月31日20:00。"
+      ],
+      "caveats": [
+        "截至编稿，没有找到可核对的播后收视、口碑或官方复盘。不要把节目单写成播出效果。"
+      ],
+      "publishedAt": "2026-12-31T13:57:00+08:00",
+      "publishedAtNote": "新浪综艺官方微博页面时间2026-12-31 13:57。",
+      "sources": [
+        {
+          "name": "新浪综艺官方微博",
+          "url": "https://www.sina.cn/news/detail/5382186205449238.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/evening-2-02.jpg",
+        "alt": "爱奇艺跨年晚会节目单上部，写有主持人杨亘、芮佩怡的AI形象，以及特约主持人花木兰、关公、李清照、苏轼。",
+        "credit": "爱奇艺/纳逗Pro节目单，经新浪综艺微博页发布。网站使用长图上部裁切，未改画面内容。",
+        "sourcePage": "https://www.sina.cn/news/detail/5382186205449238.html",
+        "retrievedFrom": "https://wx1.sinaimg.cn/large/00237iRply1ikk0nkb18cj60yj4tje8402.jpg",
+        "retrievedAt": "2026-12-31T12:29:00Z"
+      }
+    },
+    {
+      "id": "2026-12-31-2-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "NRTA",
+      "headline": "广电总局将AI剧《持械入宋》列为微短剧示范标杆，当日AI短剧概念股走强",
+      "standfirst": "北京日报写明，12月23日优秀微短剧评析会上，《持械入宋》是四部参评作品中唯一一部AI剧。",
+      "paragraphs": [
+        "国家广播电视总局12月30日22:00发布微短剧繁荣发展推进会消息。会议于12月29日召开，提出做好“示范一批”，综合平台推荐、市场数据和口碑，遴选《持械入宋》《家里家外》等示范作品。《持械入宋》主创代表参会发言。",
+        "北京日报12月31日报道，该剧改编自番茄小说作者“茶根儿”同名小说，目前已制作到第12季。12月23日优秀微短剧评析会上，它是四部参评作品中唯一一部AI剧。",
+        "21财经同日称，短剧游戏概念走强，AI短剧方向领涨。截至10:47，荣信文化20cm涨停，华是科技涨超10%，奥飞娱乐、慈文传媒、电科数字10cm涨停。文章把消息面指向12月29日推进会，但没有证明涨停只由这一会议造成。"
+      ],
+      "whyItMatters": "监管把一部AI剧树为示范标杆，说明AI制作没有被排除在行业推荐之外。资本市场同日出现短剧概念上涨。",
+      "figures": [
+        "截至10:47，荣信文化20cm涨停；奥飞娱乐、慈文传媒、电科数字10cm涨停。"
+      ],
+      "caveats": [
+        "示范入选不等于其他AI剧可以免去审核。股价上涨与会议之间是报道中的消息面关联，不是已证明的唯一原因。12月25日晚报写过导演谈同名AI电影，本期新事实是总局列为示范标杆。"
+      ],
+      "publishedAt": "2026-12-30T22:00:00+08:00",
+      "publishedAtNote": "广电总局官网正文可见时间2026-12-30 22:00。北京日报客户端2026-12-31 09:20。",
+      "sources": [
+        {
+          "name": "国家广播电视总局",
+          "url": "https://www.nrta.gov.cn/col/col112/art/2026/art_59e8da877b07471489f6fafb41122982.html",
+          "role": "primary"
+        },
+        {
+          "name": "北京日报客户端",
+          "url": "https://news.bjd.com.cn/2026/12/31/12087763.shtml",
+          "role": "secondary"
+        },
+        {
+          "name": "21财经",
+          "url": "https://m.21jingji.com/article/20261231/herald/fbae1ec41d2522e92e61c73b4a5bf31b.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/evening-2-03.jpg",
+        "alt": "微短剧繁荣发展推进会会议室全景，背景屏写着会议名称。",
+        "credit": "北京日报客户端文章配图。",
+        "sourcePage": "https://news.bjd.com.cn/2026/12/31/12087763.shtml",
+        "retrievedFrom": "https://static.bjd.com.cn/dams-res/editing/image/202612/31/xwlqlcvinmk1pooxce6gyddi_m.jpg",
+        "retrievedAt": "2026-12-31T12:29:00Z"
+      }
+    },
+    {
+      "id": "2026-12-31-2-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "DEBUT OR DELETE",
+      "headline": "韩国首档全AI制作偶像选秀《出道失败就会被删除数据》12月30日上线",
+      "standfirst": "6名AI练习生参加60天生存战，未能出道的练习生数据会被删除。",
+      "paragraphs": [
+        "Sports Kyunghyang 12月30日报道，韩国推出全流程由生成式AI完成的偶像选秀《出道失败就会被删除数据》。人物、场景和舞台均由AI生成。",
+        "KSD韩星网12月31日写道，节目共6集，已于12月30日通过Heavenly、Cliff和爱奇艺，在韩国及另外191个国家公开。6名AI练习生进行60天生存战，KSD称他们是AI男团。",
+        "胜出成员计划于2027年1月13日以AI偶像团体“无敌舰队”出道。制作方MODIVE为MBC社内独立企业。Wavve和Viki计划2027年1月上线。"
+      ],
+      "whyItMatters": "选秀淘汰通常只是出局。把淘汰写成删除数据，并把节目放到包括爱奇艺在内的平台，让AI偶像从概念变成可看的赛制。",
+      "figures": [
+        "6集；6名AI练习生；60天生存战；覆盖韩国及另外191个国家。"
+      ],
+      "caveats": [
+        "没有找到官方公布的观看数据。腾讯新闻预告稿曾用“她们”，KSD和海报呈现为男性练习生，这里按KSD写男团。"
+      ],
+      "publishedAt": "2026-12-30T00:50:00+08:00",
+      "publishedAtNote": "Sports Kyunghyang英文稿 Published Dec 30, 2026 01:50 KST，合北京时间00:50。KSD后续报道为2026-12-31 09:17。",
+      "sources": [
+        {
+          "name": "Sports Kyunghyang",
+          "url": "https://sports.khan.co.kr/en/article/202612300150007",
+          "role": "primary"
+        },
+        {
+          "name": "KSD韩星网",
+          "url": "https://www.koreastardaily.com/sc/news/165097",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/evening-2-04.jpg",
+        "alt": "节目海报，六名男性练习生，标题DEBUT OR DELETE。",
+        "credit": "Sports Kyunghyang，图片来源标注为Modive。海报人物是节目中的AI角色形象，但这是官方宣传海报。",
+        "sourcePage": "https://sports.khan.co.kr/en/article/202612300150007",
+        "retrievedFrom": "https://images.khan.co.kr/article/2026/12/30/news-p.v1.20261230.08d67ea90348408faa982fd21f40d49f_P1.jpeg",
+        "retrievedAt": "2026-12-31T12:29:00Z"
+      }
+    },
+    {
+      "id": "2026-12-31-2-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "WARHAMMER",
+      "headline": "IGN：Warhammer 40,000的AI动画刷屏，社区抵制",
+      "standfirst": "文章提出外界在问Games Workshop会不会像索尼处理《鬼灭之刃》AI同人片那样处理这些视频。",
+      "paragraphs": [
+        "IGN编辑Wesley Yin-Poole写道，社交媒体上大量出现AI生成的Warhammer 40,000动画，知名角色在荒诞战斗中对打。他指出这些视频常有设定错误，动作也缺少这个设定应有的重量。",
+        "粉丝用设定中的“Abominable Intelligence”梗反击。文章称，Games Workshop自己也在制作官方动画，外界因此关注它会不会处理这些AI视频。",
+        "文中没有写Games Workshop已经宣布下架或起诉。"
+      ],
+      "whyItMatters": "知名IP的粉丝公开抵制AI动画，版权方是否出手会直接影响这类同人还能不能继续传播。",
+      "figures": [
+        "报道没有给出这些AI动画的独立播放总量。"
+      ],
+      "caveats": [
+        "页面显示的是更新时间，不是单独列出的首发时间。可确认文章在12月30日已公开，12月31日有更新。Games Workshop尚未被报道采取行动。"
+      ],
+      "publishedAt": "2026-12-31T17:49:00+08:00",
+      "publishedAtNote": "IGN页面写 Updated: Dec 31, 2026 9:49am UTC，合北京时间17:49。这是更新时间。",
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/the-warhammer-40000-community-is-pushing-back-against-the-flood-of-ai-generated-animations",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "IGN页面主图文件名表明是截图，画面是战锤风格战场。无法确认它不是文中所说的AI动画截帧，因此不采用，避免把AI生成画面当作新闻配图。"
+      }
+    },
+    {
+      "id": "2026-12-31-2-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "CAPCUT",
+      "headline": "Forbes：CapCut出资的三部圣诞动画由50多人用约十周完成，制作方保留权利",
+      "standfirst": "三部动画已在圣诞前夜通过Fairground于Roku免费播出。",
+      "paragraphs": [
+        "Forbes 12月31日采访制作人Todd Garner和独立电影人Reza Sixo Safai。他们与团队结合传统制作和生成式AI，完成三部圣诞动画：“Up on the Housetop”、“Feliz Navidad”和“Deck the Halls”。",
+        "报道称，三部片长约22至28分钟，约用十周制作，参与者包括50余位艺术家、编剧、演员和音乐人。成片已在圣诞前夜通过Fairground于Roku免费播出。",
+        "受访者称，团队先由人完成传统角色设计，再以Seedance 2.5转为类似木偶的动画角色。Safai表示CapCut为项目提供资金，电影制作方保留作品所有权。"
+      ],
+      "whyItMatters": "这不是一个人生成一部片子的演示。平台出资、专业人员协作和作品权利被放在同一个制作安排里。",
+      "figures": [
+        "3部22至28分钟动画；约10周；超过50名参与者。"
+      ],
+      "caveats": [
+        "制作规模、权利和工期为受访制作方披露，尚无独立预算或收视数据。Forbes发稿时间不是影片首播时间。"
+      ],
+      "publishedAt": "2026-12-31T18:35:00+08:00",
+      "publishedAtNote": "Forbes写 Dec 31, 2026, 05:35am EST，合北京时间18:35。",
+      "sources": [
+        {
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/maureenkerr/2026/12/31/how-hollywood-craft-and-ai-came-together-in-three-old-school-christmas-films/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/evening-2-06.webp",
+        "alt": "Todd Garner与Reza Sixo Safai的并列人像。",
+        "credit": "Forbes文章配图，Courtesy of Todd Garner and Reza Sixo Safai。",
+        "sourcePage": "https://www.forbes.com/sites/maureenkerr/2026/12/31/how-hollywood-craft-and-ai-came-together-in-three-old-school-christmas-films/",
+        "retrievedFrom": "https://imageio.forbes.com/specials-images/imageserve/6b36241e289844714bea0448/Headshots-of-Todd-Garner-and-Reza-Sixo-Safai/0x0.jpg",
+        "retrievedAt": "2026-12-31T12:12:00Z"
+      }
+    },
+    {
+      "id": "2026-12-31-2-evening-07",
+      "rank": 7,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "JOHN ABRAHAM",
+      "headline": "John Abraham称AI对电影是非常积极的事，1亿卢比的电影现在可用3000万至3500万卢比制作",
+      "standfirst": "这是他在播客中的观点，多家印度媒体同日转发。",
+      "paragraphs": [
+        "Bollywood Hungama 12月31日报道，演员John Abraham在企业家Neeraj Bhatia的播客Off Script with Neeraj Bhatia中谈AI与电影制作。",
+        "他说：“You can get scale with less money. That's what AI is doing for us.” 他还说，自己把AI看作非常积极的事；一部原本要花费1亿卢比的电影，现在借助AI可用3000万至3500万卢比制作，以后也许更低。他说自己对此没有意见。",
+        "NDTV、Moneycontrol和The Hollywood Reporter India等同日跟进。"
+      ],
+      "whyItMatters": "明星把AI直接说成降成本的工具，并给出具体金额对比。这会影响普通观众怎么理解AI进入电影制作。",
+      "figures": [
+        "他说，1亿卢比的电影现在可用3000万至3500万卢比制作。"
+      ],
+      "caveats": [
+        "这是播客观点，不是行业统计，也没有改变制作规则。"
+      ],
+      "publishedAt": "2026-12-31T13:53:00+08:00",
+      "publishedAtNote": "Bollywood Hungama写 December 31, 2026 - 11:23 AM IST，合北京时间13:53。",
+      "sources": [
+        {
+          "name": "Bollywood Hungama",
+          "url": "https://www.bollywoodhungama.com/news/features/john-abraham-has-no-problem-with-ai-in-filmmaking-says-a-rs-100-crore-film-can-be-made-for-rs-30-35-crore/",
+          "role": "primary"
+        },
+        {
+          "name": "NDTV",
+          "url": "https://www.ndtv.com/entertainment/john-abraham-supports-ai-in-filmmaking-says-it-can-bring-down-big-budget-film-costs-12533708",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/evening-2-07.jpg",
+        "alt": "John Abraham穿粉色Polo衫、双手交握的肖像。",
+        "credit": "Bollywood Hungama文章配图，不是播客现场截图。",
+        "sourcePage": "https://www.bollywoodhungama.com/news/features/john-abraham-has-no-problem-with-ai-in-filmmaking-says-a-rs-100-crore-film-can-be-made-for-rs-30-35-crore/",
+        "retrievedFrom": "https://stat5.bollywoodhungama.in/wp-content/uploads/2026/12/John-Abraham-on-AI-in-filmmaking.jpeg",
+        "retrievedAt": "2026-12-31T12:29:00Z"
+      }
+    },
+    {
+      "id": "2026-12-31-2-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "ANDREW GARFIELD",
+      "headline": "《卫报》访谈：Andrew Garfield谈《Artificial》，称人对亲密的深层需要会被技术造成的碎屑掩埋",
+      "standfirst": "Garfield在Luca Guadagnino执导的《Artificial》中饰演Sam Altman。",
+      "paragraphs": [
+        "《卫报》12月31日刊出Andrew Garfield与编剧Simon Rich的访谈。Garfield在影片《Artificial》中饰演OpenAI负责人Sam Altman。",
+        "报道标题把“Our deep soul need for intimacy gets buried by AI rubble”归于Garfield。正文中，他说人对亲密的深层需要不会消失，只是被这种技术造成的碎屑掩埋。",
+        "这是关于AI与人的访谈，不是一部AI制作影片的新发行。"
+      ],
+      "whyItMatters": "饰演Sam Altman的演员公开谈AI对人与人亲近的影响，名人表态容易被讨论，但它没有改变发行或制作安排。",
+      "figures": [],
+      "caveats": [
+        "这句话出现在Garfield谈身体和连接之后，随后Rich点头回应。《卫报》标题将其归于Garfield。"
+      ],
+      "publishedAt": "2026-12-31T13:00:00+08:00",
+      "publishedAtNote": "《卫报》写 Thu 31 Dec 2026 00.00 EST，合北京时间13:00。",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/evening-2-08.jpg",
+        "alt": "Andrew Garfield戴眼镜、穿深色上衣的肖像，背景为棕色。",
+        "credit": "《卫报》访谈配图，摄影 Suki Dhanda/The Guardian。",
+        "sourcePage": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+        "retrievedFrom": "https://media.guim.co.uk/9697c208d5408b1d6cde8fc9ec8eb97b13013dce/3979_809_2711_2168/master/2711.jpg",
+        "retrievedAt": "2026-12-31T12:34:00Z"
+      }
+    },
+    {
+      "id": "2026-12-31-2-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "YOUKU",
+      "headline": "鲸锐AI创作大赛揭晓获奖名单，265部作品获奖，《承天寺夜游》获最高奖",
+      "standfirst": "获奖作品陆续上线优酷AI专区。",
+      "paragraphs": [
+        "中国青年网12月30日15:15报道，虎鲸文娱集团主办的鲸锐AI创作大赛公布获奖名单。神经视觉团队制作的AI短片《承天寺夜游》获得最高奖项“鲸锐人才奖”。",
+        "《人生有解》《围猎》《洋坝街大哥大》《惊梦》获得最佳原创IP奖。报道称共计265部作品获奖。",
+        "获奖作品陆续上线优酷。观众可从优酷导航进入AI专区观看。"
+      ],
+      "whyItMatters": "平台把获奖AI短片放进长视频专区，创作者因此多了一个展映入口。",
+      "figures": [
+        "共计265部作品获奖。"
+      ],
+      "caveats": [
+        "265部是获奖数量，不是已逐部核实上线的数量。中国青年网正文没有写奖金池金额。"
+      ],
+      "publishedAt": "2026-12-30T15:15:00+08:00",
+      "publishedAtNote": "中国青年网发稿时间2026-12-30 15:15:00。",
+      "sources": [
+        {
+          "name": "中国青年网",
+          "url": "https://fun.youth.cn/gnzx/202612/t20261230_17040586.htm",
+          "role": "primary"
+        },
+        {
+          "name": "鲸锐AI创作大赛官网",
+          "url": "https://jingrui-ai-competition.youku.com/",
+          "role": "secondary"
+        },
+        {
+          "name": "环球网报道",
+          "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfxfae5135024.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/evening-2-09.webp",
+        "alt": "鲸锐AI创作大赛展示页，写有鲸锐人才奖和《承天寺夜游》。",
+        "credit": "环球网报道配图，赛事最高奖《承天寺夜游》展示页。",
+        "sourcePage": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfxfae5135024.shtml",
+        "retrievedFrom": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfxfae5135024.shtml",
+        "retrievedAt": "2026-12-31T12:12:00Z"
+      }
+    },
+    {
+      "id": "2026-12-31-2-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "HAPPYWAN",
+      "headline": "优酷上线“优酷×HappyWan AI创意作品展”，首批30部短片",
+      "standfirst": "首批包括《月鳞绮纪》AI改编短片。文章称这是优酷首次开放爆款热播剧的AI改编权。",
+      "paragraphs": [
+        "新浪科技12月31日14:24转载财经网报道：12月30日，优酷开启“优酷 x HappyWan AI创意作品展”，展映使用HappyWan制作的AI短片。首批上线30部。",
+        "首批包括优酷与HappyWan联合主办的“WAN里挑一”AI创意闪电赛作品，其中包括《月鳞绮纪》AI改编短片。文章称，优酷首次开放爆款热播剧的AI改编权，开放范围不包括艺人肖像、配音演员声音和原剧音乐。",
+        "赛事进入展映阶段，评审仍在进行。文末注明为转载企业宣传资讯。"
+      ],
+      "whyItMatters": "长视频平台给AI短片设了专区，并开放头部剧集的改编范围。目前没有播放量或争议可以判断观众反应。",
+      "figures": [
+        "首批30部短片。"
+      ],
+      "caveats": [
+        "来源是企业宣传资讯转载。此前摘要提到的奖金数字未在本次打开的正文中出现，不写入。"
+      ],
+      "publishedAt": "2026-12-31T14:24:00+08:00",
+      "publishedAtNote": "新浪科技转载页显示2026年12月31日 14:24。",
+      "sources": [
+        {
+          "name": "新浪科技转载财经网",
+          "url": "https://finance.sina.com.cn/tech/roll/2026-12-31/doc-inkfzcte8922343.shtml",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2026-12-31/evening-2-10.jpg",
+        "alt": "优酷AI专区界面，横幅为WAN里挑一AI创意作品展，下方有短片封面。",
+        "credit": "新浪科技转载页配图，优酷AI专区页面。",
+        "sourcePage": "https://finance.sina.com.cn/tech/roll/2026-12-31/doc-inkfzcte8922343.shtml",
+        "retrievedFrom": "https://n.sinaimg.cn/spider20261231/255/w406h649/20261231/45c1-b23bb6b4c7b889ae4e55de1b5c41b965.jpg",
+        "retrievedAt": "2026-12-31T12:29:00Z"
+      }
+    }
+  ]
+}
