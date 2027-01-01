@@ -1,0 +1,132 @@
+{
+  "date": "2027-01-01",
+  "measurement": "https://www.techtwitter.com/twitter-trending",
+  "note": "本期实际核实8条，配图5/8；按TechTwitter 1月1日17:00上海时间（1:00 AM PT）快照精选科技X帖120条的24小时主题帖子数降序。Toolhype仍停留12月29日09:20 HKT，不引用过期计数。该数据为选定科技作者样本而非X全站；各主题可能交叉，不加总；Dario Amodei与Anthropic隐私事件重合，Taylor Lorenz人名统计混有非AI帖，未单列。代表帖不一定首发，图片缺失不伪造。",
+  "metricLabel": "TechTwitter 精选科技 X 样本｜24h主题帖子数",
+  "stories": [
+    {
+      "posts": 49,
+      "trend": "Grok 5",
+      "headline": "Grok 5 开启早期 Beta，工程与3D应用引发讨论",
+      "summary": "SpaceXSI在12月31日公开Grok 5早期测试及评测结果，官方称在内部工程任务表现突出，Artificial Analysis综合指标60分。尚非普遍开放；测试者分享实时3D场景等实例，不能由单个案例推断所有任务表现。",
+      "post": "https://x.com/SpaceXSI/status/2138737888007487986",
+      "primary": "https://spacexsi.com/news/grok-5",
+      "preview": {
+        "text": "SpaceXSI发布Grok 5早期Beta与模型评测，称工程表现提升。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "imageSource": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg",
+        "imageLabel": "SpaceXSI｜原帖公开评测配图",
+        "alt": "Grok 5官方原帖评测配图",
+        "image": "2027-01-01/x-a01.webp"
+      }
+    },
+    {
+      "posts": 26,
+      "trend": "Anthropic",
+      "headline": "Anthropic 就两起隐私事件致歉并承诺审计",
+      "summary": "工程负责人Rahul Patil通过公司账号就一周内公布的两起隐私事件及信息披露不及时致歉，表示将审查供应商关系和内部数据收集、删去非必要收集项并增加投入。Reuters证实该表态，审计结果尚未发布。",
+      "post": "https://x.com/AnthropicAI/status/2138823724597948788",
+      "primary": "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/",
+      "preview": {
+        "text": "Patil宣布拟公布隐私原则、审查供应商和内部数据收集流程。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "imageSource": "https://www.reuters.com/resizer/v2/IZHORTPCJ5KF5NFMHHB6KB32BM.jpg?auth=4abdf06d32b9273ca54c5e8b85d714d8dcccc45f41e1db86bd88246af8d5d283&quality=80&width=1920",
+        "imageLabel": "REUTERS/Shannon Stapleton｜报道所配Anthropic上市资料照，非事件现场",
+        "alt": "Reuters报道所配Anthropic上市资料照",
+        "image": "2027-01-01/x-a02.webp"
+      }
+    },
+    {
+      "posts": 19,
+      "trend": "Claude",
+      "headline": "Advent of Claude 展示跨工具的长程任务",
+      "summary": "Anthropic开发者Ado Kukic展示Claude从日历、邮箱和笔记读取授权上下文，在云端持续工作并形成计划、演示文稿和后续确认。官方文档说明云端Cowork及定时任务需相应权限、连接器与适用套餐；并非所有用户都享有完全相同的功能。",
+      "post": "https://x.com/adocomplete/status/2138726895890190739",
+      "primary": "https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork",
+      "preview": {
+        "text": "Advent of Claude最后一天的演示围绕一个任务跨日历、邮件、笔记和云端继续工作。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖"
+      }
+    },
+    {
+      "posts": 8,
+      "trend": "Opus 5.6",
+      "headline": "Opus 5.6 的AI研究限制引发开发者争议",
+      "summary": "The Information报道部分研究人员认为Opus 5.6限制训练相关工作。Anthropic此前的官方说明称扩展防护针对大语言模型预训练研究，不是屏蔽所有AI研究；厂商承认可能误判。此次争议是政策执行问题，并非今日新发布模型。",
+      "post": "https://x.com/theinformation/status/2138636430599434325",
+      "primary": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "preview": {
+        "text": "The Information报道限制可能影响部分AI安全研究人员，Anthropic此前公布相关防护政策。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://assets.claude.com/c7e5de93cc95a781d34ff51c027c46618527426e.png?fit=max&fm=webp&q=70&w=2560",
+        "imageLabel": "Anthropic｜官方防护研究文中的Fable 5.2对照评测图，非Opus 5.6实测",
+        "alt": "Anthropic此前研究防护说明中的Fable 5.2对照评测图",
+        "image": "2027-01-01/x-a04.webp"
+      }
+    },
+    {
+      "posts": 6,
+      "trend": "Opus 5.5",
+      "headline": "创作者用 Opus 把2026年AI素材剪成年度回顾",
+      "summary": "Theo Jaffee在X公开分享与Opus合作制作的AI年度回顾，以MTS节目片段构成内容。这是创作者自述的AI辅助视频案例，制作工序与耗时未公开核实，不把该个案当作模型性能测试。",
+      "post": "https://x.com/theojaffee/status/2138814319823356362",
+      "primary": "https://www.techtwitter.com/tweet/facc4804-5581-41c5-9f60-f1718566ac22",
+      "preview": {
+        "text": "作者称与Opus共同完成2026年AI新闻视频回顾。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖"
+      }
+    },
+    {
+      "posts": 6,
+      "trend": "Grok Bot",
+      "headline": "HubSpot 联合创始人以 Grok Bot 测试新用户体验",
+      "summary": "Dharmesh Shah分享一次从零开始的HubSpot体验测试：让Grok Bot在不登录传统UI的情况下尝试注册、配置与创建页面，并接入MCP。作者表示验证邮件仍需要自己提供验证码；这个案例是本人测试，不等于所有用户均能自动完成。",
+      "post": "https://x.com/dharmesh/status/2138711475761959379",
+      "primary": "https://www.techtwitter.com/tweet/5102dacb-509b-49a8-a097-0c44f4ceabc7",
+      "preview": {
+        "text": "HubSpot联合创始人公开分享智能体代替传统界面完成部分产品上手工作的测试。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖"
+      }
+    },
+    {
+      "posts": 5,
+      "trend": "River AI",
+      "headline": "River AI 发布开放权重基础模型 River-1-Base",
+      "summary": "River AI 12月31日发布2.66万亿总参数、每token激活528亿参数的基础模型，官方称原生上下文为100万token、4人团队约60天完成。官方列出在NVIDIA GB300上的训练效率与评测；性能比较为厂商报告，待独立复核。",
+      "post": "https://x.com/river_ai_inc/status/2138699333369495631",
+      "primary": "https://river.ai/river-1-base",
+      "preview": {
+        "text": "River AI介绍River-1-Base的开放权重、稀疏设计及训练规模。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "imageSource": "https://river.ai/assets/river-1-architecture.svg?v=2",
+        "imageLabel": "River AI｜官方技术报告中的模型架构图",
+        "alt": "River-1-Base官方模型架构示意图",
+        "image": "2027-01-01/x-a07.webp"
+      }
+    },
+    {
+      "posts": 5,
+      "trend": "ChatGPT",
+      "headline": "ChatGPT 用户讨论订阅使用额度与性价比",
+      "summary": "X用户Crémieux发帖抱怨高价订阅的使用量消耗过快，并提及额度重置。该用量体验来自单一用户，未核实具体套餐口径及是否涵盖其他用户；不能据此断言所有用户的额度或价格。",
+      "post": "https://x.com/cremieuxrecueil/status/2138733004239638686",
+      "primary": "https://www.techtwitter.com/tweet/be0164c2-6f17-420d-b7ce-1bbe7767ea7e",
+      "preview": {
+        "text": "作者分享订阅额度消耗的个人体验，质疑使用成本。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://pbs.twimg.com/media/Ha5OO0fXIAE3nnG.png",
+        "imageLabel": "@cremieuxrecueil｜原帖公开截图",
+        "alt": "ChatGPT额度消耗争议原帖截图",
+        "image": "2027-01-01/x-a08.webp"
+      }
+    }
+  ]
+}

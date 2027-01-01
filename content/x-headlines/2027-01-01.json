@@ -1,0 +1,161 @@
+{
+  "date": "2027-01-01",
+  "measurement": "https://www.xtrends.today/en/?by=posts",
+  "note": "本期实际核实9条，配图9/9。上海时间1月1日18:20查询，XTrends Worldwide 页面标注更新 Jan 1 08:56 AM（来源时区未注明）。同一次 Tweets 栏快照按帖子数降序；未披露每个热词完整计数窗口。跨语言新年祝福、相同活动及同义标签不累加。广泛泛词及缺失数字的不硬凑；非X官方全站排名，非独立人数；不能将所有发帖归因于代表事件或代表帖。帖子经公开媒体引文或Yahoo日本实时搜索核对；配图来源见各卡。",
+  "metricLabel": "XTrends Worldwide 关键词帖子数（第三方快照）",
+  "stories": [
+    {
+      "posts": 9460593,
+      "trend": "Happy New Year",
+      "headline": "全球多地以烟花和庆典迎接2027年",
+      "summary": "悉尼、巴黎、伦敦等地以不同庆典迎接公历新年；其他语言祝福及Happy 2027等同义趋势不重复累加。",
+      "post": "https://x.com/MayorofLondon/status/2138793519183442388",
+      "primary": "https://www.reuters.com/world/china/world-welcome-2027-with-fireworks-hopes-peace-2026-12-31/",
+      "preview": {
+        "text": "伦敦市长发布当地新年祝福。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://www.dailyprabhat.com/wp-content/uploads/2027/01/ANI-20270101011213-0yB8qc.jpg",
+        "imageLabel": "ANI / Daily Prabhat｜伦敦跨年烟花现场",
+        "alt": "伦敦跨年烟花现场",
+        "image": "2027-01-01/x-w01.webp"
+      }
+    },
+    {
+      "posts": 31441,
+      "trend": "能登半島",
+      "headline": "日本能登半岛地震三周年举行追悼仪式",
+      "summary": "石川县在轮岛市举行能登半岛地震与奥能登暴雨遇难者追悼仪式，多个市町设立献花点。",
+      "post": "https://x.com/takaichi_sanae/status/2138758848232227007",
+      "primary": "https://www.pref.ishikawa.lg.jp/fukkyuufukkou/souzoutekifukkousuishin/r9-tuitoushikikaisai.html",
+      "preview": {
+        "text": "高市早苗发帖悼念遇难者，称将推动灾区恢复重建。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://i.ytimg.com/vi/A09fgCAyvZ4/hqdefault.jpg",
+        "imageLabel": "TBS News DIG｜当日追悼仪式直播封面",
+        "alt": "能登追悼仪式直播",
+        "image": "2027-01-01/x-w02.webp"
+      }
+    },
+    {
+      "posts": 24423,
+      "trend": "もりばやしくん",
+      "headline": "日本偶像团体M!LK公布五个官方角色名字",
+      "summary": "M!LK元旦直播宣布M!N!LK角色名字，由山中柔太朗构思的白色角色名为もりばやしくん，引发粉丝讨论。",
+      "post": "https://x.com/milk_info/status/2138877438683721935",
+      "primary": "https://mediadogs.jp/2027/01/01/moribayashikun-milk-minilk-names/",
+      "preview": {
+        "text": "M!LK官方公布五种颜色角色的名字。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://mediadogs.jp/wp-content/uploads/2027/01/moribayashikun-milk-minilk-names-20270101-171957.webp",
+        "imageLabel": "MediaDogs 引用 M!LK 官方X的角色图",
+        "alt": "M!LK新年角色",
+        "image": "2027-01-01/x-w03.webp"
+      }
+    },
+    {
+      "posts": 20196,
+      "trend": "EBiDANユニット",
+      "headline": "EBiDAN上线新年虚拟组合抽签互动",
+      "summary": "日本男艺人团体EBiDAN邀请粉丝在新春活动中生成专属成员组合并分享结果；同义热词不累加。",
+      "post": "https://x.com/EBiDAN_official/status/2138802395165405384",
+      "primary": "https://x.ebidan-akeome.jp/",
+      "preview": {
+        "text": "EBiDAN官号邀请粉丝尝试新年组合生成活动。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://x.ebidan-akeome.jp/ogp.jpg",
+        "imageLabel": "EBiDAN官方互动活动分享封面",
+        "alt": "EBiDAN新春互动",
+        "image": "2027-01-01/x-w04.webp"
+      }
+    },
+    {
+      "posts": 15278,
+      "trend": "#アメリカ横断ウルトラクイズ",
+      "headline": "日本经典问答节目跨越三大洲再度开播",
+      "summary": "《美国横断Ultra Quiz》迎来诞生50周年，新主持人为樱井翔，1月1日和2日连续两晚播出，路线扩大至欧、非、美三洲。",
+      "post": "https://x.com/ultraquiz_4ntv/status/2131267750081245317",
+      "primary": "https://www.ntv.co.jp/ultraquiz/",
+      "preview": {
+        "text": "节目官号预告复活特别节目并将提前公布第一道题。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://i.ytimg.com/vi/X0wdkWR4PRM/hqdefault.jpg",
+        "imageLabel": "日本电视台官方节目60秒预告片封面",
+        "alt": "Ultra Quiz节目预告",
+        "image": "2027-01-01/x-w05.webp"
+      }
+    },
+    {
+      "posts": 15160,
+      "trend": "吉兆全開",
+      "headline": "学园偶像大师新年运气测试引发玩家分享",
+      "summary": "《学园偶像大师》官方推出新年初星运试活动，通过连续二选一测试运势，玩家在X分享结果。不能将该词全部归于同名歌曲。",
+      "post": "https://x.com/hieenohito/status/2138651917232541895",
+      "primary": "https://gakuen.idolmaster-official.jp/shinshun2027/undameshi/",
+      "preview": {
+        "text": "玩家晒出新年测试中的吉兆全开结果并送上祝福。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://gakuen.idolmaster-official.jp/assets/shinshun2027/undameshi/img/ogp.png",
+        "imageLabel": "学园偶像大师｜官方新年运试活动分享图",
+        "alt": "初星新年运试活动官方封面",
+        "image": "2027-01-01/x-w06.webp"
+      }
+    },
+    {
+      "posts": 14318,
+      "trend": "#新春ゾゾみくじ2027",
+      "headline": "ZOZOTOWN新春促销以线上御神签带动分享",
+      "summary": "日本时尚电商ZOZOTOWN新春折扣活动同步推出线上运势抽签，活动第一阶段为1月1日至3日；#ZOZOSALE不重复统计。",
+      "post": "https://x.com/99Gyou/status/2138800602419490832",
+      "primary": "https://zozo.jp/sale/#omikuji",
+      "preview": {
+        "text": "用户分享新春ZOZO御神签结果及品牌活动入口。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://o.imgz.jp/web-front-promotion-images/sale/honsale/202701/new-year-week/omikuji/fortune.webp",
+        "imageLabel": "ZOZOTOWN官方新春签文互动活动图",
+        "alt": "ZOZO新春运势互动",
+        "image": "2027-01-01/x-w07.webp"
+      }
+    },
+    {
+      "posts": 13857,
+      "trend": "#星野リゾート旅みくじ",
+      "headline": "星野度假村新年旅行签互动走红",
+      "summary": "星野集团发布旅行御神签活动，覆盖其76处设施；相同活动相关词不重复计数。",
+      "post": "https://x.com/HoshinoResorts/status/2138802404628091258",
+      "primary": "https://hoshinoresorts.com/jp/sp/tabimikuji2027/",
+      "preview": {
+        "text": "星野官方发布2027年旅行签，邀请用户探索今年旅行目的地。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://hoshinoresorts.com/jp/sp/tabimikuji2027/assets/image/common/ogp.png",
+        "imageLabel": "星野集团2027旅行签官方活动封面",
+        "alt": "星野新年旅行签",
+        "image": "2027-01-01/x-w08.webp"
+      }
+    },
+    {
+      "posts": 12491,
+      "trend": "強風の影響",
+      "headline": "日本关东强风影响元旦铁路及赛事活动",
+      "summary": "1月1日关东多条铁路线路因强风一度暂停，群马县新年驿传赛会场附近也出现风灾；热词不限该事件，不与運転見合わせ叠加。",
+      "post": "https://x.com/MJ_TokyoJapan/status/2138873020227965356",
+      "primary": "https://www.hk01.com/即時國際/60428064/日本關東吹強風-東京明治神宮樹木倒塌5傷-多條鐵路服務受阻",
+      "preview": {
+        "text": "X用户发布群马县政府前强风现场片段，香港01报道引用。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://cdn.hk01.com/di/media/images/dw/20270101/1215695281941647360891034.jpeg/V_f-sjYyykedsfP3v8tjo3QoSVycvxvSkpNLYJKTS2A?v=w1280r16_9",
+        "imageLabel": "香港01当日关东强风报道图｜关联内容",
+        "alt": "日本关东强风影响现场",
+        "image": "2027-01-01/x-w09.webp"
+      }
+    }
+  ]
+}
