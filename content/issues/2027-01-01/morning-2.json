@@ -1,0 +1,587 @@
+{
+  "issueDate": "2027-01-01",
+  "edition": "morning",
+  "sequence": 2,
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2027-01-01T09:10:06+08:00",
+  "retrievedThrough": "2027-01-01T09:10:06+08:00",
+  "slot": "10:00",
+  "slotNote": "北京时间09:00任务触发；2.0独立增刊，截稿时刻见retrievedThrough。",
+  "title": "AI新闻速报",
+  "editorsNote": "2027年1月1日早报2.0，10个独立核验事件；原版不变。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "kickerEn": "Xcel Energy",
+      "region": "海外",
+      "headline": "美国电力公司签20年AI数据中心供电协议，新增投资约80亿美元",
+      "standfirst": "Xcel Energy为一家未具名大型云服务商的数据中心规划4.4吉瓦新增发电能力。",
+      "paragraphs": [
+        "美国电力公司Xcel Energy在12月31日提交的监管披露中确认，本月签署了一份20年电力服务协议。项目预计需要约80亿美元新增资本投入，新增电力资源包括3吉瓦公司自有发电能力和1.4吉瓦购电协议。合同约定相关客户承担服务其新增负荷的成本，并设置相应信用保护措施。",
+        "公司预计2027年提交相关监管申请，争取批准服务协议和配套电源。数据中心需求不仅推动服务器采购，也迫使公用事业企业提前规划发电、电网与融资，这是AI产业基础设施投资的一部分。"
+      ],
+      "whyItMatters": "AI算力扩张正在与传统电力市场深度绑定；电源建设、监管审批和资金安排都会直接影响算力能否如期开通。",
+      "figures": [
+        "20年期限",
+        "4.4吉瓦新增资源；80亿美元预计新增投资"
+      ],
+      "caveats": [
+        "客户身份未公布；协议与规划不等于电站已经建成。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "监管文件报告日期12月30日，12月31日提交；路透12月31日11:36 UTC。",
+      "sources": [
+        {
+          "name": "SEC 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/",
+          "role": "secondary"
+        },
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/",
+          "role": "secondary"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://news.bloomberglaw.com/tech-and-telecom-law/xcel-strikes-20-year-deal-to-power-data-center-for-hyperscaler",
+          "role": "secondary"
+        },
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/xcel-energy-20-year-data-center-power-deal-123126",
+          "role": "secondary"
+        },
+        {
+          "name": "配图来源",
+          "url": "https://newsroom.xcelenergy.com/news/xcel-energy-advances-plan-to-build-the-upper-midwests-largest-battery-storage-portfolio",
+          "role": "secondary"
+        }
+      ],
+      "id": "2027-01-01-2-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/morning-2-01.webp",
+        "alt": "资料图｜Xcel Energy Blue Lake储能项目施工现场，非此次数据中心",
+        "credit": "Xcel Energy 官方新闻室",
+        "sourcePage": "https://newsroom.xcelenergy.com/news/xcel-energy-advances-plan-to-build-the-upper-midwests-largest-battery-storage-portfolio",
+        "retrievedFrom": "https://iprsoftwaremedia.com/418/files/20269/7f3dc22d8aa43e6367cf3f0a281a2fce/6ae107c53d63322665c02455_BESS/BESS_mid.jpg?v=a9be56cc-7b54-41f8-a828-a9539ca524e3",
+        "retrievedAt": "2027-01-01T09:10:06+08:00"
+      }
+    },
+    {
+      "kickerEn": "California",
+      "region": "海外",
+      "headline": "加州法院拒绝暂停两项社交媒体安全法，算法推荐与未成年人警示受约束",
+      "standfirst": "法院驳回Google、Meta及TikTok等申请的临时禁令，年龄相关的推荐限制按计划推进。",
+      "paragraphs": [
+        "加州司法部12月31日宣布两项诉讼取得阶段性进展。联邦地区法院12月30日拒绝Google、Meta和TikTok阻止AB 1709实施的请求；该法针对未满16岁用户的个性化推荐内容、自动播放等设计设置限制，并与年龄识别及家长同意规则衔接。另一法院拒绝了行业协会NetChoice阻止AB 56生效的申请，后者要求有关社交媒体风险的警示标签。",
+        "两项法律按加州当地时间2027年1月1日生效的计划继续推进。此次裁决解决的是是否在诉讼期间先行暂停执法，不是对争议条款最终合法性的司法定论。"
+      ],
+      "whyItMatters": "平台不能再把推荐算法的效果仅仅视作产品留存指标；儿童保护要求将影响内容分发设计。",
+      "figures": [
+        "AB 1709、AB 56",
+        "重点年龄：未满16岁"
+      ],
+      "caveats": [
+        "本刊截稿时加州仍为12月31日；临时禁令被驳回不代表案件终审。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12月30日裁决；加州司法部12月31日通报（当地时间）。",
+      "sources": [
+        {
+          "name": "加州司法部",
+          "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-critical-early-wins-defending-social-media-safety",
+          "role": "primary"
+        },
+        {
+          "name": "法院裁定",
+          "url": "https://oag.ca.gov/system/files/attachments/press-docs/order-denying-motions-preliminary-injunction-signed-judge-edward-j-davila-12302026.pdf",
+          "role": "secondary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-2026-12-30/",
+          "role": "secondary"
+        },
+        {
+          "name": "Wall Street Journal",
+          "url": "https://www.wsj.com/tech/meta-google-tiktok-lose-bid-to-block-californias-child-social-media-law-4b373edd",
+          "role": "secondary"
+        },
+        {
+          "name": "Daily Journal",
+          "url": "https://www.dailyjournal.com/article/397390-federal-judge-declines-to-block-california-s-new-youth-social-media-restrictions",
+          "role": "secondary"
+        },
+        {
+          "name": "配图来源",
+          "url": "https://oag.ca.gov/about/",
+          "role": "secondary"
+        }
+      ],
+      "id": "2027-01-01-2-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/morning-2-02.webp",
+        "alt": "资料图｜加州总检察长Rob Bonta官方肖像，非庭审现场",
+        "credit": "California Department of Justice",
+        "sourcePage": "https://oag.ca.gov/about/",
+        "retrievedFrom": "https://oag.ca.gov/sites/default/files/media/ag-bonta-official-2.jpg",
+        "retrievedAt": "2027-01-01T09:10:06+08:00"
+      }
+    },
+    {
+      "kickerEn": "Qwen Audio",
+      "region": "国内",
+      "headline": "阿里发布Qwen-Audio-4四类语音能力，实时对话支持双向打断与工具调用",
+      "standfirst": "新语音系列覆盖录音转文字、实时识别、文字转语音和实时对话。",
+      "paragraphs": [
+        "12月30日，阿里千问更新模型系列，向开发者提供语音识别、流式语音识别、语音合成与实时对话等能力。Qwen-Audio-4-Live采用双向实时交流，用户可在模型说话时自然打断，也能在对话中触发工具，支持多说话人和待机处理。",
+        "官方文档列出语音合成覆盖138种语言及24种方言，语音识别涵盖153种语言；独立评测Artificial Analysis的语音识别页面报告英文测试中1.58%的词错误率。模型可用于访谈记录、语音助手、直播交流，也为创作者提供新的声音交互方式。"
+      ],
+      "whyItMatters": "语音AI不必总等一句话完全结束才回答，实时工具调用让语音界面有机会从问答升级为操作入口。",
+      "figures": [
+        "4类语音模式",
+        "138种语言语音合成；153种语言识别（官方口径）",
+        "英语测试词错误率1.58%（Artificial Analysis）"
+      ],
+      "caveats": [
+        "公开测试结果只适用于相应数据集和评测条件；语言表现和接口区域可用性不完全相同。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "官方12月30日发布；12月31日文档补充。",
+      "sources": [
+        {
+          "name": "阿里百炼模型发布记录",
+          "url": "https://www.alibabacloud.com/help/zh/model-studio/newly-released-models",
+          "role": "primary"
+        },
+        {
+          "name": "Qwen Audio Live 官方文档",
+          "url": "https://www.alibabacloud.com/help/zh/model-studio/qwen-audio-4-live",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/049/674.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "动点科技",
+          "url": "https://cn.technode.com/post/2026-12-30/alibaba-qwen-audio-4-ai-chips/",
+          "role": "secondary"
+        },
+        {
+          "name": "Artificial Analysis 独立语音评测",
+          "url": "https://artificialanalysis.ai/speech-to-text/models/llm-speech",
+          "role": "secondary"
+        },
+        {
+          "name": "配图来源",
+          "url": "https://www.alibabacloud.com/blog/qwencloud-at-qwen-conference-hong-kong-2026_603513",
+          "role": "secondary"
+        }
+      ],
+      "id": "2027-01-01-2-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/morning-2-03.webp",
+        "alt": "资料图｜阿里云2026年香港千问大会，非本次发布现场",
+        "credit": "Alibaba Cloud 官方活动资料",
+        "sourcePage": "https://www.alibabacloud.com/blog/qwencloud-at-qwen-conference-hong-kong-2026_603513",
+        "retrievedFrom": "https://yqintl.alicdn.com/1c228cc66f64ea9a3daf86565037a50868440f44.jpeg",
+        "retrievedAt": "2027-01-01T09:10:06+08:00"
+      }
+    },
+    {
+      "kickerEn": "SpaceX",
+      "region": "海外",
+      "headline": "纽约时报调查SpaceX使用Claude训练Grok，马斯克回应双方曾因数据发生争执",
+      "standfirst": "报道指SpaceX团队曾利用对手模型输出训练Grok，马斯克承认曾短暂停用Claude，但质疑原因与影响。",
+      "paragraphs": [
+        "《纽约时报》12月30日援引十余名现任和前任相关人员报道称，SpaceX及Tesla员工11月收到停用Anthropic模型通知，SpaceX工程师此前被指利用Claude答案帮助训练Grok，即以现有模型输出作为另一模型的训练材料（蒸馏）。其中一个项目据报实际收集约10万条样例后暂停，原计划为100万条。",
+        "路透报道，马斯克回应称停用源于数据争议，对报道中的因果和样本影响持不同看法。两家企业同时存在算力合作关系；商业伙伴也可能是模型竞争者。"
+      ],
+      "whyItMatters": "模型输出正在成为有经济价值的训练资产；合作、许可条款与训练数据来源之间的冲突值得关注。",
+      "figures": [
+        "据报道一个项目约10万条样例、原计划100万条",
+        "12月30日调查及马斯克回应"
+      ],
+      "caveats": [
+        "样例规模和相关工作由报道援引知情人士描述；未有司法认定，不据此推断Grok具体版本性能。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "NYT及Reuters于12月30日发布，路透同日更新马斯克回应。",
+      "sources": [
+        {
+          "name": "New York Times 原报道",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "role": "primary"
+        },
+        {
+          "name": "GV Wire 授权刊载 NYT 全文",
+          "url": "https://gvwire.com/2026/12/30/how-elon-musk-copied-anthropics-ai-and-got-caught/",
+          "role": "secondary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
+          "role": "secondary"
+        },
+        {
+          "name": "Wall Street Journal",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp500-nasdaq-12-30-2026/card/u-s-stocks-drop-on-spacex-report-y7B0zkCRc1szISNUjnF2",
+          "role": "secondary"
+        },
+        {
+          "name": "配图来源",
+          "url": "https://www.anthropic.com/company/leadership",
+          "role": "secondary"
+        }
+      ],
+      "id": "2027-01-01-2-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/morning-2-04.webp",
+        "alt": "资料图｜Anthropic CEO Dario Amodei官方肖像，非此次争议现场",
+        "credit": "Anthropic 官方领导团队页面",
+        "sourcePage": "https://www.anthropic.com/company/leadership",
+        "retrievedFrom": "https://assets.claude.com/755f591386038c5c00102aee16ac2f9245ba5d1e.jpg?fit=max&fm=webp&q=70&w=2560",
+        "retrievedAt": "2027-01-01T09:10:06+08:00"
+      }
+    },
+    {
+      "kickerEn": "South Korea",
+      "region": "海外",
+      "headline": "韩国计划投入至少9万亿韩元组建前沿AI公司，征集公私合营团队",
+      "standfirst": "韩国政府提出组建国家级前沿模型开发企业，联合公共资金与私营企业资源。",
+      "paragraphs": [
+        "韩国科学技术信息通信部12月30日披露方案，计划由公共和私人资本投入至少9万亿韩元（约67.6亿美元），其中政府出资规划约4.65万亿韩元。拟设企业面向前沿人工智能模型和应用发展，支持本国技术体系和长期算力投入。",
+        "韩国媒体援引政府方案称，联合体可在2027年3月底前申请，目标7月成立合资企业。政府将以公开征集选择合作方，企业和投资结构仍需落实。这并非一个已经完成训练或对公众发布的模型，而是国家产业战略从研发资助向组织化开发迈出的一步。"
+      ],
+      "whyItMatters": "前沿模型竞争越来越涉及一国是否具备长期资金、算力和模型自主研发能力，而不只是某家公司单次发布的成绩。",
+      "figures": [
+        "至少9万亿韩元总计划（约67.6亿美元）",
+        "公共资金规划4.65万亿韩元；目标2027年7月成立"
+      ],
+      "caveats": [
+        "投入、联合体和公司成立均为计划，非已经到账或模型上线。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "韩国政府12月30日发布，韩国时报12月30日17:23 KST即北京时间16:23。",
+      "sources": [
+        {
+          "name": "韩国政府发布",
+          "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796078&pWise=main&pWiseMain=L4",
+          "role": "primary"
+        },
+        {
+          "name": "Korea Times",
+          "url": "https://www.koreatimes.co.kr/business/tech-science/20261230/korea-to-invest-at-least-676-bil-to-set-up-frontier-ai-model-developer?prnewsidx=d1c44e5e-ff72-11f1-953b-02c589f5fd29",
+          "role": "secondary"
+        },
+        {
+          "name": "Korea JoongAng Daily",
+          "url": "https://www.koreajoongangdaily.com/business/korea-to-invest-35-billion-in-publicprivate-frontier-ai-company/13047653",
+          "role": "secondary"
+        }
+      ],
+      "id": "2027-01-01-2-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/morning-2-05.webp",
+        "alt": "韩国副总理兼科技信息通信部长裴庆勋12月30日在首尔政府办公楼出席会议",
+        "credit": "Yonhap，经Korea Times刊载",
+        "sourcePage": "https://www.koreatimes.co.kr/business/tech-science/20261230/korea-to-invest-at-least-676-bil-to-set-up-frontier-ai-model-developer?prnewsidx=d1c44e5e-ff72-11f1-953b-02c589f5fd29",
+        "retrievedFrom": "https://newsimg.koreatimes.co.kr/2026/12/30/b307690a-d3b3-4ba2-b30f-e7ffb8f72e52.jpg?w=728",
+        "retrievedAt": "2027-01-01T09:10:06+08:00"
+      }
+    },
+    {
+      "kickerEn": "AI Security",
+      "region": "海外",
+      "headline": "美国五机构再发联合声明，要求加速升级可能受前沿AI研究影响的加密系统",
+      "standfirst": "继12月2日预警，美方列出需要优先迁移的传统公钥加密算法。",
+      "paragraphs": [
+        "12月30日，美国国家安全局和国家情报总监办公室等五个机构公布联合补充声明，指出本土前沿AI实验室近期数学研究发现令部分传统公钥加密面临风险。新声明要求保护敏感信息的机构根据资产价值、数据保密期限及暴露程度，加快向美国国家标准与技术研究院发布的后量子密码标准迁移。",
+        "这并不是声称所有加密系统已经被破解。与12月初的总体警示相比，此次声明提供了更具体的优先迁移类别和过渡建议。公钥加密用于身份验证、数字签名和通信信任，迁移通常需要软件、设备及基础设施协调。"
+      ],
+      "whyItMatters": "即使量子计算机尚未普及，AI辅助数学发现也可能使密码迁移的实际时间表提前；重要系统准备工作不能只看硬件进度。",
+      "figures": [
+        "5家美国政府机构联合发布",
+        "12月2日首份警告；12月30日补充指导"
+      ],
+      "caveats": [
+        "声明没有公开完整数学突破细节，不能据此判断任意密码已失效。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "NSA官方12月30日；FT 22:27 UTC、Fox 12月31日02:13 UTC。",
+      "sources": [
+        {
+          "name": "NSA联合声明",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+          "role": "primary"
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7",
+          "role": "secondary"
+        },
+        {
+          "name": "Fox Business",
+          "url": "https://www.foxbusiness.com/technology/u-s-intelligence-agencies-warn-ai-breakthroughs-pose-urgent-risk-public-key-cryptography",
+          "role": "secondary"
+        },
+        {
+          "name": "配图来源",
+          "url": "https://www.nist.gov/news-events/news/2021/11/spotlight-solving-pressing-puzzle-cryptography-pro-angela-robinson",
+          "role": "secondary"
+        }
+      ],
+      "id": "2027-01-01-2-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/morning-2-06.webp",
+        "alt": "资料图｜NIST后量子密码研究人员Angela Robinson，非此次声明现场",
+        "credit": "NIST 官方研究者专题",
+        "sourcePage": "https://www.nist.gov/news-events/news/2021/11/spotlight-solving-pressing-puzzle-cryptography-pro-angela-robinson",
+        "retrievedFrom": "https://www.nist.gov/sites/default/files/styles/social/public/images/2021/11/29/AngelaForWeb.JPG.jpg?itok=i9LzdfON",
+        "retrievedAt": "2027-01-01T09:10:06+08:00"
+      }
+    },
+    {
+      "kickerEn": "ADAS Safety",
+      "region": "国内",
+      "headline": "中国首项组合驾驶辅助强制国标生效，明确驾驶员监测与系统安全边界",
+      "standfirst": "GB 47955—2026自2027年1月1日起正式实施，针对L2级组合驾驶辅助提出强制性要求。",
+      "paragraphs": [
+        "市场监管总局12月30日公布标准实施要点。这项国标将组合驾驶辅助分为基础单车道、基础多车道和领航驾驶辅助三类，细化系统运行范围、目标探测、人机交互及驾驶员状态检测等安全要求。标准也针对施工区域、环岛、踏板式摩托车等国内道路情景设置测试项目。",
+        "验证体系覆盖仿真、场地、道路试验和文件检验，并规定数据记录要求，可为事后责任判定与缺陷调查提供依据。此次实施标志着组合驾驶辅助从推荐性标准指导迈向强制要求。"
+      ],
+      "whyItMatters": "车企的辅助驾驶营销承诺必须有可检验的安全边界；驾驶者也应清楚辅助驾驶不等于无人驾驶。",
+      "figures": [
+        "GB 47955—2026",
+        "2027年1月1日实施；三类驾驶辅助系统"
+      ],
+      "caveats": [
+        "标准针对组合驾驶辅助功能，不代表所有搭载旧车型即时改造，也不授权驾驶员脱离驾驶责任。"
+      ],
+      "publishedAt": "2026-12-30T11:00:00+08:00",
+      "publishedAtNote": "市场监管总局12月30日11:00公布，标准从元旦实施。",
+      "sources": [
+        {
+          "name": "市场监管总局",
+          "url": "https://www.samr.gov.cn/xw/sj/art/2026/art_9448cfc1d7b64d0abdda26245d6e9e0c.html",
+          "role": "primary"
+        },
+        {
+          "name": "国家标准正文入口",
+          "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=A606486C4B8AFC2BE009FE3705E31B2E&refer=outter",
+          "role": "secondary"
+        },
+        {
+          "name": "新京报",
+          "url": "https://www.bjnews.com.cn/detail/1798598491129120.html",
+          "role": "secondary"
+        },
+        {
+          "name": "工信部原发布",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_e28beb9f8fe94a92ba0a3a67c39eea20.html",
+          "role": "secondary"
+        },
+        {
+          "name": "配图来源",
+          "url": "https://www.news.cn/auto/20261215/6a44197ea8b74106aab401377b4488c7/c.html",
+          "role": "secondary"
+        }
+      ],
+      "id": "2027-01-01-2-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/morning-2-07.webp",
+        "alt": "资料图｜12月11日智能网联汽车技术创新论坛，非本次实施公告",
+        "credit": "新华网 / 2026汽车技术与装备发展论坛",
+        "sourcePage": "https://www.news.cn/auto/20261215/6a44197ea8b74106aab401377b4488c7/c.html",
+        "retrievedFrom": "https://www.news.cn/auto/20261215/6a44197ea8b74106aab401377b4488c7/202612156a44197ea8b74106aab401377b4488c7_202612151125201277rId6image1.jpeg",
+        "retrievedAt": "2027-01-01T09:10:06+08:00"
+      }
+    },
+    {
+      "kickerEn": "Global SWF",
+      "region": "海外",
+      "headline": "全球国家投资者2026年科技投资623亿美元，中国市场投资规模增长四倍",
+      "standfirst": "Global SWF年度报告显示，国家投资机构资金流向发生变化，科技与亚洲吸引更多投入。",
+      "paragraphs": [
+        "路透1月1日报道，研究机构Global SWF基于公开信息及正式披露统计，2026年全球国家投资机构进行了993笔交易，总额约3080亿美元；科技投资约623亿美元，其中包括AI相关投资，并不是623亿美元全部投向AI。",
+        "美国获得约1070亿美元，占全球投资总额35%，低于2025年的1320亿美元、48%；中国（含香港）获得约200亿美元，约为此前四倍。资金流向反映全球投资者对亚洲机会和科技产业的关注变化，但这组数字覆盖主权财富基金、养老基金等广义国家投资者，不是单看AI初创融资。"
+      ],
+      "whyItMatters": "AI带来的资本配置变化正在跨越传统硅谷风险投资，影响国有长期资本参与基础设施、芯片和应用项目的意愿。",
+      "figures": [
+        "623亿美元投向科技（含AI）",
+        "3080亿美元、993笔交易",
+        "中国含香港约200亿美元"
+      ],
+      "caveats": [
+        "年度报告全文限订阅，本刊以路透已读取的报告数据为据，不把科技投资总额等同于AI投资。"
+      ],
+      "publishedAt": "2027-01-01T08:03:00+08:00",
+      "publishedAtNote": "Reuters 1月1日00:02:58 UTC，北京时间08:02:58。",
+      "sources": [
+        {
+          "name": "Reuters 原发报道",
+          "url": "https://www.reuters.com/world/china/sovereign-funds-cut-us-investments-asia-ai-attract-more-capital-2027-01-01/",
+          "role": "primary"
+        },
+        {
+          "name": "Global SWF 年报发布预告",
+          "url": "https://globalswf.com/news?view=list",
+          "role": "secondary"
+        },
+        {
+          "name": "配图来源",
+          "url": "https://www.investing.com/news/economy-news/sovereign-funds-cut-us-investments-as-asia-and-ai-attract-more-capital-5109580",
+          "role": "secondary"
+        }
+      ],
+      "id": "2027-01-01-2-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/morning-2-08.webp",
+        "alt": "资料图｜2023年5月9日香港中环金融区及维港，非2026年投资现场",
+        "credit": "Reuters / Tyrone Siu，经Investing.com刊载",
+        "sourcePage": "https://www.investing.com/news/economy-news/sovereign-funds-cut-us-investments-as-asia-and-ai-attract-more-capital-5109580",
+        "retrievedFrom": "https://content-media.investing.com/trkd-images/LYNXMPEN0010J_L.jpg",
+        "retrievedAt": "2027-01-01T09:10:06+08:00"
+      }
+    },
+    {
+      "kickerEn": "Pudu Robotics",
+      "region": "国内",
+      "headline": "普渡机器人新获约1.5亿美元融资，投后估值超过20亿美元",
+      "standfirst": "深圳商用机器人企业普渡公布新融资，将扩充研发、生产与全球运营。",
+      "paragraphs": [
+        "普渡机器人12月30日发布融资公告，宣布完成约1.5亿美元新一轮融资，投后估值超过20亿美元。资金计划用于新机器人产品开发、扩大制造能力、强化研发、供应链和国际运营。公司称目前累计出货超过15万台机器人，覆盖100多个国家与地区。",
+        "普渡以餐饮配送、商业清洁等服务机器人切入市场，同时布局工业配送与具身智能产品。独立行业媒体Humanoids Daily指出，本轮公告没有列出全部投资人，且公司4月已有另一轮融资。当下的核心增长问题是把真实场景应用积累转换为更稳定的通用机器人能力，而不是单靠人形展示。"
+      ],
+      "whyItMatters": "具身智能的融资叙事正与真实部署规模相互连接；餐饮和清洁场景为机器人技术商业化提供了实际检验。",
+      "figures": [
+        "新融资约1.5亿美元；投后估值超过20亿美元",
+        "累计出货15万台以上（公司自报）"
+      ],
+      "caveats": [
+        "未披露完整投资者名单及交易条款；累计出货不等于当前在线数量或销量收入。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "公司12月30日官方通稿；行业媒体同日原发。",
+      "sources": [
+        {
+          "name": "普渡机器人官方通稿",
+          "url": "https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976377.html",
+          "role": "primary"
+        },
+        {
+          "name": "Humanoids Daily",
+          "url": "https://www.humanoidsdaily.com/news/pudu-robotics-150-million-2-billion-valuation",
+          "role": "secondary"
+        },
+        {
+          "name": "蓝鲸财经报道",
+          "url": "https://tech.ifeng.com/c/8zFhesVAFqZ",
+          "role": "secondary"
+        },
+        {
+          "name": "配图来源",
+          "url": "https://robotsbeat.com/pudu-upgraded-d9-humanoid-gitex-dubai-smart-mall/",
+          "role": "secondary"
+        }
+      ],
+      "id": "2027-01-01-2-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/morning-2-09.webp",
+        "alt": "资料图｜普渡机器人12月迪拜GITEX展台，非融资现场",
+        "credit": "Pudu Robotics，经RobotsBeat刊载",
+        "sourcePage": "https://robotsbeat.com/pudu-upgraded-d9-humanoid-gitex-dubai-smart-mall/",
+        "retrievedFrom": "https://robotsbeat.com/wp-content/uploads/2026/12/pudu-d9-gitex-dubai-smart-mall-1200x800-1.jpg",
+        "retrievedAt": "2027-01-01T09:10:06+08:00"
+      }
+    },
+    {
+      "kickerEn": "Youtu VL GUI",
+      "region": "国内",
+      "headline": "腾讯优图披露35B参数桌面操作模型，办公测试300项完成206项任务",
+      "standfirst": "新研究让视觉语言模型像人一样通过窗口、鼠标和键盘操作桌面应用，而非直接调用软件接口。",
+      "paragraphs": [
+        "腾讯优图团队12月30日公开Youtu-VL-GUI研究，模型共350亿参数、每次推理激活约30亿参数。在图形界面智能体评测中，研究报告其MacAgentBench达到75.0、MacArena达到89.6，并在OfficeBench的300项工作流中完成206项任务。",
+        "论文将浏览、办公文档与桌面程序的操作放在同一视觉交互框架内，测试范围也包含Windows和操作复杂软件的场景。团队目前在GitHub发布研究和展示，计划后续开放该模型权重和Freedive代码；现有同仓库其他模型不能视作本次GUI模型已经开放。"
+      ],
+      "whyItMatters": "不用专门接口也能操作既有软件的方向，与跨应用创作、办公自动化和复杂工作流直接相关。",
+      "figures": [
+        "35B总参数、3B激活",
+        "OfficeBench：206/300；WordEval：458/642编辑任务"
+      ],
+      "caveats": [
+        "为预印本及开发团队评估，部分训练轨迹来自评测套件；权重尚未确认向公众开放。"
+      ],
+      "publishedAt": "2026-12-30T23:23:00+08:00",
+      "publishedAtNote": "arXiv 12月30日15:23 UTC，换算北京时间23:23。",
+      "sources": [
+        {
+          "name": "arXiv 原论文",
+          "url": "https://arxiv.org/abs/2612.48633",
+          "role": "primary"
+        },
+        {
+          "name": "腾讯优图项目 GitHub",
+          "url": "https://github.com/TencentCloudADP/youtu-vl",
+          "role": "secondary"
+        },
+        {
+          "name": "AREX Research",
+          "url": "https://www.arex-research.com/articles/0d07df0d-cd04-4f0d-bd29-e32682da0742",
+          "role": "secondary"
+        },
+        {
+          "name": "配图来源",
+          "url": "https://www.tencent.com/tencent-cloud-accelerates-international-growth-advances-enterprise-ai-and-expands-global-partnerships/",
+          "role": "secondary"
+        }
+      ],
+      "id": "2027-01-01-2-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/morning-2-10.webp",
+        "alt": "资料图｜腾讯2026全球数字生态大会，非Youtu-VL-GUI发布现场",
+        "credit": "Tencent 官方新闻室",
+        "sourcePage": "https://www.tencent.com/tencent-cloud-accelerates-international-growth-advances-enterprise-ai-and-expands-global-partnerships/",
+        "retrievedFrom": "https://www.tencent.com/wp-content/uploads/2026/10/Design-Ecosystem-Summit-DES-1.jpg",
+        "retrievedAt": "2027-01-01T09:10:06+08:00"
+      }
+    }
+  ]
+}
