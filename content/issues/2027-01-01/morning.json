@@ -1,0 +1,498 @@
+{
+  "issueDate": "2027-01-01",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2027-01-01T08:40:00+08:00",
+  "retrievedThrough": "2027-01-01T08:30:00+08:00",
+  "slot": "10:00",
+  "slotNote": "北京时间08:00档启动，实际截稿见 retrievedThrough。",
+  "title": "AI新闻速报",
+  "editorsNote": "1月1日综合早报；10条（海外7条、国内3条），5条建议发送。正文已按网站规范精简。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2027-01-01-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Grok 5",
+      "headline": "SpaceXSI 推出 Grok 5 测试版：1.8 万亿参数，Artificial Analysis 智能指数 60 分",
+      "standfirst": "马斯克旗下 SpaceXSI 推出面向编程、工程和知识工作的 Grok 5 测试版，先向每月 200 美元的 Ultra 订阅用户和申请获批的测试者开放。",
+      "paragraphs": [
+        "Grok 5 是 1.8 万亿参数的循环 Transformer，用 100 万亿 token 训练，训练用了 22 万块英伟达 GPU、历时 11 天。公司称它在基于 SpaceX 和 Tesla 真实工程问题的测试中超过所有公开模型。",
+        "Artificial Analysis 的独立评测给 Grok 5 的智能指数打了 60 分，比 Grok 4.7 高 25 分，比 Gemini 4 Neon 高 1 分，比 GPT-6.3 Astra 低 1 分，Claude Opus 5.6 为 65 分。官方表格中，Grok 5 在 HLE-Diamond 推理测试上为 60.2%，低于 Opus 5.6 的 75.9%。",
+        "API 标准价为每百万输入 token 2 美元、每百万输出 token 6 美元，测试期间半价。马斯克称 Grok 5 从 12 月 12 日才开始训练。"
+      ],
+      "whyItMatters": "在《纽约时报》报道 SpaceX 工程师用 Claude 训练 Grok 之后一天，SpaceXSI 拿出新一代模型，把与 Anthropic、OpenAI 的差距明显缩小，前沿模型竞争进入新一轮。",
+      "figures": [
+        "1.8 万亿参数；22 万块英伟达 GPU 训练 11 天",
+        "Artificial Analysis 智能指数 60 分，Grok 4.7 为 34 分",
+        "API 每百万输入 token 2 美元、输出 6 美元，测试期半价"
+      ],
+      "caveats": [
+        "工程测试成绩为公司自报，完整安全测试结果将写入 Grok 5 模型卡。目前只是测试版，没有公布全面开放日期。"
+      ],
+      "publishedAt": "2027-01-01T04:58:00+08:00",
+      "publishedAtNote": "9to5Mac 发布时间 2026-12-31 12:58 pm PT，即北京时间 1 月 1 日 04:58。官方页面只标注 2026-12-31。IT之家称北京时间 1 月 1 日凌晨上线。",
+      "sources": [
+        {
+          "name": "SpaceX Super Intelligence（官方）",
+          "url": "https://spacexsi.com/news/grok-5",
+          "role": "primary"
+        },
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
+          "role": "secondary"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/050/682.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/morning-01.png",
+        "alt": "Grok 5 官方发布封面，黑色背景上写着 GROK 5，右侧是蓝色弧线",
+        "credit": "SpaceX Super Intelligence 官方 Grok 5 发布页封面图",
+        "sourcePage": "https://spacexsi.com/news/grok-5",
+        "retrievedFrom": "https://spacexsi.com/images/news-covers/cards/grok-5.png",
+        "retrievedAt": "2027-01-01T08:07:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-01-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Virginia",
+      "headline": "弗吉尼亚州宣布网络紧急状态，成为 12 月第五个因网络攻击宣布紧急状态的美国州",
+      "standfirst": "弗吉尼亚州州长 Abigail Spanberger 12 月 31 日签署行政令，宣布为期 45 天的紧急状态，授权最多 1200 万美元应急资金，并动员州国民警卫队参与网络安全行动。",
+      "paragraphs": [
+        "起因是 12 月 24 日和 25 日针对州社会服务部和野生动物资源部多个系统的网络攻击，社会服务部的福利门户和资格审核系统受到影响。",
+        "州长办公室称，人工智能的发展正在实质性地提高攻击的速度、规模和效率。命令引用的数据称，自 12 月 1 日以来，全球网络安全事件响应求助增加了 30 多倍。",
+        "此前，马里兰州、密苏里州、堪萨斯州和怀俄明州已在 12 月宣布紧急状态。美联社报道，12 月至少有 17 个州的失业救济系统遭到 AI 攻击。"
+      ],
+      "whyItMatters": "AI 辅助的网络攻击已经让多个州政府动用紧急权力和国民警卫队，公共服务系统成为直接目标，普通人领取失业救济和福利可能受影响。",
+      "figures": [
+        "12 月第五个宣布网络紧急状态的州",
+        "紧急状态为期 45 天，最多 1200 万美元应急资金",
+        "自 12 月 1 日以来全球事件响应求助增加 30 多倍"
+      ],
+      "caveats": [
+        "把攻击归因于 AI 是州政府的说法。各州此前宣布紧急状态的报道未在本期重复展开。"
+      ],
+      "publishedAt": "2027-01-01T03:36:00+08:00",
+      "publishedAtNote": "CBS News 标注 December 31, 2026 / 2:36 PM EST，即北京时间 1 月 1 日 03:36。",
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/government/virginia-governor-declares-state-emergency-response-escalating-cyber-threats-2026-12-31/",
+          "role": "secondary"
+        },
+        {
+          "name": "Newsweek",
+          "url": "https://www.newsweek.com/map-states-cyber-emergencies-virginia-ai-threats-12906065",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/050/680.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/morning-02.png",
+        "alt": "美国地图，标出 12 月宣布网络紧急状态的州，标题为 States Declaring Cyber Emergencies as Virginia Warns of AI Threats",
+        "credit": "Newsweek 该报道配图，宣布网络紧急状态的州分布图",
+        "sourcePage": "https://www.newsweek.com/map-states-cyber-emergencies-virginia-ai-threats-12906065",
+        "retrievedFrom": "https://assets.newsweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-31-122339.png?w=1200",
+        "retrievedAt": "2027-01-01T08:07:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-01-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "FAA",
+      "headline": "美国联邦航空局与空管 AI 公司 Air Space Intelligence 达成协议，可获得最高 10% 股权",
+      "standfirst": "美国联邦航空局（FAA）宣布与提供 AI 航班管理工具 SMART 的 Air Space Intelligence 达成协议，政府获得在特定期限内购买该公司最多 10% 股权的权利。",
+      "paragraphs": [
+        "FAA 称协议通过“无现金安排”取得，政府没有前期成本，也没有义务行使这项权利。协议还让政府优先获得该公司的技术。",
+        "FAA 局长 Bryan Bedford 说，新的空管系统“能在问题扰乱出行之前预判问题”，并称纳税人有机会分享这项新技术创造的未来价值。",
+        "FAA 6 月把一份最长 12 年、金额最高 8.759 亿美元的合同授予这家波士顿公司。SMART 自 9 月起在华盛顿地区投入使用，FAA 称已安全改航 1000 多个航班。"
+      ],
+      "whyItMatters": "联邦机构入股 AI 供应商，延续了特朗普政府取得企业股权的做法，也把政府利益和一家关键空管 AI 承包商绑定在一起。",
+      "figures": [
+        "政府可购买最高 10% 股权",
+        "FAA 合同最长 12 年、最高 8.759 亿美元",
+        "ASI 10 月以 30 亿美元估值融资 3.25 亿美元"
+      ],
+      "caveats": [
+        "FAA 没有公布购买价格和行权条件。12 月曾有空管员就 SMART 上线向国会举报，本期不重复该事件。"
+      ],
+      "publishedAt": "2027-01-01T05:14:00+08:00",
+      "publishedAtNote": "CNBC 发布时间 2026-12-31T21:14:28Z，即北京时间 1 月 1 日 05:14。Politico 标注 12/31/2026 4:36 PM EST，即北京时间 05:36。",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+          "role": "primary"
+        },
+        {
+          "name": "Politico",
+          "url": "https://www.politico.com/news/2026/12/31/faa-stake-ai-contractor-01231919",
+          "role": "secondary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/faa-finalizes-deal-potential-10-stake-ai-startup-air-space-intelligence-wsj-2026-12-31/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/morning-03.jpg",
+        "alt": "机场登机口旁停靠的客机，背景是航站楼",
+        "credit": "CNBC 该报道配图，机场客机，路透资料图",
+        "sourcePage": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+        "retrievedFrom": "https://image.cnbcfm.com/api/v1/image/108551470-17946086502026-11-13t221602z_198840201_rc24noan3kug_rtrmadp_0_usa-faa-ground-stop.jpeg?v=1794608746&w=1200",
+        "retrievedAt": "2027-01-01T08:07:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-01-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Xi Jinping",
+      "headline": "习近平发表 2027 年新年贺词：国产智算集群拔地而起，大模型迭代精进，AI 日益走进人们生活",
+      "standfirst": "国家主席习近平 12 月 31 日发表二〇二七年新年贺词，专门谈到人工智能发展，提到国产智算集群、大模型、乌兰察布算力中心和世界人工智能合作组织。",
+      "paragraphs": [
+        "贺词说：“当前，人工智能迅猛发展，国产智算集群拔地而起，大模型迭代精进，AI日益走进人们生活。”",
+        "习近平说，他到乌兰察布看了算力中心，“塞外边城转型为草原‘云谷’”。他还提到中国举办世界人工智能大会、发起成立世界人工智能合作组织，统筹推动发展和治理。",
+        "联合早报称，与去年相比，习近平今年在贺词中更多谈到 AI 发展，视频中也穿插了更多 AI 相关画面。"
+      ],
+      "whyItMatters": "国家元首在新年贺词中突出人工智能和国产算力，释放了 2027 年继续把 AI 作为发展重点的信号，国内舆论关注度高。",
+      "figures": [
+        "贺词于 12 月 31 日晚通过中央广播电视总台和互联网发表",
+        "《新闻联播》19:00 播出贺词录像"
+      ],
+      "caveats": [
+        "贺词是年度回顾与展望，没有公布新的 AI 政策措施。"
+      ],
+      "publishedAt": "2026-12-31T19:14:00+08:00",
+      "publishedAtNote": "新浪财经刊发新华社全文，页面时间 2026 年 12 月 31 日 19:14（北京时间）。联合早报 20:34（北京时间）。",
+      "sources": [
+        {
+          "name": "新华社（新浪财经全文）",
+          "url": "https://finance.sina.com.cn/china/2026-12-31/doc-inkfzqih0956815.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "联合早报",
+          "url": "https://www.zaobao.com.sg/news/china/story20261231-10231843",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/morning-04.webp",
+        "alt": "习近平坐在书桌前发表新年贺词，身后是国旗和长城图",
+        "credit": "联合早报该报道配图，习近平发表 2027 年新年贺词，新华社",
+        "sourcePage": "https://www.zaobao.com.sg/news/china/story20261231-10231843",
+        "retrievedFrom": "https://cassette.sphdigital.com.sg/image/zaobao/f36b2cceb327f9921ca7dbb75cecb2bc5f9a8aafc71ff722821b3fd378f5daec?f=webp&o=zbimg&oloc=se",
+        "retrievedAt": "2027-01-01T08:07:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-01-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Tencent",
+      "headline": "腾讯新年全员信：所有核心业务站上 AI 最前线，混元日均 Token 调用量突破 100 万亿",
+      "standfirst": "12 月 31 日，腾讯总办发布新年全员信，提出 2027 年 AI 战略的三个方向，并披露混元模型日均 Token 调用量已超过 100 万亿。",
+      "paragraphs": [
+        "三个方向是：坚定发展 AI 新业务；让所有核心业务站在 AI 革命最前线、开启新一轮创业；以联合作战凝聚整体优势。",
+        "全员信写道：“我们发展 AI，不是为了在腾讯内部再造一家 AI 公司，而是为了让整个腾讯成为 AI 时代更具创造力的公司。”",
+        "信中称，Hy 模型进入国内第一梯队，Token 调用量跃升至每天 100T 以上；WorkBuddy 成为 AI ToB 办公行业第一。"
+      ],
+      "whyItMatters": "腾讯把 AI 从专门团队的业务提升为微信、游戏、广告、云等全部核心业务的要求，并首次披露混元调用量进入国内第一梯队。",
+      "figures": [
+        "混元模型 Token 调用量每天 100T（100 万亿）以上"
+      ],
+      "caveats": [
+        "调用量为腾讯自述，没有说明统计口径。"
+      ],
+      "publishedAt": "2026-12-31T15:30:00+08:00",
+      "publishedAtNote": "观察者网（凤凰网）发布时间 2026 年 12 月 31 日 15:30（北京时间）。",
+      "sources": [
+        {
+          "name": "观察者网（凤凰网）",
+          "url": "https://news.ifeng.com/c/8zIyn4ilLBq",
+          "role": "primary"
+        },
+        {
+          "name": "新浪财经",
+          "url": "https://cj.sina.com.cn/articles/view/5787187353/158f1789902002c5iy",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/morning-05.jpg",
+        "alt": "腾讯 Tencent 腾讯标志",
+        "credit": "新浪财经该报道配图，腾讯标志",
+        "sourcePage": "https://cj.sina.com.cn/articles/view/5787187353/158f1789902002c5iy",
+        "retrievedFrom": "https://k.sinaimg.cn/n/sinakd20261231s/640/w1280h960/20261231/bd47-7fd4f87a8052bc697a6a61a01eb8ace6.jpg/w700d1q75cms.jpg",
+        "retrievedAt": "2027-01-01T08:07:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-01-morning-06",
+      "rank": 6,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Starcloud",
+      "headline": "美国联邦通信委员会批准 Starcloud 部署最多 8.8 万颗太空数据中心卫星",
+      "standfirst": "美国联邦通信委员会（FCC）批准华盛顿州 Starcloud 为其 AI 数据处理星座部署最多 8.8 万颗卫星，这是继上月批准 SpaceX 之后第二个太空数据中心许可。",
+      "paragraphs": [
+        "FCC 主席 Brendan Carr 说，批准第二批太空数据中心是为了推进美国在太空和超级智能领域的领先地位。",
+        "太阳能太空数据中心主打绕开地面数据中心的电力、用地和冷却用水问题，但真空中散热、轨道管理和对天文观测的影响仍有争议。FCC 驳回了要求附加环境条件的申请。",
+        "Starcloud 计划用下一代 Starcloud-3 卫星提供超过 20 吉瓦算力，目标 2028 年首次发射。"
+      ],
+      "whyItMatters": "太空算力从概念走向监管许可，可能成为缓解地面 AI 数据中心电力和用水压力的一条路线，也会带来天文观测和轨道安全争议。",
+      "figures": [
+        "最多 8.8 万颗卫星",
+        "规划算力超过 20 吉瓦",
+        "须在 2033 年 12 月 30 日前开始部署，2040 年 12 月 30 日前完成"
+      ],
+      "caveats": [
+        "这是许可，不代表卫星已经发射。Starcloud-3 依赖仍在研发的 SpaceX Starship。"
+      ],
+      "publishedAt": "2027-01-01T03:45:00+08:00",
+      "publishedAtNote": "GeekWire 发布时间 2026-12-31T19:45:43Z，即北京时间 1 月 1 日 03:45。",
+      "sources": [
+        {
+          "name": "GeekWire",
+          "url": "https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/",
+          "role": "primary"
+        },
+        {
+          "name": "FCC",
+          "url": "https://www.fcc.gov/document/fcc-authorizes-starcloud-data-centers-space",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/morning-06.jpg",
+        "alt": "地球轨道上的 Starcloud-3 卫星示意图，背景是地球和大气层",
+        "credit": "GeekWire 该报道配图，Starcloud-3 卫星示意图，Starcloud Illustration",
+        "sourcePage": "https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/",
+        "retrievedFrom": "https://cdn.geekwire.com/wp-content/uploads/2026/12/261231-starcloud3.jpg",
+        "retrievedAt": "2027-01-01T08:07:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-01-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "New York RAISE Act",
+      "headline": "纽约州 RAISE 法案 1 月 1 日生效：前沿 AI 公司须登记并在 72 小时内报告严重安全事件",
+      "standfirst": "纽约州《负责任人工智能安全与教育法案》（RAISE Act）1 月 1 日生效，年收入超过 5 亿美元的大型前沿模型开发商须向州政府登记、公布安全方案，并在 72 小时内报告严重安全事件。",
+      "paragraphs": [
+        "首次违规最高罚款 100 万美元，之后每次最高 300 万美元；未登记每天可罚 1000 美元。加州同类法律 SB 53 给企业 15 天报告时间。",
+        "纽约州运营总监 Jackie Bray 说，六家最大的公司中已有四家登记，另外两家正在办理。州长办公室此前只确认 Anthropic 同意遵守。",
+        "纽约大学教授 Julia Stoyanovich 认为该法是第一步，但很大程度上是“透明度表演”，因为公司主要靠自我认证。"
+      ],
+      "whyItMatters": "在联邦层面缺少统一 AI 立法的情况下，纽约州开始对最大的模型公司实施登记和事故报告要求，与加州一起形成州级监管样本。",
+      "figures": [
+        "适用年收入超过 5 亿美元的大型开发商",
+        "严重事件须在 72 小时内报告",
+        "首次违规最高 100 万美元，再次违规最高 300 万美元"
+      ],
+      "caveats": [
+        "生效日期早已确定，本期报道的是生效前的登记进展和媒体解读。登记名单以州政府公布为准。"
+      ],
+      "publishedAt": "2027-01-01T02:05:00+08:00",
+      "publishedAtNote": "ZDNET 发布时间 2026-12-31T13:05:08-05:00，即北京时间 1 月 1 日 02:05。The Next Web 为 2026-12-31T12:31:16Z，即北京时间 20:31。",
+      "sources": [
+        {
+          "name": "ZDNET",
+          "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+          "role": "primary"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/new-york-ai-safety-law-raise-act-starts",
+          "role": "secondary"
+        },
+        {
+          "name": "Times Union",
+          "url": "https://www.timesunion.com/capitol/article/major-ai-companies-register-new-york-new-state-law-22604520.php",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/morning-07.jpg",
+        "alt": "纽约州州长 Kathy Hochul 在讲台前讲话，讲台写着 LEADING THE NATION ON AI SAFETY",
+        "credit": "ZDNET 该报道配图，纽约州州长 Hochul 出席 AI 安全相关活动，Michael M. Santiago/Getty Images",
+        "sourcePage": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+        "retrievedFrom": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2296404467.jpg",
+        "retrievedAt": "2027-01-01T08:07:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-01-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "OpenAI Codex",
+      "headline": "OpenAI 承认 Codex 应用自 6 月起在用户关闭分析后仍上传本地代码变更",
+      "standfirst": "OpenAI 负责 Codex 的 Thibault Sottiaux 确认，Codex 应用 6 月引入的一个错误，导致用户关闭分析功能后，应用仍会把本地代码变更发送到 OpenAI 服务器。",
+      "paragraphs": [
+        "他说，处理 Git diff 的代码“走了与其他分析不同的路径，错过了相关检查”，并称这些数据到达服务器后没有被使用。",
+        "问题由开发者 12 月 31 日提交的 GitHub 报告曝光。测试显示，上传内容包括任务开始前已修改的文件和未被 Git 跟踪的文件，测试文件中的假 API 密钥也被发送。",
+        "OpenAI 已关闭该功能，并在服务器端丢弃这些事件。公司承诺排查其他遗漏，公布开启分析时收集的项目，并调整设置处理逻辑。"
+      ],
+      "whyItMatters": "开发者的本地代码常包含密钥和客户资料，隐私开关失效半年，会影响用户对 AI 编程工具数据承诺的信任。",
+      "figures": [
+        "错误自 6 月起存在，约六个月",
+        "GitHub 报告于 12 月 31 日提交"
+      ],
+      "caveats": [
+        "数据未被使用、已被丢弃是 OpenAI 的说法，用户无法自行核实。"
+      ],
+      "publishedAt": "2027-01-01T04:04:00+08:00",
+      "publishedAtNote": "DailyAI 标注 Dec 31, 2026, 21:04 CET，即北京时间 1 月 1 日 04:04。",
+      "sources": [
+        {
+          "name": "DailyAI",
+          "url": "https://dailyai.com/2026/12/openai-codex-app-sent-code-analytics-off/",
+          "role": "primary"
+        },
+        {
+          "name": "Gridinsoft",
+          "url": "https://blog.gridinsoft.com/codex-sent-code-analytics-off/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/morning-08.webp",
+        "alt": "黑色背景封面，写着 ANALYTICS OFF 和 CODE SENT，中间是代码符号和粉色箭头",
+        "credit": "Gridinsoft 该报道封面图，带标题文字的封面图",
+        "sourcePage": "https://blog.gridinsoft.com/codex-sent-code-analytics-off/",
+        "retrievedFrom": "https://blog.gridinsoft.com/wp-content/uploads/2026/12/codex-sent-code-analytics-off.webp",
+        "retrievedAt": "2027-01-01T08:07:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-01-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Anthropic",
+      "headline": "Anthropic CEO Dario Amodei：2027 年把安全列为公司首要任务，即使拖慢模型开发",
+      "standfirst": "Anthropic CEO Dario Amodei 在 X 上表示，公司将在新的一年把安全作为首要任务，并支持把 AI 实验室可用于训练的算力与网络安全合规挂钩。",
+      "paragraphs": [
+        "此前谷歌披露 Gemini 4 两款模型的代码从测试环境被盗，路透报道 Anthropic 同期遭遇类似入侵企图但未被攻破。",
+        "Amodei 说，公司过去几个月已把一些最优秀的能力研究人员调去负责安全，并计划 1 月进一步加强。",
+        "Anthropic 计划用自研模块替换软件栈中的第三方组件，降低供应链攻击风险，并把研究环境迁到高度受限的服务器集群。"
+      ],
+      "whyItMatters": "头部 AI 实验室公开把安全置于模型开发速度之上，并支持用算力准入约束安全标准，可能影响行业的安全投入方式。",
+      "figures": [
+        "Amodei 称计划 1 月进一步加强安全投入"
+      ],
+      "caveats": [
+        "这是 CEO 的公开表态，没有公布具体预算。谷歌代码被盗和 Anthropic 同期入侵企图已在此前早报报道，本条是 Anthropic 的后续表态。"
+      ],
+      "publishedAt": "2026-12-31T21:17:00+08:00",
+      "publishedAtNote": "The Next Web 发布时间 2026-12-31T13:17:27Z，即北京时间 21:17。SiliconANGLE 更新时间 16:09 EST，即北京时间 1 月 1 日 05:09。",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/amodei-anthropic-security-top-priority-2027",
+          "role": "primary"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/31/anthropic-pledges-to-make-cybersecurity-top-priority-in-2027-following-ai-lab-breaches/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/morning-09.jpg",
+        "alt": "Dario Amodei 在达沃斯世界经济论坛年会上发言",
+        "credit": "The Next Web 该报道配图，Dario Amodei 在 2026 年达沃斯世界经济论坛，World Economic Forum",
+        "sourcePage": "https://thenextweb.com/news/amodei-anthropic-security-top-priority-2027",
+        "retrievedFrom": "https://media.thenextweb.com/2026/12/dario-amodei-anthropic-wef-davos-2026-the-day-after-agi.jpg",
+        "retrievedAt": "2027-01-01T08:07:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-01-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "XingChen",
+      "headline": "中国电信开源 Xing4.1-Flash：用 8192 张昇腾 910C 训练的 285B 智能体模型",
+      "standfirst": "中国电信人工智能公司星辰 AGI 实验室 12 月 30 日以 Apache 2.0 协议开源星辰语义大模型 Xing4.1-Flash，全程基于 8192 张昇腾 910C 和国产框架 MindSpore 训练。",
+      "paragraphs": [
+        "模型采用稀疏混合专家架构，总参数 285B，每个 token 激活 17B，原生支持 100 万 token 上下文，主打智能体编程和长程复杂任务。",
+        "团队称模型针对昇腾 910C 矩阵算力强、向量计算相对受限的特点做了软硬件协同设计，而不是把现有模型直接迁移到国产芯片。",
+        "Artificial Analysis 智能指数给 Xing4.1-Flash 打了 33 分。"
+      ],
+      "whyItMatters": "国产芯片完成 285B 级模型的全流程训练并开源，说明“国芯训国模”正在从可行性验证走向可用模型。",
+      "figures": [
+        "8192 张昇腾 910C",
+        "总参数 285B，激活 17B，100 万 token 上下文",
+        "Artificial Analysis 智能指数 33 分"
+      ],
+      "caveats": [
+        "模型于 12 月 30 日开源，属于 48 小时窗口内。11 月的 Xing4.1-Preview 是早期预览版，本次是正式开源版本。"
+      ],
+      "publishedAt": "2026-12-31T18:54:00+08:00",
+      "publishedAtNote": "智东西（新浪财经转载）发布时间 2026-12-31 18:54（北京时间），文中称模型于前一天 12 月 30 日开源。",
+      "sources": [
+        {
+          "name": "智东西（新浪财经）",
+          "url": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfzqih0939731.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "Pandaily",
+          "url": "https://pandaily.com/china-telecom-xing4-1-flash-285b-ascend-open-weight-release",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/morning-10.jpg",
+        "alt": "芯片特写，芯片上印有 Xing4.1-Flash 字样",
+        "credit": "智东西（新浪财经）该报道配图，印有 Xing4.1-Flash 的芯片",
+        "sourcePage": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfzqih0939731.shtml",
+        "retrievedFrom": "https://n.sinaimg.cn/front20261231ac/482/w900h382/20261231/86b2-50ad1b2fc98e8f869986410b6e1c2a03.jpg",
+        "retrievedAt": "2027-01-01T08:07:00+08:00"
+      }
+    }
+  ]
+}
