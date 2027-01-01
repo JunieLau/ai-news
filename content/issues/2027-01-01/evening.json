@@ -1,0 +1,499 @@
+{
+  "issueDate": "2027-01-01",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2027-01-01T20:06:26+08:00",
+  "retrievedThrough": "2027-01-01T20:06:26+08:00",
+  "slot": "20:00",
+  "slotNote": "北京时间20:00开始采写，截稿后上线；优先过去24小时，覆盖完整48小时。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "新年第一期，聚焦AI晚会、真人混合制作、互动影像、短剧算力、发行与版权。部分12月31日窗口内的已报道事件保留；本期不重复拆条，缺图明确标注。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "region": "国内",
+      "kickerEn": "IQIYI",
+      "headline": "爱奇艺全AI跨年晚会登陆安徽卫视，虚拟主持人、艺人与观众引发争议",
+      "standfirst": "一台电视晚会以生成影像模拟舞台和观众，成为跨年夜讨论焦点。",
+      "paragraphs": [
+        "12月31日20时，《纳逗Pro 2026-2027爱奇艺跨年晚会》在爱奇艺及国际版免费播出，安徽卫视转播。节目把歌舞、语言表演及剧情短片组织为跨年演出，主持人、表演者和部分观众画面为AI制作，片头主动标明这一制作方式。",
+        "1月1日多家媒体报道，网友对虚拟角色的观感出现分歧：有人觉得大胆新颖，也有人认为缺少现场感，部分人指出不同角色面貌相似。节目方表示相关艺人形象和声音已获授权，片尾具体说明单田芳、游本昌的形象及声音获家属授权。"
+      ],
+      "whyItMatters": "这次检验的不是几秒钟的AI舞台演示，而是观众是否愿意把数字表演当作完整的电视仪式观看；授权和人物观感变成节目质量的一部分。",
+      "figures": [
+        "12月31日20:00播出；全民征集与AI生成相结合。"
+      ],
+      "caveats": [
+        "未获得独立收视率、实际成本与完整版权合同；不把转播说成安徽卫视独立制作。"
+      ],
+      "publishedAt": "2026-12-31T20:00:00+08:00",
+      "publishedAtNote": "官方直播档期北京时间；1月1日独立报道后续争议。",
+      "sources": [
+        {
+          "name": "爱奇艺官方直播",
+          "url": "https://live.iqiyi.com/s/2dmdjslqa2zOq303qfa7g.html",
+          "role": "primary"
+        },
+        {
+          "name": "爱奇艺节目正片",
+          "url": "https://www.iqiyi.com/a_2cx9xr6f9s5.html",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家原发",
+          "url": "https://www.ithome.com/1/050/766.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "极目新闻｜澎湃号原稿",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34833959",
+          "role": "secondary"
+        },
+        {
+          "name": "新加坡8world",
+          "url": "https://vibes.8world.com/e-news/chinas-ai-new-years-eve-gala-had-ai-hosts-ai-singers-even-an-ai-3387156",
+          "role": "secondary"
+        }
+      ],
+      "tier": "send",
+      "id": "2027-01-01-evening-01",
+      "rank": 1,
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/evening-01.webp",
+        "alt": "安徽卫视转播画面中相似面容的虚拟观众",
+        "credit": "纳逗Pro爱奇艺节目画面｜IT之家报道配图",
+        "sourcePage": "https://www.ithome.com/1/050/766.htm",
+        "retrievedFrom": "https://img.ithome.com/newsuploadfiles/2027/1/5f13c31e-7453-428f-bf47-5e0039482f1e.jpg",
+        "retrievedAt": "2027-01-01T20:06:26+08:00"
+      }
+    },
+    {
+      "region": "国内",
+      "kickerEn": "HYBRID FILM",
+      "headline": "韦正披露仙侠长剧混合拍摄：120台摄影机采集真人表演，AI重构视效",
+      "standfirst": "导演用全角度真人表演作为底稿，而不是让演员只交付肖像。",
+      "paragraphs": [
+        "12月31日，娱理工作室刊出对导演韦正的专访。《不羡鸳鸯只羡仙》此前已在爱奇艺开播，平台页面列全17集。韦正解释剧组以真人排练和实拍保留人物表演，120台摄影机同时记录动作与表情，再由后期设计部分虚拟运镜、场景、妆造和特效。",
+        "他称数万项数字资产由10位导演参与使用，曾因素材调用错误出现相邻场次不连贯而返工，团队专门改进管理系统，并进行约三四个月技术探索。"
+      ],
+      "whyItMatters": "把演员的表演、资产与镜头分开管理，能够增加后期创作自由，但情绪表演和连戏依然需要导演把关。",
+      "figures": [
+        "120台摄影机；数万项资产；10位导演；第一季17集。"
+      ],
+      "caveats": [
+        "技术数据来自导演受访披露，未公布完整成本和独立制作审计；12月31日为新访谈，不是首播日。"
+      ],
+      "publishedAt": "2026-12-31T19:53:00+08:00",
+      "publishedAtNote": "娱理工作室专访发布时间；爱奇艺12月30日18:00开播信息由演员原帖辅证。",
+      "sources": [
+        {
+          "name": "新浪娱乐｜娱理工作室原发专访",
+          "url": "https://kandian.sina.cn/article_1642591402_61e7f4aa01901or42.html",
+          "role": "primary"
+        },
+        {
+          "name": "爱奇艺正片",
+          "url": "https://www.iqiyi.com/a_f1ahy3mlh9.html",
+          "role": "secondary"
+        },
+        {
+          "name": "演员陈鹤一官方账号",
+          "url": "https://www.sina.cn/media/5866492059",
+          "role": "secondary"
+        }
+      ],
+      "tier": "send",
+      "id": "2027-01-01-evening-02",
+      "rank": 2,
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/evening-02.webp",
+        "alt": "两位主演真人实拍排演的幕后画面",
+        "credit": "韦正微博视频号｜娱理工作室所引幕后画面",
+        "sourcePage": "https://kandian.sina.cn/article_1642591402_61e7f4aa01901or42.html",
+        "retrievedFrom": "https://n.sinaimg.cn/sinakd20261231s/57/w1080h577/20261231/add5-529d66b51ed474ce338f399682abece4.png",
+        "retrievedAt": "2027-01-01T20:05:08+08:00"
+      }
+    },
+    {
+      "region": "海外",
+      "kickerEn": "INTERACTIVE MEDIA",
+      "headline": "Astra 6.3制作可试玩《STILL》，手电筒照到哪里，局部时间才流动",
+      "standfirst": "电影式凝固时间被转化为观众可操作的实时空间规则。",
+      "paragraphs": [
+        "12月31日，OpenAI员工Justin Ankrom公开名为STILL的演示，1月1日凌晨又放出浏览器试玩入口。玩家通过手电筒控制照亮区域的时间流速，而未照亮的环境近乎冻结；这种设计使光不再只负责照明，还决定液体、火焰和物理物体如何变化。",
+        "作者表示使用Astra 6.3构建了C++引擎和GPU物理模拟，并报告最高千万水粒子等技术指标。本报核实到公开试玩入口与作者配图，独立游戏媒体亦将其定位为技术演示，而不是已经具备完整剧情、关卡的商业游戏。"
+      ],
+      "whyItMatters": "对互动电影而言，观众手里的光束可以成为叙事剪辑工具：同一个场景用交互决定哪些动作正在发生，而不是仅通过预渲染镜头播放。",
+      "figures": [
+        "12月31日11:17发布演示；1月1日01:28发布试玩链接。"
+      ],
+      "caveats": [
+        "引擎规模、性能和粒子数字为作者自述；未独立验证硬件指标，不是OpenAI官方游戏产品。"
+      ],
+      "publishedAt": "2027-01-01T01:28:24+08:00",
+      "publishedAtNote": "作者原帖ID时间换算为北京时间；该时刻为新增试玩入口。",
+      "sources": [
+        {
+          "name": "Justin Ankrom试玩入口原帖",
+          "url": "https://x.com/jankrom123/status/2138688738876436634",
+          "role": "primary"
+        },
+        {
+          "name": "作者最初演示",
+          "url": "https://x.com/jankrom123/status/2138474705061310571",
+          "role": "secondary"
+        },
+        {
+          "name": "作者可玩页面",
+          "url": "https://jankrom-games.openai.chatgpt.site/Still",
+          "role": "secondary"
+        },
+        {
+          "name": "Inven Global独立报道",
+          "url": "https://www.invenglobal.com/articles/30687/empower-game-devs-not-replace-them-openai-employee-shares-astra-63-flashlight-game",
+          "role": "secondary"
+        },
+        {
+          "name": "Three.js案例索引",
+          "url": "https://threejs.cc/en/item/still-gpt-6-3-astra/",
+          "role": "secondary"
+        }
+      ],
+      "tier": "send",
+      "id": "2027-01-01-evening-03",
+      "rank": 3,
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/evening-03.webp",
+        "alt": "《STILL》作者发布的官方游戏封面",
+        "credit": "Justin Ankrom｜作品页面封面",
+        "sourcePage": "https://jankrom-games.openai.chatgpt.site/Still",
+        "retrievedFrom": "https://jankrom-games.openai.chatgpt.site/library/still.webp",
+        "retrievedAt": "2027-01-01T20:05:08+08:00"
+      }
+    },
+    {
+      "region": "国内",
+      "kickerEn": "AI SERIES",
+      "headline": "《守庙人》元旦开播，山西古建与东方玄幻AI漫剧进入台网发行",
+      "standfirst": "古建筑不再只是旅游宣传背景，而被改造为连续剧叙事的核心空间。",
+      "paragraphs": [
+        "1月1日上午，上影元官方账号确认联合出品的东方玄幻AI漫剧《守庙人》第一季开播，爱奇艺及奇异果TV率先上线，山西卫视此前明确台网联播计划。山西文旅公开的先导内容把永安寺、小西天等九处国宝级古建筑作为创作参考。",
+        "平台介绍围绕少年守庙、寻印与古寺展开连续冒险，将神话与地方古迹结合。作品以AI漫剧而非单一文旅广告的形式进入长视频发行渠道。"
+      ],
+      "whyItMatters": "地方文化IP可以围绕建筑和故事机制生产连续内容，为古建题材从短视频“打卡”延伸到剧集提供具体案例。",
+      "figures": [
+        "1月1日上线；九处山西国宝古建为原型。"
+      ],
+      "caveats": [
+        "没有核实当日卫视实际收视、完整播放量与制作预算，台网联播依据出品方公布计划。"
+      ],
+      "publishedAt": "2027-01-01T09:45:00+08:00",
+      "publishedAtNote": "上影元1月1日09:45官方确认已开播；山西卫视09:23同步传播。",
+      "sources": [
+        {
+          "name": "联合出品方上影元官方微博",
+          "url": "https://www.sina.cn/media/7839398465",
+          "role": "primary"
+        },
+        {
+          "name": "山西卫视官方账号",
+          "url": "https://kandian.sina.cn/article_1981653361_761da17104001xbbv.html",
+          "role": "secondary"
+        },
+        {
+          "name": "山西文旅先导短片",
+          "url": "https://jingxuan.douyin.com/m/video/7719730159946911011",
+          "role": "secondary"
+        }
+      ],
+      "tier": "alternate",
+      "id": "2027-01-01-evening-04",
+      "rank": 4,
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/evening-04.webp",
+        "alt": "《守庙人》第一季正式上线海报",
+        "credit": "山西卫视｜爱奇艺、奇异果TV官方开播海报",
+        "sourcePage": "https://kandian.sina.cn/article_1981653361_761da17104001xbbv.html",
+        "retrievedFrom": "https://n.sinaimg.cn/sinakd/sni/600/w1080h1920/20270101/1aaa-5ba5ad43706e241108e1e984a42200e1.jpg",
+        "retrievedAt": "2027-01-01T20:05:08+08:00"
+      }
+    },
+    {
+      "region": "国内",
+      "kickerEn": "PRODUCTION COST",
+      "headline": "AI短剧团队称每分钟算力成本从500元降至60元，制作提速却普遍加班",
+      "standfirst": "生成费用下降并不代表利润与工作条件同步改善。",
+      "paragraphs": [
+        "第四波科技12月31日采访短剧从业者。化名波波的导演称，他此前完成84分钟作品，总成本5.7万元，其中算力4.27万元；现在约90分钟作品的算力支出约5000至6000元。团队仍有约8至10人，生成影像时间由约半个月缩到4至5天。",
+        "同一受访者称，公司同时收紧重复生成预算；在剧集付费卡点之前，镜头生成预算较高，之后更低。报道援引DataEye统计称11月抖音新增6.72万部AI剧与漫剧，超过八成当月播放不到百万，少于1%的作品占据过半新增播放。"
+      ],
+      "whyItMatters": "与其只压低单秒模型成本，工作室更应分清算力、人力、返工、发行与投流；曝光和有效收入并不随着产量同步增长。",
+      "figures": [
+        "算力约500元→60元/成片分钟；90分钟剧算力约5000–6000元；8–10人（受访者自报）。"
+      ],
+      "caveats": [
+        "只是一家团队和媒体援引的行业样本，不是全行业统一报价；短剧成片算力不等于完整制作成本。"
+      ],
+      "publishedAt": "2026-12-31T11:56:00+08:00",
+      "publishedAtNote": "第四波科技原稿在36氪欧洲站刊发时标。",
+      "sources": [
+        {
+          "name": "第四波科技｜36氪授权刊载",
+          "url": "https://eu.36kr.com/zh/p/4135563782973190",
+          "role": "primary"
+        },
+        {
+          "name": "同一调查虎嗅授权转载",
+          "url": "https://tech.ifeng.com/c/8zIXyeyZPm6",
+          "role": "secondary"
+        }
+      ],
+      "tier": "send",
+      "id": "2027-01-01-evening-05",
+      "rank": 5,
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/evening-05.webp",
+        "alt": "受访剧组同一场戏的人物和场景资产管理画面",
+        "credit": "第四波科技｜36氪采访配图",
+        "sourcePage": "https://eu.36kr.com/zh/p/4135563782973190",
+        "retrievedFrom": "https://img.36krcdn.com/hsossms/20261231/v2_4cbd8c8525e54cd28bebbc3adf8bcb31%405091053_oswg981195oswg1080oswg1003_img_000?x-oss-process=image%2Fformat%2Cjpg%2Finterlace%2C1",
+        "retrievedAt": "2027-01-01T20:05:08+08:00"
+      }
+    },
+    {
+      "region": "国内",
+      "kickerEn": "YOUKU",
+      "headline": "优酷与HappyWan首展30部AI短片，指定热播剧开放故事与角色改编",
+      "standfirst": "内容平台开放部分IP创作素材，并为AI成片提供独立展映入口。",
+      "paragraphs": [
+        "据12月31日财经网刊载的项目报道，优酷12月30日上线与HappyWan联合制作的AI创意展，首批收录30部短片，包括此前闪电赛投稿和平台已有作品，后续将继续上新。比赛设翻拍、城市AB面和小结果三个命题。",
+        "其中《月鳞绮纪》允许创作者在指定比赛内使用故事内容和角色进行改编，但明星肖像、配音演员声音、原剧音乐不在开放范围。报道同时称鲸锐AI已能将HappyWan生成作品直接上传优酷，展映也将承接其他AI影像赛事的获奖片。"
+      ],
+      "whyItMatters": "创作者获得的不是单纯生成工具，而是有明确题材边界的IP授权与发行渠道；这种组合可能缓解原创AI影片缺少观众入口的问题。",
+      "figures": [
+        "首批30部；3个创作命题；肖像、声音、原音乐不开放。"
+      ],
+      "caveats": [
+        "仅按原报道确认展区和活动授权；首批不是全部新首发作品，不能视为无限制商业改编权。"
+      ],
+      "publishedAt": "2026-12-31T14:24:00+08:00",
+      "publishedAtNote": "财经网署名报道的北京时间；展区12月30日开启，具体时刻未披露。",
+      "sources": [
+        {
+          "name": "财经网原稿｜新浪刊载",
+          "url": "https://finance.sina.com.cn/tech/roll/2026-12-31/doc-inkfzcte8922343.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "AI Club转载网易智能资讯",
+          "url": "https://www.ai-club.cn/news-article/93797",
+          "role": "secondary"
+        }
+      ],
+      "tier": "send",
+      "id": "2027-01-01-evening-06",
+      "rank": 6,
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/evening-06.webp",
+        "alt": "优酷×HappyWan AI创意作品展的实际作品栏",
+        "credit": "财经网报道所附官方展区画面",
+        "sourcePage": "https://finance.sina.com.cn/tech/roll/2026-12-31/doc-inkfzcte8922343.shtml",
+        "retrievedFrom": "https://n.sinaimg.cn/spider20261231/255/w406h649/20261231/45c1-b23bb6b4c7b889ae4e55de1b5c41b965.jpg",
+        "retrievedAt": "2027-01-01T20:05:08+08:00"
+      }
+    },
+    {
+      "id": "2027-01-01-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "CAPCUT",
+      "headline": "三部AI圣诞动画由50多位创作者协作十周，平台出资而片方保留作品权利",
+      "standfirst": "Forbes专访揭开专业团队与AI制作平台共同出品的合作结构。",
+      "paragraphs": [
+        "Forbes 12月31日刊出对制作人Todd Garner和Reza Sixo Safai的采访。三部22至28分钟的圣诞动画约用十周制作，参与者包括50余位艺术家、编剧、演员和音乐人；成片已在圣诞前夜通过Fairground于Roku免费播出。",
+        "据采访，团队先由人完成传统角色设计，再以Seedance 2.5转为类似木偶的动画角色，并遵循SAG-AFTRA相关安排。Safai表示CapCut为项目提供资金，而电影制作方保留作品所有权，创意负责人有权益分配。"
+      ],
+      "whyItMatters": "对独立创作者，这种模式将AI平台出资、专业人员协作和作品权利放在同一商业结构里；比“一个人生成一部长片”的指标更接近可持续制作。",
+      "figures": [
+        "3部22–28分钟动画；制作约10周；超过50名参与者。"
+      ],
+      "caveats": [
+        "制作规模、权利和工期为受访制作方披露，尚无独立预算、收视或详细分配数据。"
+      ],
+      "publishedAt": "2026-12-31T18:35:00+08:00",
+      "publishedAtNote": "Forbes 12月31日05:35 EST（北京时间18:35）；不是当日首播。",
+      "sources": [
+        {
+          "name": "Forbes｜Maureen Kerr专访",
+          "url": "https://www.forbes.com/sites/maureenkerr/2026/12/31/how-hollywood-craft-and-ai-came-together-in-three-old-school-christmas-films/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/evening-07.webp",
+        "alt": "两位制作人人像",
+        "credit": "Forbes｜Todd Garner、Reza Sixo Safai提供的人像照",
+        "sourcePage": "https://www.forbes.com/sites/maureenkerr/2026/12/31/how-hollywood-craft-and-ai-came-together-in-three-old-school-christmas-films/",
+        "retrievedFrom": "https://imageio.forbes.com/specials-images/imageserve/6b36241e289844714bea0448/Headshots-of-Todd-Garner-and-Reza-Sixo-Safai/0x0.jpg?crop=1544%2C867%2Cx0%2Cy0%2Csafe&width=960",
+        "retrievedAt": "2026-12-31T12:09:10Z"
+      }
+    },
+    {
+      "region": "海外",
+      "kickerEn": "CREATOR ECONOMY",
+      "headline": "创作者经济年度投资超过70亿美元，AI内容工具吸引逾半资金",
+      "standfirst": "资本虽然投向更少公司，但资金增量更多集中在生成式内容基础设施。",
+      "paragraphs": [
+        "Business Insider在12月30日公开年度创作者经济投资数据分析，援引Crunchbase等统计称2026年相关创业公司获得超过70亿美元投资，同比约增37%，而受资助公司的数量约为前一年一半。",
+        "其中超过一半资金流向利用AI加速内容生产的企业，包括可灵、Suno、Higgsfield等；报道列举可灵接近30亿美元融资作为年度代表案例，既有路透报道提供历史交叉依据。这些是全年不同融资事件的累计，不是同一天集中到账。"
+      ],
+      "whyItMatters": "资金明显倾向能降低创作门槛的工具公司，创作者会同时看到更多工具补贴、合作机会与平台之间的竞争；不能由融资总额直接推断创作者收入。",
+      "figures": [
+        "年度融资超过70亿美元；同比约+37%；AI工具获超过一半；可灵年度案例近30亿美元。"
+      ],
+      "caveats": [
+        "为媒体的数据口径和年度分析，非行业完整审计；原始融资并非当日新发生，实际统计边界需看原报道。"
+      ],
+      "publishedAt": "2026-12-30T21:00:00+08:00",
+      "publishedAtNote": "Business Insider原文12月30日13:00 UTC换算；首要事实为新公开年度分析。",
+      "sources": [
+        {
+          "name": "Business Insider｜Sydney Bradley原发数据分析",
+          "url": "https://www.businessinsider.com/4-key-bets-creator-economy-investors-piled-7-billion-into-2026-12",
+          "role": "primary"
+        },
+        {
+          "name": "路透｜可灵历史融资核对",
+          "url": "https://www.reuters.com/business/retail-consumer/kuaishous-kling-ai-unit-completes-near-3-billion-funding-round-2026-10-30/",
+          "role": "secondary"
+        },
+        {
+          "name": "ContentGrip转述与数据口径",
+          "url": "https://www.contentgrip.com/creator-economy-funding-ai/",
+          "role": "secondary"
+        }
+      ],
+      "tier": "alternate",
+      "id": "2027-01-01-evening-08",
+      "rank": 8,
+      "image": {
+        "status": "gap",
+        "gapReason": "原报道含商业图片机构照片，未确认可用授权；暂无可信且合适的官方图。"
+      }
+    },
+    {
+      "region": "海外",
+      "kickerEn": "DENMARK",
+      "headline": "丹麦反深度伪造版权新规元旦生效，将演员声音及个人特征纳入保护",
+      "standfirst": "新规直接触及AI数字替身的发布、同意和平台下架责任。",
+      "paragraphs": [
+        "丹麦文化部在12月3日说明议会通过版权法修订，2027年1月1日起生效。新规针对未经同意分享的逼真数字个人特征模仿，包括脸部和声音；表演者的艺术表演也纳入数字仿制保护。",
+        "新规要求平台接到有效通知后及时采取行动，同时为讽刺、戏仿和社会批评保留一定空间，保护范围还与表演者身份及具体情境有关。文化部表述与议会通过记录提供可核依据。"
+      ],
+      "whyItMatters": "用真人声音、表演或肖像制作数字角色时，创作者需要在投放之前确认授权和适用地域，不能把技术可实现等同于内容可发布。",
+      "figures": [
+        "2026年12月3日通过；2027年1月1日生效。"
+      ],
+      "caveats": [
+        "仅为丹麦法律新生效节点，并非全球通用规则；具体例外和跨境适用需以法律条文为准。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "丹麦当地1月1日生效，非当日首次通过；没有公告具体钟点。",
+      "sources": [
+        {
+          "name": "丹麦文化部官方说明",
+          "url": "https://kum.dk/aktuelt/nyheder/bill-on-protection-against-deepfakes-and-digital-imitations-has-been-passed",
+          "role": "primary"
+        },
+        {
+          "name": "丹麦议会L49",
+          "url": "https://www.ft.dk/samling/20261/lovforslag/l49/index.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "Bech-Bruun法律解读",
+          "url": "https://bechbruun.com/da/viden/nyheder-og-cases/aendringer-af-ophavsretsloven-vedtaget-den-3-december-2026/",
+          "role": "secondary"
+        },
+        {
+          "name": "丹麦文化部长官方媒体照片",
+          "url": "https://kum.dk/ministeriet/kulturministeren-1-1",
+          "role": "secondary"
+        }
+      ],
+      "tier": "send",
+      "id": "2027-01-01-evening-09",
+      "rank": 9,
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/evening-09.webp",
+        "alt": "资料图｜丹麦文化部长Zenia Stampe官方肖像",
+        "credit": "丹麦文化部媒体照片｜摄影 Mew",
+        "sourcePage": "https://kum.dk/ministeriet/kulturministeren-1-1",
+        "retrievedFrom": "https://kum.dk/fileadmin/_processed_/e/0/csm_Zenia_Stampe-fotograf_Mew_092_84badf15d4.jpg",
+        "retrievedAt": "2027-01-01T20:05:08+08:00"
+      }
+    },
+    {
+      "region": "海外",
+      "kickerEn": "SYNTHETIC ACTORS",
+      "headline": "加州元旦起实施AI广告表演者标识新规，电影与游戏宣传存在特定例外",
+      "standfirst": "品牌商业广告的生成角色必须更清晰地向受众说明其性质。",
+      "paragraphs": [
+        "加州SB1050在2026年9月签署，自2027年1月1日起生效。该法针对显著使用逼真合成表演者的商业广告，要求披露清晰、醒目，使合理消费者能理解所见所闻并非真人表演。",
+        "法规的合成表演者定义针对不能识别为具体自然人的生成形象或声音。若影片、剧集、纪录片或游戏广告中的生成表演与原作品用法一致，或者生成AI仅用于翻译及辅助无障碍功能，可存在法定例外。州长在SAG-AFTRA总部签署该法时解释了消费者透明度的目标。"
+      ],
+      "whyItMatters": "这对接商业广告的AI导演尤其重要：不仅要做图像授权，还要按具体媒介为广告交付方准备明确的披露内容。",
+      "figures": [
+        "SB1050；2026年9月16日签署；2027年1月1日生效。"
+      ],
+      "caveats": [
+        "不是所有AI影像都需按这部法律标识；真人数字复制另有规定，具体适用需查法条。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "当地1月1日生效（9月签署是历史事件），未核实具体生效钟点。",
+      "sources": [
+        {
+          "name": "加州立法信息法案文本",
+          "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1050",
+          "role": "primary"
+        },
+        {
+          "name": "加州州长办公室",
+          "url": "https://www.gov.ca.gov/2026/09/16/governor-newsom-signs-new-law-to-protect-workers-require-disclosures-on-ai-generated-advertising/",
+          "role": "secondary"
+        },
+        {
+          "name": "SAG-AFTRA工会说明",
+          "url": "https://www.sagaftra.org/california-law-now-requires-disclosure-ai-generated-performances-advertising",
+          "role": "secondary"
+        },
+        {
+          "name": "Morgan Lewis法律解读",
+          "url": "https://www.morganlewis.com/pubs/2026/10/california-requires-disclosures-for-ai-generated-performers-in-advertising",
+          "role": "secondary"
+        }
+      ],
+      "tier": "alternate",
+      "id": "2027-01-01-evening-10",
+      "rank": 10,
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/evening-10.webp",
+        "alt": "资料图｜2026年9月16日州长在SAG-AFTRA总部签署SB1050",
+        "credit": "加州州长办公室｜法案签署现场",
+        "sourcePage": "https://www.gov.ca.gov/2026/09/16/governor-newsom-signs-new-law-to-protect-workers-require-disclosures-on-ai-generated-advertising/",
+        "retrievedFrom": "https://www.gov.ca.gov/wp-content/uploads/2026/09/file-1280x854.jpg",
+        "retrievedAt": "2027-01-01T20:05:08+08:00"
+      }
+    }
+  ]
+}
