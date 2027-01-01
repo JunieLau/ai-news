@@ -1,0 +1,442 @@
+{
+  "issueDate": "2027-01-01",
+  "edition": "evening",
+  "sequence": 2,
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2027-01-01T20:45:00+08:00",
+  "retrievedThrough": "2027-01-01T20:40:00+08:00",
+  "slot": "20:00",
+  "slotNote": "1月1日20:00档电影晚报第二期。当天第一期已发布，本期另发，不覆盖第一期。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "10条，按热度排列。全AI跨年晚会播后争议、游本昌账号的AI新年祝福、AI短剧相关的钟情妄想病例，以及马斯克承诺的全长AI《奥德赛》错过年底期限。当天第一期已发布，本期另发，不覆盖第一期。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2027-01-01-2-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "IQIYI",
+      "headline": "爱奇艺全AI跨年晚会经安徽卫视播出，主持人、演员和观众都是AI，1月1日登上热搜",
+      "standfirst": "节目开播前已标注由AI生成制作。播后有人觉得新颖，也有人觉得缺少现场感，部分画面出现角色撞脸。",
+      "paragraphs": [
+        "12月31日20:00，《纳逗Pro 2026-2027爱奇艺跨年晚会》在爱奇艺及国际版播出，安徽卫视同步转播。1月1日，话题“安徽卫视跨年主持人演员观众都是AI”登上微博热搜。",
+        "极目新闻和IT之家报道，AI主持人报幕，AI演员表演，古人形象出场，台下观众也是AI生成，部分画面出现撞脸。开播前已注明“本节目由AI生成制作，画面为节目艺术呈现”。",
+        "爱奇艺称所有虚拟形象均获授权。片尾说明单田芳、游本昌的AI形象和声音获家属授权。登台的授权AI形象还包括筷子兄弟、何浩楠、王晨艺、王蓉等。"
+      ],
+      "whyItMatters": "跨年晚会从节目单上的AI形象，变成观众实际看到的整场演出。主持、表演和观众都可以由AI完成，授权说明并没有消除观感上的分歧。",
+      "figures": [
+        "直播时间：2026年12月31日20:00。1月1日相关话题登上微博热搜。"
+      ],
+      "caveats": [
+        "12月31日晚报已写节目单上的AI形象。本期写的是播出之后的讨论和热搜。没有找到可核对的收视数字。"
+      ],
+      "publishedAt": "2027-01-01T14:37:05+08:00",
+      "publishedAtNote": "IT之家 2027/1/1 14:37:05。澎湃号极目新闻稿 2027-01-01 17:15。直播本身在 2026-12-31 20:00。",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/050/766.htm",
+          "role": "primary"
+        },
+        {
+          "name": "极目新闻｜澎湃号",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34833959",
+          "role": "secondary"
+        },
+        {
+          "name": "自由时报",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5689873",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/evening-2-01.webp",
+        "alt": "纳逗Pro爱奇艺跨年晚会的节目画面",
+        "credit": "IT之家该报道配图，纳逗Pro爱奇艺节目画面",
+        "sourcePage": "https://www.ithome.com/1/050/766.htm",
+        "retrievedFrom": "https://img.ithome.com/newsuploadfiles/2027/1/5f13c31e-7453-428f-bf47-5e0039482f1e.jpg",
+        "retrievedAt": "2027-01-01T20:06:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-01-2-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "YOU BENCHANG",
+      "headline": "已故游本昌的抖音账号发布AI新年祝福，网友留言怀念“济公爷爷”",
+      "standfirst": "视频里，济公形象说“娃娃们，好好吃饭，再见喽”。游本昌已于2026年9月24日去世。",
+      "paragraphs": [
+        "12月31日，游本昌抖音账号发布AI视频，以济公形象送上新年祝福。澎湃新闻当日20:44报道，网友留言怀念，有人说没想到还能收到爷爷的祝福。",
+        "游本昌于2026年9月24日在北京逝世，享年93岁。他因《济公》等作品被许多观众称为济公爷爷。",
+        "同一晚播出的爱奇艺跨年晚会也使用了游本昌的AI形象，并注明获家属授权。账号这条祝福视频的授权细节，报道没有单独展开。"
+      ],
+      "whyItMatters": "已故演员的账号继续用AI形象向观众拜年，讨论集中在怀念，也碰到身后形象如何被使用。",
+      "figures": [
+        "游本昌逝世：2026年9月24日，享年93岁。"
+      ],
+      "caveats": [
+        "报道称视频为AI视频。没有公布播放量。不要把跨年晚会上的授权说明，直接写成这条抖音视频的授权证明。"
+      ],
+      "publishedAt": "2026-12-31T20:44:00+08:00",
+      "publishedAtNote": "澎湃号媒体稿页面时间 2026-12-31 20:44。",
+      "sources": [
+        {
+          "name": "澎湃新闻｜澎湃号媒体",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34827642",
+          "role": "primary"
+        },
+        {
+          "name": "澎湃新闻｜济公爷爷为大家祈福",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34827570",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/evening-2-02.webp",
+        "alt": "游本昌的济公形象与两名孩童，画面来自相关报道配图",
+        "credit": "澎湃号报道配图，济公形象与孩童的视频画面",
+        "sourcePage": "https://www.thepaper.cn/newsDetail_forward_34827570",
+        "retrievedFrom": "https://imgpai.thepaper.cn/pphimage/20261231/31c50eec-6bf7-4758-8f98-f7b46e186232.jpg",
+        "retrievedAt": "2027-01-01T20:28:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-01-2-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "AI DRAMA",
+      "headline": "浙江84岁老太认定AI短剧男星爱上自己，一度失联外出寻找，医生判断为钟情妄想",
+      "standfirst": "家人劝她视频是假的，她听不进去。医生陪她逐条看面部扭曲、口型对不上等合成破绽。",
+      "paragraphs": [
+        "先锋新闻12月31日21:05转载潮新闻：浙江医院精神卫生科公布一则病例。化名王大妈的84岁老人迷上短视频，认定里面的男演员在对她表达好感，并坚信对方爱上自己。",
+        "她曾一度失联，独自跑到外地寻找那位“大明星”。接诊医生判断为钟情妄想。医生陪她一起看视频，指出面部扭曲、口型对不上等AI合成破绽，再结合药物与心理干预。",
+        "报道援引浙江医院精神卫生科主任吴万振的提醒：AI不会凭空制造精神疾病，但逼真画面、贴心话术和算法持续推荐，可能放大孤独和现实检验能力下降的问题。"
+      ],
+      "whyItMatters": "AI短剧里的角色可以对着屏幕说话。对部分老人，这种单向的亲密感可能被当成真实关系，并影响家人照护。",
+      "figures": [
+        "患者84岁，浙江。"
+      ],
+      "caveats": [
+        "这是医院公布的一则化名病例，不是对AI短剧观众的普遍结论。报道没有给出具体剧名或平台。"
+      ],
+      "publishedAt": "2026-12-31T21:05:21+08:00",
+      "publishedAtNote": "网易订阅转载先锋新闻，时间 2026-12-31 21:05:21，来源注明潮新闻。",
+      "sources": [
+        {
+          "name": "先锋新闻｜网易订阅，来源潮新闻",
+          "url": "https://www.163.com/dy/article/LFGNLBV50556CFQF.html",
+          "role": "primary"
+        },
+        {
+          "name": "腾讯新闻转载",
+          "url": "https://news.qq.com/rain/a/20261231A07XW800",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "网易转载页主图是青岛广播电视台标识，腾讯新闻分享图是持手机的通用配图，都对不上这则病例本身，因此不采用。"
+      }
+    },
+    {
+      "id": "2027-01-01-2-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "ODYSSEY",
+      "headline": "马斯克承诺年底推出的全长AI《奥德赛》没有上线，The Hollywood Reporter盘点这次跳票",
+      "standfirst": "他在7月说，Grok Imagine会在年底前做出全长《奥德赛》。目前公开的仍是10月放出的约7分钟第一章。",
+      "paragraphs": [
+        "The Hollywood Reporter 1月1日写道，马斯克曾在X上表示，年底前Grok Imagine将做出一部全长《奥德赛》。2026年结束时，这部全长片没有出现。",
+        "10月，与Wonder Studios及导演Dev Walker合作的约7分钟第一章已经发布。文章回顾当时评价两极，并拿它和诺兰的《奥德赛》作对照。诺兰版全球票房超过18亿美元。",
+        "多家转载在1月1日跟进同一事实：自定的年底期限已过，公开成片仍停在这一集短片。"
+      ],
+      "whyItMatters": "这是一次公开许诺的全长AI电影没有按期交付。它说明把长片承诺说出口，和真正交出一部长片，仍不是一回事。",
+      "figures": [
+        "已发布章节约7分钟。诺兰《奥德赛》全球票房超过18亿美元，为THR文中数字。"
+      ],
+      "caveats": [
+        "文章是带调侃的年底盘点，不是马斯克或Grok在1月1日发布的新声明。未见官方解释延期原因。"
+      ],
+      "publishedAt": "2027-01-01T17:00:00+08:00",
+      "publishedAtNote": "THR页面写 January 1, 2027 1:00am。Google News 收录时间为 09:00 UTC，即北京时间 17:00。按太平洋时间理解，1:00am 也对应北京时间 17:00。",
+      "sources": [
+        {
+          "name": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/elon-musk-grok-ai-odyssey-movie-missed-deadline-1236786742/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/evening-2-04.webp",
+        "alt": "Wonder Studios制作的AI《奥德赛》画面，一名女子抱着婴儿，身旁是一名蓄须男子",
+        "credit": "The Hollywood Reporter页面配图，图注 Wonder Studios' AI-created 'The Odyssey.' Courtesy",
+        "sourcePage": "https://www.hollywoodreporter.com/movies/movie-news/elon-musk-grok-ai-odyssey-movie-missed-deadline-1236786742/",
+        "retrievedFrom": "https://www.hollywoodreporter.com/wp-content/uploads/2026/10/AI-Odyessyy.png",
+        "retrievedAt": "2027-01-01T20:28:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-01-2-evening-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "WEI ZHENG",
+      "headline": "韦正回应《不羡鸳鸯只羡仙》：这是真人实拍、AI辅助的长剧，不是全剧AI生成",
+      "standfirst": "他说自己做好了被骂到不做导演的准备，目的是跑通真人出演加AI辅助的长剧流程。",
+      "paragraphs": [
+        "娱理工作室12月31日19:53刊出对导演韦正的专访。爱奇艺剧集《不羡鸳鸯只羡仙》此前已开播。韦正说，外界不少报道把它写成全剧AI生成、主演不必进组，这和他的做法不符。",
+        "他解释，剧组保留演员的真人表演，再用AI完成部分视效和场景。数字资产多达数万项，10位导演参与使用。团队曾调错素材，前后场次接不上，只能返工，并为此完善资产管理系统。",
+        "韦正称，相关不实信息覆盖人群超过4000万，辟谣传播量可能只有前者的1%。这是他和团队的粗略统计。"
+      ],
+      "whyItMatters": "长剧怎么用AI，直接影响演员是否进组和观众怎么理解表演。导演公开把“全AI生成”和“真人实拍加AI辅助”分开。",
+      "figures": [
+        "数万项数字资产；10位导演。韦正团队称不实信息覆盖超过4000万人。"
+      ],
+      "caveats": [
+        "12月30日晚报已报该剧上线，当时写明演员实拍、奇幻场景由AI辅助。本期新事实是韦正12月31日的专访和他对传闻的回应。4000万是团队粗略统计。"
+      ],
+      "publishedAt": "2026-12-31T19:53:00+08:00",
+      "publishedAtNote": "新浪娱乐页面标注 12月31日 19:53，为娱理工作室专访。",
+      "sources": [
+        {
+          "name": "新浪娱乐｜娱理工作室",
+          "url": "https://kandian.sina.cn/article_1642591402_61e7f4aa01901or42.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/evening-2-05.webp",
+        "alt": "《不羡鸳鸯只羡仙》相关幕后或剧照画面",
+        "credit": "娱理工作室专访配图",
+        "sourcePage": "https://kandian.sina.cn/article_1642591402_61e7f4aa01901or42.html",
+        "retrievedFrom": "https://n.sinaimg.cn/sinakd20261231s/57/w1080h577/20261231/add5-529d66b51ed474ce338f399682abece4.png",
+        "retrievedAt": "2027-01-01T20:06:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-01-2-evening-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "MONSTER",
+      "headline": "Salman Khan主演的《Monster》发布幕后视频，回应首曝画面疑似AI的质疑",
+      "standfirst": "片方配文写着“Crafted... Not Prompted”。幕后显示他在有火焰的实景中拍摄动作戏。",
+      "paragraphs": [
+        "India Today 1月1日报道，Salman Khan主演的《Monster》首曝片段播出后，部分观众质疑画面是否使用了AI。片方随后发布幕后视频。",
+        "首曝和片名在12月27日、Salman 61岁生日当天公布。幕后视频于12月31日发布，画面中他与剧组在搭出的暗景里拍摄动作戏，背景有火焰。",
+        "片方配文：“Here's the BTS of the #MONSTER Glimpse Crafted... Not Prompted. We never take our audience for granted.”影片由Vamshi Paidipally执导，定于2027年5月27日上映。"
+      ],
+      "whyItMatters": "明星动作片的宣传画面一旦被看成AI生成，片方需要用拍摄现场来回应。观众对“这是不是拍出来的”已经很敏感。",
+      "figures": [
+        "首曝约2分20秒。上映日期2027年5月27日。"
+      ],
+      "caveats": [
+        "12月27日晚报已报首曝引发的AI质疑。本期新动作是片方12月31日发布幕后并否认提示词生成。幕后能说明这段动作戏有实拍，不能单独证明成片完全没有后期或AI环节。"
+      ],
+      "publishedAt": "2027-01-01T10:19:00+08:00",
+      "publishedAtNote": "India Today 标注 New Delhi, Jan 1, 2027 07:49 IST，即北京时间 10:19。幕后视频发布于12月31日。",
+      "sources": [
+        {
+          "name": "India Today",
+          "url": "https://www.indiatoday.in/movies/celebrities/story/crafted-not-prompted-monster-makers-respond-to-ai-claims-with-bts-video-3072944-2027-01-01",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/evening-2-06.webp",
+        "alt": "Salman Khan在《Monster》拍摄现场的幕后画面，背景有暖色灯光和摄影器材",
+        "credit": "India Today报道配图，图注 Credit: YouTube/ Salman Khan Films",
+        "sourcePage": "https://www.indiatoday.in/movies/celebrities/story/crafted-not-prompted-monster-makers-respond-to-ai-claims-with-bts-video-3072944-2027-01-01",
+        "retrievedFrom": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202701/monster-011643781-16x9_0.png",
+        "retrievedAt": "2027-01-01T20:28:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-01-2-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "SHOUMIAOREN",
+      "headline": "AI漫剧《守庙人》第一季元旦开播，山西卫视同步宣布今日开播",
+      "standfirst": "作品以西游之后的守庙故事为线索，并以山西古建筑为创作参考，在爱奇艺上线。",
+      "paragraphs": [
+        "山西卫视1月1日09:23发文，宣布东方玄幻AI漫剧《守庙人》第一季今日开播。此前定档信息显示，该剧定于2027年1月1日上线爱奇艺。",
+        "联合出品方包括上影元、智盛传媒、华舰传媒和山西传媒学院。故事围绕守庙少年姜玄寻印展开，定档介绍称以九处山西国宝级古建、壁画和塑像为创作原型。"
+      ],
+      "whyItMatters": "地方古建题材进入AI漫剧的长视频发行，而不只停留在文旅短片。",
+      "figures": [
+        "开播日：2027年1月1日。定档介绍称68集，以实际播出为准。"
+      ],
+      "caveats": [
+        "没有核实当日播放量或卫视播出时刻。定档本身在12月下旬已经公布，本期写的是元旦开播。"
+      ],
+      "publishedAt": "2027-01-01T09:23:00+08:00",
+      "publishedAtNote": "山西卫视官方账号 01月01日 09:23。",
+      "sources": [
+        {
+          "name": "山西卫视官方账号",
+          "url": "https://kandian.sina.cn/article_1981653361_761da17104001xbbv.html",
+          "role": "primary"
+        },
+        {
+          "name": "腾讯新闻｜定档报道",
+          "url": "https://news.qq.com/rain/a/20261227A0FS2800",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/evening-2-07.webp",
+        "alt": "《守庙人》第一季开播海报",
+        "credit": "山西卫视账号发布的开播海报",
+        "sourcePage": "https://kandian.sina.cn/article_1981653361_761da17104001xbbv.html",
+        "retrievedFrom": "https://n.sinaimg.cn/sinakd/sni/600/w1080h1920/20270101/1aaa-5ba5ad43706e241108e1e984a42200e1.jpg",
+        "retrievedAt": "2027-01-01T20:06:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-01-2-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "AI DRAMA",
+      "headline": "AI短剧导演称一分钟成片的算力成本从约500元降到约60元，制作提速后剧组仍在赶工",
+      "standfirst": "一位化名导演说，八九十分钟作品的视频生成时间从约半个月缩到四五天。",
+      "paragraphs": [
+        "第四波科技12月31日报道，化名波波的导演说，他4月开始做AI短剧时，一分钟成片的算力成本超过500元。第一部上线时长84分钟，总成本5.7万元，其中算力4.27万元。",
+        "如今制作约90分钟的作品，他实际把算力控制在5000元至6000元，每分钟约60元。生成影像的时间从约半个月缩到四五天，团队仍约八到十人。",
+        "报道援引DataEye统计：11月抖音新增6.72万部AI剧与漫剧，超过八成当月播放不到100万，不到1%的作品拿走超过一半的新增播放。"
+      ],
+      "whyItMatters": "生成变便宜、变快之后，制作方并没有因此轻松。成本和周期下降，供给却更拥挤，多数作品播放量仍然很低。",
+      "figures": [
+        "每分钟算力成本约从500元降至60元。84分钟作品总成本5.7万元，其中算力4.27万元。11月新增6.72万部。"
+      ],
+      "caveats": [
+        "成本数字来自一位化名导演的采访，不是全行业统一报价。"
+      ],
+      "publishedAt": "2026-12-31T11:56:00+08:00",
+      "publishedAtNote": "第四波科技刊于36氪欧洲站，页面时间 2026-12-31 11:56。",
+      "sources": [
+        {
+          "name": "第四波科技｜36氪",
+          "url": "https://eu.36kr.com/zh/p/4135563782973190",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/evening-2-08.webp",
+        "alt": "第四波科技关于AI短剧算力成本报道的配图",
+        "credit": "第四波科技｜36氪报道配图",
+        "sourcePage": "https://eu.36kr.com/zh/p/4135563782973190",
+        "retrievedFrom": "https://img.36krcdn.com/hsossms/20261231/v2_4cbd8c8525e54cd28bebbc3adf8bcb31%405091053_oswg981195oswg1080oswg1003_img_000?x-oss-process=image%2Fformat%2Cjpg%2Finterlace%2C1",
+        "retrievedAt": "2027-01-01T20:06:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-01-2-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "DENMARK",
+      "headline": "丹麦反深度伪造规则1月1日生效，未经同意分享逼真的声音、面孔模仿将违法",
+      "standfirst": "表演者的艺术表演也被纳入数字仿制保护。法案在2026年12月3日宣布通过。",
+      "paragraphs": [
+        "丹麦文化部2026年12月3日宣布，议会已通过加强对深度伪造和数字模仿的保护的法案，并于2027年1月1日生效。",
+        "新规针对未经同意分享对个人特征的逼真数字模仿，包括声音和面孔。表演者的艺术表演也受到保护，平台需要处理这类内容。文化部长Zenia Stampe称，AI模仿艺术家的表演会威胁他们的生计。"
+      ],
+      "whyItMatters": "演员的脸和声音被拿去生成内容时，权利人多了一条可以要求平台处理的规则。",
+      "figures": [
+        "生效日：2027年1月1日。文化部说明发布于2026年12月3日。"
+      ],
+      "caveats": [
+        "这是事先公布的生效日，不是1月1日新通过的法案。没有找到生效当天的执法案例。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "丹麦当地2027年1月1日生效。文化部新闻稿日期为2026年12月3日，没有生效时刻。",
+      "sources": [
+        {
+          "name": "丹麦文化部",
+          "url": "https://kum.dk/aktuelt/nyheder/bill-on-protection-against-deepfakes-and-digital-imitations-has-been-passed",
+          "role": "primary"
+        },
+        {
+          "name": "丹麦文化部长页面",
+          "url": "https://kum.dk/ministeriet/kulturministeren-1-1",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/evening-2-09.webp",
+        "alt": "丹麦文化部长Zenia Stampe的官方照片",
+        "credit": "丹麦文化部媒体照片，摄影 Mew",
+        "sourcePage": "https://kum.dk/aktuelt/nyheder/bill-on-protection-against-deepfakes-and-digital-imitations-has-been-passed",
+        "retrievedFrom": "https://kum.dk/fileadmin/_processed_/e/0/csm_Zenia_Stampe-fotograf_Mew_092_84badf15d4.jpg",
+        "retrievedAt": "2027-01-01T20:06:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-01-2-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "CALIFORNIA",
+      "headline": "加州SB 1050于1月1日起施行，广告显著使用AI合成表演者须作清晰披露",
+      "standfirst": "规定针对不是可识别真人的生成表演者。电影、剧集等作品的宣传在符合原作使用方式时有例外。",
+      "paragraphs": [
+        "加州州长Newsom于2026年9月16日签署SB 1050。法律分析指出，自2027年1月1日起，面向加州消费者发布、显著使用AI合成表演者的音频或视频广告，须清楚说明其中有合成表演者。",
+        "法案文本把违规视为虚假广告。若电影、电视剧、纪录片或游戏的广告使用合成表演者，且用法与原作品一致，可以不适用这一披露要求。"
+      ],
+      "whyItMatters": "广告里的“表演者”如果不是真人，加州要求让观众知道。影视宣传是否适用，要看生成形象是否与原作品中的用法一致。",
+      "figures": [
+        "签署日期：2026年9月16日。施行日期：2027年1月1日。"
+      ],
+      "caveats": [
+        "法案文本本身没有写出2027年1月1日。施行日期依据对该法的法律解读，以及加州法律通常的生效安排。这是既定生效，不是当天新签署。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "当地2027年1月1日起施行。签署于2026年9月16日。没有单独的生效钟点。",
+      "sources": [
+        {
+          "name": "加州立法信息｜SB 1050文本",
+          "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1050",
+          "role": "primary"
+        },
+        {
+          "name": "SAG-AFTRA",
+          "url": "https://www.sagaftra.org/california-law-now-requires-disclosure-ai-generated-performances-advertising",
+          "role": "secondary"
+        },
+        {
+          "name": "AJC Law｜施行日期说明",
+          "url": "https://ajcalaw.com/california-sb-1050-disclosing-ai-generated-performers-in-ads-starting-january-1-2027/",
+          "role": "secondary"
+        },
+        {
+          "name": "加州州长办公室",
+          "url": "https://www.gov.ca.gov/2026/09/16/governor-newsom-signs-new-law-to-protect-workers-require-disclosures-on-ai-generated-advertising/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-01/evening-2-10.webp",
+        "alt": "加州州长签署相关法案的现场照片",
+        "credit": "加州州长办公室发布的签署现场照片",
+        "sourcePage": "https://www.gov.ca.gov/2026/09/16/governor-newsom-signs-new-law-to-protect-workers-require-disclosures-on-ai-generated-advertising/",
+        "retrievedFrom": "https://www.gov.ca.gov/wp-content/uploads/2026/09/file-1280x854.jpg",
+        "retrievedAt": "2027-01-01T20:06:00+08:00"
+      }
+    }
+  ]
+}
