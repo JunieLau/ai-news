@@ -1,0 +1,524 @@
+{
+  "issueDate": "2027-01-02",
+  "edition": "evening",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2027-01-02T20:09:55+08:00",
+  "retrievedThrough": "2027-01-02T20:09:55+08:00",
+  "slot": "20:00",
+  "slotNote": "北京时间20:00档，实际截稿20:09；优先过去24小时，覆盖完整48小时。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "本期10条（国内4、海外6），聚焦跨年电视内容、长片交付、数字表演权利、沉浸式影像与可玩作品；窗口内已报道事件可再选，依法生效、片单上线与报道日期分开说明。前列按独立报道覆盖，之后按证据与创作价值。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "region": "国内",
+      "kickerEn": "AI GALA",
+      "headline": "爱奇艺AI跨年晚会公布十部获奖作品，七十余位创作者参与电视演出",
+      "standfirst": "从网络征集进入卫视转播，普通创作者成为跨年节目的实际供给方。",
+      "paragraphs": [
+        "1月1日15时，爱奇艺纳逗Pro公布跨年AI创作征集TOP10名单。官方称收到数百位作者投稿，获奖名单不分先后。作品覆盖传奇、亲情、方言喜剧与舞蹈等类型，例如《木兰》《一碗拉面》《大吉大吉去哪里》，部分作品提供独立观看入口。前一晚节目由爱奇艺播出、安徽卫视转播。",
+        "节目采用生成式AI制作虚拟主持人、表演者等影像，官方称有70余位创作者或团队参与。1月1日至2日的媒体讨论同时涉及角色相貌趋同、现场感不足与创作者参与门槛。节目片尾明确说明部分艺人形象及声音的授权。"
+      ],
+      "whyItMatters": "这是一次创作者征集、作品遴选与电视发行的连接实验，观众是否买账取决于节目编排与人物表现，而非仅仅使用AI。",
+      "figures": [
+        "TOP10；数百位作者投稿；70余位创作者/团队（节目方披露）。"
+      ],
+      "caveats": [
+        "未取得完整收视率、制作成本和具体授权合同；不是安徽卫视独立制作。"
+      ],
+      "publishedAt": "2027-01-01T15:00:00+08:00",
+      "publishedAtNote": "官方公布名单，北京时间；晚会于12月31日20时播出。",
+      "sources": [
+        {
+          "name": "纳逗Pro官方获奖名单",
+          "url": "https://nadoupro.iqiyi.com/blog/wechat-iqiyi-nadoupro-new-years-eve-ai-contest-winners-wx-518210",
+          "role": "primary"
+        },
+        {
+          "name": "纳逗Pro官方创作者介绍",
+          "url": "https://nadoupro.iqiyi.com/blog/wechat-nadoupro-stage-ordinary-creators-wx-514452",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家原发",
+          "url": "https://www.ithome.com/1/050/766.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "联合早报报道",
+          "url": "https://www.zaobao.com.sg/news/china/story20270102-10236121",
+          "role": "secondary"
+        },
+        {
+          "name": "爱奇艺正片",
+          "url": "https://www.iqiyi.com/a_2cx9xr6f9s5.html",
+          "role": "secondary"
+        }
+      ],
+      "id": "2027-01-02-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/evening-01.webp",
+        "alt": "纳逗Pro介绍普通创作者参与跨年节目的官方海报",
+        "credit": "爱奇艺纳逗Pro｜官方创作者海报",
+        "sourcePage": "https://nadoupro.iqiyi.com/blog/wechat-nadoupro-stage-ordinary-creators-wx-514452",
+        "retrievedFrom": "https://cdn-oss.inter.71edge.com/cdn/oss/bj/nadouhub-oss-cdn/88afdcfc3ac4409fbd8bb965c1d416381798723212843.png",
+        "retrievedAt": "2027-01-02T20:09:55+08:00"
+      }
+    },
+    {
+      "region": "海外",
+      "kickerEn": "ODYSSEY",
+      "headline": "马斯克AI版《奥德赛》未兑现年底长片承诺，已公开仍只有七分钟",
+      "standfirst": "从模型展示到完整长片，实际交付成为衡量承诺的尺度。",
+      "paragraphs": [
+        "美国影视行业媒体TheWrap在1月1日10:52（太平洋时间）报道，马斯克2026年7月曾承诺Grok Imagine将在年底前制作全长《奥德赛》，截至年终没有公开长片。10月23日，Grok Imagine与Wonder Studios、导演Dev Walker合作推出了约七分钟的首集。",
+        "TheWrap称该集在X累计约830万浏览；英国Tech Times亦于1月1日报道仍无后续剧集的确定日程。首集带来的讨论不能等同于完成长片的叙事、表演和发行。两篇报道均引用原始发布信息，而不是官方新声明。"
+      ],
+      "whyItMatters": "AI能生成电影镜头与能够交付完整电影是两种能力；长片项目需要验证持续制作、连戏与交付。",
+      "figures": [
+        "约7分钟先行集；830万X累计浏览（TheWrap报道，非本报平台实测）。"
+      ],
+      "caveats": [
+        "公开期限已过不代表项目取消，未见新交付日期及延期原因。"
+      ],
+      "publishedAt": "2027-01-02T02:52:00+08:00",
+      "publishedAtNote": "TheWrap 1月1日10:52 PT换算北京时间；THR和Tech Times也在1月1日报道。",
+      "sources": [
+        {
+          "name": "TheWrap原发",
+          "url": "https://www.thewrap.com/creative-content/movies/elon-musk-the-odyssey-ai-film-grok-imagine-2026-deadline-missed/",
+          "role": "primary"
+        },
+        {
+          "name": "Tech Times UK原发",
+          "url": "https://www.techtimes.co.uk/elon-musk-ai-odyssey-adaptation-misses-deadline-1811630",
+          "role": "secondary"
+        },
+        {
+          "name": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/elon-musk-grok-ai-odyssey-movie-missed-deadline-1236786742/",
+          "role": "secondary"
+        },
+        {
+          "name": "马斯克原始承诺",
+          "url": "https://x.com/elonmusk/status/2079758604656316619",
+          "role": "secondary"
+        },
+        {
+          "name": "Grok Imagine首集",
+          "url": "https://x.com/imagine/status/2113712964419063911",
+          "role": "secondary"
+        }
+      ],
+      "id": "2027-01-02-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/evening-02.webp",
+        "alt": "Wonder Studios制作的AI《奥德赛》画面，一名女子抱着婴儿，身旁是一名蓄须男子",
+        "credit": "The Hollywood Reporter页面配图，图注 Wonder Studios' AI-created 'The Odyssey.' Courtesy",
+        "sourcePage": "https://www.hollywoodreporter.com/movies/movie-news/elon-musk-grok-ai-odyssey-movie-missed-deadline-1236786742/",
+        "retrievedFrom": "https://www.hollywoodreporter.com/wp-content/uploads/2026/10/AI-Odyessyy.png",
+        "retrievedAt": "2027-01-01T20:28:00+08:00"
+      }
+    },
+    {
+      "region": "国内",
+      "kickerEn": "CULTURAL FILM",
+      "headline": "央视跨年AI短片《非遗山河图》融汇46项非遗，一人公司进入电视舞台",
+      "standfirst": "地方传统工艺和文化素材被整合进电视晚会的独立影像段落。",
+      "paragraphs": [
+        "央视官方发布《启航2027》跨年晚会中的AI短片《非遗山河图》，观众可以直接观看该段节目。1月2日扬子晚报的文化报道确认，短片由南京一家“一人公司”制作，并融合了46项非遗内容。镜头把建筑、手工纹样与传统风物组织为数字场景，而非单纯逐项介绍文化名录。",
+        "同一报道也讨论了跨年舞台上的地方音乐、传统服饰和数字效果。这里的AI短片是中央广播电视总台晚会中的具体作品，与爱奇艺制作的全AI跨年晚会是不同节目、不同制作主体。"
+      ],
+      "whyItMatters": "生成影像让小型团队有机会进入传统电视节目，但非遗题材仍需要有文化依据的美术和叙事选择。",
+      "figures": [
+        "46项非遗（扬子晚报报道）；央视官方节目可观看。"
+      ],
+      "caveats": [
+        "一人公司为报道口径，不代表所有节目制作工作由一人完成；未公开成本、收视率和完整制作人员。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "12月31日跨年节目播出；1月2日报道补充制作信息，原报道未给具体钟点。",
+      "sources": [
+        {
+          "name": "央视官方节目",
+          "url": "https://www.youtube.com/watch?v=V4KpBT_9WTs",
+          "role": "primary"
+        },
+        {
+          "name": "扬子晚报原发",
+          "url": "https://www.yzwb.net/news/wy/202701/t20270102_428673.html",
+          "role": "secondary"
+        }
+      ],
+      "id": "2027-01-02-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/evening-03.webp",
+        "alt": "央视节目官方缩略图：古建与山水影像",
+        "credit": "央视官方视频缩略图（节目画面）",
+        "sourcePage": "https://www.youtube.com/watch?v=V4KpBT_9WTs",
+        "retrievedFrom": "https://i.ytimg.com/vi/V4KpBT_9WTs/hqdefault.jpg",
+        "retrievedAt": "2027-01-02T20:09:55+08:00"
+      }
+    },
+    {
+      "region": "国内",
+      "kickerEn": "IMMERSIVE MEDIA",
+      "headline": "深圳宝安推出十大新质影像应用场景，28米异形巨幕展演连接全球团队",
+      "standfirst": "公共城市空间为生成式内容、XR和大尺度影像提供作品落地入口。",
+      "paragraphs": [
+        "1月1日，深圳宝安在湾区大广场举行新质影像产业生态大会，发布十大标志性应用场景，并启动第二届新质影像大赛和产业生态合作平台。1月2日香港商报现场报道确认，比赛将针对当地企业与应用场景征集影像作品及技术方案。",
+        "1月2日至4日的公开展演以28米异形LED超清屏幕为载体，展示来自42个国家、170余个团队的作品。报道将产业方向概括为智能素材处理、AI内容创作和城市文化传播，也包括其他影像技术。"
+      ],
+      "whyItMatters": "影像创作的出口不只是手机短片，城市公共屏幕、超大显示与场景化委托可以成为新的发行载体。",
+      "figures": [
+        "十大应用场景；28米异形LED屏；42国、170余团队（活动报道）。"
+      ],
+      "caveats": [
+        "总参展团队并不等于AI电影团队，展演不是全部生成式作品；合作平台尚无已成交采购金额。"
+      ],
+      "publishedAt": "2027-01-02T17:30:00+08:00",
+      "publishedAtNote": "香港商报1月2日17:30报道；1月1日启动，1月2日展演开始。",
+      "sources": [
+        {
+          "name": "香港商报现场报道",
+          "url": "https://www.hkcd.com/hkcdweb/content/2027/01/02/content_8793571.html",
+          "role": "primary"
+        },
+        {
+          "name": "宝安区政府活动预告",
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_13130326.html",
+          "role": "secondary"
+        },
+        {
+          "name": "现场报道转载线索",
+          "url": "https://feng.ifeng.com/c/8zLFTM9ABLP",
+          "role": "secondary"
+        }
+      ],
+      "id": "2027-01-02-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/evening-04.webp",
+        "alt": "宝安湾区大广场新质影像大会舞台及大屏",
+        "credit": "香港商报现场报道配图",
+        "sourcePage": "https://www.hkcd.com/hkcdweb/content/2027/01/02/content_8793571.html",
+        "retrievedFrom": "https://img.hkcd.com/userfiles/20270102/1798882409676170.jpg",
+        "retrievedAt": "2027-01-02T20:09:55+08:00"
+      }
+    },
+    {
+      "region": "海外",
+      "kickerEn": "SYNTHETIC ACTORS",
+      "headline": "加州AI广告合成表演者披露义务正式生效，电影游戏宣传保留例外",
+      "standfirst": "品牌商业广告的生成角色必须更清晰地向受众说明其性质。",
+      "paragraphs": [
+        "2027年1月1日起，加州SB1050要求在商业广告中突出使用逼真合成表演者、并使广告发布的主体作出清楚明显的披露。法案2026年9月签署，这次是实施日期，不是新通过。对分发平台的特定义务与法院命令有关。",
+        "法规的合成表演者定义针对不能识别为具体自然人的生成形象或声音。若影片、剧集、纪录片或游戏广告中的生成表演与原作品用法一致，或者生成AI仅用于翻译及辅助无障碍功能，可存在法定例外。州长在SAG-AFTRA总部签署该法时解释了消费者透明度的目标。"
+      ],
+      "whyItMatters": "这对接商业广告的AI导演尤其重要：不仅要做图像授权，还要按具体媒介为广告交付方准备明确的披露内容。",
+      "figures": [
+        "SB1050；2026年9月16日签署；2027年1月1日生效。"
+      ],
+      "caveats": [
+        "不是所有AI影像都需按这部法律标识；真人数字复制另有规定，具体适用需查法条。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "当地1月1日生效（9月签署是历史事件），未核实具体生效钟点。",
+      "sources": [
+        {
+          "name": "加州立法信息法案文本",
+          "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1050",
+          "role": "primary"
+        },
+        {
+          "name": "加州州长办公室",
+          "url": "https://www.gov.ca.gov/2026/09/16/governor-newsom-signs-new-law-to-protect-workers-require-disclosures-on-ai-generated-advertising/",
+          "role": "secondary"
+        },
+        {
+          "name": "SAG-AFTRA工会说明",
+          "url": "https://www.sagaftra.org/california-law-now-requires-disclosure-ai-generated-performances-advertising",
+          "role": "secondary"
+        },
+        {
+          "name": "Morgan Lewis法律解读",
+          "url": "https://www.morganlewis.com/pubs/2026/10/california-requires-disclosures-for-ai-generated-performers-in-advertising",
+          "role": "secondary"
+        },
+        {
+          "name": "FOX 11元旦新法报道",
+          "url": "https://www.foxla.com/news/new-california-laws-jan-1-2027",
+          "role": "secondary"
+        }
+      ],
+      "tier": "send",
+      "id": "2027-01-02-evening-05",
+      "rank": 5,
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/evening-05.webp",
+        "alt": "资料图｜2026年9月16日州长在SAG-AFTRA总部签署SB1050",
+        "credit": "加州州长办公室｜法案签署现场",
+        "sourcePage": "https://www.gov.ca.gov/2026/09/16/governor-newsom-signs-new-law-to-protect-workers-require-disclosures-on-ai-generated-advertising/",
+        "retrievedFrom": "https://www.gov.ca.gov/wp-content/uploads/2026/09/file-1280x854.jpg",
+        "retrievedAt": "2027-01-01T20:05:08+08:00"
+      }
+    },
+    {
+      "region": "海外",
+      "kickerEn": "INTERACTIVE MEDIA",
+      "headline": "OpenAI员工公开《STILL》试玩入口，手电筒让凝固世界局部恢复时间",
+      "standfirst": "电影式凝固时间被转化为观众可操作的实时空间规则。",
+      "paragraphs": [
+        "12月31日，OpenAI员工Justin Ankrom公开名为STILL的演示，1月1日凌晨又放出浏览器试玩入口。玩家通过手电筒控制照亮区域的时间流速，而未照亮的环境近乎冻结；这种设计使光不再只负责照明，还决定液体、火焰和物理物体如何变化。",
+        "作者表示使用Astra 6.3构建了C++引擎和GPU物理模拟，并报告最高千万水粒子等技术指标。本报核实到公开试玩入口与作者配图，独立游戏媒体亦将其定位为技术演示，而不是已经具备完整剧情、关卡的商业游戏。"
+      ],
+      "whyItMatters": "对互动电影而言，观众手里的光束可以成为叙事剪辑工具：同一个场景用交互决定哪些动作正在发生，而不是仅通过预渲染镜头播放。",
+      "figures": [
+        "12月31日11:17发布演示；1月1日01:28发布试玩链接。"
+      ],
+      "caveats": [
+        "引擎规模、性能和粒子数字为作者自述；未独立验证硬件指标，不是OpenAI官方游戏产品。"
+      ],
+      "publishedAt": "2027-01-01T01:28:24+08:00",
+      "publishedAtNote": "作者原帖ID时间换算为北京时间；该时刻为新增试玩入口。",
+      "sources": [
+        {
+          "name": "Justin Ankrom试玩入口原帖",
+          "url": "https://x.com/jankrom123/status/2138688738876436634",
+          "role": "primary"
+        },
+        {
+          "name": "作者最初演示",
+          "url": "https://x.com/jankrom123/status/2138474705061310571",
+          "role": "secondary"
+        },
+        {
+          "name": "作者可玩页面",
+          "url": "https://jankrom-games.openai.chatgpt.site/Still",
+          "role": "secondary"
+        },
+        {
+          "name": "Inven Global独立报道",
+          "url": "https://www.invenglobal.com/articles/30687/empower-game-devs-not-replace-them-openai-employee-shares-astra-63-flashlight-game",
+          "role": "secondary"
+        },
+        {
+          "name": "Three.js案例索引",
+          "url": "https://threejs.cc/en/item/still-gpt-6-3-astra/",
+          "role": "secondary"
+        }
+      ],
+      "tier": "send",
+      "id": "2027-01-02-evening-06",
+      "rank": 6,
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/evening-06.webp",
+        "alt": "《STILL》作者发布的官方游戏封面",
+        "credit": "Justin Ankrom｜作品页面封面",
+        "sourcePage": "https://jankrom-games.openai.chatgpt.site/Still",
+        "retrievedFrom": "https://jankrom-games.openai.chatgpt.site/library/still.webp",
+        "retrievedAt": "2027-01-01T20:05:08+08:00"
+      }
+    },
+    {
+      "region": "国内",
+      "kickerEn": "AI SERIES",
+      "headline": "《守庙人》元旦台网亮相，爱奇艺列出全68集，九处山西古建融入玄幻漫剧",
+      "standfirst": "古建筑不再只是旅游宣传背景，而被改造为连续剧叙事的核心空间。",
+      "paragraphs": [
+        "1月1日上午，上影元官方账号确认联合出品的东方玄幻AI漫剧《守庙人》第一季开播，爱奇艺及奇异果TV率先上线，山西卫视此前明确台网联播计划。山西文旅公开的先导内容把永安寺、小西天等九处国宝级古建筑作为创作参考。",
+        "本报进一步核对爱奇艺正片专辑，平台显示第一季68集全，皓川、王璟执导。作品将古寺与寻印过程结合在连续故事中，以角色的选择与地方文化构成场景，而不仅是文旅景点展示。山西卫视发布当日开播海报。"
+      ],
+      "whyItMatters": "地方文化IP可以围绕建筑和故事机制生产连续内容，为古建题材从短视频“打卡”延伸到剧集提供具体案例。",
+      "figures": [
+        "第一季68集（爱奇艺专辑）；九处山西古建为创作参考。"
+      ],
+      "caveats": [
+        "平台专辑年份标2026，1月1日为出品方明确开播节点；未核实电视收视与成本。"
+      ],
+      "publishedAt": "2027-01-01T09:45:00+08:00",
+      "publishedAtNote": "上影元1月1日09:45官方确认已开播；山西卫视09:23同步传播。",
+      "sources": [
+        {
+          "name": "联合出品方上影元官方微博",
+          "url": "https://www.sina.cn/media/7839398465",
+          "role": "primary"
+        },
+        {
+          "name": "山西卫视官方账号",
+          "url": "https://kandian.sina.cn/article_1981653361_761da17104001xbbv.html",
+          "role": "secondary"
+        },
+        {
+          "name": "山西文旅先导短片",
+          "url": "https://jingxuan.douyin.com/m/video/7719730159946911011",
+          "role": "secondary"
+        },
+        {
+          "name": "爱奇艺68集正片专辑",
+          "url": "https://www.iqiyi.com/a_1aebij5l2h1.html",
+          "role": "secondary"
+        }
+      ],
+      "tier": "alternate",
+      "id": "2027-01-02-evening-07",
+      "rank": 7,
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/evening-07.webp",
+        "alt": "《守庙人》第一季正式上线海报",
+        "credit": "山西卫视｜爱奇艺、奇异果TV官方开播海报",
+        "sourcePage": "https://kandian.sina.cn/article_1981653361_761da17104001xbbv.html",
+        "retrievedFrom": "https://n.sinaimg.cn/sinakd/sni/600/w1080h1920/20270101/1aaa-5ba5ad43706e241108e1e984a42200e1.jpg",
+        "retrievedAt": "2027-01-01T20:05:08+08:00"
+      }
+    },
+    {
+      "region": "海外",
+      "kickerEn": "PERFORMER RIGHTS",
+      "headline": "英国Equity与PACT三年影视协议起用，演员扫描须提前48小时通知",
+      "standfirst": "真人数字替身的制作、使用与报酬开始纳入集体影视工作合同。",
+      "paragraphs": [
+        "英国表演者工会Equity与影视制片方联盟PACT于2026年12月公布通过新协议，适用于2027年1月1日起编制预算的项目，期限三年。近8000名会员取得投票资格，投票率66%，参与投票者98%支持；特技演员另有协议。",
+        "新协议规定演员扫描提前48小时获知，并就数字替身的制作和使用获得报酬，也对合成演员和第三方AI训练数据交易设置保障。与此同时，5000万英镑以上预算的电影费用提高24%，电视剧最低聘用费用提高9%。"
+      ],
+      "whyItMatters": "英国制作团队的数字表演成本不能只预算模型推理，也要将演员同意、扫描与二次使用安排明确列入合同。",
+      "figures": [
+        "48小时扫描通知；协议3年；98%赞成（有效投票口径）。"
+      ],
+      "caveats": [
+        "仅适用于该集体协议覆盖的项目，并非所有英国影视项目统一法律；投票发生于12月，1月为适用节点。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "当地1月1日起制订预算的项目适用，未公布具体时刻。",
+      "sources": [
+        {
+          "name": "Equity工会协议公布",
+          "url": "https://www.equity.org.uk/news/2026/performers-98-backing-for-new-tv-and-film-agreement",
+          "role": "primary"
+        }
+      ],
+      "id": "2027-01-02-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/evening-08.webp",
+        "alt": "资料图｜英国Equity成员持赞成投票牌",
+        "credit": "Equity工会官方照片，2026年12月协议公告",
+        "sourcePage": "https://www.equity.org.uk/news/2026/performers-98-backing-for-new-tv-and-film-agreement",
+        "retrievedFrom": "https://www.equity.org.uk/media/apfds35p/pact-legends.png?format=webp&quality=85&width=1800",
+        "retrievedAt": "2027-01-02T20:09:55+08:00"
+      }
+    },
+    {
+      "region": "海外",
+      "kickerEn": "INDEPENDENT FEATURE",
+      "headline": "伦敦独立AI电影工作室推出107分钟奇幻续作，单人长片进入系列发行",
+      "standfirst": "从短片演示扩展到连续长片，是独立生成影像的另一种发行模式。",
+      "paragraphs": [
+        "英国Epic AI Films官网的系列条目列出1月1日发布的新作《Lord of Souls: Night of the Dead》，片长107分钟。创办人Alex Petrisor在官网介绍以个人完成长片创意、生成和剪辑的制作方式，独立影像索引Latent Matinee也记录该作。",
+        "工作室披露其主YouTube频道截至12月27日累计约1.101亿播放、31.8万订阅，并表示长期提供长片与系列内容。数字属于整个频道而非这部影片，不能作为本片首日流量。官网列出的影片和赞助工具信息也不能全部归于这部新作。"
+      ],
+      "whyItMatters": "生成影片能否成为连续经营的内容品牌，与单部电影的叙事质量、持续发布和观众回访有关。",
+      "figures": [
+        "107分钟；31.8万频道订阅、1.101亿频道累计播放（官网截至2026年12月27日）。"
+      ],
+      "caveats": [
+        "片长和上线日依据工作室条目及独立记录；未获得该片原生YouTube播放统计或完整预算，工具未单独披露。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "官网系列标注2027年1月1日发布，具体钟点未披露。",
+      "sources": [
+        {
+          "name": "Epic AI Films工作室",
+          "url": "https://epicaifilms.com/?film=age-of-dragons-part-1",
+          "role": "primary"
+        },
+        {
+          "name": "作者影片原始入口",
+          "url": "https://www.youtube.com/watch?v=F-ggt0YFb_0",
+          "role": "secondary"
+        },
+        {
+          "name": "Latent Matinee独立作品记录",
+          "url": "https://latentmatinee.com/films/lord-of-souls-night-of-the-dead/",
+          "role": "secondary"
+        }
+      ],
+      "id": "2027-01-02-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/evening-09.webp",
+        "alt": "《Lord of Souls: Night of the Dead》片名与角色场景",
+        "credit": "Epic AI Films官方YouTube影片封面",
+        "sourcePage": "https://www.youtube.com/watch?v=F-ggt0YFb_0",
+        "retrievedFrom": "https://i.ytimg.com/vi/F-ggt0YFb_0/hqdefault.jpg",
+        "retrievedAt": "2027-01-02T20:09:55+08:00"
+      }
+    },
+    {
+      "region": "海外",
+      "kickerEn": "AI ANIMATION",
+      "headline": "Planet Classroom上线第二部原创AI动画，真实宠物成为虚拟角色参考",
+      "standfirst": "非营利教育发行渠道试验AI原创叙事与具有真实生活来源的角色设计。",
+      "paragraphs": [
+        "1月1日，美国Planet Classroom发布导演Kaylee Cordray编导的动画《CAT HEAVEN》，作为其DREAM//MADE原创影像项目的第二部作品。创作者以自己真实饲养的两只猫为角色灵感，以Google Flow调用Veo等工具制作动画；影片通过两只猫与机器人之间的冲突表现宠物本能和机械规则的反差。",
+        "同日机构宣布1月免费片单共10部作品，其中6部首映、4部返场。这个数字涵盖多类型教育影片，并非全部由AI生成。其发行方式为公开的线上内容供观众观看，和院线票房或付费平台模式不同。"
+      ],
+      "whyItMatters": "现实中的动物性格可以成为生成角色的表演依据；非商业教育发行也提供了影片被观众接触的出口。",
+      "figures": [
+        "DREAM//MADE第2部；1月片单10部，其中6部首映。"
+      ],
+      "caveats": [
+        "制作方法为发行方自述；未独立核实成本、观众规模和训练素材授权。"
+      ],
+      "publishedAt": "2027-01-01T16:00:00+08:00",
+      "publishedAtNote": "发行方1月1日03:00 ET新闻稿换算为北京时间16:00。",
+      "sources": [
+        {
+          "name": "Planet Classroom官方新闻稿",
+          "url": "https://www.prnewswire.com/news-releases/cat-heaven-two-cat-sisters-take-on-robots-in-a-hilarious-new-animated-adventure-premiering-january-1-302977203.html",
+          "role": "primary"
+        },
+        {
+          "name": "影片官方入口",
+          "url": "https://youtu.be/P9AwMNspjMQ",
+          "role": "secondary"
+        },
+        {
+          "name": "Planet Classroom官方月度片单",
+          "url": "https://www.prnewswire.com/news-releases/new-year-new-stories-planet-classroom-kicks-off-2027-with-10-must-watch-films-on-ai-climate-change-creativity-and-human-courage-302977214.html",
+          "role": "secondary"
+        }
+      ],
+      "id": "2027-01-02-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/evening-10.webp",
+        "alt": "两只猫与CAT HEAVEN片名的影片官方封面",
+        "credit": "Planet Classroom官方YouTube缩略图",
+        "sourcePage": "https://youtu.be/P9AwMNspjMQ",
+        "retrievedFrom": "https://i.ytimg.com/vi/P9AwMNspjMQ/hqdefault.jpg",
+        "retrievedAt": "2027-01-02T20:09:55+08:00"
+      }
+    }
+  ]
+}
