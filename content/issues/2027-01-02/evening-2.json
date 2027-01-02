@@ -1,0 +1,430 @@
+{
+  "issueDate": "2027-01-02",
+  "edition": "evening",
+  "sequence": 2,
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2027-01-02T20:35:00+08:00",
+  "retrievedThrough": "2027-01-02T20:35:00+08:00",
+  "slot": "20:00",
+  "slotNote": "北京时间20:00档，实际截稿约20:35。当天已有电影晚报第一期，本期另发第二期，不覆盖第一期。",
+  "title": "AI电影与视频速报",
+  "editorsNote": "本期10条，覆盖跨年AI节目的获奖名单、婚礼现场的AI司仪视频、院线AI神话片首次亮相、电视AI非遗短片，以及新的AI电影节与独立长片。已在此前聊天速报写过、且没有新动作的事件不重复。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2027-01-02-2-evening-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "AI GALA",
+      "headline": "爱奇艺纳逗Pro公布跨年AI创作征集TOP10，《木兰》《一碗拉面》等入选",
+      "standfirst": "跨年晚会播出之后，官方把数百位投稿里的十部获奖作品单独列了出来。",
+      "paragraphs": [
+        "1月1日15时，爱奇艺纳逗Pro公布「我要上跨年」AI创作征集活动的TOP10获奖名单，并写明排名不分先后。官方称活动收到数百位作者投稿。入选作品包括帧域科技的《木兰》、薛学周的《一碗拉面》、包包的潮汕方言歌舞喜剧《大吉大吉去哪里》等。",
+        "这是12月31日20时播出的爱奇艺跨年晚会之后的新公布。前一晚的节目由爱奇艺播出、安徽卫视转播，主持人、演员和观众均为AI形象，随后登上热搜。获奖名单把这场晚会和普通创作者的作品对应起来。"
+      ],
+      "whyItMatters": "观众已经看过这场全AI跨年晚会。名单说明哪些创作者的作品真正进入了电视节目，而不只是平台上的一次征集。",
+      "figures": [
+        "TOP10，排名不分先后；官方称收到数百位作者投稿。"
+      ],
+      "caveats": [
+        "名单由纳逗Pro公布。未公布各作品的播放量、奖金和完整评审标准。"
+      ],
+      "publishedAt": "2027-01-01T15:00:00+08:00",
+      "publishedAtNote": "纳逗Pro官方页面标注2027-01-01 15:00。",
+      "sources": [
+        {
+          "name": "纳逗Pro官方获奖名单",
+          "url": "https://nadoupro.iqiyi.com/blog/wechat-iqiyi-nadoupro-new-years-eve-ai-contest-winners-wx-518210",
+          "role": "primary"
+        },
+        {
+          "name": "纳逗Pro官方创作者介绍",
+          "url": "https://nadoupro.iqiyi.com/blog/wechat-nadoupro-stage-ordinary-creators-wx-514452",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/evening-2-01.webp",
+        "alt": "纳逗Pro介绍普通创作者参与跨年节目的官方海报",
+        "credit": "爱奇艺纳逗Pro｜官方创作者海报",
+        "sourcePage": "https://nadoupro.iqiyi.com/blog/wechat-nadoupro-stage-ordinary-creators-wx-514452",
+        "retrievedFrom": "https://cdn-oss.inter.71edge.com/cdn/oss/bj/nadouhub-oss-cdn/88afdcfc3ac4409fbd8bb965c1d416381798723212843.png",
+        "retrievedAt": "2027-01-02T20:35:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-02-2-evening-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "AI HOST",
+      "headline": "吉林、天津、成都等地婚礼改用豆包预录视频串场，有新人省下约2000元司仪费",
+      "standfirst": "酒店大屏播放提前生成的豆包卡通视频，代替真人主持念流程。",
+      "paragraphs": [
+        "动察Beating 1月2日13:17报道，吉林、天津、成都等地接连出现不用真人司仪、改由字节跳动旗下AI助手豆包主持或暖场的婚礼，多段现场视频在社交平台传播。2026年12月底，吉林一场婚礼的台上没有真人主持人，酒店大屏播放提前生成的豆包卡通视频：穿西装的豆包手持手卡报幕，结尾举杯宣布礼成。现场宾客说，仪式约30分钟，省下当地约2000元司仪费。",
+        "报道还提到，2026年10月成都一场婚礼用豆包录制开场暖场，11月天津一场婚宴也在大屏播放豆包卡通视频。婚庆市场真人司仪一般1000元至3000元起步。一名自称从业10年、单场收费1980元的主持人留言称「笑不出来了」。职业司仪则指出，预录视频能替掉固定串场，遇到突发状况和临场控场仍难替代真人。"
+      ],
+      "whyItMatters": "AI视频已经从平台内容进入婚礼这种线下仪式，并且直接碰到主持费用。普通人能感到省钱，从业者感到被替代。",
+      "figures": [
+        "吉林案例省下约2000元；真人司仪一般1000元至3000元起步；十年司仪自述单场1980元。"
+      ],
+      "caveats": [
+        "案例来自媒体对现场视频和当事人说法的整理。这批AI司仪是预录生成，不是现场实时主持。"
+      ],
+      "publishedAt": "2027-01-02T13:17:00+08:00",
+      "publishedAtNote": "动察Beating页面时间2027-01-02 13:17。",
+      "sources": [
+        {
+          "name": "动察Beating",
+          "url": "https://www.theblockbeats.info/flash/385776",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/evening-2-02.webp",
+        "alt": "动察Beating配图：婚礼大屏播放豆包卡通司仪视频",
+        "credit": "动察Beating｜婚礼大屏上的豆包司仪画面",
+        "sourcePage": "https://www.theblockbeats.info/flash/385776",
+        "retrievedFrom": "https://image.blockbeats.cn/file_v6/20270102/820ecba9-094b-49b6-894c-09494ca71803.png",
+        "retrievedAt": "2027-01-02T20:35:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-02-2-evening-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "HANUMAN",
+      "headline": "印度生成式AI神话片《Chiranjeevi Hanuman: The Eternal》在阿约提亚公布首次亮相，定档2月5日院线",
+      "standfirst": "片方把首次亮相放在元旦的阿约提亚大祭仪式上，而不是常规预告投放。",
+      "paragraphs": [
+        "Bollywood Hungama 1月1日16:00（印度标准时间，北京时间18:30）报道，元旦当天，阿约提亚的Maha Aarti仪式上播放了影片《Chiranjeevi Hanuman: The Eternal》的特别版Hanuman Chalisa，片方同时公布Lord Hanuman的首次亮相Pratham Darshan。影片定于2027年2月5日院线上映。",
+        "Variety 2025年10月曾报道，这部印地语影片被片方称为印度最早一批使用生成式AI制作的院线电影之一，导演为Rajesh Mapuskar，由Abundantia Entertainment与Collective Media Network的Historyverse出品。Hungama此次报道写的是首次亮相和上映日，没有重新说明AI制作比例。"
+      ],
+      "whyItMatters": "一部被定位为生成式AI院线片的神话电影，开始用宗教仪式和明确档期面对普通观众，而不只停留在技术展示。",
+      "figures": [
+        "首次亮相：2027年1月1日；院线定档：2027年2月5日。"
+      ],
+      "caveats": [
+        "「印度最早一批生成式AI院线电影之一」来自Variety 2025年的报道，不是1月1日Hungama稿的新表述。AI在成片中的具体比例未见此次公布。"
+      ],
+      "publishedAt": "2027-01-01T18:30:00+08:00",
+      "publishedAtNote": "Bollywood Hungama 2027-01-01 16:00 IST，换算为北京时间18:30。",
+      "sources": [
+        {
+          "name": "Bollywood Hungama",
+          "url": "https://www.bollywoodhungama.com/news/features/ayodhyas-maha-aarti-comes-alive-with-special-hanuman-chalisa-from-chiranjeevi-hanuman-the-eternal-makers-unveil-pratham-darshan/",
+          "role": "primary"
+        },
+        {
+          "name": "Variety 2025年报道",
+          "url": "https://variety.com/2025/film/news/ai-hanuman-film-rajesh-mapuskar-director-1236551442/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/evening-2-03.webp",
+        "alt": "Bollywood Hungama报道配图，Hanuman首次亮相画面",
+        "credit": "Bollywood Hungama｜《Chiranjeevi Hanuman: The Eternal》首次亮相画面",
+        "sourcePage": "https://www.bollywoodhungama.com/news/features/ayodhyas-maha-aarti-comes-alive-with-special-hanuman-chalisa-from-chiranjeevi-hanuman-the-eternal-makers-unveil-pratham-darshan/",
+        "retrievedFrom": "https://stat5.bollywoodhungama.in/wp-content/uploads/2027/01/WhatsApp-Image-2027-01-01-at-1.51.45-PM.jpeg",
+        "retrievedAt": "2027-01-02T20:35:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-02-2-evening-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "CCTV",
+      "headline": "扬子晚报：央视跨年AI短片《非遗山河图》由南京一家「一人公司」制作，融汇46项非遗",
+      "standfirst": "跨年播出之后，1月2日的文化报道补充了这部短片的制作主体。",
+      "paragraphs": [
+        "扬子晚报所属紫牛新闻1月2日16:10刊发评论，回顾各大卫视跨年舞台上的非遗节目。文中写到，南京一家「一人公司」制作的AI短片《非遗山河图》，让传统纹样在数字光影中活起来，并以科技为笔、非遗为脉，融汇46项非遗。",
+        "央视节目官网此前已发布《启航2027》跨年晚会中的《非遗山河图》。这部短片与爱奇艺制作、安徽卫视转播的全AI跨年晚会不是同一台节目。"
+      ],
+      "whyItMatters": "小型制作团队的AI短片进入央视跨年时段，说明电视晚会开始给生成影像留出节目位置。",
+      "figures": [
+        "46项非遗（扬子晚报报道）。"
+      ],
+      "caveats": [
+        "「一人公司」是报道口径，不代表全部制作工作由一人完成。评论未给出成本、收视和完整职员表。"
+      ],
+      "publishedAt": "2027-01-02T16:10:00+08:00",
+      "publishedAtNote": "扬子晚报页面时间2027-01-02 16:10。节目在12月31日跨年晚会播出。",
+      "sources": [
+        {
+          "name": "扬子晚报 / 紫牛新闻",
+          "url": "https://www.yzwb.net/news/wy/202701/t20270102_428673.html",
+          "role": "primary"
+        },
+        {
+          "name": "央视官方节目视频",
+          "url": "https://www.youtube.com/watch?v=V4KpBT_9WTs",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/evening-2-04.webp",
+        "alt": "央视《非遗山河图》节目画面",
+        "credit": "央视官方视频缩略图（节目画面）",
+        "sourcePage": "https://www.youtube.com/watch?v=V4KpBT_9WTs",
+        "retrievedFrom": "https://i.ytimg.com/vi/V4KpBT_9WTs/hqdefault.jpg",
+        "retrievedAt": "2027-01-02T20:35:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-02-2-evening-05",
+      "rank": 5,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "JEJU",
+      "headline": "首届济州AI国际电影奖将于1月18日至19日举行，表演奖只授予真人出演的演员",
+      "standfirst": "组委会1月2日介绍，实拍加AI视效与以AI为主的影片放在同一竞赛单元。",
+      "paragraphs": [
+        "韩国Financial News 1月2日12:49报道，首届Jeju AI International Cinema Awards将于1月18日至19日在济州举行，把当地电影制作培训、国内外AI电影竞赛和影院放映连在一起。组委会当天表示，在实拍画面上使用AI视觉效果的影片，和主要由AI制作的影片，在同一个竞赛单元评审。",
+        "济州汉拿大学相关项目将在1月3日至19日开设AI电影创作课程，并为每组提供制作平台和最高80万韩元拍摄费用。报道称，表演奖只授予真人出演的演员；合成某人的面孔或声音须事先取得同意，并须披露使用了哪些AI工具、用在哪些场景。官网写明出片形式和长度不限，不收入场费，报名截止1月15日。"
+      ],
+      "whyItMatters": "新的AI电影奖开始把训练、拍摄地和评审规则放在一起，并对真人表演和肖像同意单独设限。",
+      "figures": [
+        "1月18日至19日举行；报名截止1月15日；学生团队拍摄费用最高80万韩元。"
+      ],
+      "caveats": [
+        "奖项尚未评出。培训费用和规则以组委会后续公布为准。"
+      ],
+      "publishedAt": "2027-01-02T12:49:00+08:00",
+      "publishedAtNote": "Financial News标注Input 2027-01-02 12:49:56，按韩国时间即北京时间。",
+      "sources": [
+        {
+          "name": "Financial News",
+          "url": "https://en.fnnews.com/news/202701021246323226",
+          "role": "primary"
+        },
+        {
+          "name": "济州AI国际电影奖官网",
+          "url": "https://www.jejuaicinemaawards.kr/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/evening-2-05.webp",
+        "alt": "首届济州AI国际电影奖官方海报",
+        "credit": "Financial News报道配图，济州AI国际电影奖官方海报",
+        "sourcePage": "https://en.fnnews.com/news/202701021246323226",
+        "retrievedFrom": "https://image.fnnews.com/resource/media/image/2027/01/02/202701021247394577_l.jpg",
+        "retrievedAt": "2027-01-02T20:35:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-02-2-evening-06",
+      "rank": 6,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "AUCKLAND",
+      "headline": "奥克兰将办首届AI电影节，5000新西兰元大奖引发争议，前Pixar艺术总监任评审",
+      "standfirst": "电影节定于4月17日至18日，规则要求生成式AI发挥实质作用，但创作主导仍须是人。",
+      "paragraphs": [
+        "NZ Herald 1月2日报道，首届AI Film Festival New Zealand将于4月17日至18日在奥克兰举行，AI制作的电影可角逐5000新西兰元大奖。曾参与《Finding Nemo》《The Incredibles》《WALL·E》的前Pixar艺术总监Anthony Christov将带领国际评审团。",
+        "发起人Samantha Zhang说，电影节希望让没有传统技能或资源的人也能把故事做成影片，并计划从2月起继续办工作坊。参赛规则要求生成式AI在制作中发挥实质作用，但创作方向和作者身份仍须属于人；未经同意不得使用真人肖像或声音，也不得擅自复制受版权保护的角色。报道称，电影节已在Reddit上受到嘲讽，也有人认为专门给AI影片一个出口并没有问题。"
+      ],
+      "whyItMatters": "AI电影节开始进入更多城市，同时立刻碰到一个公共问题：AI影片该不该有自己的奖项和评审。",
+      "figures": [
+        "大奖5000新西兰元；举办日期4月17日至18日。"
+      ],
+      "caveats": [
+        "奖金单位按报道为新西兰元。争议来自报道引用的Reddit评论，不是系统调查。"
+      ],
+      "publishedAt": "2027-01-02T03:20:00+13:00",
+      "publishedAtNote": "NZ Herald标注2 Jan, 2027 03:20 AM，按新西兰夏令时，约为北京时间1月1日22:20。",
+      "sources": [
+        {
+          "name": "NZ Herald",
+          "url": "https://www.nzherald.co.nz/nz/ai-film-festival-new-zealand-offers-5000-prize-for-ai-made-films/PKX7YTH3FVEPTD75UIVFOOIDTY/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/evening-2-06.webp",
+        "alt": "AI Film Festival New Zealand官方标志",
+        "credit": "NZ Herald报道配图，图片来源 AI Film Festival New Zealand",
+        "sourcePage": "https://www.nzherald.co.nz/nz/ai-film-festival-new-zealand-offers-5000-prize-for-ai-made-films/PKX7YTH3FVEPTD75UIVFOOIDTY/",
+        "retrievedFrom": "https://cloudfront-ap-southeast-2.images.arcpublishing.com/nzme/YVZKMPHQ2VCQHIGJXGL2MNKKKM.jpg",
+        "retrievedAt": "2027-01-02T20:35:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-02-2-evening-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "EPIC AI FILMS",
+      "headline": "伦敦Epic AI Films上线107分钟奇幻续作《Lord of Souls: Night of the Dead》",
+      "standfirst": "独立影像索引记录这部续作于1月1日发布，片长1小时47分钟。",
+      "paragraphs": [
+        "独立影像索引Latent Matinee在1月2日更新的条目中写道，Epic AI Films的《Lord of Souls: Night of the Dead》片长107分钟，于2027年1月1日发布，是《The Hunt for the One Soul》之后的第二部。故事写Kira带着孩子逃离，北方城墙上的守军面对亡者军队。",
+        "工作室官网介绍，创办人Alex Petrisor独自完成长片的写作、导演和剪辑。官网列出主频道截至2026年12月27日约1.101亿次播放、31.8万订阅。这些是整个频道的数字，不是这部续作的首日播放。"
+      ],
+      "whyItMatters": "单人制作的AI长片已经做成系列续作，能否持续被观看，要看故事和发布节奏，而不只看单条样片。",
+      "figures": [
+        "107分钟；1月1日发布；频道累计约1.101亿播放、31.8万订阅（截至2026年12月27日）。"
+      ],
+      "caveats": [
+        "上线日和片长依据独立索引及工作室公开介绍。未取得该片单独的播放统计，发布页未列出所用工具。"
+      ],
+      "publishedAt": "2027-01-01T00:00:00+08:00",
+      "publishedAtNote": "独立索引写明2027年1月1日发布，未给出具体钟点。索引更新于1月2日。",
+      "sources": [
+        {
+          "name": "Latent Matinee作品记录",
+          "url": "https://latentmatinee.com/films/lord-of-souls-night-of-the-dead/",
+          "role": "primary"
+        },
+        {
+          "name": "Epic AI Films官网",
+          "url": "https://epicaifilms.com/",
+          "role": "secondary"
+        },
+        {
+          "name": "影片YouTube入口",
+          "url": "https://www.youtube.com/watch?v=F-ggt0YFb_0",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/evening-2-07.webp",
+        "alt": "《Lord of Souls: Night of the Dead》官方封面",
+        "credit": "Epic AI Films官方YouTube影片封面",
+        "sourcePage": "https://www.youtube.com/watch?v=F-ggt0YFb_0",
+        "retrievedFrom": "https://i.ytimg.com/vi/F-ggt0YFb_0/hqdefault.jpg",
+        "retrievedAt": "2027-01-02T20:35:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-02-2-evening-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "BAOAN",
+      "headline": "深圳宝安发布新质影像十大标志性应用场景，28米异形屏展演1月2日起对公众开放",
+      "standfirst": "大会把影像产业从设备制造延伸到AI内容创作和城市传播，但展演作品并不都是生成式影片。",
+      "paragraphs": [
+        "香港商报1月2日17:30报道，1月1日，2027新质影像产业生态大会暨第二届深圳（宝安）新质影像产业创新应用大会在宝安湾区大广场举行。大会发布《新质影像十大标志性应用场景》，启动「新质影像产业生态合作平台」和宝安区第二届新质影像大赛。",
+        "报道称，宝安已集聚新质影像产业链企业315家，产业方向包括智能素材处理、AI内容创作和城市文化对外传播。当晚的「潮启Imaging X」展演以高28米的异形LED屏幕为载体，展示来自42个国家、170余个国际团队的作品，并定于1月2日至4日对公众开放。"
+      ],
+      "whyItMatters": "影像作品的出口不只在手机和院线，城市大屏和场景征集也可能成为创作委托的去处。",
+      "figures": [
+        "十大应用场景；产业链企业315家；28米异形屏；42个国家、170余个团队。"
+      ],
+      "caveats": [
+        "参展团队不等于AI电影团队，展演不是全部生成式作品。报道未给出已成交的采购金额。"
+      ],
+      "publishedAt": "2027-01-02T17:30:00+08:00",
+      "publishedAtNote": "香港商报页面时间2027-01-02 17:30:56。大会在1月1日举行。",
+      "sources": [
+        {
+          "name": "香港商报",
+          "url": "https://www.hkcd.com/hkcdweb/content/2027/01/02/content_8793571.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/evening-2-08.webp",
+        "alt": "宝安新质影像大会现场大屏",
+        "credit": "香港商报现场报道配图",
+        "sourcePage": "https://www.hkcd.com/hkcdweb/content/2027/01/02/content_8793571.html",
+        "retrievedFrom": "https://img.hkcd.com/userfiles/20270102/1798882409676170.jpg",
+        "retrievedAt": "2027-01-02T20:35:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-02-2-evening-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "CAT HEAVEN",
+      "headline": "Planet Classroom上线AI动画《CAT HEAVEN》，导演以自己养的两只猫为角色原型",
+      "standfirst": "这是其DREAM//MADE原创影像项目的第二部，用Google Veo和Flow制作。",
+      "paragraphs": [
+        "Planet Classroom 1月1日03:00（美国东部时间，北京时间16:00）发布新闻稿，宣布导演Kaylee Cordray编剧并执导的动画短片《CAT HEAVEN》当日上线。影片是Planet Classroom旗下DREAM//MADE的第二部原创作品，使用Google Veo through Flow制作，配乐来自Suno。",
+        "故事写两只猫姐妹Olivia和Nala进入猫咪天堂，却遇到制定规则的机器人管理者。新闻稿称，Cordray以自己饲养的两只猫为角色原型，并保留它们一谨慎、一莽撞的性格差异。"
+      ],
+      "whyItMatters": "真实动物的性格被当作生成角色的表演依据。这是创作者发行，不是院线或平台采购事件。",
+      "figures": [
+        "DREAM//MADE第2部；新闻稿发布时间1月1日03:00 ET。"
+      ],
+      "caveats": [
+        "制作方法和角色来源为发行方自述。未公布成本、观看量和素材授权细节。"
+      ],
+      "publishedAt": "2027-01-01T16:00:00+08:00",
+      "publishedAtNote": "PR Newswire标注Jan 01, 2027, 03:00 ET，换算为北京时间16:00。",
+      "sources": [
+        {
+          "name": "Planet Classroom新闻稿",
+          "url": "https://www.prnewswire.com/news-releases/cat-heaven-two-cat-sisters-take-on-robots-in-a-hilarious-new-animated-adventure-premiering-january-1-302977203.html",
+          "role": "primary"
+        },
+        {
+          "name": "影片官方入口",
+          "url": "https://youtu.be/P9AwMNspjMQ",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/evening-2-09.webp",
+        "alt": "《CAT HEAVEN》官方海报，两只猫",
+        "credit": "Planet Classroom官方YouTube缩略图",
+        "sourcePage": "https://youtu.be/P9AwMNspjMQ",
+        "retrievedFrom": "https://i.ytimg.com/vi/P9AwMNspjMQ/hqdefault.jpg",
+        "retrievedAt": "2027-01-02T20:35:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-02-2-evening-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "SHORT DRAMA",
+      "headline": "端传媒刊发AI短剧从业者自述：治理之后，故事为什么越拍越像",
+      "standfirst": "文章以一家短剧公司内容负责人的第一人称，记录12月专项治理前后的调整。",
+      "paragraphs": [
+        "端传媒1月2日07:00刊发《短剧越拍越快，故事越来越像：一个AI短剧从业者的2026》。作者是中国一家短剧公司的内容生产负责人，从真人实拍短剧转到AI短剧。文章回顾2026年12月1日国家广播电视总局召开微短剧专项治理推进会之后，公司暂停部分筹备项目、在上线前复看成片，并重新讨论还要不要继续拍同类故事。",
+        "文章说明，文中公开数据经过核实，个人经历为作者自述。这是一篇从业记录，不是监管部门在1月2日发布的新文件。"
+      ],
+      "whyItMatters": "它把产量上升之后的同质化，落到一家公司在治理消息传来当天怎么改排期，而不只是行业总量。",
+      "figures": [
+        "刊发时间2027年1月2日07:00；文中治理节点为2026年12月1日。"
+      ],
+      "caveats": [
+        "个人经历为作者自述，公司名称未在可见正文中展开。不能把这篇自述当成新的监管决定。"
+      ],
+      "publishedAt": "2027-01-02T07:00:00+08:00",
+      "publishedAtNote": "端传媒页面标注刊登于2027年1月2日07:00。",
+      "sources": [
+        {
+          "name": "端传媒",
+          "url": "https://theinitium.com/20270102-mainland-ai-short-drama-insider-zh-hans/",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/evening-2-10.webp",
+        "alt": "端传媒文章配图，屏幕上展示爱奇艺影视制作AI产品",
+        "credit": "端传媒文章配图，摄：Wang Zhao/AFP via Getty Images",
+        "sourcePage": "https://theinitium.com/20270102-mainland-ai-short-drama-insider-zh-hans/",
+        "retrievedFrom": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/size/w1280/2026/12/GettyImages-2271669001-W_1-2.jpg",
+        "retrievedAt": "2027-01-02T20:35:00+08:00"
+      }
+    }
+  ]
+}
