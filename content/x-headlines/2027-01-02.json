@@ -1,0 +1,144 @@
+{
+  "date": "2027-01-02",
+  "measurement": "https://www.xtrends.today/en/?by=posts",
+  "note": "本期实际核实8条、配图8/8。上海时间1月2日18:13查询，XTrends Worldwide页面标注更新 Jan 2, 2027, 9:08 AM（来源时区未注明）。同一次Tweets栏快照按显示整数帖子数降序；页面显示最近24小时趋势，但未披露每个热词完整计数窗口。相同事件与跨语言相关词合并、不累加；缺值、难以核实具体事件的热词（如「人ランキング」）不硬凑。非X官方全站排名，非独立人数，不能将所有帖子归因于代表事件或代表帖。代表帖及原帖经Yahoo日本实时搜索或公开报道及引文核对，X直接访问受限。图片均为原帖公开配图或同事件真实来源图。",
+  "metricLabel": "XTrends Worldwide 关键词帖子数（第三方快照）",
+  "stories": [
+    {
+      "posts": 1895956,
+      "trend": "Iran",
+      "headline": "美以对伊朗的新一轮袭击令中东冲突再度升级",
+      "summary": "路透社1月2日报道，美国与以色列对伊朗发起新一轮军事行动，伊朗展开反击，地区紧张局势升级。Israel、ايران、Tel Aviv、IRGC等相关热词合并报道，不叠加计数。",
+      "post": "https://x.com/nhk_news/status/2139138483574972457",
+      "primary": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/",
+      "preview": {
+        "text": "NHK新闻转述多家美国媒体关于美以袭击伊朗的消息。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://images.gmanews.tv/webpics/2027/01/mashad_iran_airstrike_1-2-2027_2027_01_02_17_59_43.jpg",
+        "imageLabel": "伊朗红新月会供图 / Reuters / GMA News｜马什哈德搜救现场（1月2日发布）",
+        "alt": "救援人员在伊朗马什哈德建筑废墟中工作",
+        "image": "2027-01-02/x-w01.webp"
+      }
+    },
+    {
+      "posts": 314993,
+      "trend": "箱根駅伝",
+      "headline": "箱根驿传：早稻田大学夺得往路冠军",
+      "summary": "第103届箱根驿传首日，早稻田大学第五区选手工藤慎作追赶领先队伍，帮助学校时隔19年再获往路冠军。山の名探偵、往路優勝、工藤くん为相关热词，不重复计数。",
+      "post": "https://x.com/YahooNewsTopics/status/2139219382622736734",
+      "primary": "https://www.waseda.jp/inst/athletic/news/2027/01/02/64751/",
+      "preview": {
+        "text": "Yahoo日本新闻发布早稻田大学往路夺冠消息。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://www.waseda.jp/inst/athletic/assets/uploads/2027/01/2AAE701D-38F9-4FF4-A59C-3E7C202778B2-940x627.png",
+        "imageLabel": "早稻田大学竞技体育中心 / 早稻田Sports｜工藤慎作冲线现场",
+        "alt": "工藤慎作冲过终点线",
+        "image": "2027-01-02/x-w02.webp"
+      }
+    },
+    {
+      "posts": 232276,
+      "trend": "wonwoo",
+      "headline": "SEVENTEEN成员全圆佑服役结束，与粉丝直播见面",
+      "summary": "韩国男团SEVENTEEN成员全圆佑（Wonwoo）完成义务服役，1月2日通过Weverse直播与粉丝见面。粉丝在X发帖欢迎回归。",
+      "post": "https://x.com/7mmmm_eeee/status/2139160262301360477",
+      "primary": "https://www.gmanetwork.com/news/showbiz/showbizabroad/1014380/seventeen-s-wonwoo-discharged-from-military-service/story/",
+      "preview": {
+        "text": "粉丝用日语表示欢迎全圆佑回归，并带有WONWOO标签。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://images.gmanews.tv/webpics/2027/01/wonwoo-2_2027_01_02_16_06_46.jpg",
+        "imageLabel": "SEVENTEEN / Weverse，经GMA News转载｜回归直播画面",
+        "alt": "全圆佑在紫色气球与庆祝摆设前直播",
+        "image": "2027-01-02/x-w03.webp"
+      }
+    },
+    {
+      "posts": 155798,
+      "trend": "ジェシー",
+      "headline": "绫濑遥与SixTONES成员杰西宣布结婚",
+      "summary": "1月2日，日本女演员绫濑遥与SixTONES成员杰西分别通过所属事务所发布结婚消息，两人曾在2023年电影《Revolver Lily》中共演。結婚発表、アイドルの結婚等相关词不重复计数。",
+      "post": "https://x.com/modelpress/status/2139210460545286284",
+      "primary": "https://starto.jp/s/p/news/detail/101182?artist=42&ima=5124",
+      "preview": {
+        "text": "Modelpress发布两人结婚消息及照片。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Kmxqot5HMo7jAuNopFMgAsgkwxcnXymeESKSOHB3UI2Czj7x2eZgm0T-TQS12mPUk372NKY9vuJl-AEDqc5F2pueE60LfOmPE_FQTpmqC3vBGwoy__hVb-B7updMSnfFfwG970uKupKwgXSiA0RPkA==",
+        "imageLabel": "Modelpress原帖配图｜Yahoo实时搜索公开转载",
+        "alt": "杰西与绫濑遥的肖像拼图",
+        "image": "2027-01-02/x-w04.webp"
+      }
+    },
+    {
+      "posts": 23724,
+      "trend": "#それスノ",
+      "headline": "Snow Man四小时新春综艺特别节目播出",
+      "summary": "TBS《それSnow Manにやらせて下さい》1月2日播出四小时新春特辑，Snow Man与柳乐优弥领衔的演员队、柴田英嗣率领的艺人队展开游戏竞赛。",
+      "post": "https://x.com/sore_snowman/status/2139202522371784731",
+      "primary": "https://www.tbs.co.jp/tv/20270102_CC57.html",
+      "preview": {
+        "text": "节目官方X预告当日四小时特辑，公布演员队、艺人队嘉宾名单。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QQRX-eooTWJgHM_g_l8nXmSYavTallBg0qEDuGd6JvoGXLdhoQe4l9OhNYlstd6_kPAUlI6bv8tO_Zywm40agE8mX7mr50L-nYZay_vbN7uNcAaLJrYkf9qv5jzPCsNvvIESq6BmaBBOl7_I2wlKwA==",
+        "imageLabel": "TBS节目官方原帖配图｜Yahoo实时搜索公开转载",
+        "alt": "Snow Man新春节目舞台及三支队伍",
+        "image": "2027-01-02/x-w05.webp"
+      }
+    },
+    {
+      "posts": 19364,
+      "trend": "川崎マイラーズ",
+      "headline": "日本川崎赛马：Alain Barows赢得新年重赏",
+      "summary": "第19届川崎迈勒斯1月2日举行，Alain Barows在骑师笹川翼配合下率先冲线，获得本项赛事两连冠。其他同场赛马热词不重复计数。",
+      "post": "https://x.com/nakagawaakemi/status/2139301800037806394",
+      "primary": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_babaCode=21&k_raceDate=2027%2F01%2F02&k_raceNo=11",
+      "preview": {
+        "text": "赛事现场发帖者公布冠军，并提及练马师林正人的赛后反应。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-5WO4VOmREi-NXozpwKXg32p3zxzISuUdVp-PpB07tRrJaLHnHMbIn9JdA9tEYa96GCqD3SgEPwxf1h_WKhv2lojGYEzLz4SjEzHdJReiEUqMyXfe4WGRRb3fhn4bB62SvBcBfNG20sKTufinmwXnhg==",
+        "imageLabel": "@nakagawaakemi原帖配图｜Yahoo实时搜索公开转载",
+        "alt": "川崎迈勒斯冠军马披着赛事获奖绶带",
+        "image": "2027-01-02/x-w06.webp"
+      }
+    },
+    {
+      "posts": 16142,
+      "trend": "#なんのたね",
+      "headline": "日本独立网页游戏《なんのたね》走红",
+      "summary": "玩家输入喜欢的名字或词语，将其作为种子种下，观察架空3D植物生长并分享结果。开发者于元旦公开游戏；游戏为免费浏览器作品，不是植物识别工具。",
+      "post": "https://x.com/Yl5Acr/status/2138934716460052852",
+      "primary": "https://nanno-tane.pages.dev/",
+      "preview": {
+        "text": "开发者发布游戏介绍，邀请玩家为种子取名并观察会长出什么植物。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "imageSource": "https://nanno-tane.pages.dev/og.jpg",
+        "imageLabel": "《なんのたね》官方网站分享图｜关联内容",
+        "alt": "《なんのたね》游戏标题与绿色幼苗图标",
+        "image": "2027-01-02/x-w07.webp"
+      }
+    },
+    {
+      "posts": 13234,
+      "trend": "#ホロアソビ大全最強最弱王",
+      "headline": "Hololive新春桌游直播举办最强与最弱王比赛",
+      "summary": "虚拟主播樱巫女于1月2日主持新春游戏对决，获胜者进入最强组、落败者进入最弱组，直播采用双向淘汰规则。",
+      "post": "https://x.com/sakuramiko35/status/2139164782791963001",
+      "primary": "https://www.youtube.com/watch?v=XL8gO3O8uLQ",
+      "preview": {
+        "text": "主办主播在X公布比赛当日开启及分组晋级方式。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "imageSource": "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-q4mMhRN18pGaKqSdz3f95v2ei23559xlPcsFCJelYdrmR9L-VDXNXPHji-fQI7XC2MWiVuT9mVHxC63gFr8XzqZcU8PwAu9-jtUks9fUU3r25uHJ9kx61LzvZvd8dAiywaIzVz4xFQKvUYLBjlarBA==",
+        "imageLabel": "樱巫女官方X预告图｜Yahoo实时搜索公开转载",
+        "alt": "Hololive新春游戏比赛海报",
+        "image": "2027-01-02/x-w08.webp"
+      }
+    }
+  ]
+}
