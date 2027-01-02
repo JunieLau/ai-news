@@ -1,0 +1,136 @@
+{
+  "date": "2027-01-02",
+  "measurement": "https://www.techtwitter.com/twitter-trending",
+  "note": "本期核实8条，配图6/8。按TechTwitter 1月2日17:00上海时间（1:00 AM PT）快照所列120条精选科技X帖的24小时主题帖子数降序，18:13起查验。Toolhype仍停留12月29日09:20 HKT，未引用过期计数。该统计基于筛选的科技创作者、开发者及研究者样本，非X全站官方榜；热词帖数并非本条代表性事件的独占发帖数，各主题可有交叉，不加总。Stewart Brand为悼念、Omarchy为操作系统话题，未列入AI榜；Grok 5、Grok Build、Grok Bot分别讨论模型、创作工作流及服务条款。代表帖不一定首发，缺图不伪造。",
+  "metricLabel": "TechTwitter 精选科技 X 样本｜24h主题帖子数",
+  "stories": [
+    {
+      "posts": 54,
+      "trend": "Grok 5",
+      "headline": "马斯克称 Grok 5 Beta 扩大至一万名测试者",
+      "summary": "马斯克1月2日表示，Grok 5早期测试范围正从一千人扩大到一万人，并称团队每天多次修复错误，计划随后改善游戏图形及声音。SpaceXSI此前已公布模型评测；新增测试名额并非全面开放，图形和声音改进也尚未确认交付。",
+      "post": "https://x.com/elonmusk/status/2139127433043341772",
+      "primary": "https://spacexsi.com/news/grok-5",
+      "preview": {
+        "text": "马斯克更新早期测试进度，表示测试名额扩至一万人，并预告游戏画面及音频改善。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "image": "2027-01-02/x-a01.webp",
+        "imageSource": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg",
+        "imageLabel": "SpaceXSI｜12月31日同一Beta发布的官方评测图，非马斯克今日原帖配图",
+        "alt": "Grok 5 Beta 官方模型评测对比图"
+      }
+    },
+    {
+      "posts": 18,
+      "trend": "Anthropic",
+      "headline": "Claude 标题误传事件披露更多细节，供应商数据审计受关注",
+      "summary": "Anthropic官方帮助中心确认，部分用户的聊天、项目及Artifact标题曾误传反欺诈供应商Sift；在有限情形下还涉及移动端定位。公司表示没有共享完整对话，正在处理删除和供应商审计；标题本身可能包含用户输入的原文。",
+      "post": "https://x.com/TheHackersNews/status/2138947076327133487",
+      "primary": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "preview": {
+        "text": "The Hacker News报道误传标题数据事件，指出可能包含输入原文，并涉及少量定位数据。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2027-01-02/x-a02.webp",
+        "imageSource": "https://i.qbitai.com/wp-content/uploads/2027/01/1dffc9e7e5218c8c1665436c7bd2cb01.png",
+        "imageLabel": "量子位｜报道所配研究者Priyesh关于同一事件的公开帖截图",
+        "alt": "研究者公开记录的Claude信标字段截图"
+      }
+    },
+    {
+      "posts": 17,
+      "trend": "Claude",
+      "headline": "创作者展示用 Claude 制作浏览器内3D工作室",
+      "summary": "品牌项目创作者Brett分享自己用Claude搭建的3D场景工具，视频展示了彩色几何体和浏览器界面。作者称移动视角时可逐步更新渲染，类似Blender Cycles的体验；并未公开完整源码、性能基准或与Cycles等价的证据。",
+      "post": "https://x.com/BrettFromDJ/status/2139127331528544295",
+      "primary": "https://www.techtwitter.com/tweet/817dfa41-5ace-4384-b685-867f81a6bd00",
+      "preview": {
+        "text": "Brett公开自己的浏览器3D工作室演示，称起因是制作品牌项目所需的几个3D渲染。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "image": "2027-01-02/x-a03.webp",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2139126038932123648/img/pauwou_Rcy8Idwrw.jpg",
+        "imageLabel": "@BrettFromDJ｜原帖视频封面",
+        "alt": "Brett展示的彩色几何体和浏览器3D工作室界面"
+      }
+    },
+    {
+      "posts": 9,
+      "trend": "ChatGPT",
+      "headline": "PewDiePie 公开 Ajax-9B，本地AI与蒸馏争议升温",
+      "summary": "PewDiePie公开基于Qwen 3.5 9B微调的Ajax模型。模型卡称其针对Odysseus工作流中的搜索及智能体任务，并提供多种权重版本。Aakash Gupta在X讨论开发过程中的ChatGPT封禁争议；具体封禁次数为用户说法，未获OpenAI独立确认。",
+      "post": "https://x.com/aakashgupta/status/2139265436978151739",
+      "primary": "https://huggingface.co/pewdsiepie/Ajax-9B",
+      "preview": {
+        "text": "Aakash Gupta围绕PewDiePie发布本地模型、此前自述账户受限和模型训练争议发表评论。",
+        "textLabel": "代表帖要点",
+        "postLabel": "X 代表帖",
+        "image": "2027-01-02/x-a04.webp",
+        "imageSource": "https://i.ytimg.com/vi/49tQU4oochw/maxresdefault.jpg",
+        "imageLabel": "PewDiePie｜同一模型发布视频Releasing My AI Model的YouTube封面",
+        "alt": "PewDiePie发布Ajax模型的视频封面"
+      }
+    },
+    {
+      "posts": 7,
+      "trend": "Grok Build",
+      "headline": "Grok Build 云端代码渲染展示摄影风格图像",
+      "summary": "创作者@venturetwins公开一组自称由Grok 5编写代码后渲染的图像，并称通过手机上的Grok Build控制云端任务，没有自行租用GPU。这是一次作者公开演示，未公布完整工程、云端算力配置或独立复测，不能把照片般画面当作已证实的纯代码生成能力基准。",
+      "post": "https://x.com/venturetwins/status/2139151691388010757",
+      "primary": "https://www.techtwitter.com/tweet/6fad76e4-5cf7-4b6c-a44a-13b095d68479",
+      "preview": {
+        "text": "作者将手机控制的Grok Build与云端程序渲染结合，分享富士山等照片般图像。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "image": "2027-01-02/x-a05.webp",
+        "imageSource": "https://pbs.twimg.com/media/Ha_GGO4XkAAZ_NQ.jpg?name=orig",
+        "imageLabel": "@venturetwins｜原帖分享的实验渲染图",
+        "alt": "创作者公开的富士山、云海与鸟居渲染图"
+      }
+    },
+    {
+      "posts": 6,
+      "trend": "GPT-6.3 Astra",
+      "headline": "Meng To 分享 Astra 动态网页设计教程与开放技能文件",
+      "summary": "设计师Meng To公开一段约31分钟的教程，分享用Astra 6.3把AI图像转化为交互式落地页，并附三个可复用的设计技能文件。已核对其中水墨画动画技能的公开仓库正文，说明笔触顺序、图层对齐及移动端适配；不是直接生成三维影视资产的证明。",
+      "post": "https://x.com/MengTo/status/2139001445425008741",
+      "primary": "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/web-design/animate-ink-landscapes/SKILL.md",
+      "preview": {
+        "text": "Meng To展示AI图像驱动的动画网页，并分享水墨绘图、鼠标交互和复古界面的设计技能。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖",
+        "image": "2027-01-02/x-a06.webp",
+        "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2138994171847598080/img/MeaVaTPfORaiCMle.jpg",
+        "imageLabel": "@MengTo｜原帖视频封面",
+        "alt": "Meng To教程的复古插画风格视频封面"
+      }
+    },
+    {
+      "posts": 5,
+      "trend": "Gemini",
+      "headline": "Google Antigravity 负责人宣布新年重置 Gemini 用量额度",
+      "summary": "Google Antigravity负责人Varun Mohan在X表示，新一年伊始将重置Antigravity中的全部Gemini额度。Google官方采访确认其职务；本次表态没有给出各个订阅等级新增的具体额度或长期刷新周期，不等于所有Gemini产品无限使用。",
+      "post": "https://x.com/_mohansolo/status/2139131737057951781",
+      "primary": "https://www.techtwitter.com/tweet/2d2218bb-10bd-4427-8355-e9310f7f202f",
+      "preview": {
+        "text": "Varun Mohan宣布Antigravity内Gemini额度新年重置。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖"
+      }
+    },
+    {
+      "posts": 5,
+      "trend": "Grok Bot",
+      "headline": "SpaceXSI 拟澄清 Grok 使用条款，Grok Bot 仍保留竞品限制",
+      "summary": "SpaceXSI在X表示，拟明确允许用户以Grok自有模型在Grok应用、Grok Build及API中开发AI产品，同时仍不允许提取或蒸馏自家模型；Grok Bot及Grok Build内第三方模型仍受竞品开发限制。正式更新的条款尚待公布，不能将拟议变更视为已经生效。",
+      "post": "https://x.com/SpaceXSI/status/2139165034978718117",
+      "primary": "https://www.techtwitter.com/tweet/3cb77409-90c9-4e01-962b-5ada1b70149f",
+      "preview": {
+        "text": "SpaceXSI称将明确AI产品开发许可，但会保留模型提取、蒸馏及Grok Bot等相关限制。",
+        "textLabel": "原帖要点",
+        "postLabel": "X 原帖"
+      }
+    }
+  ]
+}
