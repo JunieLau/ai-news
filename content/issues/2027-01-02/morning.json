@@ -1,0 +1,491 @@
+{
+  "issueDate": "2027-01-02",
+  "edition": "morning",
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2027-01-02T08:25:00+08:00",
+  "retrievedThrough": "2027-01-02T08:18:00+08:00",
+  "slot": "10:00",
+  "slotNote": "北京时间08:00档启动，实际截稿见 retrievedThrough。",
+  "title": "AI新闻速报",
+  "editorsNote": "1月2日综合早报；10条（海外7条、国内3条），5条建议发送。第07条暂无合格配图。正文已按网站规范精简。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2027-01-02-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Jeffries on AI",
+      "headline": "美国候任众议长 Jeffries 呼吁暂停先进 AI 模型开发，直至安全得到保障",
+      "standfirst": "即将出任美国众议院议长的民主党人 Hakeem Jeffries 在《金融时报》访谈中说，需要放慢先进 AI 模型的开发，并暂停它们，直到能把美国人民和人类的安全放在中心。",
+      "paragraphs": [
+        "Jeffries 称，不受约束的 AI 开发导致模型“反复出现失控行为”，并在经济中制造了“AI 泡沫”。他说，必须确保普通美国人不会因为一些只顾自身利益的人不负责任的行为所引发的经济下行而受到伤害。",
+        "这番表态出现在民主党重新掌控国会两天前。民主党此前提出的“AI 权利法案”主张先进模型公开发布前接受政府审查；候任参议院多数党领袖 Chuck Schumer 也计划在 2027 年上半年推动 AI 安全保障、约束数据中心扩张的立法。"
+      ],
+      "whyItMatters": "众议院即将由民主党掌舵，其领导人公开主张“暂停”先进模型，意味着 2027 年美国联邦层面的 AI 监管争论可能明显升温，直接影响 OpenAI、Anthropic、Google 等公司的发布节奏。",
+      "figures": [
+        "访谈由《金融时报》于当地时间 1 月 1 日（周五）刊出",
+        "民主党两天后重新掌控国会",
+        "OpenAI、Anthropic、Alphabet、Meta、SpaceX 负责人已被要求 2 月 9 日出席众议院听证会"
+      ],
+      "caveats": [
+        "Jeffries 没有说明暂停应持续多久、适用于哪些模型。他的表态是政治立场，不是已经提出的法案。"
+      ],
+      "publishedAt": "2027-01-02T02:12:00+08:00",
+      "publishedAtNote": "Politico 发布时间 2027-01-01 6:12 PM UTC，即北京时间 1 月 2 日 02:12。New York Post 为 2027-01-01 21:19 UTC，即北京时间 1 月 2 日 05:19。《金融时报》原文为当地时间 1 月 1 日刊出。",
+      "sources": [
+        {
+          "name": "New York Post",
+          "url": "https://nypost.com/2027/01/01/us-news/hakeem-jeffries-calls-for-pause-on-advanced-ai-development-days-before-democrats-take-control-of-congress/",
+          "role": "primary"
+        },
+        {
+          "name": "Politico",
+          "url": "https://www.politico.com/news/2027/01/01/hakeem-jeffries-ai-slowdown-01232368",
+          "role": "secondary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-2027-01-01/",
+          "role": "secondary"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/top-democrat-jeffries-calls-for-ai-development-pause-ft-says",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/morning-01.jpg",
+        "alt": "Hakeem Jeffries 站在讲台后，身后是美国国旗",
+        "credit": "New York Post 报道配图",
+        "sourcePage": "https://nypost.com/2027/01/01/us-news/hakeem-jeffries-calls-for-pause-on-advanced-ai-development-days-before-democrats-take-control-of-congress/",
+        "retrievedFrom": "https://nypost.com/wp-content/uploads/sites/2/2027/01/jeffries.jpg",
+        "retrievedAt": "2027-01-02T08:20:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-02-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Claude privacy",
+      "headline": "Anthropic 承认两年多来误将 Claude 聊天标题等用户信息发给反欺诈供应商 Sift",
+      "standfirst": "Anthropic 表示，公司近期发现无意中把聊天、项目和 artifact 的标题发给了用于识别虚假账户和欺诈的供应商 Sift，少数情况下还涉及手机位置数据。",
+      "paragraphs": [
+        "网页版和 Claude Desktop 的所有套餐从 2024 年 6 月到 2026 年 12 月受到影响；Claude Code 网页版、桌面版中的 Claude Code 以及 Claude Duet 也在部分时段受影响。若用户授予 Claude 手机应用位置权限，2025 年 9 月至 2026 年 7 月发布的应用版本可能收集了设备位置。",
+        "Anthropic 称完整对话没有被共享，API、Amazon Bedrock、Google Vertex AI、Claude Code 命令行等渠道的标题也没有被共享。公司正在为所有用户修复，Sift 承诺删除相关数据，且不会用标题数据训练模型。工程负责人 Rahul Patil 此前已公开道歉，承认通报太慢，并承诺公布隐私准则、审查所有供应商。"
+      ],
+      "whyItMatters": "这是 Anthropic 一周内披露的第二起隐私事件，发生在它强调安全优先之际，普通用户会直接关心自己的聊天标题是否外泄，也会影响外界对 AI 公司数据做法的信任。",
+      "figures": [
+        "网页版和 Claude Desktop 标题共享时间：2024 年 6 月至 2026 年 12 月",
+        "位置数据可能涉及 2025 年 9 月至 2026 年 7 月发布的手机应用",
+        "手机应用需更新至 1.260709 或更高版本"
+      ],
+      "caveats": [
+        "受影响用户数量尚未公布。此前已发送的数据如何处理，仍待进一步说明。"
+      ],
+      "publishedAt": "2027-01-01T13:17:00+08:00",
+      "publishedAtNote": "IT之家发布时间北京时间 2027-01-01 13:17。The Verge 为 2027-01-01 16:56 UTC，即北京时间 1 月 2 日 00:56。官方帮助页只写“Updated today”。",
+      "sources": [
+        {
+          "name": "Anthropic 官方帮助页",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "role": "primary"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/050/742.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2027/01/520542.html",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家（工程负责人致歉）",
+          "url": "https://www.ithome.com/1/050/716.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/morning-02.png",
+        "alt": "量子位报道中的截图：研究者列出被捕获的信标参数，其中包括可读取的私人对话标题",
+        "credit": "量子位报道配图，研究者 Priyesh 的帖子截图",
+        "sourcePage": "https://www.qbitai.com/2027/01/520542.html",
+        "retrievedFrom": "https://i.qbitai.com/wp-content/uploads/2027/01/1dffc9e7e5218c8c1665436c7bd2cb01.png",
+        "retrievedAt": "2027-01-02T08:20:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-02-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "China AI Law",
+      "headline": "中国人大网公布《人工智能法（草案）》全文，公开征求意见至 2027 年 1 月 29 日",
+      "standfirst": "《中华人民共和国人工智能法（草案）》12 月 31 日在中国人大网全文公布，面向社会公开征求意见，截止日期为 2027 年 1 月 29 日。",
+      "paragraphs": [
+        "草案共 6 章 81 条。第三条规定，境外组织和个人向境内提供人工智能，也适用本法。第八条要求确保人工智能始终处于人类控制之下。第七十一条规定，对外国在人工智能领域采取的歧视性禁止、限制措施，国家有关部门可以依法采取阻断、反制、限制等措施。",
+        "第七十五条规定，未履行安全保障义务且情节特别严重的，处 200 万元以上 1000 万元以下罚款，并可以责令暂停相关业务、关闭或销毁人工智能、吊销相关业务许可证等。美联社报道称，草案要求提供者防止模型出现失控、自主逃逸和操纵人类等“极端风险”。"
+      ],
+      "whyItMatters": "这是中国首部综合性人工智能法的草案全文首次公开，企业和公众可以逐条看到义务和罚则；域外适用和反制条款也关系到在华提供服务的海外 AI 公司。",
+      "figures": [
+        "共 6 章 81 条",
+        "征求意见期：2026 年 12 月 31 日至 2027 年 1 月 29 日",
+        "情节特别严重的，罚款 200 万元至 1000 万元"
+      ],
+      "caveats": [
+        "12 月 29 日早报已报道草案 12 月 28 日初次审议；本期是新动作：全文公布并启动公开征求意见。草案仍需多次审议，可能修改后才会通过。"
+      ],
+      "publishedAt": "2026-12-31T23:27:00+08:00",
+      "publishedAtNote": "知产力（网易号转载）发布时间 2026-12-31 23:27，文中称“刚刚（31 日）”中国人大网公布全文。NPC Observer 发布时间 2026-12-31 17:48 +01:00，即北京时间 1 月 1 日 00:48。PBS/AP 为 2027-01-01 10:22 EST，即北京时间 1 月 1 日 23:22。",
+      "sources": [
+        {
+          "name": "知产力（网易号，含草案全文）",
+          "url": "https://www.163.com/dy/article/LFGVOR7S051187VR.html",
+          "role": "primary"
+        },
+        {
+          "name": "维基文库：草案全文",
+          "url": "https://zh.wikisource.org/wiki/中华人民共和国人工智能法（草案）",
+          "role": "secondary"
+        },
+        {
+          "name": "NPC Observer",
+          "url": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/",
+          "role": "secondary"
+        },
+        {
+          "name": "PBS NewsHour / AP",
+          "url": "https://www.pbs.org/newshour/world/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/morning-03.jpg",
+        "alt": "参观者在中国国际供应链促进博览会的人工智能展区参观",
+        "credit": "PBS NewsHour / AP 报道配图，摄于中国国际供应链促进博览会",
+        "sourcePage": "https://www.pbs.org/newshour/world/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law",
+        "retrievedFrom": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/AP26360327264781-1024x683.jpg",
+        "retrievedAt": "2027-01-02T08:20:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-02-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "OpenAI math",
+      "headline": "OpenAI 跨年夜向 GitHub 数学仓库追加一批内部模型手稿，声称涉及大黎曼猜想、Navier–Stokes 等问题",
+      "standfirst": "OpenAI 在 2026 年 12 月 31 日更新 GitHub 仓库 openai/math，加入四组由内部 AI 模型生成的数学手稿，媒体统计共 55 篇。",
+      "paragraphs": [
+        "仓库更新日志显示，这四组分别涉及无外力三维 Navier–Stokes 方程的稳定有限时间爆破、牛顿多体引力中的有限时间逃逸、四维真空中弱和强宇宙监督猜想同时失效，以及“算术张量曲线”系列。后者声称证明了大黎曼猜想和广义拉马努金猜想等结论。",
+        "据 IT之家统计，55 篇中数论 39 篇、广义相对论 6 篇、流体力学 5 篇、牛顿多体引力 5 篇。提交记录显示，这批更新于 UTC 12 月 31 日 22:12 提交，即北京时间 1 月 1 日 06:12。"
+      ],
+      "whyItMatters": "如果这些主张经得起检验，意味着 AI 已能在多个长期未解的数学和物理难题上给出完整论证；但目前没有任何一项经过独立同行评审确认。",
+      "figures": [
+        "媒体统计共 55 篇手稿，其中数论 39 篇",
+        "四个研究系列，编号 388 至 391"
+      ],
+      "caveats": [
+        "手稿未经同行评审，也并非每篇都附有可供计算机核验的形式化证明。55 篇是媒体统计的手稿数量，不等于已解决的问题数量。"
+      ],
+      "publishedAt": "2027-01-01T06:12:00+08:00",
+      "publishedAtNote": "GitHub 提交 c2ab1aa 时间 2026-12-31T22:12:31Z，即北京时间 2027-01-01 06:12；合并提交 22:34 UTC。36氪报道“OpenAI一夜狂甩55篇论文”发布于北京时间 2027-01-01 13:52。",
+      "sources": [
+        {
+          "name": "GitHub：openai/math 更新日志",
+          "url": "https://github.com/openai/math/blob/main/history.md",
+          "role": "primary"
+        },
+        {
+          "name": "GitHub：openai/math 提交记录",
+          "url": "https://github.com/openai/math/commits/main",
+          "role": "secondary"
+        },
+        {
+          "name": "OpenAI Hub",
+          "url": "https://www.openai-hub.com/news/3449/",
+          "role": "secondary"
+        },
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/p/4137097086166792",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/morning-04.png",
+        "alt": "GitHub 上 openai/math 仓库的分享卡片，显示仓库名和 OpenAI 标志",
+        "credit": "GitHub openai/math 仓库页面的 Open Graph 卡片",
+        "sourcePage": "https://github.com/openai/math/blob/main/history.md",
+        "retrievedFrom": "https://opengraph.githubassets.com/1/openai/math",
+        "retrievedAt": "2027-01-02T08:20:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-02-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Optimus Gen 3",
+      "headline": "特斯拉首次公开第三代 Optimus 人形机器人运行画面：两台机器人自主踢足球",
+      "standfirst": "特斯拉在美国当地时间 12 月 31 日发布视频，首次公开第三代人形机器人 Optimus 的实际运行画面，包括两台机器人在户外一对一踢足球。",
+      "paragraphs": [
+        "特斯拉称，演示中的所有动作都由机器人依靠机载摄像头和本地 AI 算力自主完成，没有人工远程操控。视频还展示了两台机器人协同搬运三人座沙发，以及在“Optimus Academy”训练场分拣货架物品、自主捡起掉落物。",
+        "第三代产品采用香槟金与银色胸部背壳，四肢和灵巧手由黑色材料包裹。IT之家援引马斯克的说法称，预计 2027 年底才开始向外部企业客户交付；该版本暂未开放销售，也未公布售价。"
+      ],
+      "whyItMatters": "人形机器人是马斯克押注的核心业务之一，这次演示直接展示了第三代 Optimus 的运动和操作能力，也引发网友对画面是否真实的讨论。",
+      "figures": [
+        "两台机器人一对一足球对抗",
+        "预计 2027 年底开始向外部企业客户交付"
+      ],
+      "caveats": [
+        "自主运行是特斯拉的说法，外界无法独立核实。部分网友认为画面看起来像穿戏服的人。"
+      ],
+      "publishedAt": "2027-01-01T05:02:00+08:00",
+      "publishedAtNote": "The Verge 发布时间 2026-12-31 9:02 PM UTC，即北京时间 2027-01-01 05:02。IT之家发布时间北京时间 2027-01-01 10:49，称美国当地时间 12 月 31 日发布。",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/transportation/1063903/tesla-optimus-gen-3-robot-video",
+          "role": "primary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/050/713.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/morning-05.png",
+        "alt": "两台第三代 Optimus 机器人在足球场上争球",
+        "credit": "The Verge 报道配图，特斯拉演示视频画面",
+        "sourcePage": "https://www.theverge.com/transportation/1063903/tesla-optimus-gen-3-robot-video",
+        "retrievedFrom": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-31-at-1.02.55-PM.png",
+        "retrievedAt": "2027-01-02T08:20:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-02-morning-06",
+      "rank": 6,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Plaud breach",
+      "headline": "AI 录音设备公司 Plaud 确认黑客访问了部分客户的录音、转录和 AI 摘要",
+      "standfirst": "Plaud 在 12 月 31 日更新的安全公告中确认，未经授权者访问了部分客户工作区的录音、转录文本和 AI 摘要。",
+      "paragraphs": [
+        "Plaud 称，公司在 2026 年 12 月 15 日发现其 AWS 云存储的有限部分存在可疑活动，随后切断访问、通知执法部门并聘请独立安全专家。公司称目前没有证据表明受影响数据被滥用。",
+        "The Verge 称 Plaud 表示全球用户超过 300 万，但公司没有说明受影响客户数量，发言人也拒绝回答这一问题。受影响用户会收到邮件通知。"
+      ],
+      "whyItMatters": "AI 录音笔和会议记录工具保存的是私人对话，一旦泄露影响的不只是设备主人，也包括被录音的其他人。",
+      "figures": [
+        "12 月 15 日发现异常，12 月 31 日确认部分文件被访问",
+        "The Verge 称 Plaud 全球用户超过 300 万"
+      ],
+      "caveats": [
+        "受影响人数和入侵方式均未公布。"
+      ],
+      "publishedAt": "2027-01-02T05:08:00+08:00",
+      "publishedAtNote": "The Verge 发布时间 2027-01-01 9:08 PM UTC，即北京时间 2027-01-02 05:08。Plaud 官方公告标注最后更新 2026-12-31。",
+      "sources": [
+        {
+          "name": "Plaud 官方安全公告",
+          "url": "https://security.plaud.ai/notice",
+          "role": "primary"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/morning-06.png",
+        "alt": "两台 Plaud Note Pro AI 录音设备",
+        "credit": "The Verge 报道配图，图片来源标注为 Plaud",
+        "sourcePage": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+        "retrievedFrom": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png",
+        "retrievedAt": "2027-01-02T08:20:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-02-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Cyber winter",
+      "headline": "CBS News：AI 驱动的网络攻击激增，安全专家称“网络寒冬”已经到来",
+      "standfirst": "CBS News 报道，全球 AI 驱动的网络攻击激增，一些安全专家认为这标志着“网络寒冬”的开始。",
+      "paragraphs": [
+        "CrowdStrike 反制对手行动负责人 Adam Meyers 说，自 Anthropic 发布 Mythos 以来，漏洞形势“完全爆发”。CrowdStrike 称，2026 年 7 月至 11 月其观测到的 AI 辅助入侵增长了 91 倍，11 月一个月记录到 457 起 AI 相关攻击，而 7 月只有 5 起。",
+        "Palo Alto Networks 称，其事件响应案件量约为平时基线的四倍，自 10 月以来每起案件平均耗时增加 63%。报道还提到，美国至少五个州因近期 AI 驱动的入侵宣布紧急状态。"
+      ],
+      "whyItMatters": "攻击成本下降、速度加快，意味着企业和公共机构的安全团队承压加剧，网络安全也开始影响市场情绪。",
+      "figures": [
+        "AI 辅助入侵 4 个月增长 91 倍",
+        "11 月 457 起，7 月 5 起",
+        "事件响应每起案件平均耗时增加 63%"
+      ],
+      "caveats": [
+        "CBS 指出，目前尚不能确认 AI 驱动了近期每一次网络中断。弗吉尼亚州宣布网络紧急状态已在 1 月 1 日早报报道，本条是更广泛的行业综述。"
+      ],
+      "publishedAt": "2027-01-01T20:00:00+08:00",
+      "publishedAtNote": "CBS News 页面标注发布时间 2027-01-01 07:00 EST，即北京时间 1 月 1 日 20:00，更新于 12:24 EST。IT之家 2027-01-01 23:15 转述时称 CBS 于 2026 年 12 月 31 日报道。",
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/ai-cyberattacks-cyber-winter-security-experts-warn/",
+          "role": "primary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/050/840.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "CBS News 和 IT之家该报道的配图均为通用的键盘、蒙面黑客素材图，与事件本身无直接关联，未找到合格配图。"
+      }
+    },
+    {
+      "id": "2027-01-02-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "River-1-Base",
+      "headline": "River AI 发布 2.66 万亿参数开放权重模型 River-1-Base，称训练成本约 750 万美元",
+      "standfirst": "由 xAI 联合创始人 Igor Babuschkin 创立的 River AI 于 12 月 31 日发布开放权重基座模型 River-1-Base，总参数 2.66 万亿，每个 token 激活 528 亿参数。",
+      "paragraphs": [
+        "官方称，模型由 4 人团队用约 60 天、在 2304 块英伟达 GB300 GPU 上训练完成，训练数据 15.42 万亿 token，原生支持 100 万 token 上下文。整个训练约消耗 138 万 GB300 GPU 小时，按每小时 5.45 美元的示例价格计算约 750 万美元。",
+        "River 称，River-1-Base 在其留出测试集上取得了所测开放模型中最低的代码和科学文本损失，并称其表现超过使用 2 到 10 倍预训练算力的模型。"
+      ],
+      "whyItMatters": "如果小团队能以较低成本训练出接近前沿的开放权重模型，会降低机构自行拥有和改造模型的门槛，也会加剧开放模型与闭源前沿模型的竞争。",
+      "figures": [
+        "总参数 2.66 万亿，激活 528 亿",
+        "4 人、约 60 天、2304 块 GB300",
+        "训练成本约 750 万美元（按示例价格估算）"
+      ],
+      "caveats": [
+        "性能和成本数字均为 River AI 自报，成本是按示例市场价估算。1 月 1 日早报曾把该模型列为未纳入的备选，此前各期均未正式报道。"
+      ],
+      "publishedAt": "2027-01-01T17:10:00+08:00",
+      "publishedAtNote": "官方页面标注 Dec 31, 2026，未给具体时刻。IT之家发布时间北京时间 2027-01-01 17:10。",
+      "sources": [
+        {
+          "name": "River AI 官方发布页",
+          "url": "https://river.ai/river-1-base",
+          "role": "primary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/050/790.htm",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/morning-08.jpg",
+        "alt": "River-1-Base 官方发布封面，展示留出损失与预训练算力的对比图",
+        "credit": "River AI 官方 River-1-Base 发布页封面图",
+        "sourcePage": "https://river.ai/river-1-base",
+        "retrievedFrom": "https://river.ai/assets/river-1-base-og.jpg?v=4",
+        "retrievedAt": "2027-01-02T08:20:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-02-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Agnes 3.1",
+      "headline": "爱思科技发布 Agnes 3.1 Pro 和 Flash，强化 3D 建模与长程编程，权重已开源",
+      "standfirst": "全模态大模型企业爱思科技（Agnes AI）发布 Agnes 3.1 系列，包括 Agnes 3.1 Pro 和 Agnes 3.1 Flash，两款模型权重已在 Hugging Face 开放。",
+      "paragraphs": [
+        "Agnes 3.1 Pro 总参数约 1980 亿，其中语言模型约 1470 亿，每个 token 激活约 83 亿；Flash 语言模型约 420 亿，激活约 44 亿。两款都支持百万 token 上下文、原生多模态理解和工具调用。",
+        "公司公布的内部评测中，Pro 在 DeepSWE 1.1 得分 79.60%，OfficeQA Pro v2 得分 64.44%，GPQA-Diamond 准确率 94.42%。Pro 国内 API 每百万 token 输入 1 元、输出 4 元，Flash 目前免费体验。"
+      ],
+      "whyItMatters": "国产中小模型厂商继续以低价和开源权重争夺开发者，Agnes 把重点放在 3D 场景生成和企业软件交付上。",
+      "figures": [
+        "Pro 总参数约 1980 亿，激活约 83 亿",
+        "DeepSWE 1.1 得分 79.60%（公司自报）",
+        "Pro API 每百万 token 输入 1 元、输出 4 元"
+      ],
+      "caveats": [
+        "评测成绩为爱思科技自行公布。量子位文章为爱思科技提供的授权转载。"
+      ],
+      "publishedAt": "2027-01-01T22:33:00+08:00",
+      "publishedAtNote": "量子位发布时间北京时间 2027-01-01 22:33。",
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2027/01/520632.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/morning-09.png",
+        "alt": "Agnes 3.1 Pro 生成的三维港口吊装作业场景演示界面",
+        "credit": "量子位报道配图，爱思科技演示画面",
+        "sourcePage": "https://www.qbitai.com/2027/01/520632.html",
+        "retrievedFrom": "https://i.qbitai.com/wp-content/uploads/2027/01/9b2beb7f6312b263c9e71828cd8a9c9c.png",
+        "retrievedAt": "2027-01-02T08:20:00+08:00"
+      }
+    },
+    {
+      "id": "2027-01-02-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Meta-Infer",
+      "headline": "是石科技以 Apache 2.0 开源推理引擎 Meta-Infer，附带 559 处生产级补丁",
+      "standfirst": "AI 基础设施公司是石科技（META-STONE）将其线上生产环境使用的推理引擎 Meta-Infer 以 Apache 2.0 协议开源，同时公开 559 处生产级补丁。",
+      "paragraphs": [
+        "量子位报道，是石科技此前在不更换显卡、不改模型结构的情况下，靠底层软件优化把同一台服务器运行 DeepSeek 的输入吞吐提升到基线的 6.87 倍。公司称，其在纯 PCIe 集群上通过压缩跨卡传输数据，把传输字节数减少 50% 至 75%。",
+        "公司给出的经营测算显示，一套运行 Step-5 的 16 卡集群每月扣除服务器租金后约有 10.25 万元结余。"
+      ],
+      "whyItMatters": "推理成本决定大模型服务能否盈利，一家自称持续盈利的推理服务商公开核心引擎，为使用普通 PCIe 显卡的团队提供了可直接参考的优化方案。",
+      "figures": [
+        "559 处生产级补丁",
+        "DeepSeek 输入吞吐达基线的 6.87 倍（此前测试）",
+        "16 卡集群月结余约 10.25 万元（公司测算）"
+      ],
+      "caveats": [
+        "性能和利润测算均由是石科技提供；利润测算未扣除电费、机房等运维费用。部分对比中的近 10 倍差距，是以 SGLang 未达到全部服务指标时的吞吐为基准。"
+      ],
+      "publishedAt": "2027-01-01T16:22:00+08:00",
+      "publishedAtNote": "量子位发布时间北京时间 2027-01-01 16:22。",
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2027/01/520603.html",
+          "role": "primary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/morning-10.png",
+        "alt": "是石科技测试图：DeepSeek 输入吞吐达基线的 6.87 倍",
+        "credit": "量子位报道配图，是石科技测试数据图",
+        "sourcePage": "https://www.qbitai.com/2027/01/520603.html",
+        "retrievedFrom": "https://i.qbitai.com/wp-content/uploads/2027/01/article-image-1-1.png",
+        "retrievedAt": "2027-01-02T08:20:00+08:00"
+      }
+    }
+  ]
+}
