@@ -1,0 +1,540 @@
+{
+  "issueDate": "2027-01-02",
+  "edition": "morning",
+  "sequence": 2,
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2027-01-02T09:10:15+08:00",
+  "retrievedThrough": "2027-01-02T09:10:15+08:00",
+  "slot": "10:00",
+  "slotNote": "北京时间09:00档启动；本期为同日2.0版，原版保留。",
+  "title": "AI新闻速报",
+  "editorsNote": "1月2日早报 2.0｜共10条（国内5、海外5），6条主推，9张已核验配图。部分近48小时事件与首版交叉，保留各自独立完整版本；未取得的图片如实标注。",
+  "showSendShortlist": true,
+  "stories": [
+    {
+      "id": "2027-01-02-2-morning-01",
+      "rank": 1,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "China AI law",
+      "headline": "中国人工智能法草案全文向社会征意见，首次以综合立法明确极端风险责任",
+      "standfirst": "12月31日，全国人大常委会公布人工智能法草案，公开征求意见至1月29日。它涉及促进发展，也拟对极端风险和境外服务建立治理要求。",
+      "paragraphs": [
+        "草案共六章81条，覆盖人工智能研发、应用、安全与法律责任。拟要求开发者、提供者识别并防范系统失控、逃逸和操纵人类等极端风险；对于情节特别严重的安全义务违规行为，可采取高额罚款、暂停业务等措施。",
+        "境外主体向中国境内提供AI的活动也拟纳入适用范围。公众现可对草案提出意见；这与12月28日首次审议是不同程序节点。"
+      ],
+      "whyItMatters": "平台安全义务、智能体权限及风险告知可能形成全国统一的法律框架，不只影响模型公司，也关系到接入这些模型的应用开发者和普通使用者。",
+      "figures": [
+        "6章81条",
+        "征求意见截止2027年1月29日",
+        "严重安全义务违规拟最高罚款1000万元"
+      ],
+      "caveats": [
+        "仍为草案，罚则和义务可能在正式通过前调整，不代表本日生效。"
+      ],
+      "publishedAt": "2026-12-31T23:27:00+08:00",
+      "publishedAtNote": "12月31日公开全文，知产力当晚23:27报道；AP于1月1日07:03 UTC报道。",
+      "sources": [
+        {
+          "name": "美联社",
+          "url": "https://apnews.com/article/e34d158cbfe2de7c2b17d6243a0eba77",
+          "role": "primary"
+        },
+        {
+          "name": "NPC Observer",
+          "url": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/",
+          "role": "secondary"
+        },
+        {
+          "name": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34832922",
+          "role": "secondary"
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946",
+          "role": "secondary"
+        },
+        {
+          "name": "草案公开全文",
+          "url": "https://zh.wikisource.org/wiki/中华人民共和国人工智能法（草案）",
+          "role": "secondary"
+        },
+        {
+          "name": "资料图｜PBS NewsHour / AP：中国国际供应链促进博览会",
+          "url": "https://www.pbs.org/newshour/world/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/morning-2-01.jpg",
+        "alt": "中国国际供应链促进博览会人工智能展区参观者",
+        "credit": "资料图｜PBS NewsHour / AP：中国国际供应链促进博览会",
+        "sourcePage": "https://www.pbs.org/newshour/world/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law",
+        "retrievedFrom": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/AP26360327264781-1024x683.jpg",
+        "retrievedAt": "2027-01-02T09:10:15+08:00"
+      }
+    },
+    {
+      "id": "2027-01-02-2-morning-02",
+      "rank": 2,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "FAA and AI",
+      "headline": "美国联邦航空管理局获 AI 空管公司认股权证，称已帮助千余航班改道",
+      "standfirst": "美国联邦航空管理局（FAA）12月31日宣布与 Air Space Intelligence（ASI）签署新协议，获得优先技术访问权和无需预付现金的认股权证。",
+      "paragraphs": [
+        "双方此前合作部署 SMART 航班规划工具。系统综合航路拥堵等信息，供FAA专家向航司调度与指挥中心提出调整建议。FAA披露初步投入以来，有逾1000次航班改道、旅客平均节省12分钟，近13.1万乘客受益。",
+        "新协议允许政府未来选择行使认股权证；并未承诺强制购股或立即支出。既有系统未直接连接空管控制系统，管制员仍负责安全与最终决定。"
+      ],
+      "whyItMatters": "AI正在从旅行搜索进入航班运营，但这里有严格的人类审核链。政府分享技术投资未来增值的安排，也可能成为公共部门采购AI的参考。",
+      "figures": [
+        "1000余次航班改道",
+        "平均节省12分钟（FAA口径）",
+        "近13.1万乘客受益"
+      ],
+      "caveats": [
+        "上述为FAA自身统计，尚不能推断所有航班的延误都会减少。"
+      ],
+      "publishedAt": "2027-01-01T05:36:00+08:00",
+      "publishedAtNote": "FAA公告为美国当地12月31日；Politico 12月31日16:36 EST，即北京时间1月1日05:36。",
+      "sources": [
+        {
+          "name": "FAA官方公告",
+          "url": "https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart",
+          "role": "primary"
+        },
+        {
+          "name": "Politico",
+          "url": "https://www.politico.com/news/2026/12/31/faa-stake-ai-contractor-01231919",
+          "role": "secondary"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+          "role": "secondary"
+        },
+        {
+          "name": "资料图｜FAA：空管中心官方实拍",
+          "url": "https://www.fly.faa.gov/fly/Products/Information/Tour/tour.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/morning-2-02.jpg",
+        "alt": "美国交通管理中心内部控制席与大屏幕",
+        "credit": "资料图｜FAA：空管中心官方实拍",
+        "sourcePage": "https://www.fly.faa.gov/fly/Products/Information/Tour/tour.html",
+        "retrievedFrom": "https://www.fly.faa.gov/fly/Products/Information/floorresised.jpg",
+        "retrievedAt": "2027-01-02T09:10:15+08:00"
+      }
+    },
+    {
+      "id": "2027-01-02-2-morning-03",
+      "rank": 3,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "NY RAISE Act",
+      "headline": "纽约州 RAISE 法正式生效，头部模型开发商须在72小时内报告严重事故",
+      "standfirst": "纽约州针对前沿AI开发者的 RAISE Act 于1月1日正式生效，新增模型透明度以及安全事故报告义务，六家头部开发商已被报道完成登记。",
+      "paragraphs": [
+        "监管对象须在发现符合条件的严重事故后72小时内向主管机构报告；发布全新或实质变化的前沿模型时，还须公开透明度报告。年营收超过5亿美元且符合法定定义的大型开发商面临进一步的安全框架与季度评估要求。",
+        "该法由纽约州金融服务部门下设的新监管机构执行。州长办公室称，自2028年起将发布年度汇总报告，涵盖收到的事故、模型安全进展及规则改进建议。"
+      ],
+      "whyItMatters": "与此前企业自愿承诺不同，这是有法定报告期限的监管制度。AI产品一旦出现重大安全问题，符合条件的开发商不能仅凭内部判断无限期延后报告。",
+      "figures": [
+        "1月1日生效",
+        "严重事故报告72小时",
+        "6家前沿开发商据报已登记"
+      ],
+      "caveats": [
+        "并非所有普通AI应用都适用大型前沿开发者的额外规定；具体义务取决于法定定义。"
+      ],
+      "publishedAt": "2027-01-01T19:10:24+08:00",
+      "publishedAtNote": "Reuters 1月1日11:10 UTC报道生效；2025年12月19日签署公告为立法背景。",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
+          "role": "primary"
+        },
+        {
+          "name": "纽约州州长官方签署公告",
+          "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-require-ai-frameworks-ai-frontier-models",
+          "role": "secondary"
+        },
+        {
+          "name": "New York Post",
+          "url": "https://nypost.com/2027/01/01/us-news/ny-ushers-in-new-year-with-laws-imposing-oversight-of-ai-big-tech/",
+          "role": "secondary"
+        },
+        {
+          "name": "资料图｜ZDNET / Michael M. Santiago / Getty Images：州长此前AI安全活动",
+          "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/morning-2-03.jpg",
+        "alt": "纽约州州长Kathy Hochul在AI安全主题讲台发言",
+        "credit": "资料图｜ZDNET / Michael M. Santiago / Getty Images：州长此前AI安全活动",
+        "sourcePage": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+        "retrievedFrom": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2296404467.jpg",
+        "retrievedAt": "2027-01-02T09:10:15+08:00"
+      }
+    },
+    {
+      "id": "2027-01-02-2-morning-04",
+      "rank": 4,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Claude privacy",
+      "headline": "Anthropic承认误传Claude聊天标题并承诺审计第三方数据共享",
+      "standfirst": "Anthropic确认，2024年6月至2026年12月部分Claude界面把聊天、项目及作品标题传给反欺诈供应商Sift；1月1日公司审计承诺进一步受到报道。",
+      "paragraphs": [
+        "标题常由模型自动生成，但也可能逐字包含用户提示词；某些网页地址含预填文本。授予手机定位权限的部分版本用户，也可能涉及设备位置。Anthropic指出，完整会话未被共享，API及终端Claude Code的聊天标题不在这一问题范围内。",
+        "公司正在修正数据发送方式，并与Sift合作删除相关记录。工程负责人表示将审查数据收集与供应商关系。用户可更新手机应用、刷新网页及重启桌面客户端。"
+      ],
+      "whyItMatters": "一个看似普通的聊天标题也可能包含健康、工作或创作信息。这起事件说明第三方反欺诈服务的数据最小化与供应链审计，不应只依靠用户“不要输入隐私”的习惯。",
+      "figures": [
+        "网页及桌面：2024年6月至2026年12月",
+        "定位涉及部分2025年9月至2026年7月发行的手机版本",
+        "官方建议手机更新至1.260709或更新版本"
+      ],
+      "caveats": [
+        "受影响人数未公开，完整对话没有被共享；不同产品界面受影响的时期并不相同。"
+      ],
+      "publishedAt": "2027-01-01T13:17:00+08:00",
+      "publishedAtNote": "IT之家1月1日13:17报道；官方帮助中心随后提供用户修复指引，Reuters同日报道审计承诺。",
+      "sources": [
+        {
+          "name": "Anthropic 官方帮助中心",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "role": "primary"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/",
+          "role": "secondary"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "role": "secondary"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/050/742.htm",
+          "role": "secondary"
+        },
+        {
+          "name": "资料图｜Anthropic：公司办公室",
+          "url": "https://www.anthropic.com/company",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/morning-2-04.jpg",
+        "alt": "Anthropic办公室内的员工与工作区域",
+        "credit": "资料图｜Anthropic：公司办公室",
+        "sourcePage": "https://www.anthropic.com/company",
+        "retrievedFrom": "https://assets.claude.com/9c44f714b59021401c74ad0c333c6b35ed6181bd.jpg?fit=max&fm=webp&q=70&w=2560",
+        "retrievedAt": "2027-01-02T09:10:15+08:00"
+      }
+    },
+    {
+      "id": "2027-01-02-2-morning-05",
+      "rank": 5,
+      "tier": "send",
+      "region": "海外",
+      "kickerEn": "Grok 5 beta",
+      "headline": "Grok 5开放申请测试，展示多智能体制作可探索3D城市及复杂工程任务",
+      "standfirst": "SpaceX Super Intelligence于美国当地12月31日宣布Grok 5测试版，定位编程、知识工作与工程推理，测试需要申请批准。",
+      "paragraphs": [
+        "官方展示可玩的旧金山竞速、曼哈顿三维城市等案例，称模型可组织大量并行智能体进行长期项目开发。公司公布的人工智能综合能力指数表中，Grok 5 Beta得60分，较Grok 4.7的34分大幅提升，不过仍低于Claude Opus 5.6的65分，也略低于Astra的61分。",
+        "测试期官方同时宣布API价格折扣及提高使用上限。不同项目的规模和测试集差异很大，内部工程基准领先并非所有公开评测领先。"
+      ],
+      "whyItMatters": "跨工具长任务和可交互世界是真正值得观察的能力变化；对创作者而言，可以先试玩官方演示，再判断是否适合自己的3D项目，而非只追逐综合评分。",
+      "figures": [
+        "Grok 5 Beta综合指数60（官方表格）",
+        "前代34；Opus 5.6为65",
+        "Beta期API价格优惠50%（官方）"
+      ],
+      "caveats": [
+        "仍是申请制Beta，未全面开放；大量智能体演示与性能数字为厂商披露，未独立复现。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "官方公告日期为2026年12月31日（美国当地日期），未给精确时钟；SiliconANGLE同日原发报道。",
+      "sources": [
+        {
+          "name": "SpaceX Super Intelligence 官方发布",
+          "url": "https://spacexsi.com/news/grok-5",
+          "role": "primary"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+          "role": "secondary"
+        },
+        {
+          "name": "资料图｜SpaceXSI：Colossus超算园区",
+          "url": "https://spacexsi.com/colossus",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/morning-2-05.jpg",
+        "alt": "Colossus超算设施航拍",
+        "credit": "资料图｜SpaceXSI：Colossus超算园区",
+        "sourcePage": "https://spacexsi.com/colossus",
+        "retrievedFrom": "https://spacexsi.com/images/colossus/colossus-aerial-2464.jpg",
+        "retrievedAt": "2027-01-02T09:10:15+08:00"
+      }
+    },
+    {
+      "id": "2027-01-02-2-morning-06",
+      "rank": 6,
+      "tier": "send",
+      "region": "国内",
+      "kickerEn": "Ti5 robotics",
+      "headline": "钛虎机器人披露多轮融资累计近10亿元，机器人关节产线扩产提速",
+      "standfirst": "12月31日，硬氪报道钛虎机器人近期连续完成多轮融资、累计近10亿元。资金拟用于关键研发、完善生产体系及提升交付。",
+      "paragraphs": [
+        "投资方称中国移动链长基金参与A、A+轮，经纬在Pre-A轮领投后继续跟投。公司把工业级精密关节模组用在人形机器人、汽车工业及特种作业等场景，而深海和商业航天方向仍有验证项目。",
+        "钛虎披露上海生产面积约8万平方米，自动化产线每90秒下线一套关节，并与超过100家客户合作。关节不仅影响机器人动作的精确程度，也决定整机量产成本、可靠性和交付速度。"
+      ],
+      "whyItMatters": "具身智能不只比拼模型，能稳定批量制造运动部件才可能将机器人从演示带到工厂。融资和产线数据提供了观察硬件配套的具体入口。",
+      "figures": [
+        "近期多轮融资累计近10亿元",
+        "每90秒下线一套关节（企业披露）",
+        "100余家合作客户（企业披露）"
+      ],
+      "caveats": [
+        "近10亿元为多轮累计，并非单轮金额；产线数据未见独立实地复测。"
+      ],
+      "publishedAt": "2026-12-31T09:30:00+08:00",
+      "publishedAtNote": "硬氪12月31日09:30首发报道；上海证券报同日22:23报道。",
+      "sources": [
+        {
+          "name": "硬氪 / 36氪",
+          "url": "https://eu.36kr.com/zh/p/4132952452146689",
+          "role": "primary"
+        },
+        {
+          "name": "上海证券报",
+          "url": "https://www.cnstock.com/commonDetail/850865",
+          "role": "secondary"
+        },
+        {
+          "name": "21世纪经济报道",
+          "url": "https://m.21jingji.com/article/20261231/herald/be216652b67fe44f79ca4d87f1241405.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/morning-2-06.jpg",
+        "alt": "钛虎机器人黑红色自动化装备与工厂生产区域",
+        "credit": "硬氪报道配图｜钛虎机器人企业供图",
+        "sourcePage": "https://eu.36kr.com/zh/p/4132952452146689",
+        "retrievedFrom": "https://img.36krcdn.com/hsossms/20261229/v2_ea3c431891bb413da82c9d58e57230da@6022551_oswg3508886oswg2696oswg1502_img_png?x-oss-process=image/quality,q_80/format,jpg/interlace,1",
+        "retrievedAt": "2027-01-02T09:10:15+08:00"
+      }
+    },
+    {
+      "id": "2027-01-02-2-morning-07",
+      "rank": 7,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Manifold AI",
+      "headline": "流形空间完成超3亿元A1轮融资，拟推出面向机器人的物理智能基础模型",
+      "standfirst": "北京流形空间12月31日宣布完成超3亿元A1轮融资，资金用于扩大旗下物理智能模型体系，继续拓展机器人与XR等硬件应用。",
+      "paragraphs": [
+        "投资界报道，新股东包括中关村科学城基金、北京市信息产业基金及北京市人工智能基金等。企业披露累计融资超过10亿元，其新阶段训练计划包含PhyCoder 2.0（超过100B参数）和Flash（超过30B），目标为2027年第一季度推出并适配国产芯片。",
+        "其WorldScape平台试图将真实视频重建为可编辑的三维空间，让机器人在模拟环境中反复验证策略，再将经训练的策略部署回真实设备。企业称已落地物流等复杂工序项目。"
+      ],
+      "whyItMatters": "世界模型的实际价值不只是生成好看的画面，而是能否让设备在可控制的空间里试错，并把改进迁移到现实工作。这对机器人及真实可探索3D环境的研发都值得关注。",
+      "figures": [
+        "A1轮超3亿元",
+        "累计融资超10亿元（公司披露）",
+        "两款更大模型计划2027年第一季度发布"
+      ],
+      "caveats": [
+        "融资金额以公司公告为准；规划中的模型尚未发布，其性能与商业部署规模仍需验证。"
+      ],
+      "publishedAt": "2026-12-31T11:26:00+08:00",
+      "publishedAtNote": "投资界于12月31日11:26报道公司宣布融资；盖世汽车等同日跟进。",
+      "sources": [
+        {
+          "name": "投资界",
+          "url": "https://news.pedaily.cn/202612/573912.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "盖世汽车",
+          "url": "https://www.gasgoo.com/robot/news/70482546-sees-%E6%B5%81%E5%BD%A2%E7%A9%BA%E9%97%B4%E5%86%8D%E8%8E%B7%E8%B6%853%E4%BA%BF%E5%85%83%E8%9E%8D%E8%B5%84/",
+          "role": "secondary"
+        },
+        {
+          "name": "张通社",
+          "url": "https://www.zhangtongshe.com/article/detail?id=105284",
+          "role": "secondary"
+        },
+        {
+          "name": "中证网原发",
+          "url": "https://www.cs.com.cn/ssgs/01/2026/12/31/detail_2026123110063455.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "gap",
+        "gapReason": "原报道配图为架构或性能示意；财新实测资料图下载超时，未取得可核验的真实照片。"
+      }
+    },
+    {
+      "id": "2027-01-02-2-morning-08",
+      "rank": 8,
+      "tier": "alternate",
+      "region": "海外",
+      "kickerEn": "Arcee Neo models",
+      "headline": "美国AI实验室Arcee发布两款开放权重基础模型，探索低激活参数训练路线",
+      "standfirst": "Arcee于1月1日披露两款开放权重预训练模型Neo-Flash-Base和Neo-Lite-Base，并公布新的稀疏专家及层循环训练方案。",
+      "paragraphs": [
+        "Neo-Flash总参数4260亿，单次前向激活约70.4亿，考虑层循环后每个token约131.9亿权重激活。团队称使用约19天完成18万亿token的训练，其中最后7.5万亿token使用层循环。Neo-Lite总参数2060亿，每token激活约40.7亿，训练量达65万亿token。",
+        "两款模型试图通过高度稀疏的专家结构降低每个token的计算需求，Flash还重复通过部分中间层提升推理深度。官方给出了代码压缩损失等自测结果，并公开基础模型权重。"
+      ],
+      "whyItMatters": "开放权重模型让研究团队能够在自己的基础设施上研究、微调或部署；高总参数并不意味着低部署门槛，活跃计算量和存储开销是不同问题。",
+      "figures": [
+        "Neo-Flash总参数426B",
+        "Neo-Lite总参数206B",
+        "Neo-Flash约18万亿训练token"
+      ],
+      "caveats": [
+        "这些是基础模型，不是现成聊天助手；性能、训练效率和实际部署成本仍需独立验证。"
+      ],
+      "publishedAt": null,
+      "publishedAtNote": "Arcee官方博客标注Jan 1, 2027，未公开精确时钟。",
+      "sources": [
+        {
+          "name": "Arcee AI 官方发布",
+          "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+          "role": "primary"
+        },
+        {
+          "name": "资料图｜Arcee AI：官方团队照片",
+          "url": "https://www.arcee.ai/about",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/morning-2-08.jpg",
+        "alt": "Arcee两名团队成员在桌边讨论",
+        "credit": "资料图｜Arcee AI：官方团队照片",
+        "sourcePage": "https://www.arcee.ai/about",
+        "retrievedFrom": "https://cdn.sanity.io/images/qmhg7q8j/prod/a36e095376b71f643a59ccd6c3cf17183c34bac7-740x733.png?w=1200&q=80&auto=format",
+        "retrievedAt": "2027-01-02T09:10:15+08:00"
+      }
+    },
+    {
+      "id": "2027-01-02-2-morning-09",
+      "rank": 9,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Guangzhou AI regulation",
+      "headline": "广州人工智能发展促进条例元旦起施行，推进公共数据开放及算力调度",
+      "standfirst": "《广州市人工智能发展促进条例》自1月1日起正式施行，将算力、公共数据、应用场景和安全保障纳入地方制度。",
+      "paragraphs": [
+        "条例共22条，要求有关部门推动算力协同调度平台，制定公共数据开放及授权运营目录，并组织开放人工智能应用场景和高质量数据集，帮助企业进行适配、测试与产品孵化。",
+        "条例还涉及人工智能生成合成内容标识和安全保障，提出风险评估、举报投诉等机制。它的法定适用范围为广州市行政区域，不同于目前仍在公开征求意见的全国人工智能法草案。"
+      ],
+      "whyItMatters": "企业可以更有针对性地寻找地方公共场景与数据资源，公众也能关注实际应用和安全责任。具体能使用哪些数据和场景，还要看后续开放清单。",
+      "figures": [
+        "2027年1月1日施行",
+        "22条",
+        "2026年10月通过、11月获批准"
+      ],
+      "caveats": [
+        "条例生效不代表每项公共数据和服务已经开放；具体落地机制由相关部门陆续实施。"
+      ],
+      "publishedAt": "2027-01-01T00:00:00+08:00",
+      "publishedAtNote": "生效时间为2027年1月1日；广州人大公布日期为2026年12月23日，本次是正式生效节点。",
+      "sources": [
+        {
+          "name": "广州市人民政府：条例全文",
+          "url": "https://www.gz.gov.cn/szgzkfgx/zdgz/content/post_11167771.html",
+          "role": "primary"
+        },
+        {
+          "name": "广州市人大",
+          "url": "https://www.rd.gz.cn/zyfb/cwhgg/content/post_271551.html",
+          "role": "secondary"
+        },
+        {
+          "name": "资料图｜广州市政府：12月23日条例发布会机器人演示",
+          "url": "https://www.gz.gov.cn/zt/gzlfzgzld/gzld/content/post_11168382.html",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/morning-2-09.jpg",
+        "alt": "广州人工智能发展条例发布会配图中的动易机器人乒乓球演示",
+        "credit": "资料图｜广州市政府：12月23日条例发布会机器人演示",
+        "sourcePage": "https://www.gz.gov.cn/zt/gzlfzgzld/gzld/content/post_11168382.html",
+        "retrievedFrom": "https://www.gz.gov.cn/img/1/1741/1741504/11168382.png",
+        "retrievedAt": "2027-01-02T09:10:15+08:00"
+      }
+    },
+    {
+      "id": "2027-01-02-2-morning-10",
+      "rank": 10,
+      "tier": "alternate",
+      "region": "国内",
+      "kickerEn": "Cloud tokens market",
+      "headline": "昆明词元超市上线汇集12家厂商251个模型条目，提供统一调用接口",
+      "standfirst": "昆明五华区的云枢算力聚合平台及词元超市12月31日正式投用，面向国内企业及南亚、东南亚市场提供统一的大模型调用接口。",
+      "paragraphs": [
+        "云南网报道，平台由中科易云科技（云南）、云南省电子信息产品检验院等牵头建设。截至12月29日，模型广场已收录251个条目，包括代码、对话、图像、音视频与知识检索等类别，来自12家模型厂商及研发团队。",
+        "配套词元超市希望将不同模型的测试、API接入和成本统计集中起来。报道列举已落地的工业碳足迹、跨境电商、文化旅游与微短剧四类应用场景；企业可按项目估算用量和单任务成本。"
+      ],
+      "whyItMatters": "对于小型创作与软件团队，模型聚合市场的意义在于减少多账号、多套接口和重复对账。它也提供了观察区域算力和模型服务如何向东南亚扩展的实例。",
+      "figures": [
+        "251个模型条目（截至12月29日）",
+        "12家厂商与研发团队",
+        "12月31日正式投用"
+      ],
+      "caveats": [
+        "平台所列条目不等于251个独立基座模型；成本节省与跨境可用性仍需实际业务验证。"
+      ],
+      "publishedAt": "2026-12-31T16:37:15+08:00",
+      "publishedAtNote": "云南网12月31日16:37报道现场上线，昆明日报1月1日跟进。",
+      "sources": [
+        {
+          "name": "云南网现场报道",
+          "url": "https://yn.yunnan.cn/system/2026/12/31/034237807.shtml",
+          "role": "primary"
+        },
+        {
+          "name": "昆明日报",
+          "url": "https://kunming.cn/news/c/2027-01-01/14097394.shtml",
+          "role": "secondary"
+        }
+      ],
+      "image": {
+        "status": "archived",
+        "file": "2027-01-02/morning-2-10.jpg",
+        "alt": "云枢算力聚合平台及词元超市上线仪式现场",
+        "credit": "云南网现场图｜李茜茜摄",
+        "sourcePage": "https://yn.yunnan.cn/system/2026/12/31/034237807.shtml",
+        "retrievedFrom": "https://yn.yunnan.cn/pic/003/083/971/00308397153_9357e487.png",
+        "retrievedAt": "2027-01-02T09:10:15+08:00"
+      }
+    }
+  ]
+}
